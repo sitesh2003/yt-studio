@@ -1,14 +1,14 @@
 {
-  "summary": "1. High-stayed videos (>50% stayed_pct) deliver an immediate, counter-intuitive fact in sentence one without any setup, whereas low-stayed videos (<36% stayed_pct) waste early seconds on generic background context like 'Fossilized bones can last millions of years'.\n2. Top-performing titles pair high-interest visual anchors (T. rex, car crashes, physical sensory tricks) with direct questions or stark physics contradictions.\n3. High-stayed hooks rely on second-person engagement ('Your eyes are leaking right now', 'You're a baby tyrannosaur') or instant physical scale comparisons ('stacked on its teeth', 'four times as far to stop').\n4. Abstract science news items (Kuiper belt extension, James Webb image secrets) suffer low stayed_pct (24-44%), whereas concrete everyday physics and pop-paleontology consistently hold 50-59% stayed_pct.\n5. Keeping script length under 30 seconds paired with a sub-2-second direct conflict line is the non-negotiable threshold to clear the 1,200-view feed gatekeeper on this channel.",
+  "summary": "1. High-performing videos by views rely heavily on pop-culture comparisons like cars or dogs in both the title and hook to instantly contextualize scale. 2. High-stayed videos feature titles that directly challenge common assumptions or highlight hidden secrets using punchy, curiosity-inducing statements. 3. The opening sentence of high-stayed content immediately subverts expectations or drops a jarring physical fact without any introductory fluff. 4. Bottom-tier videos suffer from abstract scientific framing and lack a relatable physical anchor in the first three seconds, leading to immediate swipe-aways. 5. High view-count videos heavily skew toward engaging prehistoric or automotive topics, whereas niche astrophysical or biological topics fail to break out past initial impressions.",
   "winning_hooks": [
-    "Immediate counter-fact hook: 'The real [Subject] couldn't [Action]. Not even a [Lesser Action].' (e.g., 'The real T. rex probably couldn't run. Not even a jog.')",
-    "Direct physical consequence hook: '[Action], and [Subject] needs [X times] as far to [Outcome].' (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')",
-    "Second-person sensory hook: 'Your [body part] is [unexpected state] right now, and your brain is hiding it.' (e.g., 'Your eyes are leaking right now, and your brain is hiding it.')"
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "You're a baby tyrannosaur, no bigger than a small dog."
   ],
   "avoid": [
-    "Vague contextual preamble hooks that state obvious facts before the point (e.g., 'Fossilized bones can last millions of years...').",
-    "Passive observational openings (e.g., 'Most James Webb images hold secrets' or 'Pluto seemed like our solar system's edge...').",
-    "Niche mechanical explanations in titles that lack immediate stakes or relatable subjects (e.g., guardrail box mechanics or salmon meat coloring)."
+    "Starting hooks with broad historical setup or academic phrases like 'Pluto seemed like our solar system's edge'.",
+    "Using generic, non-comparative titles that fail to hook casual scrollers with a relatable scale object.",
+    "Relying on complex anatomical or astronomical terminology in the first sentence before establishing a physical stake."
   ],
-  "next_experiment": "A/B test the same topic (e.g., animal bite force) with two hook structures: Arm A uses a setup preamble ('Animals have powerful jaws, but...'), Arm B uses an immediate extreme physical comparison ('A hippopotamus bite can snap a speedboat in half before you can blink'). Measure stayed_pct difference at 24 hours."
+  "next_experiment": "Test two distinct hooks for a new dinosaur video: Hook A using a direct car-weight comparison in the title and first sentence, versus Hook B using a generic historical timeline approach, while holding duration and topic constant."
 }

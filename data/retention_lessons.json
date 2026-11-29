@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Never repeat the video title in the opening hook, as repeating the title causes immediate drop-offs of over 30% (e.g., Garlic and Potato videos).",
-    "Eliminate 'Pause and guess' prompts and countdowns mid-video, as explicit pauses consistently trigger viewer drop-off.",
-    "Cut filler lines that state the obvious directly after the hook (e.g., 'They look like similar fruits' or 'They are not just there to look cool' lost ~30% of viewers).",
-    "Open with bold, provocative facts or stark visual contrasts rather than slow descriptive setups or simple scenario descriptions.",
-    "Ensure script line uniqueness; duplicate lines or repeated phrasing mid-script correlate directly with significant retention drops."
+    "Keep hooks extremely concise and direct; hooks that waste words or describe trivial visual contexts (e.g., 'Drop an apple or a pear') suffer severe drops over 20-30% at the start.",
+    "Eliminate redundant scripting immediately; videos with repeated sentences or restated premises (like the guardrail video repeating the exact same impact line) suffer heavy viewer attrition.",
+    "Avoid unnecessary pauses, deliberate countdowns, or slow transition lines mid-video, as they consistently trigger sharp secondary drop-offs around the 30% to 50% marks.",
+    "Lead with high-contrast, counterintuitive biological or physical phenomena (e.g., Greenland sharks, tuna vs. cod meat) to consistently secure above-average start and end retention compared to typical YouTube shorts.",
+    "Ensure technical explanations progress forward without stalling; spending too much time on basic definitions rather than mechanics causes viewers to leave in large numbers past the 10% mark."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the title in the opening spoken sentence",
-    "Interactive countdowns or 'Pause and guess' calls-to-action",
-    "Fluff/filler lines that state the obvious right after the hook",
-    "Repeated lines or duplicated narrative points"
+    "Redundant text or repeating the exact same core premise twice in immediate succession",
+    "Deliberate countdown prompts or awkward pauses ('three, two, one') that break momentum",
+    "Slow, overly descriptive introductory setups that delay the core scientific mechanism",
+    "Abstract or overly generalized statements instead of immediate physical stakes"
   ],
   "best_hook_types": [
-    "Surprising comparative facts (e.g., 'This shark is older than the United States')",
-    "Challenging established beliefs or introducing scientific mysteries",
-    "Stark visual contrasts between familiar objects (e.g., tuna steak vs. cod fillet)"
+    "Extreme, hyper-specific biological contrasts (e.g., ancient Greenland sharks or divergent muscle types in fish)",
+    "Direct, high-stakes physiological mysteries that challenge common everyday assumptions",
+    "Bite-sized, punchy premises that immediately frame a counterintuitive physical truth without filler"
   ],
   "studied": "2026-11-29",
   "videos": 26
