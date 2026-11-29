@@ -1,18 +1,22 @@
 {
   "lessons": [
-    "Keep hooks under 15 words and present a surprising, counter-intuitive premise immediately to secure 1.0+ retention at 10%",
-    "Avoid starting with direct repetition of video titles or excessively long introductory context, which causes early drop-offs around the 11-13% mark",
-    "Eliminate mid-video narrative stagnation and redundant descriptive padding; data shows sharpest viewer drop-offs occur at points of dense, repetitive explanatory lines",
-    "Structure scripts to maintain high pacing through the 50% mark, as videos with stronger mid-point retention (like the T. rex running and vision tests at 0.49 and 0.41) perform better overall"
+    "Prioritize immediate, visual-heavy stakes: Videos like 'Can a T. rex outrun your car?' (1.02 at 10%) use relatable objects to set a high-stakes hook, showing stronger start-retention than purely scientific or abstract intros.",
+    "Avoid redundant explanations or repetition: The 'T. rex Bite' and 'Car Crash' videos show significant drop-offs when repeating complex scientific explanations or long-winded setups; keep the transition from hook to data under 5 seconds.",
+    "Maintain high pacing in the first 15%: Drop-off points are concentrated between 10% and 30% of the video length, suggesting that if a video doesn't provide a payoff or a significant twist within the first 15%, viewers disengage rapidly.",
+    "Use high-contrast comparisons: The videos that held the best interest at 50% (T. rex speed, T. rex vision) directly compared human limitations to animal capabilities, confirming that relatable benchmarks boost mid-video retention.",
+    "Ensure scientific complexity does not stall momentum: 'Biggest drops' consistently occur when the script transitions into dense technical details (e.g., bone mechanics, physics laws); simplify complex phenomena into direct consequences rather than detailed processes."
   ],
   "worst_moment_types": [
-    "Dense, repetitive explanatory text blocks that slow down the narrative flow",
-    "Over-explaining basic mechanics immediately after the hook instead of moving to the core revelation"
+    "Extended technical explanations following the hook",
+    "Repetitive phrasing of the initial premise",
+    "Slow-paced transitions that do not introduce a new visual or conceptual shift",
+    "Technical segments that lack direct comparison to the viewer's experience"
   ],
   "best_hook_types": [
-    "Direct comparative thought experiments featuring relatable objects (cars, body parts)",
-    "Challenging deeply ingrained pop-culture assumptions right at the start"
+    "High-stakes relatable comparisons (e.g., T. rex vs. your car)",
+    "Direct challenges to common myths (e.g., 'T. rex might not be able to run')",
+    "Immediate visual scenarios that invite the viewer to place themselves in the scene"
   ],
-  "studied": "2026-11-28",
+  "studied": "2026-11-29",
   "videos": 6
 }
