@@ -1,0 +1,307 @@
+{
+  "checked": "2026-11-30",
+  "channel": "wiw",
+  "targets": {
+    "stayed_pct": 65.0,
+    "averageViewPercentage": 70.0,
+    "shares_per_1k": 2.0
+  },
+  "rules": [
+    "HOOK FIRST: median stayed 33% vs the 65% the feed needs. Copy the shape of: \"Why does your LED need a resistor? Without one, current can quickly spiral out o\" (50.3%); \"Why does a guitar string change pitch when you press it?\" (43.8%); \"If the Sun pulls the Earth, why don't we just crash into it?\" (43.0%). Never open like: \"You've used soap your whole life, but why does it clean grease when plain water \" (22.5%); \"A virus attacks your body. How does a vaccine prepare your defenses before the f\" (20.8%); \"Every force has an equal opposite reaction. So why does anything ever move?\" (18.5%).",
+    "KEEP THEM: median 45% of each video watched (target 70%); the biggest drop is at ~15% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
+    "SHAREABLE: 2 shares from 3,641 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "OUTSIDE YOUTUBE: 0.1% of views from shared links, so nobody is passing videos on yet.",
+    "MORE LIKE: Why Don't Planets Fall Into The Sun?; Why Does An LED Need A Resistor?; Why Does A Guitar String Change Pitch?. LESS LIKE: Why Do Objects Fall At The Same Rate? 😲; How Vaccines Train Your Immune System; How Colour Vision Works: The Biology of Cone Cells Explained."
+  ],
+  "sources": [
+    {
+      "insightTrafficSourceType": "SHORTS",
+      "views": 3304
+    },
+    {
+      "insightTrafficSourceType": "YT_SEARCH",
+      "views": 307
+    },
+    {
+      "insightTrafficSourceType": "YT_OTHER_PAGE",
+      "views": 59
+    },
+    {
+      "insightTrafficSourceType": "YT_CHANNEL",
+      "views": 12
+    },
+    {
+      "insightTrafficSourceType": "EXT_URL",
+      "views": 4
+    },
+    {
+      "insightTrafficSourceType": "SUBSCRIBER",
+      "views": 1
+    },
+    {
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 0
+    }
+  ],
+  "videos": [
+    {
+      "video": "Lu5BW3Ip8vo",
+      "title": "Why Don't Planets Fall Into The Sun?",
+      "hook": "If the Sun pulls the Earth, why don't we just crash into it?",
+      "age_days": 9.9,
+      "views": 1157,
+      "shares": 0,
+      "subs": 2,
+      "averageViewPercentage": 47.2,
+      "stayed_pct": 43.0,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.2303,
+      "biggest_drop": {
+        "at": 0.14,
+        "lost": 0.206,
+        "line": "Imagine throwing a ball sideways at 30 kilometers per second. It's fast."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "18sTrFz1ylg",
+      "title": "Why Does An LED Need A Resistor?",
+      "hook": "Why does your LED need a resistor? Without one, current can quickly spiral out of control.",
+      "age_days": 8.3,
+      "views": 1017,
+      "shares": 1,
+      "subs": 1,
+      "averageViewPercentage": 51.4,
+      "stayed_pct": 50.3,
+      "shares_per_1k": 0.98,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "1hv2XbsRQ20",
+      "title": "Why Does A Guitar String Change Pitch?",
+      "hook": "Why does a guitar string change pitch when you press it?",
+      "age_days": 7.3,
+      "views": 463,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 45.4,
+      "stayed_pct": 43.8,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "1n80HUJ83zQ",
+      "title": "Why Does Baking Soda Fizz In Vinegar?",
+      "hook": "Why does a pinch of baking soda erupt when it hits vinegar?",
+      "age_days": 9.3,
+      "views": 270,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 44.1,
+      "stayed_pct": 26.3,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "UQoxFnV0kUw",
+      "title": "How Do Vaccines Train Your Immune System?",
+      "hook": "A virus attacks your body. How does a vaccine prepare your defenses before the fight starts?",
+      "age_days": 8.9,
+      "views": 149,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 50.4,
+      "stayed_pct": 20.8,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "G7TAJTgrCQw",
+      "title": "How Newton's Third Law Actually Works",
+      "hook": "Every force has an equal opposite reaction. So why does anything ever move?",
+      "age_days": 7.9,
+      "views": 119,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 69.3,
+      "stayed_pct": 18.5,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "uh9aaSIkMiI",
+      "title": "How Salt Melts Ice: Chemistry Explained",
+      "hook": "You've seen trucks dump salt on frozen roads, but how does it actually melt the ice?",
+      "age_days": 11.9,
+      "views": 106,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 44.4,
+      "stayed_pct": 33.0,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.1765,
+      "biggest_drop": {
+        "at": 0.16,
+        "lost": 0.353,
+        "line": "First, water molecules on the ice surface are constantly shifting back and forth between solid and liquid."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "kU4gc_KAIJ4",
+      "title": "How Soap Works: The Chemistry of Cleaning",
+      "hook": "You've used soap your whole life, but why does it clean grease when plain water fails?",
+      "age_days": 12.9,
+      "views": 102,
+      "shares": 1,
+      "subs": 0,
+      "averageViewPercentage": 45.5,
+      "stayed_pct": 22.5,
+      "shares_per_1k": 9.8,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage"
+      ]
+    },
+    {
+      "video": "qvYQfC6SeFE",
+      "title": "Why Does a Siren Change Pitch? The Doppler Effect",
+      "hook": "You've heard an ambulance siren drop in pitch as it speeds past. But why does that happen?",
+      "age_days": 10.3,
+      "views": 77,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 36.0,
+      "stayed_pct": 31.2,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "Sxptr2TsIRI",
+      "title": "Why Does Baking Soda Fizz With Vinegar",
+      "hook": "Why does baking soda fizz the moment it hits vinegar?",
+      "age_days": 13.3,
+      "views": 63,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 27.8,
+      "stayed_pct": 42.9,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "RAyXuV7D0F0",
+      "title": "When Does A Lens Flip The Image?",
+      "hook": "Have you ever noticed that a magnifying glass can make things look huge and upright, but if you pull it away, the world suddenly flips upside down? It’s simple physics.",
+      "age_days": 10.9,
+      "views": 43,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 31.6,
+      "stayed_pct": 41.9,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "ib9znstwvhE",
+      "title": "Why Do Objects Fall At The Same Rate? 😲",
+      "hook": "A 10kg lead sphere and a 1kg lead sphere dropped from the same height in a vacuum. Why don't they hit the ground at different moments?",
+      "age_days": 12.3,
+      "views": 28,
+      "shares": 0,
+      "subs": 1,
+      "averageViewPercentage": 63.3,
+      "stayed_pct": 35.7,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "NS68pl6mBmI",
+      "title": "How Vaccines Train Your Immune System",
+      "hook": "How do vaccines actually train your immune system?",
+      "age_days": 13.9,
+      "views": 26,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 74.1,
+      "stayed_pct": 26.9,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "bZeFlqbrdf4",
+      "title": "How Colour Vision Works: The Biology of Cone Cells Explained",
+      "hook": "Ever wondered how your eyes actually see a red apple?",
+      "age_days": 11.3,
+      "views": 21,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 39.2,
+      "stayed_pct": 33.3,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-11-30",
+      "videos": 14,
+      "views_28d": 3687,
+      "stayed_med": 33.1,
+      "watched_med": 45.5,
+      "shares_per_1k_med": 0.0,
+      "shares": 2
+    }
+  ]
+}

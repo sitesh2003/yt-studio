@@ -467,6 +467,7 @@ Topic: {topic}
 What has worked on this channel: {learn.get('summary', 'no data yet')}
 Where viewers LEFT our past videos (second-by-second retention, follow these): {(read_json(DATA / 'retention_lessons.json', {}) or {}).get('lessons') or 'no data yet'}
 Mistakes this channel's checkers already caught (never repeat these): {[l['text'] for l in (read_json(DATA / 'lessons.json', []) or [])][-15:] or 'none yet'}
+Daily growth check (this channel's own numbers, MUST follow): {(read_json(DATA / 'growth.json', {}) or {}).get('rules') or 'no data yet'}
 {playbook.brief()}
 
 Rules:

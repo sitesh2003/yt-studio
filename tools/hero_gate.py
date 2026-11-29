@@ -76,7 +76,28 @@ def share_check():
 if stage in ("voice", "script"):
     share_check()
 if stage == "script":
-    pass
+    # 30 Nov 2026, owner: "make sure everyday u check and keep changes to next videos". tools/growth_check.py
+    # writes each channel's numbers + rules daily; every NEW 3D script is checked against them here.
+    ch_dir = ROOT / "data" / ("hi" if hindi else "wiw" if name.startswith("wiw_") else "")
+    g = json.loads((ch_dir / "growth.json").read_text(encoding="utf-8")) if (ch_dir / "growth.json").exists() else {}
+    spec_p = d / "spec.json"
+    long_film = bool(json.loads(spec_p.read_text(encoding="utf-8")).get("long")) if spec_p.exists() else         len(script["scenes"]) > 20
+    if g:
+        print(f"growth check {g.get('checked')} ({g.get('channel')}): changes the next videos must make")
+        for r_ in g.get("rules", []):
+            print("  -", r_)
+    if not long_film:
+        n_words = sum(len(sc["narration"].split()) for sc in script["scenes"])
+        secs = words[-1]["end"] if words else n_words / (3.0 if hindi else 3.6)
+        cap = 32 if hindi else 30          # the biggest drop is at ~13-15% of runtime; Hindi ran 38-40 s at 34-42% watched
+        (notes if secs <= cap else fails).append(f"short length ~{secs:.0f} s (cap {cap} s from the growth check)")
+        first = re.split(r"(?<=[.!?।])\s", script["scenes"][0]["narration"].strip())[0]
+        nf = len(first.split())
+        (notes if nf <= 12 else fails).append(f"first line {nf} words (max 12: the myth breaks in the first 4-6)")
+        last = script["scenes"][-1]["narration"]
+        if not re.search(r"\d|one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|"
+                         r"एक|दो|तीन|चार|पांच|दस|सौ|हज़ार|लाख", last):
+            notes.append("WARN closing line has no number: a quotable line with a number gets shared")
 elif stage == "voice":
     dur = words[-1]["end"]
     wpm = len(words) / (dur / 60)

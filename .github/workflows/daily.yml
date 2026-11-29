@@ -131,6 +131,7 @@ jobs:
         run: |
           python studio.py daily
           python studio.py learn || true
+          python tools/growth_check.py || true
 
       - name: Keep the videos for 7 days (download from this run's page)
         if: always()
@@ -150,6 +151,7 @@ jobs:
           git config user.name "yt-studio-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -f data/*.json STATUS.md research/LIBRARY.md 2>/dev/null || true
+          git add -f research/growth/*.md 2>/dev/null || true
           git diff --cached --quiet || git commit -m "state: daily run $(date -u +%F)"
           git pull --rebase -X theirs -q || { git rebase --abort; git pull --no-rebase -X ours -q --no-edit; } || true
           python tools/json_guard.py || exit 1

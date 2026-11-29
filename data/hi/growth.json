@@ -1,0 +1,291 @@
+{
+  "checked": "2026-11-30",
+  "channel": "hi",
+  "targets": {
+    "stayed_pct": 65.0,
+    "averageViewPercentage": 70.0,
+    "shares_per_1k": 2.0
+  },
+  "rules": [
+    "HOOK FIRST: median stayed 44% vs the 65% the feed needs. Copy the shape of: \"सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. re\" (67.7%); \"बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहि\" (67.1%); \"जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।\" (66.6%). Never open like: \"सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।\" (49.6%); \"सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।\" (49.2%); \"Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता थ\" (46.6%).",
+    "KEEP THEM: median 42% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
+    "SHAREABLE: 0 shares from 8,657 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
+    "MORE LIKE: Crash में Car का पिचकना क्यों ज़रूरी है? 🚗; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖; T. rex का Bite कितना ताकतवर था? 🦖. LESS LIKE: Why Some Leftover Food Tastes Better Next Day 😋; डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वा; Common Household Items That Contain Radioactive Materials."
+  ],
+  "sources": [
+    {
+      "insightTrafficSourceType": "SHORTS",
+      "views": 8442
+    },
+    {
+      "insightTrafficSourceType": "YT_SEARCH",
+      "views": 261
+    },
+    {
+      "insightTrafficSourceType": "YT_OTHER_PAGE",
+      "views": 5
+    },
+    {
+      "insightTrafficSourceType": "YT_CHANNEL",
+      "views": 3
+    },
+    {
+      "insightTrafficSourceType": "EXT_URL",
+      "views": 3
+    },
+    {
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 1
+    }
+  ],
+  "videos": [
+    {
+      "video": "RpDhP4OX8P0",
+      "title": "Crash में Car का पिचकना क्यों ज़रूरी है? 🚗",
+      "hook": "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+      "age_days": 6.5,
+      "views": 1568,
+      "shares": 0,
+      "subs": 1,
+      "averageViewPercentage": 40.5,
+      "stayed_pct": 66.6,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.0395,
+      "biggest_drop": {
+        "at": 0.12,
+        "lost": 0.192,
+        "line": "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। ये दोनों cars एक ही speed से दीवार से टकराती हैं, और दोनों रुक जाती हैं। सख़्त car लगभग एक पल में रुक जाती है, तो अंदर बैठे लोगों पर बहुत बड़ी force पड़ती है। पिचकने वाला front रुकने का time बढ़ा देता है, तो अंदर वालों पर force कम हो जाती है। यही है Newton का second law."
+      },
+      "misses": [
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "wBAmoqMBEeg",
+      "title": "क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖",
+      "hook": "Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता था।",
+      "age_days": 8.2,
+      "views": 1550,
+      "shares": 0,
+      "subs": 1,
+      "averageViewPercentage": 53.2,
+      "stayed_pct": 46.6,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.2064,
+      "biggest_drop": {
+        "at": 0.1,
+        "lost": 0.173,
+        "line": "rex शायद दौड़ ही नहीं सकता था। उसका वज़न करीब 8 tonne था। मतलब 6 cars, सिर्फ दो पैरों पर। Scientists ने computer में उसे bone by bone, muscle by muscle दोबारा बनाया, और फिर उसे दौड़ाया। हर running speed पर उसकी leg bones पर इतना force पड़ा, कि वो शायद टूट जातीं। इतना बड़ा जानवर तेज़ दौड़े, तो उसकी body का 40% से ज़्यादा हिस्सा leg muscles होना चाहिए। T."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "WxMPmmfvdrk",
+      "title": "T. rex का Bite कितना ताकतवर था? 🦖",
+      "hook": "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+      "age_days": 7.5,
+      "views": 1334,
+      "shares": 0,
+      "subs": 2,
+      "averageViewPercentage": 34.0,
+      "stayed_pct": 67.7,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.0527,
+      "biggest_drop": {
+        "at": 0.23,
+        "lost": 0.23,
+        "line": "rex काटता था। Scientists ने उसके jaw muscles उसके सबसे करीबी ज़िंदा रिश्तेदारों से समझकर बनाए, मगरमच्छ और birds। उनका estimate, पीछे के दांतों पर 34,500 newton तक। ये अब तक नापे गए सबसे ताकतवर bite, खारे पानी के मगरमच्छ से दोगुने से भी ज़्यादा है। उसके नुकीले दांत ये सारी force एक छोटी सी नोक पर डालते थे, इतनी कि bone टूट जाए। और हमें पता है उसने ऐसा किया। एक बड़ी fossil potty, जो शायद T."
+      },
+      "misses": [
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "HJpUKOH_mKs",
+      "title": "बारिश में Car को रुकने में दोगुनी दूरी क्यों लगती है? 🌧️",
+      "hook": "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+      "age_days": 3.5,
+      "views": 1326,
+      "shares": 0,
+      "subs": 2,
+      "averageViewPercentage": 42.2,
+      "stayed_pct": 67.1,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.054299999999999994,
+      "biggest_drop": {
+        "at": 0.13,
+        "lost": 0.173,
+        "line": "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। ये दोनों गाड़ियां पचास की speed पर brake लगाती हैं। एक सूखी सड़क पर, और एक गीली सड़क पर। सूखी सड़क वाली गाड़ी करीब चौदह मीटर में रुक जाती है। गीली वाली करीब अट्ठाईस मीटर तक फिसलती है। Brake लगते हैं tyre और सड़क की grip से, और पानी बीच में आकर ये grip कम कर देता है। आधी grip का मतलब आधी braking force, तो उसी speed पर दोगुनी दूरी। घिसे हुए tyre और बुरे हैं, क्योंकि उनकी grooves पानी को बाहर नहीं धकेल पातीं। कभी सोचा है, बर्फ़ पर car को कितनी ज़्यादा दूरी चाहिए होगी?"
+      },
+      "misses": [
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "R2EPkrApYDI",
+      "title": "तुम एक Baby T. rex हो, कैसे बचोगे? 🦖",
+      "hook": "सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।",
+      "age_days": 5.5,
+      "views": 1320,
+      "shares": 0,
+      "subs": 2,
+      "averageViewPercentage": 44.5,
+      "stayed_pct": 49.2,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.1094,
+      "biggest_drop": {
+        "at": 0.25,
+        "lost": 0.139,
+        "line": "rex की टांगें लंबी और पतली थीं, speed के लिए बनी। पर तुम्हारा bite अभी बड़ों की तरह bone नहीं तोड़ सकता। तो तुम छोटे, तेज़ जानवरों का शिकार करते हो, जिन्हें बड़े T."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "JlI2q0dRg4k",
+      "title": "क्या खड़े रहने से T. rex तुम्हें नहीं देख पाता? 🦖",
+      "hook": "सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।",
+      "age_days": 4.5,
+      "views": 1286,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 50.6,
+      "stayed_pct": 49.6,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.1572,
+      "biggest_drop": {
+        "at": 0.13,
+        "lost": 0.224,
+        "line": "rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता। Scientists ने उसका सिर दोबारा बनाया, और देखा कि हर आंख कहां तक देख सकती है। उसकी आंखें आगे की तरफ थीं, और करीब पचपन degree तक overlap करती थीं, बाज़ से भी ज़्यादा। इसी overlap से depth दिखती है, यानी वो ठीक-ठीक समझ लेता कि तुम कितनी दूर हो। शायद वो करीब छह किलोमीटर दूर तक चीज़ें देख लेता था। हम लोग बस डेढ़ किलोमीटर तक। कभी सोचा है, अगर खड़े रहना काम नहीं करता, तो तुम क्या करते?"
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "WXx_iDFI9BA",
+      "title": "Wet Runway पर Plane Hydroplaning से कैसे बचता है? 🤯",
+      "hook": "250 km/h की speed से गीली runway पर plane hydroplaning से कैसे बचता है?",
+      "age_days": 12.2,
+      "views": 72,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 31.9,
+      "stayed_pct": 30.6,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "IKxuhUWfoXs",
+      "title": "Why Your Smoke Detector Is Radioactive 😱",
+      "hook": "Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai 😱",
+      "age_days": 7.2,
+      "views": 64,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 42.7,
+      "stayed_pct": 37.5,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "SCHsg9YgRDc",
+      "title": "T. rex के छोटे हाथ कितने ताकतवर थे? 🦖",
+      "hook": "सोचो, T. rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था।",
+      "age_days": 2.5,
+      "views": 63,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 49.1,
+      "stayed_pct": 41.3,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "gdPezFuHclY",
+      "title": "Why Some Leftover Food Tastes Better Next Day 😋",
+      "hook": "राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?",
+      "age_days": 12.5,
+      "views": 32,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 33.0,
+      "stayed_pct": 25.0,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "2PhLJl6N1R8",
+      "title": "डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?",
+      "hook": "डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं जो खून की कोशिकाओं जैसी दिखती हैं?",
+      "age_days": 13.2,
+      "views": 27,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 33.9,
+      "stayed_pct": 37.0,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "XeQkO2M3sew",
+      "title": "Common Household Items That Contain Radioactive Materials",
+      "hook": "Kuch everyday objects mein secretly *radioactive* materials hote hain, jaise ki ek purani glow-in-the-dark watch aur smoke detector.",
+      "age_days": 10.2,
+      "views": 15,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 126.1,
+      "stayed_pct": 6.7,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "shares_per_1k"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-11-30",
+      "videos": 12,
+      "views_28d": 8715,
+      "stayed_med": 44.0,
+      "watched_med": 42.5,
+      "shares_per_1k_med": 0.0,
+      "shares": 0
+    }
+  ]
+}
