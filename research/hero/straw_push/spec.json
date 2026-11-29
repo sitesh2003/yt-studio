@@ -1,0 +1,95 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "dy_straw",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "sip",
+      "rise": 8.5,
+      "label": [
+        "YOU DON'T SUCK",
+        "the air pushes"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_straw",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "sip",
+      "rise": 0.01,
+      "label": [
+        "AIR PRESSURE",
+        "~10 tonnes per m²"
+      ],
+      "source": "OpenStax Chemistry 2e, 8.1",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_straw",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "sip",
+      "rise": 3.0,
+      "label": [
+        "LOWER PRESSURE",
+        "inside the straw"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_straw",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "sip",
+      "rise": 8.5,
+      "label": [
+        "THE PUSH",
+        "from the outside air"
+      ],
+      "source": "LibreTexts Chemistry: Extra-Long Straws",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_straw",
+      "overlay": "label",
+      "lens": 24,
+      "look": "v2",
+      "mode": "tall",
+      "label": [
+        "~10.3 m",
+        "the ceiling for water"
+      ],
+      "source": "LibreTexts Chemistry: Extra-Long Straws",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_straw",
+      "overlay": "label",
+      "lens": 24,
+      "look": "v2",
+      "mode": "tall",
+      "label": [
+        "3 STOREYS",
+        "then it stops"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_straw",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "sip",
+      "rise": 8.5,
+      "seconds": 0
+    }
+  ]
+}

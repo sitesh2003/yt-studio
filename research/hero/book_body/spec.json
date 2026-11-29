@@ -15,7 +15,7 @@
         "an artery, ~0.05 mm wide"
       ],
       "speed": 46,
-      "seconds": 0
+      "seconds": 6.365
     },
     {
       "kind": "body_census",
@@ -25,13 +25,13 @@
         "new cells, every second"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 5.299
     },
     {
       "kind": "body_nucleus",
       "overlay": "none",
       "dive": true,
-      "seconds": 0
+      "seconds": 5.701
     },
     {
       "kind": "body_census",
@@ -40,7 +40,7 @@
         "CHAPTER 1",
         "What Are You Actually Made Of?"
       ],
-      "seconds": 0
+      "seconds": 3.667
     },
     {
       "kind": "body_census",
@@ -50,7 +50,7 @@
         "human cells in an adult"
       ],
       "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
-      "seconds": 0
+      "seconds": 4.762
     },
     {
       "kind": "body_census",
@@ -59,12 +59,12 @@
         "~1 MILLION YEARS",
         "counting one a second"
       ],
-      "seconds": 0
+      "seconds": 5.662
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 6.143
     },
     {
       "kind": "body_census",
@@ -74,12 +74,12 @@
         "are red blood cells"
       ],
       "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
-      "seconds": 0
+      "seconds": 4.076
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.354
     },
     {
       "kind": "body_vessel",
@@ -91,7 +91,7 @@
       "source": "Evans & Fung 1972, Microvasc Res 4:335",
       "speed": 20,
       "count": 120,
-      "seconds": 0
+      "seconds": 6.091
     },
     {
       "kind": "body_vessel",
@@ -102,7 +102,7 @@
       ],
       "speed": 26,
       "look_back": true,
-      "seconds": 0
+      "seconds": 7.238
     },
     {
       "kind": "body_vessel",
@@ -113,14 +113,14 @@
         "OUR RED CELL",
         "follow it"
       ],
-      "seconds": 0
+      "seconds": 3.32
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
       "hero": true,
-      "seconds": 0
+      "seconds": 3.051
     },
     {
       "kind": "body_vessel",
@@ -130,7 +130,7 @@
         "CHAPTER 2",
         "How Fast Does Your Blood Go Round?"
       ],
-      "seconds": 0
+      "seconds": 3.591
     },
     {
       "kind": "body_vessel",
@@ -141,7 +141,7 @@
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "speed": 50,
-      "seconds": 0
+      "seconds": 3.739
     },
     {
       "kind": "body_vessel",
@@ -154,21 +154,21 @@
       "speed": 60,
       "white": true,
       "hero": true,
-      "seconds": 0
+      "seconds": 5.623
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 55,
       "look_back": true,
-      "seconds": 0
+      "seconds": 5.141
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 30,
       "dark": true,
-      "seconds": 0
+      "seconds": 4.675
     },
     {
       "kind": "body_vessel",
@@ -179,7 +179,7 @@
         "BLUE BLOOD?",
         "an old myth"
       ],
-      "seconds": 0
+      "seconds": 3.731
     },
     {
       "kind": "body_vessel",
@@ -191,7 +191,7 @@
         "darker when low in oxygen"
       ],
       "source": "Kienle et al. 1996, Appl Opt 35:1151",
-      "seconds": 0
+      "seconds": 4.829
     },
     {
       "kind": "body_vessel",
@@ -203,24 +203,24 @@
         "skin, depth, your eyes"
       ],
       "source": "Kienle et al. 1996, Appl Opt 35:1151",
-      "seconds": 0
+      "seconds": 7.36
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
-      "seconds": 0
+      "seconds": 5.958
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 34,
-      "seconds": 0
+      "seconds": 7.218
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 3.611
     },
     {
       "kind": "body_capillary",
@@ -229,7 +229,7 @@
         "CHAPTER 3",
         "How Does A Cell Wider Than The Pipe Get Through?"
       ],
-      "seconds": 0
+      "seconds": 3.967
     },
     {
       "kind": "body_capillary",
@@ -241,7 +241,7 @@
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "look_y": 10,
       "hero": true,
-      "seconds": 0
+      "seconds": 5.657
     },
     {
       "kind": "body_capillary",
@@ -250,7 +250,7 @@
         "CELL ~7.8",
         "pipe often less"
       ],
-      "seconds": 0
+      "seconds": 4.005
     },
     {
       "kind": "body_capillary",
@@ -262,19 +262,19 @@
       "look_y": -34,
       "speed": 10,
       "hero": true,
-      "seconds": 0
+      "seconds": 8.487
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
       "look_y": 20,
-      "seconds": 0
+      "seconds": 4.613
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
       "look_y": 60,
-      "seconds": 0
+      "seconds": 3.479
     },
     {
       "kind": "body_capillary",
@@ -283,12 +283,12 @@
         "FLEXIBLE",
         "or it gets stuck"
       ],
-      "seconds": 0
+      "seconds": 5.21
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 2.558
     },
     {
       "kind": "body_spleen",
@@ -297,7 +297,7 @@
         "CHAPTER 4",
         "Where Do Old Red Cells Go?"
       ],
-      "seconds": 0
+      "seconds": 3.229
     },
     {
       "kind": "body_spleen",
@@ -307,7 +307,7 @@
         "then it is worn out"
       ],
       "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
-      "seconds": 0
+      "seconds": 6.29
     },
     {
       "kind": "body_spleen",
@@ -318,14 +318,14 @@
       ],
       "source": "Moreau et al. 2023, PNAS 120:e2300095120",
       "hero": true,
-      "seconds": 0
+      "seconds": 6.447
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
       "old": false,
       "hero": true,
-      "seconds": 0
+      "seconds": 5.927
     },
     {
       "kind": "body_spleen",
@@ -334,7 +334,7 @@
         "STUCK",
         "an old, stiff cell"
       ],
-      "seconds": 0
+      "seconds": 3.944
     },
     {
       "kind": "body_spleen",
@@ -344,12 +344,12 @@
         "the clean-up cell"
       ],
       "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
-      "seconds": 0
+      "seconds": 4.638
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.936
     },
     {
       "kind": "body_spleen",
@@ -358,12 +358,12 @@
         "IRON",
         "recycled"
       ],
-      "seconds": 0
+      "seconds": 4.258
     },
     {
       "kind": "body_marrow",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 3.301
     },
     {
       "kind": "body_marrow",
@@ -372,7 +372,7 @@
         "CHAPTER 5",
         "How Many New Cells Do You Make Every Second?"
       ],
-      "seconds": 0
+      "seconds": 4.68
     },
     {
       "kind": "body_marrow",
@@ -382,7 +382,7 @@
         "cells replaced a day"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 6.218
     },
     {
       "kind": "body_marrow",
@@ -393,13 +393,13 @@
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
       "every": 2,
-      "seconds": 0
+      "seconds": 3.37
     },
     {
       "kind": "body_marrow",
       "overlay": "none",
       "every": 2,
-      "seconds": 0
+      "seconds": 4.56
     },
     {
       "kind": "body_marrow",
@@ -409,24 +409,24 @@
         "are blood cells"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 5.331
     },
     {
       "kind": "body_marrow",
       "overlay": "none",
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 4.41
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 6.043
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 44,
-      "seconds": 0
+      "seconds": 6.052
     },
     {
       "kind": "atp_mito",
@@ -437,7 +437,7 @@
         "CHAPTER 6",
         "Where Does The Oxygen Go?"
       ],
-      "seconds": 0
+      "seconds": 3.381
     },
     {
       "kind": "atp_mito",
@@ -448,7 +448,7 @@
       ],
       "cold": true,
       "lens": 20,
-      "seconds": 0
+      "seconds": 5.155
     },
     {
       "kind": "atp_chain",
@@ -457,7 +457,7 @@
         "OXYGEN + ELECTRONS",
         "becomes water"
       ],
-      "seconds": 0
+      "seconds": 6.282
     },
     {
       "kind": "atp_synthase",
@@ -469,21 +469,21 @@
         "shown slowed down"
       ],
       "source": "Watt et al. 2010, PNAS 107:16823",
-      "seconds": 0
+      "seconds": 6.98
     },
     {
       "kind": "atp_synthase",
       "overlay": "none",
       "mode": "orbit",
       "slow": 0.4,
-      "seconds": 0
+      "seconds": 6.43
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 30,
       "white": true,
-      "seconds": 0
+      "seconds": 4.799
     },
     {
       "kind": "body_chase",
@@ -492,7 +492,7 @@
         "CHAPTER 7",
         "How Do White Cells Hunt?"
       ],
-      "seconds": 0
+      "seconds": 3.536
     },
     {
       "kind": "body_chase",
@@ -501,7 +501,7 @@
         "NEUTROPHIL",
         "the commonest white cell"
       ],
-      "seconds": 0
+      "seconds": 6.144
     },
     {
       "kind": "body_chase",
@@ -510,7 +510,7 @@
         "FOLLOWING THE TRAIL",
         "chemicals from bacteria"
       ],
-      "seconds": 0
+      "seconds": 3.786
     },
     {
       "kind": "body_chase",
@@ -520,12 +520,12 @@
         "here sped up"
       ],
       "source": "Butler et al. 2010, PLoS One 5:e11921",
-      "seconds": 0
+      "seconds": 5.952
     },
     {
       "kind": "body_chase",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.479
     },
     {
       "kind": "body_chase",
@@ -535,18 +535,18 @@
         "SWALLOWED",
         "and destroyed inside"
       ],
-      "seconds": 0
+      "seconds": 3.787
     },
     {
       "kind": "body_chase",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.283
     },
     {
       "kind": "body_chase",
       "overlay": "none",
       "engulf": true,
-      "seconds": 0
+      "seconds": 5.223
     },
     {
       "kind": "body_clot",
@@ -556,7 +556,7 @@
         "CHAPTER 8",
         "How Do Platelets Plug A Cut?"
       ],
-      "seconds": 0
+      "seconds": 3.277
     },
     {
       "kind": "body_clot",
@@ -567,7 +567,7 @@
         "fragments of giant cells"
       ],
       "source": "Machlus & Italiano 2013, J Cell Biol 201:785",
-      "seconds": 0
+      "seconds": 6.045
     },
     {
       "kind": "body_clot",
@@ -578,7 +578,7 @@
         "smooth, flat, waiting"
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
-      "seconds": 0
+      "seconds": 4.214
     },
     {
       "kind": "body_clot",
@@ -588,7 +588,7 @@
         "COLLAGEN EXPOSED",
         "the signal to stick"
       ],
-      "seconds": 0
+      "seconds": 5.741
     },
     {
       "kind": "body_clot",
@@ -598,7 +598,7 @@
         "SPIKY AND STICKY",
         "more and more pile on"
       ],
-      "seconds": 0
+      "seconds": 4.52
     },
     {
       "kind": "body_clot",
@@ -609,7 +609,7 @@
         "within minutes"
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
-      "seconds": 0
+      "seconds": 2.981
     },
     {
       "kind": "body_clot",
@@ -620,19 +620,19 @@
         "a net that traps red cells"
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
-      "seconds": 0
+      "seconds": 5.624
     },
     {
       "kind": "body_clot",
       "overlay": "none",
       "stage": "mesh",
-      "seconds": 0
+      "seconds": 6.163
     },
     {
       "kind": "body_nerve",
       "overlay": "none",
       "mode": "race",
-      "seconds": 0
+      "seconds": 3.738
     },
     {
       "kind": "body_nerve",
@@ -642,7 +642,7 @@
         "CHAPTER 9",
         "Why Does Pain Arrive Twice?"
       ],
-      "seconds": 0
+      "seconds": 3.854
     },
     {
       "kind": "body_nerve",
@@ -653,13 +653,13 @@
         "then: a slow ache"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 5.911
     },
     {
       "kind": "body_nerve",
       "overlay": "none",
       "mode": "race",
-      "seconds": 0
+      "seconds": 4.809
     },
     {
       "kind": "body_nerve",
@@ -670,7 +670,7 @@
         "the signal jumps gaps"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 5.89
     },
     {
       "kind": "body_nerve",
@@ -681,7 +681,7 @@
         "the sharp-pain fibres"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 5.428
     },
     {
       "kind": "body_nerve",
@@ -692,7 +692,7 @@
         "thin, bare fibres"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 6.13
     },
     {
       "kind": "body_nerve",
@@ -703,13 +703,13 @@
         "fast jab, slow ache"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 6.695
     },
     {
       "kind": "body_nerve",
       "overlay": "none",
       "mode": "race",
-      "seconds": 0
+      "seconds": 6.597
     },
     {
       "kind": "body_nerve",
@@ -720,13 +720,13 @@
         "through the spinal cord"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 7.812
     },
     {
       "kind": "body_nucleus",
       "overlay": "none",
       "dive": false,
-      "seconds": 0
+      "seconds": 5.664
     },
     {
       "kind": "body_nucleus",
@@ -735,7 +735,7 @@
         "CHAPTER 10",
         "How Do Two Metres Of DNA Fit In Every Cell?"
       ],
-      "seconds": 0
+      "seconds": 4.724
     },
     {
       "kind": "body_nucleus",
@@ -745,7 +745,7 @@
         "of DNA in one cell"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 0
+      "seconds": 4.994
     },
     {
       "kind": "body_nucleus",
@@ -755,7 +755,7 @@
         "a few micrometres"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 0
+      "seconds": 3.926
     },
     {
       "kind": "body_nucleus",
@@ -765,7 +765,7 @@
         "each in its own space"
       ],
       "dive": false,
-      "seconds": 0
+      "seconds": 4.489
     },
     {
       "kind": "body_dna",
@@ -776,7 +776,7 @@
         "a spool of 8 proteins"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 0
+      "seconds": 7.824
     },
     {
       "kind": "body_dna",
@@ -787,13 +787,13 @@
         "1.65 turns per spool"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 0
+      "seconds": 5.806
     },
     {
       "kind": "body_dna",
       "overlay": "none",
       "mode": "string",
-      "seconds": 0
+      "seconds": 9.53
     },
     {
       "kind": "body_dna",
@@ -803,13 +803,13 @@
         "LOOSEN TO READ",
         "tighten to hide"
       ],
-      "seconds": 0
+      "seconds": 4.581
     },
     {
       "kind": "body_nucleus",
       "overlay": "none",
       "dive": true,
-      "seconds": 0
+      "seconds": 5.236
     },
     {
       "kind": "body_census",
@@ -818,44 +818,44 @@
         "NO DNA",
         "red cells gave it up"
       ],
-      "seconds": 0
+      "seconds": 3.708
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
       "hero": true,
-      "seconds": 0
+      "seconds": 5.013
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
       "look_y": -30,
-      "seconds": 0
+      "seconds": 3.265
     },
     {
       "kind": "atp_synthase",
       "overlay": "none",
       "mode": "spin",
       "slow": 0.6,
-      "seconds": 0
+      "seconds": 2.761
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 4.256
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.299
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 46,
       "hero": true,
-      "seconds": 0
+      "seconds": 9.44
     }
   ]
 }

@@ -1,0 +1,84 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "dy_spoon",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "touch",
+      "label": [
+        "SAME TEMPERATURE",
+        "both at room temperature"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_spoon",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "touch",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_spoon",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "heat",
+      "label": [
+        "YOU FEEL HEAT FLOW",
+        "not temperature"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_spoon",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "heat",
+      "label": [
+        "~100x BETTER",
+        "steel vs wood"
+      ],
+      "source": "OpenStax College Physics 2e, Table 14.3",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_spoon",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "heat",
+      "label": [
+        "WOOD",
+        "heat stays near your skin"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_spoon",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "touch",
+      "label": [
+        "SAME REASON",
+        "the hot metal bench"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_spoon",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "heat",
+      "seconds": 0
+    }
+  ]
+}

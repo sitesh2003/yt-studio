@@ -1,0 +1,254 @@
+{
+  "title_options": [
+    "Why Don't Raindrops Hit Like Bullets? (Terminal Velocity In 3D)"
+  ],
+  "share": {
+    "myth": "Rain keeps speeding up all the way down from the cloud.",
+    "truth": "Drag grows with the square of speed until it equals weight; big raindrops then fall at only ~9 m/s (Gunn & Kinzer 1949), not the ~700 km/h they would reach with no air.",
+    "line": "So rain falls fast, but air stops it getting faster."
+  },
+  "facts": [
+    "Kinematics: v = sqrt(2 g h) = sqrt(2 x 9.81 x 2000) = 198 m/s = 713 km/h with no air from 2 km.",
+    "Gunn R, Kinzer GD 1949, J Meteorol 6:243: terminal speeds in still air at sea level, 1.0 mm 4.03 m/s, 2.0 mm 6.49 m/s, 5.0 mm 9.09 m/s (transcribed table; the standard reference).",
+    "OpenStax University Physics Vol 1, 6.4: drag F = 1/2 C rho A v^2 at high speed; terminal speed vT = sqrt(2mg / (rho C A)).",
+    "Scaling: weight ~ d^3, cross-section ~ d^2, so a drop twice as wide has 8x the weight and 4x the area.",
+    "Stokes law for a 20 um droplet: v = 2 r^2 g rho / (9 mu) ~ 0.012 m/s (textbook).",
+    "USGS Water Science School: drops under ~1 mm radius are spheres; ~2-3 mm diameter flattened 'hamburger bun' with a dent; above ~4.5 mm radius they distort into a parachute/bag and break up; never teardrop-shaped.",
+    "Villermaux E, Bossa B 2009, Nature Physics 5:697: bag breakup of large (~6 mm) drops into fragments ~1 to just under 4 mm. (Debated as THE source of the raindrop size distribution - Barros et al. 2010 - but the breakup itself is observed.)",
+    "OpenStax College Physics 2e, 5.2: skydiver ~350 km/h head-first, ~200 km/h spread-eagle.",
+    "US Standard Atmosphere 1976: density 1.225 kg/m^3 at sea level, 0.736 at 5 km (60%); vT ~ 1/sqrt(rho) -> x1.29.",
+    "NOAA NSSL Severe Weather 101 (hail): under 1 inch 9-25 mph (~15-40 km/h); 1-1.75 in 25-40 mph; 2-4 in 44-72 mph (~70-115 km/h); over 4 in can exceed 100 mph.",
+    "Felix Baumgartner, 14 Oct 2012 (Red Bull Stratos; FAI-ratified): jumped from ~39 km and exceeded the speed of sound in free fall.",
+    "Hand out of a car window / parachutes: qualitative drag examples (OpenStax 6.4 / 5.2).",
+    "Time to terminal: v(t) = vT tanh(g t / vT); for a 5 mm drop (vT 9.1 m/s) ~96% of vT after ~11 m; for 1 mm (4 m/s) after ~2 m.",
+    "Drizzle 0.2 mm: 0.72 m/s (Gunn & Kinzer 1949 table).",
+    "Energy: at constant speed KE is constant, so the lost potential energy (m g h = 9.8 J for 1 g over 1 km) goes to the air (turbulent wake, then heat)."
+  ],
+  "sources": "Gunn & Kinzer 1949, J Meteorol 6:243; OpenStax University Physics Vol 1, 6.4; OpenStax College Physics 2e, 5.2; USGS Water Science School: raindrop shapes; Villermaux & Bossa 2009, Nature Physics 5:697; US Standard Atmosphere 1976; NOAA National Severe Storms Laboratory: Severe Weather 101, hail; FAI record, Felix Baumgartner, 14 Oct 2012",
+  "description": "With no air, a raindrop from a 2 km cloud would land at about 700 km/h. Real ones land at about 30 km/h at most. Ten chapters on terminal velocity: weight and drag, drag growing with speed squared, why small drops fall slower, why big drops break up, the real shape of a raindrop, skydivers belly-down vs head-down, thin air, where the energy goes, and why hail can hurt when rain cannot.",
+  "tags": [
+    "terminal velocity",
+    "drag",
+    "physics",
+    "raindrops",
+    "air resistance",
+    "Newton's laws",
+    "3D animation",
+    "STEM"
+  ],
+  "scenes": [
+    {
+      "narration": "Rain does not keep speeding up all the way down. If it did, it would hurt."
+    },
+    {
+      "narration": "Without air, a drop falling from a cloud two kilometres up would arrive at about seven hundred kilometres an hour."
+    },
+    {
+      "narration": "Real raindrops land at about thirty kilometres an hour at most. Air is the difference. Here is how."
+    },
+    {
+      "narration": "In this film we work it out step by step, with the forces drawn on the drop, so you can do the same sum for anything that falls."
+    },
+    {
+      "narration": "Chapter one. If gravity pulls non stop, why doesn't rain hit like bullets?"
+    },
+    {
+      "narration": "Gravity pulls a raindrop down with the same force the whole way. That is its weight, the yellow arrow."
+    },
+    {
+      "narration": "On its own, a steady force means steady acceleration: about ten metres per second faster, every second."
+    },
+    {
+      "narration": "That is Newton's second law. With only weight acting, the speed climbs in a straight line, and over a two kilometre fall it reaches about two hundred metres per second."
+    },
+    {
+      "narration": "Something must be taking that speed away. It is not the ground. It is the air the drop is falling through."
+    },
+    {
+      "narration": "But the drop is not alone. It has to shove air out of the way, and the air shoves back. That is drag, the blue arrow."
+    },
+    {
+      "narration": "Chapter two. How does drag grow as the drop speeds up?"
+    },
+    {
+      "narration": "At first the drop is slow, and drag is tiny. Then it speeds up, and drag grows fast."
+    },
+    {
+      "narration": "Think of holding your hand out of a car window. At walking pace you barely feel the air. At motorway speed it shoves your hand back hard."
+    },
+    {
+      "narration": "Go faster and you hit more air every second, and you hit each bit of it harder. Those two effects multiply, and that is where the square comes from."
+    },
+    {
+      "narration": "For a raindrop, drag grows with the square of speed. Double the speed and the drag becomes four times bigger."
+    },
+    {
+      "narration": "Drag depends on the air's density, the drop's size and shape, and above all on how fast it is going."
+    },
+    {
+      "narration": "Chapter three. What happens when drag equals weight?"
+    },
+    {
+      "narration": "Watch the arrows. When the blue arrow grows as long as the yellow one, the two forces cancel."
+    },
+    {
+      "narration": "No overall force means no more acceleration. The drop does not stop. It just stops getting faster."
+    },
+    {
+      "narration": "That is Newton's first law. Balanced forces do not mean no motion. They mean no change in motion."
+    },
+    {
+      "narration": "And a raindrop gets there quickly: within ten metres or so for the biggest drops, and much less for small ones. For almost the whole fall, it moves at a steady speed."
+    },
+    {
+      "narration": "That top speed is called terminal speed. On the graph, the curve bends over and runs flat."
+    },
+    {
+      "narration": "Set drag equal to weight and solve for speed, and you get this. Heavier means faster. Bigger area or denser air means slower."
+    },
+    {
+      "narration": "Chapter four. Why do small drops fall slower than big ones?"
+    },
+    {
+      "narration": "Make a drop twice as wide and its weight goes up eight times, but the area of air it pushes goes up only four times."
+    },
+    {
+      "narration": "So big drops have more weight for each bit of air in their way, and they fall faster."
+    },
+    {
+      "narration": "Put that into the formula: mass grows with diameter cubed, area with diameter squared, so terminal speed grows roughly with the square root of the diameter."
+    },
+    {
+      "narration": "A drop one millimetre across settles at about four metres a second."
+    },
+    {
+      "narration": "Two millimetres, about six and a half. Five millimetres, about nine."
+    },
+    {
+      "narration": "Drizzle, with drops about a fifth of a millimetre across, falls at under a metre a second. That is why it seems to hang in the air."
+    },
+    {
+      "narration": "And the droplets that make up a cloud, a fiftieth of a millimetre across, drift down at only about a centimetre a second."
+    },
+    {
+      "narration": "That is why clouds seem to float. They are falling, just extremely slowly, and rising air holds them up."
+    },
+    {
+      "narration": "Chapter five. So why don't huge drops get even faster?"
+    },
+    {
+      "narration": "Because they cannot stay huge. Above about nine millimetres across, the air pushing up from below wins."
+    },
+    {
+      "narration": "Surface tension tries to hold the drop together. Air pressure on its underside tries to flatten it. For big drops, the air wins."
+    },
+    {
+      "narration": "The drop flattens, then its middle is blown up into a thin bag with a thick rim."
+    },
+    {
+      "narration": "The bag bursts into a mist of tiny droplets, and the rim breaks into a ring of drops one to four millimetres across."
+    },
+    {
+      "narration": "That sets a speed limit for rain. Even the biggest drops that survive land at under ten metres a second."
+    },
+    {
+      "narration": "Chapter six. What shape is a raindrop, really?"
+    },
+    {
+      "narration": "Not a teardrop. That shape is a drawing, not a real drop."
+    },
+    {
+      "narration": "Small drops are almost perfect spheres. Surface tension pulls them round."
+    },
+    {
+      "narration": "Bigger ones are flattened underneath by the air rushing past, more like the top of a burger bun."
+    },
+    {
+      "narration": "And the biggest get a dent in the bottom, the first step toward the bag that tears them apart."
+    },
+    {
+      "narration": "Chapter seven. Why does a skydiver fall faster head down?"
+    },
+    {
+      "narration": "A person follows exactly the same rule. Weight down, drag up, until they match."
+    },
+    {
+      "narration": "Spread out flat, belly to the ground, a skydiver presents a lot of area and settles at about two hundred kilometres an hour."
+    },
+    {
+      "narration": "Dive head first, and the area shrinks. Drag only catches up at a much higher speed, about three hundred and fifty."
+    },
+    {
+      "narration": "Same person, same weight. Only the area changed, and it nearly doubled the top speed."
+    },
+    {
+      "narration": "That is how skydivers control their speed in the air: spread out to slow down, tuck in to catch up with a friend."
+    },
+    {
+      "narration": "A parachute takes the idea to the extreme. A huge area means drag matches weight at only a few metres a second."
+    },
+    {
+      "narration": "Chapter eight. Does thinner air change the speed?"
+    },
+    {
+      "narration": "Yes. Fewer air molecules in the way means less drag at the same speed."
+    },
+    {
+      "narration": "Five kilometres up, the air is only about sixty percent as dense as at sea level."
+    },
+    {
+      "narration": "Terminal speed goes as one over the square root of density, so up there the same drop falls nearly thirty percent faster."
+    },
+    {
+      "narration": "As it falls into thicker air, it slows down again, to its sea level speed."
+    },
+    {
+      "narration": "Take it to the limit. In 2012, Felix Baumgartner jumped from about thirty nine kilometres up, where there is almost no air, and fell faster than sound."
+    },
+    {
+      "narration": "As he fell into thicker air, drag grew and slowed him down again, long before he opened his parachute."
+    },
+    {
+      "narration": "Chapter nine. If the drop isn't speeding up, where does its energy go?"
+    },
+    {
+      "narration": "Every metre it falls, the drop loses gravitational energy. Normally that would turn into speed."
+    },
+    {
+      "narration": "At terminal speed, the drop's speed stays the same, so its energy of motion stays the same too."
+    },
+    {
+      "narration": "So all of it goes into the air: a swirling wake behind the drop, which ends up as a tiny bit of heat."
+    },
+    {
+      "narration": "One gram of rain falling one kilometre hands the air about ten joules. Rain warms the air it falls through, a little."
+    },
+    {
+      "narration": "None of the energy is lost. Energy is always conserved. It just ends up somewhere less obvious: in the moving, warming air."
+    },
+    {
+      "narration": "Chapter ten. So why can hail hurt, when rain can't?"
+    },
+    {
+      "narration": "Hail falls through the same air and follows the same rule. But hail is solid ice, so it cannot break apart the way a big raindrop does."
+    },
+    {
+      "narration": "Inside a storm, a hailstone can keep growing, layer on layer, far past the size where a raindrop would burst."
+    },
+    {
+      "narration": "Bigger means faster. Hail under two and a half centimetres falls at roughly fifteen to forty kilometres an hour."
+    },
+    {
+      "narration": "Hail five to ten centimetres across can fall at seventy to over one hundred kilometres an hour. And it is heavy. That is why it dents cars."
+    },
+    {
+      "narration": "Rain has a built in limit: grow too big and it tears itself apart. Hail has no such limit."
+    },
+    {
+      "narration": "So rain falls fast, but air stops it getting faster. Weight pulls, drag grows, and they meet at a speed that cannot hurt you."
+    },
+    {
+      "narration": "Which leaves a question for you: how big would a raindrop have to be to land as fast as a golf ball sized hailstone, and why can it never get there?"
+    }
+  ]
+}

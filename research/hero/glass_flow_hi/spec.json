@@ -1,0 +1,105 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "dy_glass",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "window",
+      "label": [
+        "NOT FLOWING",
+        "old glass is solid"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_glass",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "window",
+      "label": [
+        "THE MYTH",
+        "glass slowly runs down"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "dy_glass",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "atoms",
+      "label": [
+        "AMORPHOUS SOLID",
+        "jumbled, but locked"
+      ],
+      "source": "Zanotto 1998, Am J Phys 66:392",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_glass",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "atoms",
+      "label": [
+        "LONGER THAN",
+        "the age of the universe"
+      ],
+      "source": "Zanotto 1998, Am J Phys 66:392",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_glass",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "crown",
+      "label": [
+        "SPUN BY HAND",
+        "uneven from the start"
+      ],
+      "source": "DoITPoMS, University of Cambridge",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_glass",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "window",
+      "label": [
+        "THICK EDGE",
+        "not always at the bottom"
+      ],
+      "source": "DoITPoMS, University of Cambridge",
+      "seconds": 0
+    },
+    {
+      "kind": "dy_glass",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "window",
+      "seconds": 0
+    }
+  ],
+  "hi_labels": {
+    "AMORPHOUS SOLID": "AMORPHOUS ठोस",
+    "LONGER THAN": "इससे भी लंबा",
+    "NOT FLOWING": "बह नहीं रहा",
+    "SPUN BY HAND": "हाथ से घुमाया",
+    "THE MYTH": "भ्रम",
+    "THICK EDGE": "मोटा किनारा",
+    "glass slowly runs down": "शीशा धीरे नीचे बहता है",
+    "jumbled, but locked": "बिखरा, पर जमा हुआ",
+    "not always at the bottom": "हमेशा नीचे नहीं",
+    "old glass is solid": "पुराना शीशा ठोस है",
+    "the age of the universe": "ब्रह्मांड की उम्र",
+    "uneven from the start": "शुरू से असमान"
+  }
+}

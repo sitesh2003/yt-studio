@@ -1,0 +1,735 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "aspect": "landscape",
+  "long": true,
+  "look": "v2",
+  "caption_scale": 1.0,
+  "end_beat_s": 0.8,
+  "credits": "3D: every model built from scratch in Blender (procedural; no stock models or footage).",
+  "shots": [
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 3.0,
+      "label": [
+        "~9 m/s, NOT 700 km/h",
+        "how fast big raindrops land"
+      ],
+      "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "NO AIR: ~713 km/h",
+        "from a 2 km cloud base"
+      ],
+      "source": "Kinematics: v = sqrt(2gh)",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "REAL DROPS: ~33 km/h",
+        "the biggest ones"
+      ],
+      "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "terminal",
+      "d": 3.0,
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "rest",
+      "d": 3.0,
+      "chapter": [
+        "CHAPTER 1",
+        "If Gravity Pulls Non-Stop, Why Doesn't Rain Hit Like Bullets?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "rest",
+      "d": 3.0,
+      "label": [
+        "WEIGHT",
+        "the same all the way down"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "rest",
+      "d": 3.0,
+      "label": [
+        "g = 9.8 m/s²",
+        "speed added each second"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "v = g t",
+        "a straight line, no limit"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "rest",
+      "d": 3.0,
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "rest",
+      "d": 3.0,
+      "label": [
+        "DRAG",
+        "air pushing back"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "rest",
+      "d": 3.0,
+      "chapter": [
+        "CHAPTER 2",
+        "How Does Drag Grow As The Drop Speeds Up?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "rest",
+      "d": 3.0,
+      "slow": 0.5,
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "only": "belly",
+      "label": [
+        "HAND OUT OF A WINDOW",
+        "faster, much harder push"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "rest",
+      "d": 3.0,
+      "slow": 0.6,
+      "label": [
+        "MORE AIR, HIT HARDER",
+        "×  ×  = v²"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "DRAG ∝ v²",
+        "2x speed, 4x drag"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "noair": false,
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "rest",
+      "d": 3.0,
+      "label": [
+        "F = ½ ρ C A v²",
+        "density, shape, area, speed²"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "rest",
+      "d": 3.0,
+      "slow": 0.8,
+      "chapter": [
+        "CHAPTER 3",
+        "What Happens When Drag Equals Weight?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "rest",
+      "d": 3.0,
+      "slow": 0.9,
+      "label": [
+        "DRAG = WEIGHT",
+        "the forces cancel"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 3.0,
+      "label": [
+        "TERMINAL SPEED",
+        "no faster, no slower"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 3.0,
+      "label": [
+        "NEWTON'S FIRST LAW",
+        "balanced = steady speed"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "IN ~10 m",
+        "then steady all the way"
+      ],
+      "source": "v(t) = vT tanh(g t / vT)",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "TERMINAL SPEED",
+        "the curve goes flat"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "vT = √(2mg / ρCA)",
+        "drag = weight, solved"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "noair": false,
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 4",
+        "Why Do Small Drops Fall Slower Than Big Ones?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "label",
+      "label": [
+        "2x WIDER",
+        "8x weight, 4x area"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "label",
+      "label": [
+        "BIGGER = FASTER",
+        "more weight per area"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_graph",
+      "overlay": "label",
+      "label": [
+        "vT ∝ √d",
+        "roughly, for round drops"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "noair": false,
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 1.0,
+      "label": [
+        "1 mm: ~4 m/s",
+        "about 14 km/h"
+      ],
+      "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 5.0,
+      "label": [
+        "5 mm: ~9 m/s",
+        "about 33 km/h"
+      ],
+      "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 0.5,
+      "dist": 2.0,
+      "label": [
+        "DRIZZLE: < 1 m/s",
+        "it seems to hang"
+      ],
+      "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_density",
+      "overlay": "label",
+      "label": [
+        "CLOUD DROPLETS",
+        "~1 cm per second"
+      ],
+      "source": "Stokes' law (textbook)",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_density",
+      "overlay": "label",
+      "label": [
+        "CLOUDS FALL TOO",
+        "very, very slowly"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_breakup",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 5",
+        "So Why Don't Huge Drops Get Even Faster?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_breakup",
+      "overlay": "label",
+      "label": [
+        "TOO BIG TO LAST",
+        "above ~9 mm across"
+      ],
+      "source": "USGS Water Science School: raindrop shapes",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_breakup",
+      "overlay": "label",
+      "label": [
+        "A TUG OF WAR",
+        "surface tension vs air"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_breakup",
+      "overlay": "label",
+      "label": [
+        "THE BAG",
+        "a thin film, a thick rim"
+      ],
+      "source": "Villermaux & Bossa 2009, Nature Physics 5:697",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_breakup",
+      "overlay": "label",
+      "label": [
+        "BURST",
+        "mist + a ring of drops"
+      ],
+      "source": "Villermaux & Bossa 2009, Nature Physics 5:697",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 5.0,
+      "label": [
+        "THE LIMIT",
+        "under 10 m/s"
+      ],
+      "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "none",
+      "teardrop": true,
+      "chapter": [
+        "CHAPTER 6",
+        "What Shape Is A Raindrop, Really?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "label",
+      "teardrop": true,
+      "label": [
+        "NOT A TEARDROP",
+        "that's just a drawing"
+      ],
+      "source": "USGS Water Science School: raindrop shapes",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "label",
+      "label": [
+        "SMALL: SPHERES",
+        "surface tension wins"
+      ],
+      "source": "USGS Water Science School: raindrop shapes",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "label",
+      "label": [
+        "BIGGER: A BUN",
+        "flat underneath"
+      ],
+      "source": "USGS Water Science School: raindrop shapes",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_breakup",
+      "overlay": "label",
+      "label": [
+        "A DENT",
+        "the start of the bag"
+      ],
+      "source": "USGS Water Science School: raindrop shapes",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 7",
+        "Why Does A Skydiver Fall Faster Head Down?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "label": [
+        "SAME RULE",
+        "weight vs drag"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "only": "belly",
+      "label": [
+        "SPREAD: ~200 km/h",
+        "big area, more drag"
+      ],
+      "source": "OpenStax College Physics 2e, 5.2",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "only": "head",
+      "label": [
+        "HEAD-DOWN: ~350 km/h",
+        "small area, less drag"
+      ],
+      "source": "OpenStax College Physics 2e, 5.2",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "label": [
+        "ONLY THE AREA CHANGED",
+        "same weight"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "label": [
+        "CHANGE SHAPE",
+        "change speed"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "only": "belly",
+      "label": [
+        "PARACHUTE",
+        "huge area, gentle landing"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_density",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 8",
+        "Does Thinner Air Change The Speed?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_density",
+      "overlay": "label",
+      "label": [
+        "THIN AIR",
+        "less drag"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_density",
+      "overlay": "label",
+      "label": [
+        "5 km UP",
+        "~60% as dense"
+      ],
+      "source": "US Standard Atmosphere 1976",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_density",
+      "overlay": "label",
+      "label": [
+        "~29% FASTER",
+        "√(1/0.6) ≈ 1.29"
+      ],
+      "source": "OpenStax University Physics Vol 1, 6.4",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_density",
+      "overlay": "label",
+      "label": [
+        "SLOWS AGAIN",
+        "in thicker air"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "only": "head",
+      "label": [
+        "FASTER THAN SOUND",
+        "from ~39 km up"
+      ],
+      "source": "FAI record, Felix Baumgartner, 14 Oct 2012",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "only": "head",
+      "label": [
+        "THICKER AIR",
+        "drag slowed him"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_energy",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 9",
+        "If It Isn't Speeding Up, Where Does The Energy Go?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_energy",
+      "overlay": "label",
+      "label": [
+        "ENERGY LOST",
+        "every metre it falls"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_energy",
+      "overlay": "label",
+      "label": [
+        "SAME SPEED",
+        "same kinetic energy"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_energy",
+      "overlay": "label",
+      "label": [
+        "INTO THE AIR",
+        "swirls, then heat"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_energy",
+      "overlay": "label",
+      "label": [
+        "1 g, 1 km: ~10 J",
+        "m × g × h"
+      ],
+      "source": "m g h = 0.001 × 9.81 × 1000",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_energy",
+      "overlay": "label",
+      "label": [
+        "CONSERVED",
+        "moved, not lost"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "hail": true,
+      "d": 20.0,
+      "start": "terminal",
+      "chapter": [
+        "CHAPTER 10",
+        "So Why Can Hail Hurt, When Rain Can't?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "hail": true,
+      "d": 20.0,
+      "start": "terminal",
+      "label": [
+        "SOLID ICE",
+        "it can't break up"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "hail": true,
+      "d": 30.0,
+      "start": "terminal",
+      "label": [
+        "LAYER ON LAYER",
+        "it keeps growing"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "hail": true,
+      "d": 20.0,
+      "start": "terminal",
+      "label": [
+        "< 2.5 cm: ~15-40 km/h",
+        "small hail"
+      ],
+      "source": "NOAA National Severe Storms Laboratory: Severe Weather 101, hail",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "hail": true,
+      "d": 60.0,
+      "start": "terminal",
+      "label": [
+        "5-10 cm: ~70-115 km/h",
+        "big hail"
+      ],
+      "source": "NOAA National Severe Storms Laboratory: Severe Weather 101, hail",
+      "seconds": 0
+    },
+    {
+      "kind": "rain_shapes",
+      "overlay": "label",
+      "label": [
+        "RAIN: A LIMIT",
+        "hail: none"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "terminal",
+      "d": 3.0,
+      "seconds": 0
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "none",
+      "start": "terminal",
+      "d": 5.0,
+      "seconds": 0
+    }
+  ]
+}
