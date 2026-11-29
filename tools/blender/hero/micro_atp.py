@@ -564,6 +564,13 @@ def shot_mito(cam, tgt):
     soup(160, 90, (-40, 40))
     lights(1.1)
     bloom(0.7, 0.7)
+    if SHOT.get("cold"):                   # 29 Nov 2026 cold open: start close, already drifting across the cristae
+        key_loc(cam, [(1, (-16, -34, 11)), (N, (9, -25, 5))])
+        key_loc(tgt, [(1, (-7, 2, 0)), (N, (5, 4, 2))])
+        linear(cam)
+        linear(tgt)
+        cam.data.dof.aperture_fstop = 5.6
+        return
     if SHOT.get("dive"):
         key_loc(cam, [(1, (10, -120, 40)), (N, (6, -26, 6))])
         key_loc(tgt, [(1, (0, 0, 0)), (N, (4, 4, 2))])

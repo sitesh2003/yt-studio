@@ -1,0 +1,331 @@
+{
+  "title_options": [
+    "आपकी कोशिकाओं की गुप्त ज़िंदगी: शरीर के अंदर 3D में"
+  ],
+  "share": {
+    "myth": "Your body is mostly muscle, bone and brain cells, and it stays the same body from day to day.",
+    "truth": "About 84% of your ~30 trillion cells are red blood cells (Sender et al. 2016), and you replace about 3.8 million cells every second (Sender & Milo 2021).",
+    "line": "हर सेकंड आप लगभग चालीस लाख नई कोशिकाएँ बनाते हैं, और आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं।"
+  },
+  "facts": [
+    "Sender R, Fuchs S, Milo R 2016, PLoS Biol 14:e1002533: about 3.0e13 human cells in a reference adult; red blood cells about 84% of the cell number.",
+    "Sender R, Milo R 2021, Nat Med 27:45: about 0.33e12 cells replaced per day (~3.8 million per second); ~86% are blood cells, mostly made in the bone marrow; red cells and neutrophils among the largest contributors.",
+    "Evans E, Fung YC 1972, Microvasc Res 4:335: red cell ~7.8 um diameter; thick rim (~2.4 um), thin centre (~0.8 um).",
+    "Guyton & Hall: resting cardiac output ~5 L/min, about equal to total blood volume, so one circulation takes about a minute at rest; capillaries ~5-10 um; mature red cells have no nucleus.",
+    "Mebius RE, Kraal G 2005, Nat Rev Immunol 5:606, and reviews (Frontiers Physiol 2021): red cells live about 120 days; spleen red pulp inter-endothelial slits filter cells; macrophages remove old cells; iron is recycled.",
+    "Butler KL et al. 2010, PLoS One 5:e11921: healthy human neutrophil chemotaxis toward fMLP ~17 +/- 6 um/min (microfluidic assay).",
+    "Purves et al., Neuroscience 2nd ed. (NBK10965, NBK10921): myelin and saltatory conduction; fast and slow pain pathways carried by lightly myelinated A-delta and unmyelinated C fibres; StatPearls: A-delta gives 'first' pain, C fibres the later pain.",
+    "Fix & Brueckner 2009 (table in PMC7199464): A-alpha fibres 80-120 m/s; C fibres 0.5-2 m/s.",
+    "Milo & Phillips, Cell Biology by the Numbers / BioNumbers 104208: ~2 m of DNA in a human nucleus; nucleus a few to ~10 um across.",
+    "Luger K et al. 1997, Nature 389:251: 146 bp of DNA wrapped in 1.65 turns of a left-handed superhelix around the histone octamer (two copies each of H2A, H2B, H3, H4).",
+    "Machlus KR, Italiano JE 2013, J Cell Biol 201:785: platelets are anucleate fragments shed by megakaryocytes in the bone marrow. Guyton & Hall: platelet life span about 8-12 days; platelets stick to exposed collagen, change shape, recruit more platelets into a plug; a fibrin mesh traps red cells to form the clot.",
+    "Counting: 3.0e13 cells at one a second = 3.0e13 s, about 950,000 years. Turnover ~3.8e6 cells/s x ~3 s to say a sentence = roughly 10 million. Neutrophils: normal count ~2,000-7,500 per microlitre (standard lab range), so a ~30-50 microlitre drop holds tens of thousands or more.",
+    "Closing question: 120 days x 24 x 60 = 172,800 minutes, so roughly 170,000 laps at about one a minute (a rough estimate; the pace varies with activity)."
+  ],
+  "sources": "Sender, Fuchs & Milo 2016, PLoS Biology 14:e1002533 (about 30 trillion human cells; red blood cells about 84% of them); Sender & Milo 2021, Nature Medicine 27:45 (about 330 billion cells replaced a day, ~3.8 million a second, ~86% blood cells); Evans & Fung 1972, Microvascular Research 4:335 (red cell shape); Guyton & Hall, Textbook of Medical Physiology (cardiac output ~5 L/min, capillary size); Mebius & Kraal 2005, Nature Reviews Immunology 5:606 (spleen filtering, ~120-day red cell life); Butler et al. 2010, PLoS One 5:e11921 (neutrophil speed ~17 um/min); Purves et al., Neuroscience 2nd ed. (myelin, fast and slow pain pathways); Fix & Brueckner 2009 via PMC7199464 (fibre speeds 80-120 m/s and 0.5-2 m/s); Milo & Phillips, Cell Biology by the Numbers (~2 m of DNA per cell); Luger et al. 1997, Nature 389:251 (146 bp in 1.65 turns per nucleosome); Watt et al. 2010, PNAS 107:16823 (ATP synthase); Kienle et al. 1996, Applied Optics 35:1151 (why veins appear blue); Machlus & Italiano 2013, J Cell Biol 201:785 (platelets).",
+  "tags": [
+    "red blood cells",
+    "cell biology",
+    "human body",
+    "DNA",
+    "neutrophil",
+    "nerves",
+    "spleen",
+    "3D animation",
+    "science",
+    "biology",
+    "STEM",
+    "hindi"
+  ],
+  "description": "आपकी लगभग 84% कोशिकाएँ लाल रक्त कोशिकाएँ हैं, और आप हर सेकंड लगभग 38 लाख नई कोशिकाएँ बनाते हैं। दस अध्यायों में शरीर के अंदर की यात्रा: ख़ून का एक मिनट का चक्कर, पतली नलियों में मुड़ती कोशिकाएँ, तिल्ली का छन्ना, ऑक्सीजन कहाँ जाती है, बैक्टीरिया का पीछा करती सफ़ेद कोशिका, platelets कट कैसे बंद करते हैं, दर्द दो बार क्यों आता है, और दो मीटर DNA हर कोशिका में कैसे समाता है। #hindi #science #biology",
+  "scenes": [
+    {
+      "narration": "इस वक़्त आपके अंदर लाखों नन्ही लाल तश्तरियाँ लुढ़कती हुई दौड़ रही हैं, और आप उन्हें गिनती से भी तेज़ बना रहे हैं।"
+    },
+    {
+      "narration": "हर सेकंड आप लगभग चालीस लाख नई कोशिकाएँ बनाते हैं, और आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं।"
+    },
+    {
+      "narration": "यह है आपकी कोशिकाओं की गुप्त ज़िंदगी, दस सवालों में। हर सवाल अगले तक ले जाता है।"
+    },
+    {
+      "narration": "अध्याय एक। आप असल में किस चीज़ से बने हैं?"
+    },
+    {
+      "narration": "एक वयस्क शरीर की हर इंसानी कोशिका गिनिए, तो लगभग तीस लाख करोड़ बनती हैं।"
+    },
+    {
+      "narration": "अगर आप बिना रुके हर सेकंड एक कोशिका गिनें, तो आपको लगभग दस लाख साल लगेंगे।"
+    },
+    {
+      "narration": "मांसपेशी, हड्डी, दिमाग़ और त्वचा लगते हैं कि यही आप हैं। पर गिनती में ऐसा नहीं है।"
+    },
+    {
+      "narration": "आपकी हर सौ कोशिकाओं में से लगभग चौरासी, लाल रक्त कोशिकाएँ हैं।"
+    },
+    {
+      "narration": "वे बहुत छोटी हैं, इसलिए वज़न में उनका हिस्सा कम है। पर गिनती में वे आसानी से जीत जाती हैं।"
+    },
+    {
+      "narration": "हर एक लचीली तश्तरी है, लगभग आठ हज़ारवाँ millimetre चौड़ी, और किनारे से ज़्यादा बीच में पतली।"
+    },
+    {
+      "narration": "और बड़ी हो चुकी लाल कोशिका में nucleus होता ही नहीं। उसने haemoglobin के लिए जगह बनाने को उसे छोड़ दिया, वही protein जो ऑक्सीजन ढोता है।"
+    },
+    {
+      "narration": "तो ये सारी तश्तरियाँ जा कहाँ रही हैं, और कितनी तेज़?"
+    },
+    {
+      "narration": "अध्याय दो। आपका ख़ून कितनी तेज़ी से चक्कर लगाता है?"
+    },
+    {
+      "narration": "आराम के समय, आपका दिल हर मिनट लगभग पाँच लीटर ख़ून पंप करता है।"
+    },
+    {
+      "narration": "यह लगभग उतना ही है जितना ख़ून आपके पास है। तो लगभग एक मिनट में, पूरा ख़ून एक चक्कर लगा लेता है।"
+    },
+    {
+      "narration": "दिल से पैरों की उँगलियों तक और वापस, और फेफड़ों से होकर, बार-बार, पूरे दिन।"
+    },
+    {
+      "narration": "दिल की ओर लौटते हुए, यह आपकी नसों में चलता है, और इसमें ऑक्सीजन बहुत कम होती है।"
+    },
+    {
+      "narration": "जिससे एक पुराना भ्रम याद आता है: कि आपकी नसों का ख़ून नीला होता है।"
+    },
+    {
+      "narration": "ऐसा नहीं है। कम ऑक्सीजन वाला ख़ून गहरा लाल होता है, पर रहता हमेशा लाल ही है।"
+    },
+    {
+      "narration": "नसें नीली इसलिए दिखती हैं क्योंकि आपकी त्वचा रोशनी को कैसे बिखेरती और सोखती है, नस कितनी गहराई में है, और आपकी आँखें उसके रंग को आसपास की त्वचा के मुक़ाबले कैसे आँकती हैं।"
+    },
+    {
+      "narration": "यह रोशनी का खेल है, कोई नीला द्रव नहीं। आपके ख़ून की हर बूँद पूरे रास्ते लाल है।"
+    },
+    {
+      "narration": "बड़ी धमनियों में यह तेज़ दौड़ता है। पर इसे हर कोशिका तक पहुँचना है, तो नलियाँ बँटती जाती हैं, पतली और पतली।"
+    },
+    {
+      "narration": "जब तक सबसे पतली नलियाँ, ख़ुद लाल कोशिका से भी पतली न हो जाएँ।"
+    },
+    {
+      "narration": "अध्याय तीन। नली से चौड़ी कोशिका उसमें से निकलती कैसे है?"
+    },
+    {
+      "narration": "ये हैं capillaries। कई सिर्फ़ पाँच से दस हज़ारवाँ millimetre चौड़ी होती हैं।"
+    },
+    {
+      "narration": "लाल कोशिका लगभग आठ की है। तो वह बस लुढ़ककर नहीं निकल सकती।"
+    },
+    {
+      "narration": "मुहाने को देखिए। तश्तरी हवा में छाते की तरह कटोरी बन जाती है, और एक कतार में फिसलकर निकल जाती है।"
+    },
+    {
+      "narration": "पतली दीवार से सटकर, वह अपनी ऑक्सीजन ठीक बगल की कोशिकाओं को दे देती है।"
+    },
+    {
+      "narration": "फिर वह उछलकर वापस तश्तरी बन जाती है, अगले चक्कर के लिए तैयार।"
+    },
+    {
+      "narration": "यह मुड़ना ही उसका असली काम है। जो लाल कोशिका मुड़ न सके, वह मुसीबत में है।"
+    },
+    {
+      "narration": "और आपका शरीर ठीक इसी की जाँच करता है।"
+    },
+    {
+      "narration": "अध्याय चार। पुरानी लाल कोशिकाएँ कहाँ जाती हैं?"
+    },
+    {
+      "narration": "एक लाल कोशिका लगभग एक सौ बीस दिन चलती है। nucleus न होने से, वह अपनी मरम्मत नहीं कर सकती।"
+    },
+    {
+      "narration": "आपकी तिल्ली में, ख़ून को ऐसी दरारों से गुज़रना पड़ता है जो कोशिका से कहीं ज़्यादा पतली हैं।"
+    },
+    {
+      "narration": "जवान कोशिकाएँ किनारे से मुड़कर निचुड़ते हुए निकल जाती हैं।"
+    },
+    {
+      "narration": "एक पुरानी, सख़्त कोशिका अटक जाती है। और कोई उसे लेने आता है।"
+    },
+    {
+      "narration": "एक macrophage, यानी सफ़ाई करने वाली कोशिका, उसे पूरा निगलकर तोड़ देती है।"
+    },
+    {
+      "narration": "उसके अंदर का लोहा तक बचाकर नई लाल कोशिकाएँ बनाने के लिए वापस भेज दिया जाता है।"
+    },
+    {
+      "narration": "मतलब आपको इन्हें लगातार बनाते रहना है। बहुत सारी।"
+    },
+    {
+      "narration": "अध्याय पाँच। आप हर सेकंड कितनी नई कोशिकाएँ बनाते हैं?"
+    },
+    {
+      "narration": "वैज्ञानिकों ने 2021 में यह सब जोड़ा। आप हर दिन लगभग तैंतीस हज़ार करोड़ कोशिकाएँ बदल देते हैं।"
+    },
+    {
+      "narration": "यानी हर सेकंड लगभग चालीस लाख।"
+    },
+    {
+      "narration": "इस वाक्य को बोलने में लगे कुछ सेकंड में, आप लगभग एक करोड़ बना लेते हैं।"
+    },
+    {
+      "narration": "उनमें से लगभग दस में नौ, ख़ून की कोशिकाएँ हैं, जो आपकी हड्डियों के अंदर, मज्जा में बनती हैं।"
+    },
+    {
+      "narration": "गिनती में सबसे आगे लाल कोशिकाएँ हैं, और साथ में neutrophils नाम की सफ़ेद कोशिकाएँ, जो कुछ ही दिन जीती हैं।"
+    },
+    {
+      "narration": "जो कोशिकाएँ आप आईने में देखते हैं, वे बहुत धीरे बदलती हैं। बेचैन तो ख़ून वाली हैं।"
+    },
+    {
+      "narration": "तो हर मिनट, ताज़ी लाल कोशिकाएँ ऑक्सीजन बाहर ले जाती हैं। पर वह आख़िर पहुँचती कहाँ है?"
+    },
+    {
+      "narration": "अध्याय छह। ऑक्सीजन जाती कहाँ है?"
+    },
+    {
+      "narration": "माइटोकॉन्ड्रिया में, जो लगभग हर कोशिका के अंदर तह किए हुए बिजलीघर हैं।"
+    },
+    {
+      "narration": "वहाँ, proteins की एक कतार के आख़िरी छोर पर, ऑक्सीजन इस्तेमाल हो चुके electrons को पकड़कर पानी बन जाती है।"
+    },
+    {
+      "narration": "इससे कतार पंप करती रहती है, और पंप हुए प्रोटॉन एक नन्हा turbine घुमाते हैं जो ATP बनाता है, आपकी कोशिकाओं की ऊर्जा।"
+    },
+    {
+      "narration": "उस turbine पर इस channel पर पूरी film है। अभी बस क्रम याद रखिए: साँस, ख़ून, कोशिका, turbine।"
+    },
+    {
+      "narration": "पर ख़ून सिर्फ़ ऑक्सीजन नहीं ढोता। वह शिकारी भी ढोता है।"
+    },
+    {
+      "narration": "अध्याय सात। सफ़ेद कोशिकाएँ शिकार कैसे करती हैं?"
+    },
+    {
+      "narration": "सबसे आम सफ़ेद कोशिका है neutrophil। जब बैक्टीरिया घुसते हैं, वह ख़ून छोड़कर उनकी ओर रेंगती है।"
+    },
+    {
+      "narration": "वह बैक्टीरिया के छोड़े रासायनिक निशान के पीछे चलती है, जहाँ वे मुड़ें, वहीं मुड़ती है।"
+    },
+    {
+      "narration": "lab में वह हर मिनट लगभग सत्रह हज़ारवाँ millimetre चलती है। यानी लगभग दो लाल कोशिकाओं जितनी चौड़ाई।"
+    },
+    {
+      "narration": "हमारे लिए धीमा। पर उसके अपने आकार में, यह एक लगातार, धैर्य वाला पीछा है।"
+    },
+    {
+      "narration": "पकड़ में आते ही, वह बैक्टीरिया को लपेटकर निगल जाती है।"
+    },
+    {
+      "narration": "ख़ून की एक बूँद में इनकी हज़ारों-हज़ार की टोली होती है, निकलकर शिकार के लिए तैयार।"
+    },
+    {
+      "narration": "पर बैक्टीरिया अक्सर किसी कट से घुसते हैं। और कट को पहले बंद करना होता है।"
+    },
+    {
+      "narration": "अध्याय आठ। platelets एक कट को कैसे बंद करते हैं?"
+    },
+    {
+      "narration": "platelets पूरी कोशिकाएँ भी नहीं हैं। वे नन्हे टुकड़े हैं, जिन्हें आपकी हड्डी की मज्जा की विशाल कोशिकाएँ झाड़ती हैं।"
+    },
+    {
+      "narration": "हर एक लगभग दस दिन आपके ख़ून में तैरता है, चिकना और चपटा, इंतज़ार करता हुआ।"
+    },
+    {
+      "narration": "जब तक कोई नली फटती नहीं। दीवार के नीचे collagen है, और जैसे ही platelets उसे छूते हैं, चिपक जाते हैं।"
+    },
+    {
+      "narration": "वे अपना आकार बदलते हैं, काँटे निकालते हैं, और और platelets बुलाते हैं, जो ऊपर ढेर होते जाते हैं।"
+    },
+    {
+      "narration": "कुछ ही मिनटों में, एक नरम डाट दरार भर देती है।"
+    },
+    {
+      "narration": "फिर fibrin नाम के protein के धागे उस पर बुने जाते हैं, और लाल कोशिकाओं को जाल में मछलियों की तरह फँसा लेते हैं।"
+    },
+    {
+      "narration": "वही लाल, उलझा जाल है थक्का, पपड़ी की शुरुआत। अब शिकारी अंदर घुसे बैक्टीरिया की सफ़ाई कर सकते हैं।"
+    },
+    {
+      "narration": "और जब यह सब चल रहा होता है, आपकी nerves पक्का करती हैं कि आपको इसका पता चले।"
+    },
+    {
+      "narration": "अध्याय नौ। दर्द दो बार क्यों पहुँचता है?"
+    },
+    {
+      "narration": "पैर का अँगूठा कहीं टकराए, तो पहले एक तेज़ चुभन आती है। एक पल बाद आता है धीमा, गहरा दर्द।"
+    },
+    {
+      "narration": "वे अलग-अलग तारों पर चलते हैं। आपके सारे nerve fibres एक ही रफ़्तार से नहीं चलते।"
+    },
+    {
+      "narration": "कुछ myelin में लिपटे होते हैं, एक चर्बी वाली आस्तीन जिसमें छोटे-छोटे गैप होते हैं। signal एक गैप से दूसरे तक छलाँग लगाता है।"
+    },
+    {
+      "narration": "इनमें सबसे तेज़, signals को लगभग एक सौ बीस मीटर प्रति सेकंड तक ले जाते हैं।"
+    },
+    {
+      "narration": "दूसरे नंगे और पतले होते हैं। उनका signal लगभग आधा मीटर से दो मीटर प्रति सेकंड रेंगता है।"
+    },
+    {
+      "narration": "तेज़, हल्के लिपटे दर्द वाले fibres तेज़ चुभन लाते हैं। धीमे, नंगे fibres बाद वाला दर्द लाते हैं।"
+    },
+    {
+      "narration": "पैर के अँगूठे से, धीमा संदेश एक सेकंड या उससे ज़्यादा पीछे रह सकता है। इसीलिए दर्द दो बार आता लगता है।"
+    },
+    {
+      "narration": "और अक्सर दर्द पहुँचने से पहले ही आप पैर खींच लेते हैं। वह reflex आपकी रीढ़ की हड्डी से होकर चलता है, दिमाग़ का इंतज़ार किए बिना।"
+    },
+    {
+      "narration": "इनमें से हर कोशिका, nerve, सफ़ेद कोशिका, मज्जा, एक ही निर्देशों से बनी है।"
+    },
+    {
+      "narration": "अध्याय दस। हर कोशिका में दो मीटर DNA समाता कैसे है?"
+    },
+    {
+      "narration": "आपकी सिर्फ़ एक कोशिका का DNA खींचकर फैलाइए, तो वह लगभग दो मीटर लंबा है।"
+    },
+    {
+      "narration": "उसे ऐसे nucleus में समाना है जो सिर्फ़ कुछ हज़ारवाँ millimetre चौड़ा है।"
+    },
+    {
+      "narration": "वह छियालीस chromosomes में बँटा है, और हर एक अपने इलाक़े में रहता है।"
+    },
+    {
+      "narration": "पास जाइए, तो धागा आठ proteins से बनी नन्ही चरखियों पर लिपटा है, जिन्हें histones कहते हैं।"
+    },
+    {
+      "narration": "हर चरखी DNA के लगभग एक सौ छियालीस अक्षर लेती है, जो पौने दो बार लिपटे होते हैं।"
+    },
+    {
+      "narration": "चरखी के बाद चरखी, जैसे धागे में मोती। फिर ख़ुद धागा भी बार-बार मोड़ा जाता है।"
+    },
+    {
+      "narration": "और कोशिका किसी gene को पढ़ने के लिए चरखियाँ ढीली कर सकती है, और छिपाने के लिए कस सकती है।"
+    },
+    {
+      "narration": "दो मीटर, ठुँसा हुआ, सजा हुआ, और फिर भी पढ़ने लायक, आपकी लगभग हर कोशिका में।"
+    },
+    {
+      "narration": "एक तरह को छोड़कर। आपकी लाल कोशिकाओं ने यह सब फेंक दिया।"
+    },
+    {
+      "narration": "तो यह रहा पूरा चक्र। आपकी मज्जा लाखों में लाल कोशिकाएँ बनाती है।"
+    },
+    {
+      "narration": "वे सबसे पतली नलियों से मुड़कर ऑक्सीजन पहुँचाती हैं।"
+    },
+    {
+      "narration": "ऑक्सीजन आपके turbines को घुमाती रहती है।"
+    },
+    {
+      "narration": "और लगभग चार महीने बाद, तिल्ली थकी कोशिकाओं को हटा देती है, और लोहा वापस आ जाता है।"
+    },
+    {
+      "narration": "हर सेकंड आप लगभग चालीस लाख नई कोशिकाएँ बनाते हैं, और आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं।"
+    },
+    {
+      "narration": "तो अगर एक लाल कोशिका लगभग एक सौ बीस दिन जीती है और लगभग हर मिनट एक चक्कर लगाती है, तो अपनी ज़िंदगी में वह कितने चक्कर लगाती है?"
+    }
+  ]
+}

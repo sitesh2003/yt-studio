@@ -1,0 +1,85 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "lens": 26,
+      "look": "v2",
+      "dive": false,
+      "label": [
+        "~2 METRES",
+        "in every cell"
+      ],
+      "source": "Milo & Phillips, Cell Biology by the Numbers",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "lens": 26,
+      "look": "v2",
+      "dive": true,
+      "label": [
+        "THE NUCLEUS",
+        "a few micrometres"
+      ],
+      "source": "Milo & Phillips, Cell Biology by the Numbers",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "lens": 28,
+      "look": "v2",
+      "mode": "spool",
+      "label": [
+        "HISTONES",
+        "8 proteins per spool"
+      ],
+      "source": "Luger et al. 1997, Nature 389:251",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "lens": 28,
+      "look": "v2",
+      "mode": "spool",
+      "label": [
+        "146 BASE PAIRS",
+        "1.65 turns"
+      ],
+      "source": "Luger et al. 1997, Nature 389:251",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "none",
+      "lens": 28,
+      "look": "v2",
+      "mode": "string",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "lens": 26,
+      "look": "v2",
+      "dive": false,
+      "seconds": 0
+    }
+  ],
+  "hi_labels": {
+    "1.65 turns": "1.65 लपेट",
+    "146 BASE PAIRS": "146 base pairs",
+    "8 proteins per spool": "हर चरखी में 8 proteins",
+    "HISTONES": "HISTONES",
+    "THE NUCLEUS": "NUCLEUS",
+    "a few micrometres": "कुछ micrometre",
+    "in every cell": "हर कोशिका में",
+    "~2 METRES": "~2 मीटर"
+  }
+}

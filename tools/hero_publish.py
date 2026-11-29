@@ -11,6 +11,12 @@ import json
 import shutil
 import subprocess
 import sys
+
+# 29 Nov 2026: both "6 Everyday Things" uploads lost their title translations because `python` on this laptop is
+# the Hermes agent's venv (no google-genai). Run with yt-studio's own .venv\Scripts\python.exe.
+if ".venv" not in sys.executable.replace("\\", "/").split("/yt-studio/")[-1]:
+    print("WARNING: not running in yt-studio/.venv - title translations will be skipped. "
+          "Use .venv/Scripts/python.exe tools/hero_publish.py ...", file=sys.stderr)
 from pathlib import Path
 from zoneinfo import ZoneInfo
 

@@ -1,0 +1,837 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "aspect": "landscape",
+  "long": true,
+  "look": "v2",
+  "caption_scale": 1.0,
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "INSIDE YOU, RIGHT NOW",
+        "an artery, ~0.05 mm wide"
+      ],
+      "speed": 46,
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "~4 MILLION A SECOND",
+        "new cells, every second"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "dive": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 1",
+        "What Are You Actually Made Of?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "~30 TRILLION",
+        "human cells in an adult"
+      ],
+      "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "~1 MILLION YEARS",
+        "counting one a second"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "84 OF EVERY 100",
+        "are red blood cells"
+      ],
+      "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "~7.8 MICROMETRES",
+        "thin middle, thick rim"
+      ],
+      "source": "Evans & Fung 1972, Microvasc Res 4:335",
+      "speed": 20,
+      "count": 120,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "NO NUCLEUS",
+        "room for haemoglobin"
+      ],
+      "speed": 26,
+      "look_back": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "chapter": [
+        "CHAPTER 2",
+        "How Fast Does Your Blood Go Round?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "~5 LITRES A MINUTE",
+        "your heart, at rest"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "speed": 50,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "ABOUT 1 MINUTE",
+        "for one lap of the body"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "speed": 60,
+      "white": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 55,
+      "look_back": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 30,
+      "dark": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 30,
+      "dark": true,
+      "label": [
+        "BLUE BLOOD?",
+        "an old myth"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 30,
+      "dark": true,
+      "label": [
+        "ALWAYS RED",
+        "darker when low in oxygen"
+      ],
+      "source": "Kienle et al. 1996, Appl Opt 35:1151",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 24,
+      "dark": true,
+      "label": [
+        "WHY VEINS LOOK BLUE",
+        "skin, depth, your eyes"
+      ],
+      "source": "Kienle et al. 1996, Appl Opt 35:1151",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 34,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 3",
+        "How Does A Cell Wider Than The Pipe Get Through?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "CAPILLARIES",
+        "~5 to 10 micrometres"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "look_y": 10,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "CELL ~7.8",
+        "pipe often less"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "IT FOLDS",
+        "a cup, single file"
+      ],
+      "look_y": -34,
+      "speed": 10,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "look_y": 20,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "look_y": 60,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "FLEXIBLE",
+        "or it gets stuck"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 4",
+        "Where Do Old Red Cells Go?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "~120 DAYS",
+        "then it is worn out"
+      ],
+      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "THE SPLEEN",
+        "slits narrower than a cell"
+      ],
+      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "old": false,
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "STUCK",
+        "an old, stiff cell"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "MACROPHAGE",
+        "the clean-up cell"
+      ],
+      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "IRON",
+        "recycled"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 5",
+        "How Many New Cells Do You Make Every Second?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "label",
+      "label": [
+        "~330 BILLION",
+        "cells replaced a day"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "label",
+      "label": [
+        "~3.8 MILLION",
+        "every second"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "every": 2,
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "every": 2,
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "label",
+      "label": [
+        "~86% BLOOD CELLS",
+        "made in bone marrow"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 44,
+      "seconds": 0
+    },
+    {
+      "kind": "atp_mito",
+      "overlay": "none",
+      "cold": true,
+      "lens": 20,
+      "chapter": [
+        "CHAPTER 6",
+        "Where Does The Oxygen Go?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "atp_mito",
+      "overlay": "label",
+      "label": [
+        "MITOCHONDRIA",
+        "folded power stations"
+      ],
+      "cold": true,
+      "lens": 20,
+      "seconds": 0
+    },
+    {
+      "kind": "atp_chain",
+      "overlay": "label",
+      "label": [
+        "OXYGEN + ELECTRONS",
+        "becomes water"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "atp_synthase",
+      "overlay": "label",
+      "mode": "protons",
+      "slow": 0.6,
+      "label": [
+        "~100 TURNS A SECOND",
+        "shown slowed down"
+      ],
+      "source": "Watt et al. 2010, PNAS 107:16823",
+      "seconds": 0
+    },
+    {
+      "kind": "atp_synthase",
+      "overlay": "none",
+      "mode": "orbit",
+      "slow": 0.4,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 30,
+      "white": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 7",
+        "How Do White Cells Hunt?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "label": [
+        "NEUTROPHIL",
+        "the commonest white cell"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "label": [
+        "FOLLOWING THE TRAIL",
+        "chemicals from bacteria"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "label": [
+        "~17 MICROMETRES A MINUTE",
+        "here sped up"
+      ],
+      "source": "Butler et al. 2010, PLoS One 5:e11921",
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "engulf": true,
+      "label": [
+        "SWALLOWED",
+        "and destroyed inside"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "engulf": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "none",
+      "stage": "stick",
+      "chapter": [
+        "CHAPTER 8",
+        "How Do Platelets Plug A Cut?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "stick",
+      "label": [
+        "PLATELETS",
+        "fragments of giant cells"
+      ],
+      "source": "Machlus & Italiano 2013, J Cell Biol 201:785",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "stick",
+      "label": [
+        "ABOUT 10 DAYS",
+        "smooth, flat, waiting"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "stick",
+      "label": [
+        "COLLAGEN EXPOSED",
+        "the signal to stick"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "plug",
+      "label": [
+        "SPIKY AND STICKY",
+        "more and more pile on"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "plug",
+      "label": [
+        "THE PLUG",
+        "within minutes"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "mesh",
+      "label": [
+        "FIBRIN",
+        "a net that traps red cells"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "none",
+      "stage": "mesh",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "chapter": [
+        "CHAPTER 9",
+        "Why Does Pain Arrive Twice?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "race",
+      "label": [
+        "FIRST: SHARP",
+        "then: a slow ache"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "myelin",
+      "label": [
+        "MYELIN",
+        "the signal jumps gaps"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "myelin",
+      "label": [
+        "UP TO ~120 m/s",
+        "the fastest fibres"
+      ],
+      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "bare",
+      "label": [
+        "~0.5 to 2 m/s",
+        "thin, bare fibres"
+      ],
+      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "race",
+      "label": [
+        "TWO PATHS",
+        "fast jab, slow ache"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "myelin",
+      "label": [
+        "THE REFLEX",
+        "through the spinal cord"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "dive": false,
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "chapter": [
+        "CHAPTER 10",
+        "How Do Two Metres Of DNA Fit In Every Cell?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "label": [
+        "~2 METRES",
+        "of DNA in one cell"
+      ],
+      "source": "Milo & Phillips, Cell Biology by the Numbers",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "label": [
+        "THE NUCLEUS",
+        "a few micrometres"
+      ],
+      "source": "Milo & Phillips, Cell Biology by the Numbers",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "label": [
+        "46 CHROMOSOMES",
+        "each in its own space"
+      ],
+      "dive": false,
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "mode": "spool",
+      "label": [
+        "HISTONES",
+        "a spool of 8 proteins"
+      ],
+      "source": "Luger et al. 1997, Nature 389:251",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "mode": "spool",
+      "label": [
+        "146 BASE PAIRS",
+        "1.65 turns per spool"
+      ],
+      "source": "Luger et al. 1997, Nature 389:251",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "none",
+      "mode": "string",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "mode": "string",
+      "label": [
+        "LOOSEN TO READ",
+        "tighten to hide"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "dive": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "NO DNA",
+        "red cells gave it up"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "look_y": -30,
+      "seconds": 0
+    },
+    {
+      "kind": "atp_synthase",
+      "overlay": "none",
+      "mode": "spin",
+      "slow": 0.6,
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 46,
+      "seconds": 0
+    }
+  ]
+}

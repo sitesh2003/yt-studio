@@ -80,7 +80,8 @@
       "status": "uploaded",
       "from": "trex_bite",
       "video_id": "WxMPmmfvdrk",
-      "public_at": "2026-11-22T02:30:00-05:00"
+      "public_at": "2026-11-22T02:30:00-05:00",
+      "title": "T. rex का Bite कितना ताकतवर था? 🦖"
     },
     {
       "name": "crumple",
@@ -266,7 +267,7 @@
     {
       "name": "chilli_burn_hi",
       "channel": "hi",
-      "title": "",
+      "title": "मिर्च आपके मुँह को सच में गर्म नहीं करती 🌶️",
       "status": "uploaded",
       "planned_at": "2026-12-01T02:30:00-05:00",
       "topic": "chilli_burn",
@@ -286,7 +287,7 @@
     {
       "name": "mosquito_magnets_hi",
       "channel": "hi",
-      "title": "",
+      "title": "मच्छर आपको दूसरों से ज़्यादा क्यों काटते हैं? 🦟",
       "status": "uploaded",
       "planned_at": "2026-12-02T02:30:00-05:00",
       "topic": "mosquito_magnets",
@@ -306,7 +307,7 @@
     {
       "name": "woodpecker_hi",
       "channel": "hi",
-      "title": "",
+      "title": "कठफोड़वा की खोपड़ी Shock Absorber नहीं है 🪶",
       "status": "uploaded",
       "planned_at": "2026-12-03T02:30:00-05:00",
       "topic": "woodpecker",
@@ -326,7 +327,7 @@
     {
       "name": "gecko_glass_hi",
       "channel": "hi",
-      "title": "",
+      "title": "छिपकली शीशे पर कैसे चलती है? (न suction, न गोंद) 🦎",
       "status": "uploaded",
       "planned_at": "2026-12-04T02:30:00-05:00",
       "topic": "gecko_glass",
@@ -346,7 +347,7 @@
     {
       "name": "popcorn_hi",
       "channel": "hi",
-      "title": "",
+      "title": "Popcorn एक टाँग पर उछलता है 🍿",
       "status": "uploaded",
       "planned_at": "2026-12-05T02:30:00-05:00",
       "topic": "popcorn",
@@ -376,7 +377,7 @@
     {
       "name": "leidenfrost_hi",
       "channel": "hi",
-      "title": "",
+      "title": "बहुत गर्म तवे पर पानी क्यों नाचता है? 💧",
       "status": "uploaded",
       "planned_at": "2026-12-06T02:30:00-05:00",
       "topic": "leidenfrost",

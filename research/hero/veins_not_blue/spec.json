@@ -1,0 +1,97 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 30,
+      "dark": true,
+      "label": [
+        "NEVER BLUE",
+        "not even in veins"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 26,
+      "dark": true,
+      "look_back": true,
+      "label": [
+        "DARKER RED",
+        "low in oxygen"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 40,
+      "label": [
+        "BRIGHT RED",
+        "full of oxygen"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 24,
+      "dark": true,
+      "label": [
+        "1996 STUDY",
+        "light through skin"
+      ],
+      "source": "Kienle et al. 1996, Appl Opt 35:1151",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 24,
+      "dark": true,
+      "look_back": true,
+      "label": [
+        "SKIN AND DEPTH",
+        "change the colour"
+      ],
+      "source": "Kienle et al. 1996, Appl Opt 35:1151",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 24,
+      "dark": true,
+      "label": [
+        "A TRICK OF LIGHT",
+        "and of your eyes"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "lens": 22,
+      "look": "v2",
+      "speed": 30,
+      "dark": true,
+      "seconds": 0
+    }
+  ]
+}

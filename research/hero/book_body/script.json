@@ -1,0 +1,330 @@
+{
+  "title_options": [
+    "The Secret Life Of Your Cells (Inside Your Body In 3D)"
+  ],
+  "share": {
+    "myth": "Your body is mostly muscle, bone and brain cells, and it stays the same body from day to day.",
+    "truth": "About 84% of your ~30 trillion cells are red blood cells (Sender et al. 2016), and you replace about 3.8 million cells every second (Sender & Milo 2021).",
+    "line": "Every second you make about four million new cells, and most of your cells are red blood cells."
+  },
+  "facts": [
+    "Sender R, Fuchs S, Milo R 2016, PLoS Biol 14:e1002533: about 3.0e13 human cells in a reference adult; red blood cells about 84% of the cell number.",
+    "Sender R, Milo R 2021, Nat Med 27:45: about 0.33e12 cells replaced per day (~3.8 million per second); ~86% are blood cells, mostly made in the bone marrow; red cells and neutrophils among the largest contributors.",
+    "Evans E, Fung YC 1972, Microvasc Res 4:335: red cell ~7.8 um diameter; thick rim (~2.4 um), thin centre (~0.8 um).",
+    "Guyton & Hall: resting cardiac output ~5 L/min, about equal to total blood volume, so one circulation takes about a minute at rest; capillaries ~5-10 um; mature red cells have no nucleus.",
+    "Mebius RE, Kraal G 2005, Nat Rev Immunol 5:606, and reviews (Frontiers Physiol 2021): red cells live about 120 days; spleen red pulp inter-endothelial slits filter cells; macrophages remove old cells; iron is recycled.",
+    "Butler KL et al. 2010, PLoS One 5:e11921: healthy human neutrophil chemotaxis toward fMLP ~17 +/- 6 um/min (microfluidic assay).",
+    "Purves et al., Neuroscience 2nd ed. (NBK10965, NBK10921): myelin and saltatory conduction; fast and slow pain pathways carried by lightly myelinated A-delta and unmyelinated C fibres; StatPearls: A-delta gives 'first' pain, C fibres the later pain.",
+    "Fix & Brueckner 2009 (table in PMC7199464): A-alpha fibres 80-120 m/s; C fibres 0.5-2 m/s.",
+    "Milo & Phillips, Cell Biology by the Numbers / BioNumbers 104208: ~2 m of DNA in a human nucleus; nucleus a few to ~10 um across.",
+    "Luger K et al. 1997, Nature 389:251: 146 bp of DNA wrapped in 1.65 turns of a left-handed superhelix around the histone octamer (two copies each of H2A, H2B, H3, H4).",
+    "Machlus KR, Italiano JE 2013, J Cell Biol 201:785: platelets are anucleate fragments shed by megakaryocytes in the bone marrow. Guyton & Hall: platelet life span about 8-12 days; platelets stick to exposed collagen, change shape, recruit more platelets into a plug; a fibrin mesh traps red cells to form the clot.",
+    "Counting: 3.0e13 cells at one a second = 3.0e13 s, about 950,000 years. Turnover ~3.8e6 cells/s x ~3 s to say a sentence = roughly 10 million. Neutrophils: normal count ~2,000-7,500 per microlitre (standard lab range), so a ~30-50 microlitre drop holds tens of thousands or more.",
+    "Closing question: 120 days x 24 x 60 = 172,800 minutes, so roughly 170,000 laps at about one a minute (a rough estimate; the pace varies with activity)."
+  ],
+  "sources": "Sender, Fuchs & Milo 2016, PLoS Biology 14:e1002533 (about 30 trillion human cells; red blood cells about 84% of them); Sender & Milo 2021, Nature Medicine 27:45 (about 330 billion cells replaced a day, ~3.8 million a second, ~86% blood cells); Evans & Fung 1972, Microvascular Research 4:335 (red cell shape); Guyton & Hall, Textbook of Medical Physiology (cardiac output ~5 L/min, capillary size); Mebius & Kraal 2005, Nature Reviews Immunology 5:606 (spleen filtering, ~120-day red cell life); Butler et al. 2010, PLoS One 5:e11921 (neutrophil speed ~17 um/min); Purves et al., Neuroscience 2nd ed. (myelin, fast and slow pain pathways); Fix & Brueckner 2009 via PMC7199464 (fibre speeds 80-120 m/s and 0.5-2 m/s); Milo & Phillips, Cell Biology by the Numbers (~2 m of DNA per cell); Luger et al. 1997, Nature 389:251 (146 bp in 1.65 turns per nucleosome); Watt et al. 2010, PNAS 107:16823 (ATP synthase); Kienle et al. 1996, Applied Optics 35:1151 (why veins appear blue); Machlus & Italiano 2013, J Cell Biol 201:785 (platelets).",
+  "tags": [
+    "red blood cells",
+    "cell biology",
+    "human body",
+    "DNA",
+    "neutrophil",
+    "nerves",
+    "spleen",
+    "3D animation",
+    "science",
+    "biology",
+    "STEM"
+  ],
+  "description": "About 84 of every 100 cells in your body are red blood cells, and you make about four million new cells every second. A journey inside you in ten chapters: blood's one-minute lap, cells that fold to fit through pipes narrower than themselves, the spleen's filter, where your oxygen really goes, a white cell chasing a bacterium, how platelets plug a cut, why pain arrives twice, and how two metres of DNA fit in every cell.",
+  "scenes": [
+    {
+      "narration": "Right now, millions of tiny red discs are tumbling through you, and you are making new ones faster than you can count."
+    },
+    {
+      "narration": "Every second you make about four million new cells, and most of your cells are red blood cells."
+    },
+    {
+      "narration": "This is the secret life of your cells, in ten questions. Each one leads to the next."
+    },
+    {
+      "narration": "Chapter one. What are you actually made of?"
+    },
+    {
+      "narration": "Count every human cell in an adult body, and you get about thirty trillion."
+    },
+    {
+      "narration": "If you counted one cell every second, without stopping, you would need nearly a million years."
+    },
+    {
+      "narration": "Muscle, bone, brain and skin feel like most of you. By count, they are not."
+    },
+    {
+      "narration": "About eighty four of every hundred of your cells are red blood cells."
+    },
+    {
+      "narration": "They are tiny, so they are only a small part of your weight. But in numbers, they win easily."
+    },
+    {
+      "narration": "Each one is a flexible disc, about eight thousandths of a millimetre across, thinner in the middle than at the rim."
+    },
+    {
+      "narration": "And a grown red cell has no nucleus at all. It gave it up to make room for haemoglobin, the protein that carries oxygen."
+    },
+    {
+      "narration": "So where are all these discs going, and how fast?"
+    },
+    {
+      "narration": "Chapter two. How fast does your blood go round?"
+    },
+    {
+      "narration": "At rest, your heart pumps about five litres of blood every minute."
+    },
+    {
+      "narration": "That is roughly all the blood you have. So in about a minute, the whole lot goes round once."
+    },
+    {
+      "narration": "From your heart to your toes and back, and through your lungs, again and again, all day."
+    },
+    {
+      "narration": "On the way back to the heart, it travels in your veins, carrying far less oxygen."
+    },
+    {
+      "narration": "Which brings up an old myth: that the blood in your veins is blue."
+    },
+    {
+      "narration": "It is not. Blood low in oxygen is a darker red, but it is always red."
+    },
+    {
+      "narration": "Veins look blue because of how your skin scatters and absorbs light, how deep the vein sits, and how your eyes judge its colour against the skin around it."
+    },
+    {
+      "narration": "It is a trick of light, not a blue liquid. Every drop of your blood is red, all the way round."
+    },
+    {
+      "narration": "In the big arteries it rushes. But it has to reach every cell, so the pipes keep splitting, narrower and narrower."
+    },
+    {
+      "narration": "Until the narrowest ones are thinner than the red cell itself."
+    },
+    {
+      "narration": "Chapter three. How does a cell wider than the pipe get through?"
+    },
+    {
+      "narration": "These are capillaries. Many are just five to ten thousandths of a millimetre wide."
+    },
+    {
+      "narration": "A red cell is about eight. So it cannot just roll through."
+    },
+    {
+      "narration": "Watch the entrance. The disc folds into a cup, like an umbrella in the wind, and slips through in single file."
+    },
+    {
+      "narration": "Squeezed against the thin wall, it hands its oxygen to the cells right next to it."
+    },
+    {
+      "narration": "Then it springs back into a disc, ready for the next lap."
+    },
+    {
+      "narration": "That bending is its whole job. A red cell that cannot bend is in trouble."
+    },
+    {
+      "narration": "And your body checks for exactly that."
+    },
+    {
+      "narration": "Chapter four. Where do old red cells go?"
+    },
+    {
+      "narration": "A red cell lasts about a hundred and twenty days. With no nucleus, it cannot repair itself."
+    },
+    {
+      "narration": "In your spleen, blood has to pass through slits far narrower than the cell."
+    },
+    {
+      "narration": "Young cells turn edge on and squeeze through."
+    },
+    {
+      "narration": "An old, stiff cell gets stuck. And something comes for it."
+    },
+    {
+      "narration": "A macrophage, a clean up cell, swallows it whole and breaks it down."
+    },
+    {
+      "narration": "Even the iron inside is saved and sent back to make new red cells."
+    },
+    {
+      "narration": "Which means you have to keep making them. A lot of them."
+    },
+    {
+      "narration": "Chapter five. How many new cells do you make every second?"
+    },
+    {
+      "narration": "Scientists added it all up in twenty twenty one. You replace about three hundred and thirty billion cells a day."
+    },
+    {
+      "narration": "That is close to four million every second."
+    },
+    {
+      "narration": "In the few seconds it takes to say this sentence, you make roughly ten million."
+    },
+    {
+      "narration": "Almost nine in ten of them are blood cells, made deep inside your bones, in the marrow."
+    },
+    {
+      "narration": "Red cells lead the count, along with white cells called neutrophils, which live only days."
+    },
+    {
+      "narration": "The cells you can see in the mirror change far more slowly. The ones in your blood are the restless ones."
+    },
+    {
+      "narration": "So every minute, fresh red cells carry oxygen out. But where does it actually end up?"
+    },
+    {
+      "narration": "Chapter six. Where does the oxygen go?"
+    },
+    {
+      "narration": "Into the mitochondria, the folded power stations inside almost every cell."
+    },
+    {
+      "narration": "There, at the very end of a chain of proteins, oxygen catches the used electrons and becomes water."
+    },
+    {
+      "narration": "That keeps the chain pumping, and the pumped protons spin a tiny turbine that makes ATP, your cells' energy."
+    },
+    {
+      "narration": "That turbine has its own film on this channel. For now, remember the order: breath, blood, cell, turbine."
+    },
+    {
+      "narration": "But blood carries more than oxygen. It also carries hunters."
+    },
+    {
+      "narration": "Chapter seven. How do white cells hunt?"
+    },
+    {
+      "narration": "The most common white cell is the neutrophil. When bacteria get in, it leaves the blood and crawls toward them."
+    },
+    {
+      "narration": "It follows the chemical trail the bacteria leave, turning when they turn."
+    },
+    {
+      "narration": "In the lab it covers about seventeen thousandths of a millimetre a minute. That's roughly two red cells' width."
+    },
+    {
+      "narration": "Slow for us. But at its own size, it is a steady, patient chase."
+    },
+    {
+      "narration": "When it catches up, it wraps around the bacterium and swallows it."
+    },
+    {
+      "narration": "A single drop of blood carries tens of thousands of them, ready to leave and hunt."
+    },
+    {
+      "narration": "But bacteria usually get in through a cut. And a cut has to be closed first."
+    },
+    {
+      "narration": "Chapter eight. How do platelets plug a cut?"
+    },
+    {
+      "narration": "Platelets are not even whole cells. They are tiny fragments, shed by giant cells in your bone marrow."
+    },
+    {
+      "narration": "Each one drifts in your blood for about ten days, smooth and flat, waiting."
+    },
+    {
+      "narration": "Until a vessel tears. Under the wall lies collagen, and the moment platelets touch it, they stick."
+    },
+    {
+      "narration": "They change shape, throwing out spikes, and call in more platelets, which pile on."
+    },
+    {
+      "narration": "Within minutes, a soft plug fills the gap."
+    },
+    {
+      "narration": "Then threads of a protein called fibrin weave across it, catching red cells like fish in a net."
+    },
+    {
+      "narration": "That red, tangled mesh is a clot, the start of a scab. Now the hunters can clean up what got in."
+    },
+    {
+      "narration": "And while all this goes on, your nerves make sure you know about it."
+    },
+    {
+      "narration": "Chapter nine. Why does pain arrive twice?"
+    },
+    {
+      "narration": "Stub your toe, and first comes a sharp jab. A moment later comes a slow, deep ache."
+    },
+    {
+      "narration": "They travel on different wires. Your nerve fibres do not all run at the same speed."
+    },
+    {
+      "narration": "Some are wrapped in myelin, a fatty sleeve with small gaps. The signal jumps from gap to gap."
+    },
+    {
+      "narration": "The fastest of these carry signals at up to about a hundred and twenty metres a second."
+    },
+    {
+      "narration": "Others are bare and thin. Their signal crawls along at about half a metre to two metres a second."
+    },
+    {
+      "narration": "Faster, lightly wrapped pain fibres bring the sharp jab. The slow, bare ones bring the ache that follows."
+    },
+    {
+      "narration": "From your toe, the slow message can lag by a second or more. That's why pain seems to arrive twice."
+    },
+    {
+      "narration": "And you often pull your foot back before the ache even arrives. That reflex is wired through your spinal cord, without waiting for the brain."
+    },
+    {
+      "narration": "Every one of these cells, nerve, white cell, marrow, is built from the same instructions."
+    },
+    {
+      "narration": "Chapter ten. How do two metres of DNA fit in every cell?"
+    },
+    {
+      "narration": "Stretch out the DNA from just one of your cells, and it is about two metres long."
+    },
+    {
+      "narration": "It has to fit in a nucleus only a few thousandths of a millimetre across."
+    },
+    {
+      "narration": "It is split into forty six chromosomes, each keeping to its own region."
+    },
+    {
+      "narration": "Zoom in, and the thread is wound around tiny spools made of eight proteins called histones."
+    },
+    {
+      "narration": "Each spool takes about a hundred and forty six letters of DNA, wrapped one and two thirds times around."
+    },
+    {
+      "narration": "Spool after spool, like beads on a string. Then the string itself is folded again, and again."
+    },
+    {
+      "narration": "And the cell can loosen the spools to read a gene, and tighten them to hide it."
+    },
+    {
+      "narration": "Two metres, packed, sorted and still readable, in almost every cell you have."
+    },
+    {
+      "narration": "Except one kind. Your red cells threw all of it away."
+    },
+    {
+      "narration": "So here is the whole loop. Your marrow makes red cells by the million."
+    },
+    {
+      "narration": "They fold through the narrowest pipes to deliver oxygen."
+    },
+    {
+      "narration": "The oxygen keeps your turbines spinning."
+    },
+    {
+      "narration": "And after about four months, the spleen retires the worn out ones, and the iron comes back."
+    },
+    {
+      "narration": "Every second you make about four million new cells, and most of your cells are red blood cells."
+    },
+    {
+      "narration": "So if a red cell lives about a hundred and twenty days and goes round about once a minute, how many laps does one cell run in its life?"
+    }
+  ]
+}

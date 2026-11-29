@@ -1,0 +1,73 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 40,
+      "label": [
+        "MOST OF YOU",
+        "is this"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "label": [
+        "84 OF EVERY 100",
+        "are red blood cells"
+      ],
+      "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "lens": 22,
+      "look": "v2",
+      "speed": 18,
+      "count": 120,
+      "label": [
+        "~7.8 MICROMETRES",
+        "and no nucleus"
+      ],
+      "source": "Evans & Fung 1972, Microvasc Res 4:335",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "lens": 22,
+      "look": "v2",
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "label",
+      "lens": 24,
+      "look": "v2",
+      "every": 2,
+      "label": [
+        "~3.8 MILLION A SECOND",
+        "mostly blood cells"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "lens": 22,
+      "look": "v2",
+      "speed": 44,
+      "seconds": 0
+    }
+  ]
+}

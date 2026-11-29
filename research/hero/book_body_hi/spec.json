@@ -1,0 +1,959 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "aspect": "landscape",
+  "long": true,
+  "look": "v2",
+  "caption_scale": 1.0,
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "INSIDE YOU, RIGHT NOW",
+        "an artery, ~0.05 mm wide"
+      ],
+      "speed": 46,
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "~4 MILLION A SECOND",
+        "new cells, every second"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "dive": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "chapter": [
+        "अध्याय एक",
+        "आप असल में किस चीज़ से बने हैं?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "~30 TRILLION",
+        "human cells in an adult"
+      ],
+      "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "~1 MILLION YEARS",
+        "counting one a second"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "84 OF EVERY 100",
+        "are red blood cells"
+      ],
+      "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "~7.8 MICROMETRES",
+        "thin middle, thick rim"
+      ],
+      "source": "Evans & Fung 1972, Microvasc Res 4:335",
+      "speed": 20,
+      "count": 120,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "NO NUCLEUS",
+        "room for haemoglobin"
+      ],
+      "speed": 26,
+      "look_back": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "chapter": [
+        "अध्याय दो",
+        "आपका ख़ून कितनी तेज़ी से चक्कर लगाता है?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "~5 LITRES A MINUTE",
+        "your heart, at rest"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "speed": 50,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "label": [
+        "ABOUT 1 MINUTE",
+        "for one lap of the body"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "speed": 60,
+      "white": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 55,
+      "look_back": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 30,
+      "dark": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 30,
+      "dark": true,
+      "label": [
+        "BLUE BLOOD?",
+        "an old myth"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 30,
+      "dark": true,
+      "label": [
+        "ALWAYS RED",
+        "darker when low in oxygen"
+      ],
+      "source": "Kienle et al. 1996, Appl Opt 35:1151",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 24,
+      "dark": true,
+      "label": [
+        "WHY VEINS LOOK BLUE",
+        "skin, depth, your eyes"
+      ],
+      "source": "Kienle et al. 1996, Appl Opt 35:1151",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 34,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "chapter": [
+        "अध्याय तीन",
+        "नली से चौड़ी कोशिका निकलती कैसे है?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "CAPILLARIES",
+        "~5 to 10 micrometres"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "look_y": 10,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "CELL ~7.8",
+        "pipe often less"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "IT FOLDS",
+        "a cup, single file"
+      ],
+      "look_y": -34,
+      "speed": 10,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "look_y": 20,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "look_y": 60,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "label",
+      "label": [
+        "FLEXIBLE",
+        "or it gets stuck"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "chapter": [
+        "अध्याय चार",
+        "पुरानी लाल कोशिकाएँ कहाँ जाती हैं?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "~120 DAYS",
+        "then it is worn out"
+      ],
+      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "THE SPLEEN",
+        "slits narrower than a cell"
+      ],
+      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "old": false,
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "STUCK",
+        "an old, stiff cell"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "MACROPHAGE",
+        "the clean-up cell"
+      ],
+      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "label",
+      "label": [
+        "IRON",
+        "recycled"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "chapter": [
+        "अध्याय पाँच",
+        "आप हर सेकंड कितनी नई कोशिकाएँ बनाते हैं?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "label",
+      "label": [
+        "~330 BILLION",
+        "cells replaced a day"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "label",
+      "label": [
+        "~3.8 MILLION",
+        "every second"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "every": 2,
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "every": 2,
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "label",
+      "label": [
+        "~86% BLOOD CELLS",
+        "made in bone marrow"
+      ],
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_marrow",
+      "overlay": "none",
+      "source": "Sender & Milo 2021, Nat Med 27:45",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 44,
+      "seconds": 0
+    },
+    {
+      "kind": "atp_mito",
+      "overlay": "none",
+      "cold": true,
+      "lens": 20,
+      "chapter": [
+        "अध्याय छह",
+        "ऑक्सीजन जाती कहाँ है?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "atp_mito",
+      "overlay": "label",
+      "label": [
+        "MITOCHONDRIA",
+        "folded power stations"
+      ],
+      "cold": true,
+      "lens": 20,
+      "seconds": 0
+    },
+    {
+      "kind": "atp_chain",
+      "overlay": "label",
+      "label": [
+        "OXYGEN + ELECTRONS",
+        "becomes water"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "atp_synthase",
+      "overlay": "label",
+      "mode": "protons",
+      "slow": 0.6,
+      "label": [
+        "~100 TURNS A SECOND",
+        "shown slowed down"
+      ],
+      "source": "Watt et al. 2010, PNAS 107:16823",
+      "seconds": 0
+    },
+    {
+      "kind": "atp_synthase",
+      "overlay": "none",
+      "mode": "orbit",
+      "slow": 0.4,
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 30,
+      "white": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "chapter": [
+        "अध्याय सात",
+        "सफ़ेद कोशिकाएँ शिकार कैसे करती हैं?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "label": [
+        "NEUTROPHIL",
+        "the commonest white cell"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "label": [
+        "FOLLOWING THE TRAIL",
+        "chemicals from bacteria"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "label": [
+        "~17 MICROMETRES A MINUTE",
+        "here sped up"
+      ],
+      "source": "Butler et al. 2010, PLoS One 5:e11921",
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "label",
+      "engulf": true,
+      "label": [
+        "SWALLOWED",
+        "and destroyed inside"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_chase",
+      "overlay": "none",
+      "engulf": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "none",
+      "stage": "stick",
+      "chapter": [
+        "अध्याय आठ",
+        "platelets कट को कैसे बंद करते हैं?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "stick",
+      "label": [
+        "PLATELETS",
+        "fragments of giant cells"
+      ],
+      "source": "Machlus & Italiano 2013, J Cell Biol 201:785",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "stick",
+      "label": [
+        "ABOUT 10 DAYS",
+        "smooth, flat, waiting"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "stick",
+      "label": [
+        "COLLAGEN EXPOSED",
+        "the signal to stick"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "plug",
+      "label": [
+        "SPIKY AND STICKY",
+        "more and more pile on"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "plug",
+      "label": [
+        "THE PLUG",
+        "within minutes"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "label",
+      "stage": "mesh",
+      "label": [
+        "FIBRIN",
+        "a net that traps red cells"
+      ],
+      "source": "Guyton & Hall, Textbook of Medical Physiology",
+      "seconds": 0
+    },
+    {
+      "kind": "body_clot",
+      "overlay": "none",
+      "stage": "mesh",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "chapter": [
+        "अध्याय नौ",
+        "दर्द दो बार क्यों पहुँचता है?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "race",
+      "label": [
+        "FIRST: SHARP",
+        "then: a slow ache"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "myelin",
+      "label": [
+        "MYELIN",
+        "the signal jumps gaps"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "myelin",
+      "label": [
+        "UP TO ~120 m/s",
+        "the fastest fibres"
+      ],
+      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "bare",
+      "label": [
+        "~0.5 to 2 m/s",
+        "thin, bare fibres"
+      ],
+      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "race",
+      "label": [
+        "TWO PATHS",
+        "fast jab, slow ache"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "none",
+      "mode": "race",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nerve",
+      "overlay": "label",
+      "mode": "myelin",
+      "label": [
+        "THE REFLEX",
+        "through the spinal cord"
+      ],
+      "source": "Purves et al., Neuroscience (2nd ed.)",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "dive": false,
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "chapter": [
+        "अध्याय दस",
+        "हर कोशिका में दो मीटर DNA कैसे समाता है?"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "label": [
+        "~2 METRES",
+        "of DNA in one cell"
+      ],
+      "source": "Milo & Phillips, Cell Biology by the Numbers",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "label": [
+        "THE NUCLEUS",
+        "a few micrometres"
+      ],
+      "source": "Milo & Phillips, Cell Biology by the Numbers",
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "label",
+      "label": [
+        "46 CHROMOSOMES",
+        "each in its own space"
+      ],
+      "dive": false,
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "mode": "spool",
+      "label": [
+        "HISTONES",
+        "a spool of 8 proteins"
+      ],
+      "source": "Luger et al. 1997, Nature 389:251",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "mode": "spool",
+      "label": [
+        "146 BASE PAIRS",
+        "1.65 turns per spool"
+      ],
+      "source": "Luger et al. 1997, Nature 389:251",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "none",
+      "mode": "string",
+      "seconds": 0
+    },
+    {
+      "kind": "body_dna",
+      "overlay": "label",
+      "mode": "string",
+      "label": [
+        "LOOSEN TO READ",
+        "tighten to hide"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_nucleus",
+      "overlay": "none",
+      "dive": true,
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "label",
+      "label": [
+        "NO DNA",
+        "red cells gave it up"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 40,
+      "seconds": 0
+    },
+    {
+      "kind": "body_capillary",
+      "overlay": "none",
+      "look_y": -30,
+      "seconds": 0
+    },
+    {
+      "kind": "atp_synthase",
+      "overlay": "none",
+      "mode": "spin",
+      "slow": 0.6,
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_census",
+      "overlay": "none",
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
+      "overlay": "none",
+      "speed": 46,
+      "seconds": 0
+    }
+  ],
+  "hi_labels": {
+    "1.65 turns per spool": "हर चरखी पर 1.65 लपेट",
+    "146 BASE PAIRS": "146 base pairs",
+    "46 CHROMOSOMES": "46 CHROMOSOMES",
+    "84 OF EVERY 100": "हर 100 में 84",
+    "ABOUT 1 MINUTE": "लगभग 1 मिनट",
+    "ABOUT 10 DAYS": "लगभग 10 दिन",
+    "ALWAYS RED": "हमेशा लाल",
+    "BLUE BLOOD?": "नीला ख़ून?",
+    "CAPILLARIES": "CAPILLARIES",
+    "CELL ~7.8": "कोशिका ~7.8",
+    "CHAPTER 1": "अध्याय एक",
+    "CHAPTER 10": "अध्याय दस",
+    "CHAPTER 2": "अध्याय दो",
+    "CHAPTER 3": "अध्याय तीन",
+    "CHAPTER 4": "अध्याय चार",
+    "CHAPTER 5": "अध्याय पाँच",
+    "CHAPTER 6": "अध्याय छह",
+    "CHAPTER 7": "अध्याय सात",
+    "CHAPTER 8": "अध्याय आठ",
+    "CHAPTER 9": "अध्याय नौ",
+    "COLLAGEN EXPOSED": "collagen खुला",
+    "FIBRIN": "FIBRIN",
+    "FIRST: SHARP": "पहले: तेज़ चुभन",
+    "FLEXIBLE": "लचीली",
+    "FOLLOWING THE TRAIL": "निशान का पीछा",
+    "HISTONES": "HISTONES",
+    "How Do Platelets Plug A Cut?": "platelets कट को कैसे बंद करते हैं?",
+    "How Do Two Metres Of DNA Fit In Every Cell?": "हर कोशिका में दो मीटर DNA कैसे समाता है?",
+    "How Do White Cells Hunt?": "सफ़ेद कोशिकाएँ शिकार कैसे करती हैं?",
+    "How Does A Cell Wider Than The Pipe Get Through?": "नली से चौड़ी कोशिका निकलती कैसे है?",
+    "How Fast Does Your Blood Go Round?": "आपका ख़ून कितनी तेज़ी से चक्कर लगाता है?",
+    "How Many New Cells Do You Make Every Second?": "आप हर सेकंड कितनी नई कोशिकाएँ बनाते हैं?",
+    "INSIDE YOU, RIGHT NOW": "इस वक़्त, आपके अंदर",
+    "IRON": "लोहा",
+    "IT FOLDS": "वह मुड़ती है",
+    "LOOSEN TO READ": "पढ़ने को ढीला",
+    "MACROPHAGE": "MACROPHAGE",
+    "MITOCHONDRIA": "माइटोकॉन्ड्रिया",
+    "MYELIN": "MYELIN",
+    "NEUTROPHIL": "NEUTROPHIL",
+    "NO DNA": "DNA नहीं",
+    "NO NUCLEUS": "nucleus नहीं",
+    "OXYGEN + ELECTRONS": "ऑक्सीजन + electrons",
+    "PLATELETS": "PLATELETS",
+    "SPIKY AND STICKY": "काँटेदार और चिपचिपे",
+    "STUCK": "अटकी",
+    "SWALLOWED": "निगल लिया",
+    "THE NUCLEUS": "NUCLEUS",
+    "THE PLUG": "डाट",
+    "THE REFLEX": "REFLEX",
+    "THE SPLEEN": "तिल्ली",
+    "TWO PATHS": "दो रास्ते",
+    "UP TO ~120 m/s": "~120 m/s तक",
+    "WHY VEINS LOOK BLUE": "नसें नीली क्यों दिखती हैं",
+    "What Are You Actually Made Of?": "आप असल में किस चीज़ से बने हैं?",
+    "Where Do Old Red Cells Go?": "पुरानी लाल कोशिकाएँ कहाँ जाती हैं?",
+    "Where Does The Oxygen Go?": "ऑक्सीजन जाती कहाँ है?",
+    "Why Does Pain Arrive Twice?": "दर्द दो बार क्यों पहुँचता है?",
+    "a cup, single file": "कटोरी, एक कतार",
+    "a few micrometres": "कुछ micrometre",
+    "a net that traps red cells": "लाल कोशिकाओं को फँसाता जाल",
+    "a spool of 8 proteins": "8 proteins की चरखी",
+    "an artery, ~0.05 mm wide": "एक धमनी, ~0.05 mm चौड़ी",
+    "an old myth": "एक पुराना भ्रम",
+    "an old, stiff cell": "पुरानी, सख़्त कोशिका",
+    "and destroyed inside": "और अंदर नष्ट",
+    "are red blood cells": "लाल रक्त कोशिकाएँ हैं",
+    "becomes water": "पानी बनता है",
+    "cells replaced a day": "हर दिन बदली कोशिकाएँ",
+    "chemicals from bacteria": "बैक्टीरिया के रसायन",
+    "counting one a second": "हर सेकंड एक गिनते हुए",
+    "darker when low in oxygen": "कम ऑक्सीजन में गहरा",
+    "each in its own space": "हर एक अपनी जगह",
+    "every second": "हर सेकंड",
+    "fast jab, slow ache": "तेज़ चुभन, धीमा दर्द",
+    "folded power stations": "तह किए बिजलीघर",
+    "for one lap of the body": "शरीर का एक चक्कर",
+    "fragments of giant cells": "विशाल कोशिकाओं के टुकड़े",
+    "here sped up": "यहाँ तेज़ करके",
+    "human cells in an adult": "एक वयस्क में इंसानी कोशिकाएँ",
+    "made in bone marrow": "हड्डी की मज्जा में बनी",
+    "more and more pile on": "और-और ढेर होते जाते",
+    "new cells, every second": "नई कोशिकाएँ, हर सेकंड",
+    "of DNA in one cell": "एक कोशिका में DNA",
+    "or it gets stuck": "वरना अटक जाती है",
+    "pipe often less": "नली अक्सर कम",
+    "recycled": "फिर इस्तेमाल",
+    "red cells gave it up": "लाल कोशिकाओं ने छोड़ा",
+    "room for haemoglobin": "haemoglobin के लिए जगह",
+    "shown slowed down": "धीमा करके दिखाया",
+    "skin, depth, your eyes": "त्वचा, गहराई, आपकी आँखें",
+    "slits narrower than a cell": "कोशिका से पतली दरारें",
+    "smooth, flat, waiting": "चिकने, चपटे, इंतज़ार में",
+    "the clean-up cell": "सफ़ाई वाली कोशिका",
+    "the commonest white cell": "सबसे आम सफ़ेद कोशिका",
+    "the fastest fibres": "सबसे तेज़ fibres",
+    "the signal jumps gaps": "signal गैप लाँघता है",
+    "the signal to stick": "चिपकने का संकेत",
+    "then it is worn out": "फिर थक जाती है",
+    "then: a slow ache": "फिर: धीमा दर्द",
+    "thin middle, thick rim": "बीच पतला, किनारा मोटा",
+    "thin, bare fibres": "पतले, नंगे fibres",
+    "through the spinal cord": "रीढ़ की हड्डी से होकर",
+    "tighten to hide": "छिपाने को कसा",
+    "within minutes": "कुछ मिनटों में",
+    "your heart, at rest": "आपका दिल, आराम में",
+    "~0.5 to 2 m/s": "~0.5 से 2 m/s",
+    "~1 MILLION YEARS": "~10 लाख साल",
+    "~100 TURNS A SECOND": "हर सेकंड ~100 चक्कर",
+    "~120 DAYS": "~120 दिन",
+    "~17 MICROMETRES A MINUTE": "हर मिनट ~17 micrometre",
+    "~2 METRES": "~2 मीटर",
+    "~3.8 MILLION": "~38 लाख",
+    "~30 TRILLION": "~30 लाख करोड़",
+    "~330 BILLION": "~33 हज़ार करोड़",
+    "~4 MILLION A SECOND": "हर सेकंड ~40 लाख",
+    "~5 LITRES A MINUTE": "हर मिनट ~5 लीटर",
+    "~5 to 10 micrometres": "~5 से 10 micrometre",
+    "~7.8 MICROMETRES": "~7.8 micrometre",
+    "~86% BLOOD CELLS": "~86% ख़ून की कोशिकाएँ"
+  }
+}

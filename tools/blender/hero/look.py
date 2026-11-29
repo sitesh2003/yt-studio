@@ -81,7 +81,10 @@ def light_rig(SC, rim=1.0, bounce=0.18):
     for o in lights:
         _set(o.data, use_shadow=True, use_shadow_jitter=True)
     k = key.data
-    k.size = max(getattr(k, "size", 1.0), dist * 0.35)          # a large source = soft, believable shadow edges
+    if k.type == "AREA":
+        k.size = max(k.size, dist * 0.35)
+    else:
+        k.shadow_soft_size = max(k.shadow_soft_size, dist * 0.1)          # a large source = soft, believable shadow edges
     dk = max((key.matrix_world.translation - subj).length, 0.1)
     # irradiance at the subject ~ energy / distance^2, so each added light is set RELATIVE to what the key delivers
     per = k.energy / dk ** 2
