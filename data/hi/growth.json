@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-11-29",
   "channel": "hi",
   "targets": {
     "stayed_pct": 65.0,
@@ -7,9 +7,9 @@
     "shares_per_1k": 2.0
   },
   "rules": [
-    "HOOK FIRST: median stayed 44% vs the 65% the feed needs. Copy the shape of: \"सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. re\" (67.7%); \"बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहि\" (67.1%); \"जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।\" (66.6%). Never open like: \"सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।\" (49.6%); \"सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।\" (49.2%); \"Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता थ\" (46.6%).",
+    "HOOK FIRST: median stayed 48% vs the 65% the feed needs. Copy the shape of: \"सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. re\" (67.7%); \"बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहि\" (67.1%); \"जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।\" (66.6%). Never open like: \"सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।\" (49.7%); \"सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।\" (49.2%); \"Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता थ\" (46.6%).",
     "KEEP THEM: median 42% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
-    "SHAREABLE: 0 shares from 8,657 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "SHAREABLE: 3 shares from 9,871 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
     "MORE LIKE: Crash में Car का पिचकना क्यों ज़रूरी है? 🚗; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖; T. rex का Bite कितना ताकतवर था? 🦖. LESS LIKE: Why Some Leftover Food Tastes Better Next Day 😋; डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वा; Common Household Items That Contain Radioactive Materials.",
     "EXPERIMENT (Hindi Shorts 23-28 s instead of 38-40 s): waiting (0 of 3 videos 2+ days old)"
@@ -33,15 +33,15 @@
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 8442
+      "views": 9654
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 261
+      "views": 319
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 5
+      "views": 6
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
@@ -61,7 +61,8 @@
       "video": "RpDhP4OX8P0",
       "title": "Crash में Car का पिचकना क्यों ज़रूरी है? 🚗",
       "hook": "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-      "age_days": 6.5,
+      "age_days": 6.6,
+      "published": "2026-11-23",
       "views": 1568,
       "shares": 0,
       "subs": 1,
@@ -83,7 +84,8 @@
       "video": "wBAmoqMBEeg",
       "title": "क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖",
       "hook": "Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता था।",
-      "age_days": 8.2,
+      "age_days": 8.3,
+      "published": "2026-11-21",
       "views": 1550,
       "shares": 0,
       "subs": 1,
@@ -106,17 +108,18 @@
       "video": "WxMPmmfvdrk",
       "title": "T. rex का Bite कितना ताकतवर था? 🦖",
       "hook": "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-      "age_days": 7.5,
-      "views": 1334,
+      "age_days": 7.6,
+      "published": "2026-11-22",
+      "views": 1336,
       "shares": 0,
       "subs": 2,
-      "averageViewPercentage": 34.0,
+      "averageViewPercentage": 34.1,
       "stayed_pct": 67.7,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.0527,
+      "kept_at_end": 0.0526,
       "biggest_drop": {
         "at": 0.23,
-        "lost": 0.23,
+        "lost": 0.229,
         "line": "rex काटता था। Scientists ने उसके jaw muscles उसके सबसे करीबी ज़िंदा रिश्तेदारों से समझकर बनाए, मगरमच्छ और birds। उनका estimate, पीछे के दांतों पर 34,500 newton तक। ये अब तक नापे गए सबसे ताकतवर bite, खारे पानी के मगरमच्छ से दोगुने से भी ज़्यादा है। उसके नुकीले दांत ये सारी force एक छोटी सी नोक पर डालते थे, इतनी कि bone टूट जाए। और हमें पता है उसने ऐसा किया। एक बड़ी fossil potty, जो शायद T."
       },
       "misses": [
@@ -128,7 +131,8 @@
       "video": "HJpUKOH_mKs",
       "title": "बारिश में Car को रुकने में दोगुनी दूरी क्यों लगती है? 🌧️",
       "hook": "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-      "age_days": 3.5,
+      "age_days": 3.6,
+      "published": "2026-11-26",
       "views": 1326,
       "shares": 0,
       "subs": 2,
@@ -150,8 +154,9 @@
       "video": "R2EPkrApYDI",
       "title": "तुम एक Baby T. rex हो, कैसे बचोगे? 🦖",
       "hook": "सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।",
-      "age_days": 5.5,
-      "views": 1320,
+      "age_days": 5.6,
+      "published": "2026-11-24",
+      "views": 1322,
       "shares": 0,
       "subs": 2,
       "averageViewPercentage": 44.5,
@@ -173,17 +178,18 @@
       "video": "JlI2q0dRg4k",
       "title": "क्या खड़े रहने से T. rex तुम्हें नहीं देख पाता? 🦖",
       "hook": "सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।",
-      "age_days": 4.5,
-      "views": 1286,
+      "age_days": 4.6,
+      "published": "2026-11-25",
+      "views": 1302,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 50.6,
-      "stayed_pct": 49.6,
+      "averageViewPercentage": 50.7,
+      "stayed_pct": 49.7,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.1572,
+      "kept_at_end": 0.16,
       "biggest_drop": {
         "at": 0.13,
-        "lost": 0.224,
+        "lost": 0.223,
         "line": "rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता। Scientists ने उसका सिर दोबारा बनाया, और देखा कि हर आंख कहां तक देख सकती है। उसकी आंखें आगे की तरफ थीं, और करीब पचपन degree तक overlap करती थीं, बाज़ से भी ज़्यादा। इसी overlap से depth दिखती है, यानी वो ठीक-ठीक समझ लेता कि तुम कितनी दूर हो। शायद वो करीब छह किलोमीटर दूर तक चीज़ें देख लेता था। हम लोग बस डेढ़ किलोमीटर तक। कभी सोचा है, अगर खड़े रहना काम नहीं करता, तो तुम क्या करते?"
       },
       "misses": [
@@ -193,10 +199,34 @@
       ]
     },
     {
+      "video": "SCHsg9YgRDc",
+      "title": "T. rex के छोटे हाथ कितने ताकतवर थे? 🦖",
+      "hook": "सोचो, T. rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था।",
+      "age_days": 2.6,
+      "published": "2026-11-27",
+      "views": 1257,
+      "shares": 3,
+      "subs": 0,
+      "averageViewPercentage": 53.0,
+      "stayed_pct": 55.0,
+      "shares_per_1k": 2.39,
+      "kept_at_end": 0.215,
+      "biggest_drop": {
+        "at": 0.14,
+        "lost": 0.186,
+        "line": "rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था। मतलब एक छोटे हाथ से तीन बड़े लोगों को उठाना। Scientists ने ये उसकी हड्डियों से समझा, जहां biceps जुड़ी थी, उन निशानों से। तो फिर ये इतने छोटे क्यों थे?"
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage"
+      ]
+    },
+    {
       "video": "WXx_iDFI9BA",
       "title": "Wet Runway पर Plane Hydroplaning से कैसे बचता है? 🤯",
       "hook": "250 km/h की speed से गीली runway पर plane hydroplaning से कैसे बचता है?",
-      "age_days": 12.2,
+      "age_days": 12.3,
+      "published": "2026-11-17",
       "views": 72,
       "shares": 0,
       "subs": 0,
@@ -213,7 +243,8 @@
       "video": "IKxuhUWfoXs",
       "title": "Why Your Smoke Detector Is Radioactive 😱",
       "hook": "Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai 😱",
-      "age_days": 7.2,
+      "age_days": 7.3,
+      "published": "2026-11-22",
       "views": 64,
       "shares": 0,
       "subs": 0,
@@ -227,27 +258,11 @@
       ]
     },
     {
-      "video": "SCHsg9YgRDc",
-      "title": "T. rex के छोटे हाथ कितने ताकतवर थे? 🦖",
-      "hook": "सोचो, T. rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था।",
-      "age_days": 2.5,
-      "views": 63,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 49.1,
-      "stayed_pct": 41.3,
-      "shares_per_1k": 0.0,
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "gdPezFuHclY",
       "title": "Why Some Leftover Food Tastes Better Next Day 😋",
       "hook": "राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?",
-      "age_days": 12.5,
+      "age_days": 12.6,
+      "published": "2026-11-17",
       "views": 32,
       "shares": 0,
       "subs": 0,
@@ -264,7 +279,8 @@
       "video": "2PhLJl6N1R8",
       "title": "डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?",
       "hook": "डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं जो खून की कोशिकाओं जैसी दिखती हैं?",
-      "age_days": 13.2,
+      "age_days": 13.3,
+      "published": "2026-11-16",
       "views": 27,
       "shares": 0,
       "subs": 0,
@@ -281,7 +297,8 @@
       "video": "XeQkO2M3sew",
       "title": "Common Household Items That Contain Radioactive Materials",
       "hook": "Kuch everyday objects mein secretly *radioactive* materials hote hain, jaise ki ek purani glow-in-the-dark watch aur smoke detector.",
-      "age_days": 10.2,
+      "age_days": 10.3,
+      "published": "2026-11-19",
       "views": 15,
       "shares": 0,
       "subs": 0,
@@ -303,6 +320,15 @@
       "watched_med": 42.5,
       "shares_per_1k_med": 0.0,
       "shares": 0
+    },
+    {
+      "date": "2026-11-29",
+      "videos": 12,
+      "views_28d": 9986,
+      "stayed_med": 47.9,
+      "watched_med": 42.5,
+      "shares_per_1k_med": 0.0,
+      "shares": 3
     }
   ]
 }

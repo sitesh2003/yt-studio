@@ -1,14 +1,16 @@
 {
-  "summary": "High-performing videos leverage curiosity loops grounded in relatable physical objects like cars and everyday scenarios rather than abstract historical facts. Titles use direct, high-stakes questions or imperative statements paired with matching Hindi phrasing to secure immediate viewer retention. The top-performing content avoids complex foreign technical jargon in the opening seconds, opting instead for visceral, ground-level comparisons. The bottom third suffered from low initial swipe-through rates due to dry, academic phrasing and English-heavy Hinglish hooks that failed to engage the core audience. Future scripts must immediately establish a tangible physical consequence or counter-intuitive paradox within the first 3 seconds to push stayed_pct above the 60% threshold.",
+  "summary": "1. Prioritize dinosaur and everyday automotive mechanics topics, as they consistently drive the highest baseline views and algorithmic distribution in this channel. 2. Craft titles that directly pose a high-curiosity question or state a counter-intuitive fact using exact target keywords rather than abstract descriptions. 3. Structure the first sentence of the hook to immediately challenge a common movie myth, physical assumption, or daily habit without using transitional filler. 4. Keep hook delivery punchy and concrete by grounding comparisons in relatable objects like cars, dogs, or household items. 5. Avoid English-Hinglish mixed scripts and overly academic phrasing, as localized, native-language phrasing dramatically outperforms mixed-language hooks.",
   "winning_hooks": [
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?"
   ],
   "avoid": [
-    "Opening hooks with abstract scientific definitions or multi-syllabic academic terminology.",
-    "Using English-heavy Latin script Hinglish sentences that slow down immediate cognitive comprehension.",
-    "Starting videos with distant historical contexts instead of immediate, high-stakes personal relevance."
+    "Using Hinglish or English-heavy scripts like 'Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai'",
+    "Starting hooks with abstract scientific background instead of a direct, relatable statement",
+    "Writing vague, open-ended titles that lack a specific entity (cars, T. rex, everyday items)",
+    "Relying on low-retention formats that suffer from early swipe-offs due to complex academic framing"
   ],
-  "next_experiment": "Test an A/B split where Video A uses a direct physical paradox hook in pure conversational Hindi ('सोचो अगर...') versus Video B starting with a direct statistical question, measuring which variant achieves a stayed_pct above 65%."
+  "next_experiment": "Test an A/B variation on a dinosaur topic comparing a pure Hindi question-based title against a direct statement hook, tracking the impact on initial stayed_pct within the first 1,200 impressions."
 }

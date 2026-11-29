@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Use direct second-person hypotheticals ('Socho, tum...') to maximize early retention (1.048-1.054 kept at 10%).",
-    "Avoid launching into heavy technical metrics or physics terms early in the video, as seen by the 23% drop at 0.23 in the bite video and 19.2% drop in the car crash video.",
-    "Dinosaur/paleontology topics consistently outperform everyday road safety topics in end retention (0.11-0.21 vs 0.04-0.05).",
-    "Keep visuals and explanations action-oriented rather than formulaic (e.g., bone-by-bone muscle reconstruction held 49.1% at mid-video versus 16.9% for force estimates)."
+    "Prioritize dinosaur/T. rex mystery topics over general physics/car safety topics, as dinosaur videos systematically outperform on early hook retention (vs_similar_start up to 0.41 vs 0.18 for car videos).",
+    "Keep hooks extremely brief and high-impact; transitioning into dense setup lines between 10% and 25% video mark consistently causes the single biggest viewer drop (11% to 23% drop in retention).",
+    "Conclude videos with a lingering question or open curiosity loop to maximize end retention (Video 7 achieved 0.215 end retention and 0.68 vs_similar by asking 'why were they so small?').",
+    "Avoid explicitly reciting scientific formulas or technical law names (e.g., Newton's laws), as abstract physics explanations trigger steep mid-video drops."
   ],
   "worst_moment_types": [
-    "Dense scientific measurements and heavy numbers (e.g., 34,500 Newton calculations).",
-    "Explicit textbook law name-dropping early in the script (e.g., referencing 'Newton's second law').",
-    "Abrupt transitions from hook setup directly into technical explanation without narrative bridge."
+    "Dense technical unit explanations and mechanical breakdowns right after the hook (10%-25% duration)",
+    "Explicit mentions of textbook science definitions or physics laws",
+    "Protracted scenario setups before delivering the surprising visual payoff"
   ],
   "best_hook_types": [
-    "Second-person roleplay hypotheticals ('Socho, tum...').",
-    "Direct comparative questions contrasting prehistoric creatures with everyday modern objects (e.g., T. rex vs Car)."
+    "Short, punchy facts challenging popular visual myths (e.g., T. rex vision distance and binocular overlap)",
+    "Surprising stat comparisons anchored in relatable numbers (e.g., lifting 200 kg / 3 adults with one small arm)"
   ],
   "studied": "2026-11-29",
-  "videos": 6
+  "videos": 7
 }
