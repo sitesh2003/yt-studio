@@ -9,11 +9,13 @@
   },
   "facts": [
     "Sender R, Fuchs S, Milo R 2016, PLoS Biol 14:e1002533: about 3.0e13 human cells in a reference adult; red blood cells about 84% of the cell number.",
-    "Sender R, Milo R 2021, Nat Med 27:45: about 0.33e12 cells replaced per day (~3.8 million per second); ~86% are blood cells, mostly made in the bone marrow; red cells and neutrophils among the largest contributors.",
+    "Sender R, Milo R 2021, Nat Med 27:45: about 0.33e12 cells replaced per day (~3.8 million per second); the abstract says close to 90% are blood cells (86% in the main text), so we say 'about nine in ten'; mostly made in the bone marrow; red cells and neutrophils among the largest contributors.",
     "Evans E, Fung YC 1972, Microvasc Res 4:335: red cell ~7.8 um diameter; thick rim (~2.4 um), thin centre (~0.8 um).",
     "Guyton & Hall: resting cardiac output ~5 L/min, about equal to total blood volume, so one circulation takes about a minute at rest; capillaries ~5-10 um; mature red cells have no nucleus.",
+    "Moreau A et al. 2023, PNAS 120:e2300095120: red cells squeeze through rigid splenic-like slits as narrow as ~0.28 um at body temperature; the sinus wall is made of stave cells with slits between them (council 29 Nov: slits ~0.25-1.2 um high, ~2-3 um wide). Liver macrophages (Kupffer cells) also clear old red cells.",
     "Mebius RE, Kraal G 2005, Nat Rev Immunol 5:606, and reviews (Frontiers Physiol 2021): red cells live about 120 days; spleen red pulp inter-endothelial slits filter cells; macrophages remove old cells; iron is recycled.",
     "Butler KL et al. 2010, PLoS One 5:e11921: healthy human neutrophil chemotaxis toward fMLP ~17 +/- 6 um/min (microfluidic assay).",
+    "Purves et al., Neuroscience: A-delta (thinly myelinated) ~5-30 m/s carries first, sharp pain; C (unmyelinated, in Remak bundles of Schwann cells) 0.5-2 m/s carries the later ache.",
     "Purves et al., Neuroscience 2nd ed. (NBK10965, NBK10921): myelin and saltatory conduction; fast and slow pain pathways carried by lightly myelinated A-delta and unmyelinated C fibres; StatPearls: A-delta gives 'first' pain, C fibres the later pain.",
     "Fix & Brueckner 2009 (table in PMC7199464): A-alpha fibres 80-120 m/s; C fibres 0.5-2 m/s.",
     "Milo & Phillips, Cell Biology by the Numbers / BioNumbers 104208: ~2 m of DNA in a human nucleus; nucleus a few to ~10 um across.",
@@ -72,7 +74,10 @@
       "narration": "And a grown red cell has no nucleus at all. It gave it up to make room for haemoglobin, the protein that carries oxygen."
     },
     {
-      "narration": "So where are all these discs going, and how fast?"
+      "narration": "Let's follow one of them, from here to the end of its life."
+    },
+    {
+      "narration": "So where is our cell going, and how fast?"
     },
     {
       "narration": "Chapter two. How fast does your blood go round?"
@@ -117,7 +122,7 @@
       "narration": "A red cell is about eight. So it cannot just roll through."
     },
     {
-      "narration": "Watch the entrance. The disc folds into a cup, like an umbrella in the wind, and slips through in single file."
+      "narration": "Watch our cell at the entrance. It deforms and stretches into a cup shape, like an umbrella in the wind, and slips through in single file."
     },
     {
       "narration": "Squeezed against the thin wall, it hands its oxygen to the cells right next to it."
@@ -138,16 +143,19 @@
       "narration": "A red cell lasts about a hundred and twenty days. With no nucleus, it cannot repair itself."
     },
     {
-      "narration": "In your spleen, blood has to pass through slits far narrower than the cell."
+      "narration": "In your spleen, blood must squeeze between the cells of a vessel wall, through slits under a thousandth of a millimetre."
     },
     {
-      "narration": "Young cells turn edge on and squeeze through."
+      "narration": "Young cells turn edge on and squeeze through, pinched into a dumbbell. Our cell makes it, this time."
     },
     {
       "narration": "An old, stiff cell gets stuck. And something comes for it."
     },
     {
       "narration": "A macrophage, a clean up cell, swallows it whole and breaks it down."
+    },
+    {
+      "narration": "Your liver's clean up cells catch some too. One day, about four months in, that will be our cell."
     },
     {
       "narration": "Even the iron inside is saved and sent back to make new red cells."
@@ -261,7 +269,7 @@
       "narration": "Some are wrapped in myelin, a fatty sleeve with small gaps. The signal jumps from gap to gap."
     },
     {
-      "narration": "The fastest of these carry signals at up to about a hundred and twenty metres a second."
+      "narration": "The sharp pain rides on thinly wrapped fibres, at about five to thirty metres a second."
     },
     {
       "narration": "Others are bare and thin. Their signal crawls along at about half a metre to two metres a second."
@@ -282,7 +290,7 @@
       "narration": "Chapter ten. How do two metres of DNA fit in every cell?"
     },
     {
-      "narration": "Stretch out the DNA from just one of your cells, and it is about two metres long."
+      "narration": "Stretch out the DNA from one typical cell with a nucleus, and it is about two metres long."
     },
     {
       "narration": "It has to fit in a nucleus only a few thousandths of a millimetre across."
@@ -291,13 +299,13 @@
       "narration": "It is split into forty six chromosomes, each keeping to its own region."
     },
     {
-      "narration": "Zoom in, and the thread is wound around tiny spools made of eight proteins called histones."
+      "narration": "Zoom in, and the thread is wound around the outside of tiny spools, each made of eight histone proteins, two of each of four kinds."
     },
     {
       "narration": "Each spool takes about a hundred and forty six letters of DNA, wrapped one and two thirds times around."
     },
     {
-      "narration": "Spool after spool, like beads on a string. Then the string itself is folded again, and again."
+      "narration": "Spool after spool, like beads on a string, with another histone, H1, clipping each spool's linker. Then the string itself is folded again, and again."
     },
     {
       "narration": "And the cell can loosen the spools to read a gene, and tighten them to hide it."
@@ -324,7 +332,7 @@
       "narration": "Every second you make about four million new cells, and most of your cells are red blood cells."
     },
     {
-      "narration": "So if a red cell lives about a hundred and twenty days and goes round about once a minute, how many laps does one cell run in its life?"
+      "narration": "And our red cell is still out there, somewhere in you. If it lives about a hundred and twenty days and goes round about once a minute, how many laps will it run?"
     }
   ]
 }

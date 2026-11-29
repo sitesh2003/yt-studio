@@ -48,10 +48,10 @@
       "look": "v2",
       "mode": "myelin",
       "label": [
-        "UP TO ~120 m/s",
-        "the fastest fibres"
+        "~5 to 30 m/s",
+        "the sharp-pain fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {
@@ -64,7 +64,7 @@
         "~0.5 to 2 m/s",
         "thin, bare fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {
@@ -88,12 +88,12 @@
     "JAB, THEN ACHE": "चुभन, फिर दर्द",
     "MYELIN": "MYELIN",
     "TWO PAINS": "दो दर्द",
-    "UP TO ~120 m/s": "~120 m/s तक",
     "one stubbed toe": "एक टकराया अँगूठा",
-    "the fastest fibres": "सबसे तेज़ fibres",
+    "the sharp-pain fibres": "तेज़ चुभन वाले fibres",
     "the signal jumps": "signal छलाँग लगाता है",
     "thin, bare fibres": "पतले, नंगे fibres",
     "two separate signals": "दो अलग signals",
-    "~0.5 to 2 m/s": "~0.5 से 2 m/s"
+    "~0.5 to 2 m/s": "~0.5 से 2 m/s",
+    "~5 to 30 m/s": "~5 से 30 m/s"
   }
 }

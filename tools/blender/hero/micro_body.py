@@ -54,7 +54,7 @@ def _mat(name, base, rough=0.4, sss=0.0, sss_r=(1, 0.3, 0.2), sss_s=0.5, coat=0.
     if alpha < 1.0 or trans > 0:
         b.inputs["Alpha"].default_value = alpha
         try:
-            m.surface_render_method = "BLENDED"
+            m.surface_render_method = "DITHERED"    # objects inside a see-through cell stay visible
         except Exception:
             pass
     return m
@@ -178,6 +178,10 @@ def shot_vessel(cam, tgt):
     d = t.modifiers.new("D", "DISPLACE")
     d.texture = tex
     d.strength = 1.2
+    stretch = empty("EndoStretch")                             # endothelial cells are long along the flow
+    stretch.scale = (1.0, 3.0, 1.0)
+    d.texture_coords = "OBJECT"
+    d.texture_coords_object = stretch
     for p in t.data.polygons:
         p.use_smooth = True
     v = float(SHOT.get("speed", 40.0))
@@ -201,6 +205,18 @@ def shot_vessel(cam, tgt):
         o.rotation_euler = tuple(r0 + Vector(_rand_rot()) * 0.25 * T)
         o.keyframe_insert("rotation_euler", frame=N)
         linear(o)
+    if SHOT.get("hero"):                                      # our red cell: rides just ahead of the camera, in focus
+        hc = hero_cell("hero", (0, 0, 0), (0.4, 0.9, 0.2))
+        base = Vector((0.6, 18, 1.0)) if not SHOT.get("look_back") else Vector((0.4, 22, 0.6))
+        y_cam0 = -60 if not SHOT.get("look_back") else 40
+        for fr in range(1, N + 1, 6):
+            t_ = (fr - 1) / FPS
+            hc.location = Vector((base.x + 0.8 * math.sin(t_ * 1.3), y_cam0 + base.y + cam_v * t_ + 1.5 * math.sin(t_ * 0.7),
+                                  base.z + 0.6 * math.cos(t_)))
+            hc.keyframe_insert("location", frame=fr)
+            hc.rotation_euler = (0.4 + t_ * 0.6, 0.9 + t_ * 0.35, 0.2)
+            hc.keyframe_insert("rotation_euler", frame=fr)
+        tgt_follow = True
     pm = _mat("Platelet", (0.85, 0.7, 0.45), rough=0.45, sss=0.4)
     for i in range(18):
         p0 = Vector((random.uniform(-15, 15), random.uniform(-80, 150), random.uniform(-15, 15)))
@@ -225,6 +241,8 @@ def shot_vessel(cam, tgt):
     else:
         key_loc(cam, [(1, (3, -60, 4)), (N, (3, -60 + cam_v * T, 4))])
         key_loc(tgt, [(1, (0, 0, 0)), (N, (0, cam_v * T, 0))])
+    if SHOT.get("hero"):                                      # focus on our cell
+        cam.data.dof.focus_object = bpy.data.objects["hero"]
     linear(cam)
     linear(tgt)
     cam.data.dof.aperture_fstop = SHOT.get("fstop", 4.0)
@@ -612,8 +630,13 @@ def shot_dna(cam, tgt):
         root.rotation_euler = rot
         for k in range(8):                                    # two layers of four histones
             a = k % 4 * math.pi / 2 + (0.4 if k >= 4 else 0)
-            p = (2.0 * math.cos(a), 2.0 * math.sin(a), -1.0 if k < 4 else 1.0)
-            blob(f"h{i}_{k}", 1.85, p, (1.0, 1.0, 0.85), hist[k % 4], lump=0.14, lump_scale=1.6, subdiv=3, parent=root)
+            p = (1.6 * math.cos(a), 1.6 * math.sin(a), -1.0 if k < 4 else 1.0)
+            blob(f"h{i}_{k}", 1.5, p, (1.0, 1.0, 0.85), hist[k % 4], lump=0.14, lump_scale=1.6, subdiv=3, parent=root)
+    h1 = _mat("H1", (0.75, 0.75, 0.78), rough=0.45, sss=0.5, emit=(0.8, 0.8, 0.85), emit_s=0.25)
+    for i, (c, rot) in enumerate(nucs):                       # linker histone H1 where DNA enters and leaves
+        R = rot.to_matrix()
+        blob(f"h1_{i}", 1.1, tuple(c + R @ Vector((5.2, 0.0, 0.0))), (1.0, 1.3, 1.0), h1, lump=0.12, lump_scale=1.5,
+             subdiv=3)
     path = _dna_path(nucs)
     s1, s2, rungs = [], [], []
     bases = [_mat(f"B{k}", c, rough=0.4, emit=c, emit_s=0.8) for k, c in
@@ -746,19 +769,8 @@ def shot_clot(cam, tgt):
                 for fr, s_ in ((1, 0.01), (fa, 0.01), (min(N, fa + 10), 1.0)):
                     sp.scale = (s_, s_, 3.0 * s_)
                     sp.keyframe_insert("scale", frame=fr)
-    fm = _mat("Fibrin", (0.92, 0.9, 0.82), rough=0.35, sss=0.4)
     f_mesh = int(N * 0.55 - off)
-    for k in range(40):
-        a = Vector((random.uniform(-14, 14), random.uniform(-32, 32), random.uniform(0, 7)))
-        b = a + Vector((random.uniform(-20, 20), random.uniform(-20, 20), random.uniform(-3, 5)))
-        o = _tubes(f"fib{k}", [[(tuple(a), 0.12), (tuple(a.lerp(b, 0.5) + Vector((0, 0, 1))), 0.12), (tuple(b), 0.12)]],
-                   fm, empty(f"F{k}"), res=2, smooth=True)
-        f0 = f_mesh + random.randint(0, int(N * 0.25))
-        if f0 <= 1:
-            continue                                          # already grown
-        for fr, v in ((1, 0.0), (f0, 0.0), (min(N, f0 + int(1.2 * FPS)), 1.0)):
-            o.data.bevel_factor_end = v
-            o.data.keyframe_insert("bevel_factor_end", frame=max(1, min(N, fr)))
+    fibrin_mesh(f_mesh)
     for i in range(22):                                       # red cells drift in and get caught in the mesh
         dest = Vector((random.uniform(-10, 10), random.uniform(-26, 26), random.uniform(2, 7)))
         start = dest + Vector((-70, random.uniform(-5, 5), random.uniform(3, 10)))
@@ -779,6 +791,13 @@ def shot_clot(cam, tgt):
 
 
 def build(cam, tgt):
+    import micro_body_v2 as V2                                 # 29 Nov council accuracy pass
+    V2.bind(globals())
+    globals().update(hero_cell=V2.hero_cell, fibrin_mesh=V2.fibrin_mesh)
+    v2 = {"body_spleen": V2.shot_spleen, "body_chase": V2.shot_chase, "body_nerve": V2.shot_nerve,
+          "body_nucleus": V2.shot_nucleus, "body_capillary": V2.shot_capillary, "body_arm": V2.shot_arm}
+    if KIND in v2:
+        return v2[KIND](cam, tgt)
     {"body_clot": shot_clot, "body_vessel": shot_vessel, "body_capillary": shot_capillary, "body_spleen": shot_spleen,
      "body_census": shot_census, "body_marrow": shot_marrow, "body_chase": shot_chase, "body_nerve": shot_nerve,
      "body_dna": shot_dna, "body_nucleus": shot_nucleus}[KIND](cam, tgt)

@@ -9068,7 +9068,7 @@
     "thumbnail_set": true
   },
   {
-    "job": "hero_atp_40kg_hi",
+    "job": "hero_atp_40kg_hi_replaced",
     "topic": "आप रोज़ 40 kg ATP खर्च करते हैं ⚡",
     "title": "आप रोज़ 40 kg ATP खर्च करते हैं ⚡",
     "description": "पूरे शरीर में सिर्फ़ लगभग 100 ग्राम ATP होता है, फिर भी आराम करते हुए भी हम रोज़ लगभग 40 किलो खर्च करते हैं। हमारी किताब 'आपके अंदर का नन्हा turbine' का पहला अध्याय। #shorts #hindi #science #biology\n\nSources: Tymoczko, Berg & Stryer, Biochemistry: A Short Course, 3rd ed.; Watt et al. 2010, PNAS 107:16823.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
@@ -9080,7 +9080,7 @@
       "3D animation"
     ],
     "hook": "आराम करते हुए भी, आप रोज़ लगभग चालीस किलो ATP नाम का अणु खर्च करते हैं।",
-    "status": "scheduled",
+    "status": "replaced",
     "narration": "आराम करते हुए भी, आप रोज़ लगभग चालीस किलो ATP नाम का अणु खर्च करते हैं। पर आपके पूरे शरीर में, किसी भी समय, सिर्फ़ लगभग सौ ग्राम ATP होता है। ATP कोशिकाओं का ऊर्जा-सिक्का है। मांसपेशी का हर खिंचाव, नस का हर संदेश, ATP से चुकाया जाता है। खर्च होने पर ATP एक टुकड़ा खो देता है और ADP बन जाता है। इसलिए हर अणु को बार-बार फिर से बनाना पड़ता है, दिन में सैकड़ों बार। यह काम माइटोकॉन्ड्रिया में होता है, एक ऐसी मशीन पर जो turbine की तरह घूमती है। आपके शरीर में सिर्फ़ सौ ग्राम ATP है, फिर भी आप रोज़ लगभग चालीस किलो खर्च कर देते हैं। तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
     "voice_engine": "edge-tts",
     "countdown": false,
@@ -9088,7 +9088,9 @@
     "question": "तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
     "video_id": "IFpN1QXw74I",
     "publish_at": "2026-12-07T02:30:00-05:00",
-    "thumbnail_set": true
+    "thumbnail_set": true,
+    "replaced_reason": "mitochondrion cold-open hook (council 28 Nov rules)",
+    "old_publish_at": "2026-12-07T07:30:00Z"
   },
   {
     "job": "hero_atp_turbine_hi",
@@ -9114,7 +9116,7 @@
     "thumbnail_set": true
   },
   {
-    "job": "hero_atp_where_hi",
+    "job": "hero_atp_where_hi_replaced",
     "topic": "आपके शरीर की ऊर्जा आखिर जाती कहाँ है? 🔋",
     "title": "आपके शरीर की ऊर्जा आखिर जाती कहाँ है? 🔋",
     "description": "चुपचाप बैठे हुए भी हम रोज़ लगभग 40 किलो ATP खर्च करते हैं, मांसपेशियों, नसों और protein बनाने पर, और नन्हे turbine यह सब फिर से बनाते हैं। हमारी किताब का सातवाँ अध्याय। #shorts #hindi #science #biology\n\nSources: Tymoczko, Berg & Stryer, Biochemistry: A Short Course, 3rd ed.; Watt et al. 2010, PNAS 107:16823.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
@@ -9126,7 +9128,7 @@
       "3D animation"
     ],
     "hook": "बिल्कुल चुपचाप बैठे हुए भी, आपकी कोशिकाएँ रोज़ लगभग चालीस किलो ATP खर्च कर देती हैं।",
-    "status": "scheduled",
+    "status": "replaced",
     "narration": "बिल्कुल चुपचाप बैठे हुए भी, आपकी कोशिकाएँ रोज़ लगभग चालीस किलो ATP खर्च कर देती हैं। यह सब जाता कहाँ है? पहले, मांसपेशियों में। हर तंतु का हर खिंचाव ATP खर्च करता है। फिर नसों में। pump ATP खर्च करके हर नस को संदेश भेजने के लिए तैयार रखते हैं। फिर निर्माण। आपकी कोशिकाएँ जो भी नया protein बनाती हैं, उसकी कीमत ATP से चुकती है। और आपका दिल और दिमाग़, नींद में भी, इसे माँगना कभी बंद नहीं करते। यह सारा ATP माइटोकॉन्ड्रिया के turbine फिर से बनाते हैं, जो हर सेकंड लगभग सौ बार घूमते हैं। चुपचाप बैठे हुए भी आप रोज़ लगभग चालीस किलो ATP खर्च करते हैं, और नन्हे turbine उसका हर अंश फिर से बनाते हैं। तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
     "voice_engine": "edge-tts",
     "countdown": false,
@@ -9134,7 +9136,9 @@
     "question": "तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
     "video_id": "IvZdWyvFHVI",
     "publish_at": "2026-12-10T02:30:00-05:00",
-    "thumbnail_set": true
+    "thumbnail_set": true,
+    "replaced_reason": "mitochondrion cold-open hook (council 28 Nov rules)",
+    "old_publish_at": "2026-12-10T07:30:00Z"
   },
   {
     "job": "hero_apato_tail_hi",
@@ -9345,6 +9349,52 @@
     "question": "तो अगर मिर्च आपके गर्मी वाले sensor को धोखा देती है, और पुदीना ठंडे वाले sensor को, तो दोनों एक साथ खाने पर क्या होता होगा?",
     "video_id": "f2dtDCO7R54",
     "publish_at": "2026-12-10T08:30:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_atp_40kg_hi",
+    "topic": "आप रोज़ 40 kg ATP खर्च करते हैं ⚡",
+    "title": "आप रोज़ 40 kg ATP खर्च करते हैं ⚡",
+    "description": "पूरे शरीर में सिर्फ़ लगभग 100 ग्राम ATP होता है, फिर भी आराम करते हुए भी हम रोज़ लगभग 40 किलो खर्च करते हैं। हमारी किताब 'आपके अंदर का नन्हा turbine' का पहला अध्याय। #shorts #hindi #science #biology\n\nSources: Tymoczko, Berg & Stryer, Biochemistry: A Short Course, 3rd ed.; Watt et al. 2010, PNAS 107:16823.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "ATP hindi",
+      "biology hindi",
+      "science hindi",
+      "mitochondria hindi",
+      "3D animation"
+    ],
+    "hook": "आराम करते हुए भी, आप रोज़ लगभग चालीस किलो ATP नाम का अणु खर्च करते हैं।",
+    "status": "scheduled",
+    "narration": "आराम करते हुए भी, आप रोज़ लगभग चालीस किलो ATP नाम का अणु खर्च करते हैं। पर आपके पूरे शरीर में, किसी भी समय, सिर्फ़ लगभग सौ ग्राम ATP होता है। ATP कोशिकाओं का ऊर्जा-सिक्का है। मांसपेशी का हर खिंचाव, नस का हर संदेश, ATP से चुकाया जाता है। खर्च होने पर ATP एक टुकड़ा खो देता है और ADP बन जाता है। इसलिए हर अणु को बार-बार फिर से बनाना पड़ता है, दिन में सैकड़ों बार। यह काम माइटोकॉन्ड्रिया में होता है, एक ऐसी मशीन पर जो turbine की तरह घूमती है। आपके शरीर में सिर्फ़ सौ ग्राम ATP है, फिर भी आप रोज़ लगभग चालीस किलो खर्च कर देते हैं। तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
+    "voice_engine": "edge-tts",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
+    "video_id": "GR0cdvpmAHk",
+    "publish_at": "2026-12-07T02:30:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_atp_where_hi",
+    "topic": "आपके शरीर की ऊर्जा आखिर जाती कहाँ है? 🔋",
+    "title": "आपके शरीर की ऊर्जा आखिर जाती कहाँ है? 🔋",
+    "description": "चुपचाप बैठे हुए भी हम रोज़ लगभग 40 किलो ATP खर्च करते हैं, मांसपेशियों, नसों और protein बनाने पर, और नन्हे turbine यह सब फिर से बनाते हैं। हमारी किताब का सातवाँ अध्याय। #shorts #hindi #science #biology\n\nSources: Tymoczko, Berg & Stryer, Biochemistry: A Short Course, 3rd ed.; Watt et al. 2010, PNAS 107:16823.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "ATP hindi",
+      "energy hindi",
+      "biology hindi",
+      "science hindi",
+      "3D animation"
+    ],
+    "hook": "बिल्कुल चुपचाप बैठे हुए भी, आपकी कोशिकाएँ रोज़ लगभग चालीस किलो ATP खर्च कर देती हैं।",
+    "status": "scheduled",
+    "narration": "बिल्कुल चुपचाप बैठे हुए भी, आपकी कोशिकाएँ रोज़ लगभग चालीस किलो ATP खर्च कर देती हैं। यह सब जाता कहाँ है? पहले, मांसपेशियों में। हर तंतु का हर खिंचाव ATP खर्च करता है। फिर नसों में। pump ATP खर्च करके हर नस को संदेश भेजने के लिए तैयार रखते हैं। फिर निर्माण। आपकी कोशिकाएँ जो भी नया protein बनाती हैं, उसकी कीमत ATP से चुकती है। और आपका दिल और दिमाग़, नींद में भी, इसे माँगना कभी बंद नहीं करते। यह सारा ATP माइटोकॉन्ड्रिया के turbine फिर से बनाते हैं, जो हर सेकंड लगभग सौ बार घूमते हैं। चुपचाप बैठे हुए भी आप रोज़ लगभग चालीस किलो ATP खर्च करते हैं, और नन्हे turbine उसका हर अंश फिर से बनाते हैं। तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
+    "voice_engine": "edge-tts",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "तो जब आप दौड़ना शुरू करते हैं, तब इन turbines का क्या होता होगा?",
+    "video_id": "_MDBELTSnxI",
+    "publish_at": "2026-12-10T02:30:00-05:00",
     "thumbnail_set": true
   }
 ]

@@ -106,8 +106,20 @@
     },
     {
       "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 34,
+      "hero": true,
+      "label": [
+        "OUR RED CELL",
+        "follow it"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -141,6 +153,7 @@
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "speed": 60,
       "white": true,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -227,6 +240,7 @@
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "look_y": 10,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -242,11 +256,12 @@
       "kind": "body_capillary",
       "overlay": "label",
       "label": [
-        "IT FOLDS",
+        "IT DEFORMS",
         "a cup, single file"
       ],
       "look_y": -34,
       "speed": 10,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -299,15 +314,17 @@
       "overlay": "label",
       "label": [
         "THE SPLEEN",
-        "slits narrower than a cell"
+        "slits under 1 micrometre"
       ],
-      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "source": "Moreau et al. 2023, PNAS 120:e2300095120",
+      "hero": true,
       "seconds": 0
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
       "old": false,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -327,6 +344,11 @@
         "the clean-up cell"
       ],
       "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
       "seconds": 0
     },
     {
@@ -383,8 +405,8 @@
       "kind": "body_marrow",
       "overlay": "label",
       "label": [
-        "~86% BLOOD CELLS",
-        "made in bone marrow"
+        "~9 IN 10",
+        "are blood cells"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
       "seconds": 0
@@ -655,10 +677,10 @@
       "overlay": "label",
       "mode": "myelin",
       "label": [
-        "UP TO ~120 m/s",
-        "the fastest fibres"
+        "~5 to 30 m/s",
+        "the sharp-pain fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {
@@ -669,7 +691,7 @@
         "~0.5 to 2 m/s",
         "thin, bare fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {
@@ -802,6 +824,7 @@
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -831,6 +854,7 @@
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 46,
+      "hero": true,
       "seconds": 0
     }
   ],
@@ -869,7 +893,7 @@
     "How Many New Cells Do You Make Every Second?": "आप हर सेकंड कितनी नई कोशिकाएँ बनाते हैं?",
     "INSIDE YOU, RIGHT NOW": "इस वक़्त, आपके अंदर",
     "IRON": "लोहा",
-    "IT FOLDS": "वह मुड़ती है",
+    "IT DEFORMS": "वह खिंचती है",
     "LOOSEN TO READ": "पढ़ने को ढीला",
     "MACROPHAGE": "MACROPHAGE",
     "MITOCHONDRIA": "माइटोकॉन्ड्रिया",
@@ -877,6 +901,7 @@
     "NEUTROPHIL": "NEUTROPHIL",
     "NO DNA": "DNA नहीं",
     "NO NUCLEUS": "nucleus नहीं",
+    "OUR RED CELL": "हमारी लाल कोशिका",
     "OXYGEN + ELECTRONS": "ऑक्सीजन + electrons",
     "PLATELETS": "PLATELETS",
     "SPIKY AND STICKY": "काँटेदार और चिपचिपे",
@@ -887,7 +912,6 @@
     "THE REFLEX": "REFLEX",
     "THE SPLEEN": "तिल्ली",
     "TWO PATHS": "दो रास्ते",
-    "UP TO ~120 m/s": "~120 m/s तक",
     "WHY VEINS LOOK BLUE": "नसें नीली क्यों दिखती हैं",
     "What Are You Actually Made Of?": "आप असल में किस चीज़ से बने हैं?",
     "Where Do Old Red Cells Go?": "पुरानी लाल कोशिकाएँ कहाँ जाती हैं?",
@@ -901,6 +925,7 @@
     "an old myth": "एक पुराना भ्रम",
     "an old, stiff cell": "पुरानी, सख़्त कोशिका",
     "and destroyed inside": "और अंदर नष्ट",
+    "are blood cells": "ख़ून की कोशिकाएँ",
     "are red blood cells": "लाल रक्त कोशिकाएँ हैं",
     "becomes water": "पानी बनता है",
     "cells replaced a day": "हर दिन बदली कोशिकाएँ",
@@ -911,11 +936,11 @@
     "every second": "हर सेकंड",
     "fast jab, slow ache": "तेज़ चुभन, धीमा दर्द",
     "folded power stations": "तह किए बिजलीघर",
+    "follow it": "इसके पीछे चलिए",
     "for one lap of the body": "शरीर का एक चक्कर",
     "fragments of giant cells": "विशाल कोशिकाओं के टुकड़े",
     "here sped up": "यहाँ तेज़ करके",
     "human cells in an adult": "एक वयस्क में इंसानी कोशिकाएँ",
-    "made in bone marrow": "हड्डी की मज्जा में बनी",
     "more and more pile on": "और-और ढेर होते जाते",
     "new cells, every second": "नई कोशिकाएँ, हर सेकंड",
     "of DNA in one cell": "एक कोशिका में DNA",
@@ -926,11 +951,11 @@
     "room for haemoglobin": "haemoglobin के लिए जगह",
     "shown slowed down": "धीमा करके दिखाया",
     "skin, depth, your eyes": "त्वचा, गहराई, आपकी आँखें",
-    "slits narrower than a cell": "कोशिका से पतली दरारें",
+    "slits under 1 micrometre": "1 micrometre से पतली दरारें",
     "smooth, flat, waiting": "चिकने, चपटे, इंतज़ार में",
     "the clean-up cell": "सफ़ाई वाली कोशिका",
     "the commonest white cell": "सबसे आम सफ़ेद कोशिका",
-    "the fastest fibres": "सबसे तेज़ fibres",
+    "the sharp-pain fibres": "तेज़ चुभन वाले fibres",
     "the signal jumps gaps": "signal गैप लाँघता है",
     "the signal to stick": "चिपकने का संकेत",
     "then it is worn out": "फिर थक जाती है",
@@ -953,7 +978,8 @@
     "~4 MILLION A SECOND": "हर सेकंड ~40 लाख",
     "~5 LITRES A MINUTE": "हर मिनट ~5 लीटर",
     "~5 to 10 micrometres": "~5 से 10 micrometre",
+    "~5 to 30 m/s": "~5 से 30 m/s",
     "~7.8 MICROMETRES": "~7.8 micrometre",
-    "~86% BLOOD CELLS": "~86% ख़ून की कोशिकाएँ"
+    "~9 IN 10": "~10 में 9"
   }
 }

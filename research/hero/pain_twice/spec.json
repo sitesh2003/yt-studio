@@ -48,10 +48,10 @@
       "look": "v2",
       "mode": "myelin",
       "label": [
-        "UP TO ~120 m/s",
-        "the fastest fibres"
+        "~5 to 30 m/s",
+        "the sharp-pain fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {
@@ -64,7 +64,7 @@
         "~0.5 to 2 m/s",
         "thin, bare fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {

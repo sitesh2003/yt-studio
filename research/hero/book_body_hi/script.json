@@ -9,11 +9,13 @@
   },
   "facts": [
     "Sender R, Fuchs S, Milo R 2016, PLoS Biol 14:e1002533: about 3.0e13 human cells in a reference adult; red blood cells about 84% of the cell number.",
-    "Sender R, Milo R 2021, Nat Med 27:45: about 0.33e12 cells replaced per day (~3.8 million per second); ~86% are blood cells, mostly made in the bone marrow; red cells and neutrophils among the largest contributors.",
+    "Sender R, Milo R 2021, Nat Med 27:45: about 0.33e12 cells replaced per day (~3.8 million per second); the abstract says close to 90% are blood cells (86% in the main text), so we say 'about nine in ten'; mostly made in the bone marrow; red cells and neutrophils among the largest contributors.",
     "Evans E, Fung YC 1972, Microvasc Res 4:335: red cell ~7.8 um diameter; thick rim (~2.4 um), thin centre (~0.8 um).",
     "Guyton & Hall: resting cardiac output ~5 L/min, about equal to total blood volume, so one circulation takes about a minute at rest; capillaries ~5-10 um; mature red cells have no nucleus.",
+    "Moreau A et al. 2023, PNAS 120:e2300095120: red cells squeeze through rigid splenic-like slits as narrow as ~0.28 um at body temperature; the sinus wall is made of stave cells with slits between them (council 29 Nov: slits ~0.25-1.2 um high, ~2-3 um wide). Liver macrophages (Kupffer cells) also clear old red cells.",
     "Mebius RE, Kraal G 2005, Nat Rev Immunol 5:606, and reviews (Frontiers Physiol 2021): red cells live about 120 days; spleen red pulp inter-endothelial slits filter cells; macrophages remove old cells; iron is recycled.",
     "Butler KL et al. 2010, PLoS One 5:e11921: healthy human neutrophil chemotaxis toward fMLP ~17 +/- 6 um/min (microfluidic assay).",
+    "Purves et al., Neuroscience: A-delta (thinly myelinated) ~5-30 m/s carries first, sharp pain; C (unmyelinated, in Remak bundles of Schwann cells) 0.5-2 m/s carries the later ache.",
     "Purves et al., Neuroscience 2nd ed. (NBK10965, NBK10921): myelin and saltatory conduction; fast and slow pain pathways carried by lightly myelinated A-delta and unmyelinated C fibres; StatPearls: A-delta gives 'first' pain, C fibres the later pain.",
     "Fix & Brueckner 2009 (table in PMC7199464): A-alpha fibres 80-120 m/s; C fibres 0.5-2 m/s.",
     "Milo & Phillips, Cell Biology by the Numbers / BioNumbers 104208: ~2 m of DNA in a human nucleus; nucleus a few to ~10 um across.",
@@ -73,7 +75,10 @@
       "narration": "और बड़ी हो चुकी लाल कोशिका में nucleus होता ही नहीं। उसने haemoglobin के लिए जगह बनाने को उसे छोड़ दिया, वही protein जो ऑक्सीजन ढोता है।"
     },
     {
-      "narration": "तो ये सारी तश्तरियाँ जा कहाँ रही हैं, और कितनी तेज़?"
+      "narration": "चलिए इनमें से एक के पीछे चलते हैं, यहाँ से उसकी ज़िंदगी के आख़िर तक।"
+    },
+    {
+      "narration": "तो हमारी कोशिका जा कहाँ रही है, और कितनी तेज़?"
     },
     {
       "narration": "अध्याय दो। आपका ख़ून कितनी तेज़ी से चक्कर लगाता है?"
@@ -118,7 +123,7 @@
       "narration": "लाल कोशिका लगभग आठ की है। तो वह बस लुढ़ककर नहीं निकल सकती।"
     },
     {
-      "narration": "मुहाने को देखिए। तश्तरी हवा में छाते की तरह कटोरी बन जाती है, और एक कतार में फिसलकर निकल जाती है।"
+      "narration": "मुहाने पर हमारी कोशिका को देखिए। वह हवा में छाते की तरह खिंचकर कटोरी जैसी बन जाती है, और एक कतार में फिसलकर निकल जाती है।"
     },
     {
       "narration": "पतली दीवार से सटकर, वह अपनी ऑक्सीजन ठीक बगल की कोशिकाओं को दे देती है।"
@@ -139,16 +144,19 @@
       "narration": "एक लाल कोशिका लगभग एक सौ बीस दिन चलती है। nucleus न होने से, वह अपनी मरम्मत नहीं कर सकती।"
     },
     {
-      "narration": "आपकी तिल्ली में, ख़ून को ऐसी दरारों से गुज़रना पड़ता है जो कोशिका से कहीं ज़्यादा पतली हैं।"
+      "narration": "आपकी तिल्ली में, ख़ून को एक नली की दीवार की कोशिकाओं के बीच से, एक हज़ारवें millimetre से भी पतली दरारों से निचुड़ना पड़ता है।"
     },
     {
-      "narration": "जवान कोशिकाएँ किनारे से मुड़कर निचुड़ते हुए निकल जाती हैं।"
+      "narration": "जवान कोशिकाएँ किनारे से मुड़कर, बीच से दबकर, निचुड़ते हुए निकल जाती हैं। हमारी कोशिका इस बार निकल जाती है।"
     },
     {
       "narration": "एक पुरानी, सख़्त कोशिका अटक जाती है। और कोई उसे लेने आता है।"
     },
     {
       "narration": "एक macrophage, यानी सफ़ाई करने वाली कोशिका, उसे पूरा निगलकर तोड़ देती है।"
+    },
+    {
+      "narration": "आपके लिवर की सफ़ाई वाली कोशिकाएँ भी कुछ को पकड़ती हैं। एक दिन, लगभग चार महीने बाद, वह हमारी कोशिका होगी।"
     },
     {
       "narration": "उसके अंदर का लोहा तक बचाकर नई लाल कोशिकाएँ बनाने के लिए वापस भेज दिया जाता है।"
@@ -262,7 +270,7 @@
       "narration": "कुछ myelin में लिपटे होते हैं, एक चर्बी वाली आस्तीन जिसमें छोटे-छोटे गैप होते हैं। signal एक गैप से दूसरे तक छलाँग लगाता है।"
     },
     {
-      "narration": "इनमें सबसे तेज़, signals को लगभग एक सौ बीस मीटर प्रति सेकंड तक ले जाते हैं।"
+      "narration": "तेज़ चुभन हल्के लिपटे fibres पर चलती है, लगभग पाँच से तीस मीटर प्रति सेकंड।"
     },
     {
       "narration": "दूसरे नंगे और पतले होते हैं। उनका signal लगभग आधा मीटर से दो मीटर प्रति सेकंड रेंगता है।"
@@ -283,7 +291,7 @@
       "narration": "अध्याय दस। हर कोशिका में दो मीटर DNA समाता कैसे है?"
     },
     {
-      "narration": "आपकी सिर्फ़ एक कोशिका का DNA खींचकर फैलाइए, तो वह लगभग दो मीटर लंबा है।"
+      "narration": "nucleus वाली एक आम कोशिका का DNA खींचकर फैलाइए, तो वह लगभग दो मीटर लंबा है।"
     },
     {
       "narration": "उसे ऐसे nucleus में समाना है जो सिर्फ़ कुछ हज़ारवाँ millimetre चौड़ा है।"
@@ -292,13 +300,13 @@
       "narration": "वह छियालीस chromosomes में बँटा है, और हर एक अपने इलाक़े में रहता है।"
     },
     {
-      "narration": "पास जाइए, तो धागा आठ proteins से बनी नन्ही चरखियों पर लिपटा है, जिन्हें histones कहते हैं।"
+      "narration": "पास जाइए, तो धागा नन्ही चरखियों के बाहर लिपटा है, हर चरखी आठ histone proteins से बनी है, चार तरह के, हर तरह के दो।"
     },
     {
       "narration": "हर चरखी DNA के लगभग एक सौ छियालीस अक्षर लेती है, जो पौने दो बार लिपटे होते हैं।"
     },
     {
-      "narration": "चरखी के बाद चरखी, जैसे धागे में मोती। फिर ख़ुद धागा भी बार-बार मोड़ा जाता है।"
+      "narration": "चरखी के बाद चरखी, जैसे धागे में मोती, और H1 नाम का एक और histone हर चरखी के जोड़ को थामे रहता है। फिर ख़ुद धागा भी बार-बार मोड़ा जाता है।"
     },
     {
       "narration": "और कोशिका किसी gene को पढ़ने के लिए चरखियाँ ढीली कर सकती है, और छिपाने के लिए कस सकती है।"
@@ -325,7 +333,7 @@
       "narration": "हर सेकंड आप लगभग चालीस लाख नई कोशिकाएँ बनाते हैं, और आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं।"
     },
     {
-      "narration": "तो अगर एक लाल कोशिका लगभग एक सौ बीस दिन जीती है और लगभग हर मिनट एक चक्कर लगाती है, तो अपनी ज़िंदगी में वह कितने चक्कर लगाती है?"
+      "narration": "और हमारी लाल कोशिका अब भी कहीं आपके अंदर दौड़ रही है। अगर वह लगभग एक सौ बीस दिन जीती है और लगभग हर मिनट एक चक्कर लगाती है, तो वह कितने चक्कर लगाएगी?"
     }
   ]
 }

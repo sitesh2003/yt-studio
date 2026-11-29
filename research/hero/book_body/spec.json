@@ -106,8 +106,20 @@
     },
     {
       "kind": "body_vessel",
+      "overlay": "label",
+      "speed": 34,
+      "hero": true,
+      "label": [
+        "OUR RED CELL",
+        "follow it"
+      ],
+      "seconds": 0
+    },
+    {
+      "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -141,6 +153,7 @@
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "speed": 60,
       "white": true,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -227,6 +240,7 @@
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "look_y": 10,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -242,11 +256,12 @@
       "kind": "body_capillary",
       "overlay": "label",
       "label": [
-        "IT FOLDS",
+        "IT DEFORMS",
         "a cup, single file"
       ],
       "look_y": -34,
       "speed": 10,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -299,15 +314,17 @@
       "overlay": "label",
       "label": [
         "THE SPLEEN",
-        "slits narrower than a cell"
+        "slits under 1 micrometre"
       ],
-      "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "source": "Moreau et al. 2023, PNAS 120:e2300095120",
+      "hero": true,
       "seconds": 0
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
       "old": false,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -327,6 +344,11 @@
         "the clean-up cell"
       ],
       "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
+      "seconds": 0
+    },
+    {
+      "kind": "body_spleen",
+      "overlay": "none",
       "seconds": 0
     },
     {
@@ -383,8 +405,8 @@
       "kind": "body_marrow",
       "overlay": "label",
       "label": [
-        "~86% BLOOD CELLS",
-        "made in bone marrow"
+        "~9 IN 10",
+        "are blood cells"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
       "seconds": 0
@@ -655,10 +677,10 @@
       "overlay": "label",
       "mode": "myelin",
       "label": [
-        "UP TO ~120 m/s",
-        "the fastest fibres"
+        "~5 to 30 m/s",
+        "the sharp-pain fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {
@@ -669,7 +691,7 @@
         "~0.5 to 2 m/s",
         "thin, bare fibres"
       ],
-      "source": "Fix & Brueckner 2009, via PMC7199464",
+      "source": "Purves et al., Neuroscience (2nd ed.)",
       "seconds": 0
     },
     {
@@ -802,6 +824,7 @@
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
+      "hero": true,
       "seconds": 0
     },
     {
@@ -831,6 +854,7 @@
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 46,
+      "hero": true,
       "seconds": 0
     }
   ]

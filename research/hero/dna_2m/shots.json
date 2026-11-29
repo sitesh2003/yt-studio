@@ -8,7 +8,7 @@
       "dive": false,
       "label": [
         "~2 METRES",
-        "in every cell"
+        "in one nucleus"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers"
     },
@@ -70,7 +70,7 @@
     "HISTONES": "HISTONES",
     "THE NUCLEUS": "NUCLEUS",
     "a few micrometres": "कुछ micrometre",
-    "in every cell": "हर कोशिका में",
+    "in one nucleus": "एक nucleus में",
     "~2 METRES": "~2 मीटर"
   }
 }
