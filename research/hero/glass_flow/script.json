@@ -5,13 +5,13 @@
   "share": {
     "myth": "Old windows are thicker at the bottom because glass is a liquid that slowly flows down.",
     "truth": "Glass is an amorphous solid; at room temperature noticeable flow would take far longer than the age of the universe (Zanotto 1998, Am J Phys). Uneven panes come from how the glass was made, and not all are thicker at the bottom.",
-    "line": "Old windows are uneven because of how the glass was made, not because glass flows."
+    "line": "Glass isn't flowing. A visible sag would outlast the universe's 13.8 billion years."
   },
   "facts": [
     "Glass is an amorphous solid; at room temperature noticeable flow would take far longer than the age of the universe (Zanotto 1998, Am J Phys). Uneven panes come from how the glass was made, and not all are thicker at the bottom."
   ],
   "sources": "DoITPoMS, University of Cambridge; Zanotto 1998, Am J Phys 66:392",
-  "description": "Old windows are uneven because of how the glass was made, not because glass flows. #shorts #science",
+  "description": "Glass isn't flowing. A visible sag would outlast the universe's 13.8 billion years. #shorts #science",
   "tags": [
     "glass",
     "materials science",
@@ -22,25 +22,22 @@
   ],
   "scenes": [
     {
-      "narration": "Old window glass is not slowly flowing."
+      "narration": "Old window glass isn't slowly flowing. It was made uneven."
     },
     {
-      "narration": "The story goes that old panes are thicker at the bottom because glass is a liquid that runs down over centuries."
+      "narration": "The myth says glass is a liquid that sinks over centuries, so old panes get thick at the bottom."
     },
     {
-      "narration": "Glass is an amorphous solid. Its atoms are jumbled like a liquid's, but locked in place."
+      "narration": "Glass is an amorphous solid: atoms jumbled like a liquid's, but locked in place."
     },
     {
-      "narration": "A 1998 study worked out how long cathedral glass would take to sag noticeably at room temperature. Far longer than the age of the universe."
+      "narration": "At room temperature, a visible sag would take longer than the age of the universe."
     },
     {
-      "narration": "The uneven panes come from how glass was made, spun by hand from a molten blob into a disc."
+      "narration": "Old panes were spun by hand from a molten blob, so they came out uneven. Some are thicker at the top."
     },
     {
-      "narration": "Glaziers often set the thick edge at the bottom. But not always: some old panes are thicker at the top."
-    },
-    {
-      "narration": "Old windows are uneven because of how the glass was made, not because glass flows."
+      "narration": "Glass isn't flowing. A visible sag would outlast the universe's 13.8 billion years."
     }
   ]
 }

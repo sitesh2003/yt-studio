@@ -5,13 +5,13 @@
   "share": {
     "myth": "Steel is colder than wood when both sit in the same room.",
     "truth": "Both sit at room temperature; steel conducts heat roughly 100 times better than wood (OpenStax College Physics Table 14.3: stainless steel 14, wood 0.08-0.16 W/m K), so it draws heat from your finger faster and feels cold.",
-    "line": "स्टील लकड़ी से ठंडा नहीं है; वह बस आपकी उँगली से गर्मी बहुत तेज़ी से ले जाता है।"
+    "line": "तापमान एक ही है। स्टील बस आपकी गर्मी सौ गुना तेज़ी से ले जाता है।"
   },
   "facts": [
     "Both sit at room temperature; steel conducts heat roughly 100 times better than wood (OpenStax College Physics Table 14.3: stainless steel 14, wood 0.08-0.16 W/m K), so it draws heat from your finger faster and feels cold."
   ],
   "sources": "OpenStax College Physics 2e, Table 14.3",
-  "description": "स्टील लकड़ी से ठंडा नहीं है; वह बस आपकी उँगली से गर्मी बहुत तेज़ी से ले जाता है। #shorts #hindi #science",
+  "description": "तापमान एक ही है। स्टील बस आपकी गर्मी सौ गुना तेज़ी से ले जाता है। #shorts #hindi #science",
   "tags": [
     "heat",
     "thermal conductivity",
@@ -22,25 +22,22 @@
   ],
   "scenes": [
     {
-      "narration": "स्टील का चम्मच लकड़ी वाले से ठंडा नहीं होता।"
+      "narration": "स्टील का चम्मच लकड़ी वाले से ठंडा नहीं होता। वो बस आपकी गर्मी जल्दी चुराता है।"
     },
     {
-      "narration": "दोनों को एक ही मेज़ पर छोड़ दीजिए, तो दोनों कमरे के तापमान पर आ जाते हैं।"
+      "narration": "एक ही मेज़ पर दोनों कमरे के तापमान पर रहते हैं।"
     },
     {
-      "narration": "पर छूइए, तो स्टील ठंडा लगता है। आप असल में यह महसूस करते हैं कि गर्मी आपकी त्वचा से कितनी तेज़ी से जा रही है।"
+      "narration": "आप तापमान नहीं, अपनी त्वचा से जाती गर्मी महसूस करते हैं।"
     },
     {
-      "narration": "स्टील लकड़ी से लगभग सौ गुना बेहतर गर्मी ले जाता है, इसलिए वह आपकी उँगली से गर्मी तेज़ी से खींच लेता है।"
+      "narration": "स्टील लकड़ी से करीब सौ गुना बेहतर गर्मी ले जाता है, इसलिए उँगली जल्दी ठंडी लगती है।"
     },
     {
-      "narration": "लकड़ी मुश्किल से गर्मी ले जाती है, इसलिए उँगली के नीचे की जगह गर्म हो जाती है और आरामदायक लगती है।"
+      "narration": "इसीलिए धूप में लोहे की बेंच लकड़ी वाली से ज़्यादा गर्म लगती है।"
     },
     {
-      "narration": "इसी वजह से धूप में लोहे की बेंच लकड़ी की बेंच से ज़्यादा गर्म लगती है।"
-    },
-    {
-      "narration": "स्टील लकड़ी से ठंडा नहीं है; वह बस आपकी उँगली से गर्मी बहुत तेज़ी से ले जाता है।"
+      "narration": "तापमान एक ही है। स्टील बस आपकी गर्मी सौ गुना तेज़ी से ले जाता है।"
     }
   ]
 }

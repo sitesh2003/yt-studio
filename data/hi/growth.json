@@ -11,8 +11,25 @@
     "KEEP THEM: median 42% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
     "SHAREABLE: 0 shares from 8,657 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
-    "MORE LIKE: Crash में Car का पिचकना क्यों ज़रूरी है? 🚗; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖; T. rex का Bite कितना ताकतवर था? 🦖. LESS LIKE: Why Some Leftover Food Tastes Better Next Day 😋; डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वा; Common Household Items That Contain Radioactive Materials."
+    "MORE LIKE: Crash में Car का पिचकना क्यों ज़रूरी है? 🚗; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖; T. rex का Bite कितना ताकतवर था? 🦖. LESS LIKE: Why Some Leftover Food Tastes Better Next Day 😋; डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वा; Common Household Items That Contain Radioactive Materials.",
+    "EXPERIMENT (Hindi Shorts 23-28 s instead of 38-40 s): waiting (0 of 3 videos 2+ days old)"
   ],
+  "experiment": {
+    "name": "Hindi Shorts 23-28 s instead of 38-40 s",
+    "started": "2026-11-30",
+    "needs": 3,
+    "titles": [
+      "स्ट्रॉ",
+      "शीशे",
+      "चम्मच"
+    ],
+    "pass": {
+      "stayed_pct": 55.0,
+      "averageViewPercentage": 65.0
+    },
+    "videos": [],
+    "verdict": "waiting (0 of 3 videos 2+ days old)"
+  },
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",

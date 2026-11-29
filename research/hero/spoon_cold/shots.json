@@ -5,7 +5,7 @@
       "overlay": "label",
       "lens": 30,
       "look": "v2",
-      "mode": "touch",
+      "mode": "heat",
       "label": [
         "SAME TEMPERATURE",
         "both at room temperature"
@@ -46,17 +46,6 @@
       "overlay": "label",
       "lens": 30,
       "look": "v2",
-      "mode": "heat",
-      "label": [
-        "WOOD",
-        "heat stays near your skin"
-      ]
-    },
-    {
-      "kind": "dy_spoon",
-      "overlay": "label",
-      "lens": 30,
-      "look": "v2",
       "mode": "touch",
       "label": [
         "SAME REASON",
@@ -74,10 +63,8 @@
   "hi_labels": {
     "SAME REASON": "वही वजह",
     "SAME TEMPERATURE": "एक ही तापमान",
-    "WOOD": "लकड़ी",
     "YOU FEEL HEAT FLOW": "आप गर्मी का बहाव महसूस करते हैं",
     "both at room temperature": "दोनों कमरे के तापमान पर",
-    "heat stays near your skin": "गर्मी त्वचा के पास रहती है",
     "not temperature": "तापमान नहीं",
     "steel vs wood": "स्टील बनाम लकड़ी",
     "the hot metal bench": "गर्म लोहे की बेंच",

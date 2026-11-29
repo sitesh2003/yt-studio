@@ -5,13 +5,13 @@
   "share": {
     "myth": "Old windows are thicker at the bottom because glass is a liquid that slowly flows down.",
     "truth": "Glass is an amorphous solid; at room temperature noticeable flow would take far longer than the age of the universe (Zanotto 1998, Am J Phys). Uneven panes come from how the glass was made, and not all are thicker at the bottom.",
-    "line": "पुराने शीशे इसलिए असमान हैं क्योंकि उन्हें वैसे बनाया गया था, इसलिए नहीं कि शीशा बहता है।"
+    "line": "शीशा बहता नहीं। इतना झुकने में ब्रह्मांड के 13.8 अरब साल भी कम पड़ेंगे।"
   },
   "facts": [
     "Glass is an amorphous solid; at room temperature noticeable flow would take far longer than the age of the universe (Zanotto 1998, Am J Phys). Uneven panes come from how the glass was made, and not all are thicker at the bottom."
   ],
   "sources": "DoITPoMS, University of Cambridge; Zanotto 1998, Am J Phys 66:392",
-  "description": "पुराने शीशे इसलिए असमान हैं क्योंकि उन्हें वैसे बनाया गया था, इसलिए नहीं कि शीशा बहता है। #shorts #hindi #science",
+  "description": "शीशा बहता नहीं। इतना झुकने में ब्रह्मांड के 13.8 अरब साल भी कम पड़ेंगे। #shorts #hindi #science",
   "tags": [
     "glass",
     "materials science",
@@ -23,25 +23,22 @@
   ],
   "scenes": [
     {
-      "narration": "पुराना शीशा धीरे-धीरे बह नहीं रहा।"
+      "narration": "पुराना शीशा धीरे-धीरे बह नहीं रहा। वो बना ही टेढ़ा था।"
     },
     {
-      "narration": "कहानी यह है कि पुराने शीशे नीचे से मोटे होते हैं, क्योंकि शीशा एक द्रव है जो सदियों में नीचे बहता है।"
+      "narration": "कहते हैं शीशा सदियों में नीचे खिसकता है, इसलिए पुराने शीशे नीचे से मोटे हैं।"
     },
     {
-      "narration": "शीशा एक amorphous ठोस है। उसके atoms द्रव की तरह बिखरे हैं, पर अपनी जगह जमे हुए।"
+      "narration": "शीशा एक amorphous ठोस है: atoms द्रव जैसे बिखरे, पर अपनी जगह जमे।"
     },
     {
-      "narration": "1998 की एक study ने हिसाब लगाया कि कमरे के तापमान पर गिरजाघर का शीशा कितने समय में दिखने लायक लटकेगा। ब्रह्मांड की उम्र से भी कहीं ज़्यादा।"
+      "narration": "कमरे के तापमान पर दिखने लायक झुकाव में ब्रह्मांड की उम्र से भी ज़्यादा समय लगेगा।"
     },
     {
-      "narration": "असमान शीशे बनाने के तरीक़े से आते हैं, पिघले गोले को हाथ से घुमाकर एक तश्तरी बनाई जाती थी।"
+      "narration": "पुराने शीशे हाथ से घुमाकर बनते थे, इसलिए टेढ़े निकले। कुछ ऊपर से मोटे हैं।"
     },
     {
-      "narration": "शीशा लगाने वाले अक्सर मोटा किनारा नीचे रखते थे। पर हमेशा नहीं: कुछ पुराने शीशे ऊपर से मोटे हैं।"
-    },
-    {
-      "narration": "पुराने शीशे इसलिए असमान हैं क्योंकि उन्हें वैसे बनाया गया था, इसलिए नहीं कि शीशा बहता है।"
+      "narration": "शीशा बहता नहीं। इतना झुकने में ब्रह्मांड के 13.8 अरब साल भी कम पड़ेंगे।"
     }
   ]
 }

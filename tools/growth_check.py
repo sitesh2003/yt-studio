@@ -105,7 +105,7 @@ def score(raw, today=None):
         if age < 2:   # the feed has not finished its first test yet
             continue
         r = {"video": v["video"], "title": h.get("title", ""), "hook": h.get("hook", ""),
-             "age_days": round(age, 1), "views": v["views"], "shares": v.get("shares", 0) or 0,
+             "age_days": round(age, 1), "published": h["publish_at"][:10], "views": v["views"], "shares": v.get("shares", 0) or 0,
              "subs": v.get("subscribersGained", 0) or 0,
              "averageViewPercentage": round(v.get("averageViewPercentage") or 0, 1)}
         if v.get("engagedViews") is not None:
@@ -189,10 +189,47 @@ def report(raw, rows, rl):
     return p
 
 
+# 30 Nov 2026 council experiments (research/council/2026-11-30.md). `titles` are matched against history titles, so a
+# video joins its experiment the moment it is published; judged once every listed video is 48 h old.
+EXPERIMENTS = {
+    "main": {"name": "consequence-first opening", "started": "2026-11-30", "needs": 3,
+             "titles": ["Straw", "Window Glass", "Steel Spoon"],
+             "pass": {"stayed_pct": 55.0, "averageViewPercentage": 70.0}},
+    "hi": {"name": "Hindi Shorts 23-28 s instead of 38-40 s", "started": "2026-11-30", "needs": 3,
+           "titles": ["स्ट्रॉ", "शीशे", "चम्मच"],
+           "pass": {"stayed_pct": 55.0, "averageViewPercentage": 65.0}},
+    "wiw": {"name": "no textbook titles, familiar physics", "started": "2026-11-30", "needs": 3,
+            "titles": [], "after": "2026-12-01", "pass": {"stayed_pct": 45.0, "averageViewPercentage": 70.0}},
+}
+
+
+def judge(rows):
+    ex = EXPERIMENTS.get(CHANNEL)
+    if not ex:
+        return None
+    if ex["titles"]:
+        hits = [r for r in rows if any(t.lower() in r["title"].lower() for t in ex["titles"])]
+    else:   # every video published from the start date (the writer reads the new rules from then on)
+        hits = [r for r in rows if r.get("published", "") >= ex["after"]]
+    out = {**ex, "videos": [r["title"] for r in hits]}
+    if len(hits) < ex["needs"]:
+        out["verdict"] = f"waiting ({len(hits)} of {ex['needs']} videos 2+ days old)"
+        return out
+    res = {k: round(st.median([r[k] for r in hits if r.get(k) is not None]), 1) for k in ex["pass"]}
+    ok = all(res[k] >= v for k, v in ex["pass"].items())
+    out["result"] = res
+    out["verdict"] = ("PASS: keep this change for every next video" if ok else
+                      "FAIL: the change alone did not lift the numbers; try the next lever")
+    return out
+
+
 def main():
     raw = pull()
     rows = score(raw)
     rl = rules(rows, raw.get("sources", []))
+    exp = judge(rows)
+    if exp:
+        rl.append(f"EXPERIMENT ({exp['name']}): {exp['verdict']}")
     prev = read_json(DATA / "growth.json", {}) or {}
     hist = (prev.get("history") or [])[-60:]
     med = lambda k: round(st.median([r[k] for r in rows if r.get(k) is not None]), 1) if any(r.get(k) is not None for r in rows) else None
@@ -202,7 +239,7 @@ def main():
         "stayed_med": med("stayed_pct"), "watched_med": med("averageViewPercentage"),
         "shares_per_1k_med": med("shares_per_1k"), "shares": sum(r["shares"] for r in rows)}]
     write_json(DATA / "growth.json", {"checked": today, "channel": CHANNEL, "targets": TARGET, "rules": rl,
-                                      "sources": raw.get("sources", []), "videos": rows, "history": hist})
+                                      "experiment": exp, "sources": raw.get("sources", []), "videos": rows, "history": hist})
     p = report(raw, rows, rl)
     print(p.read_text(encoding="utf-8"))
 

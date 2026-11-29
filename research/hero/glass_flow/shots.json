@@ -5,7 +5,7 @@
       "overlay": "label",
       "lens": 30,
       "look": "v2",
-      "mode": "window",
+      "mode": "crown",
       "label": [
         "NOT FLOWING",
         "old glass is solid"
@@ -60,18 +60,6 @@
     },
     {
       "kind": "dy_glass",
-      "overlay": "label",
-      "lens": 30,
-      "look": "v2",
-      "mode": "window",
-      "label": [
-        "THICK EDGE",
-        "not always at the bottom"
-      ],
-      "source": "DoITPoMS, University of Cambridge"
-    },
-    {
-      "kind": "dy_glass",
       "overlay": "none",
       "lens": 30,
       "look": "v2",
@@ -84,10 +72,8 @@
     "NOT FLOWING": "बह नहीं रहा",
     "SPUN BY HAND": "हाथ से घुमाया",
     "THE MYTH": "भ्रम",
-    "THICK EDGE": "मोटा किनारा",
     "glass slowly runs down": "शीशा धीरे नीचे बहता है",
     "jumbled, but locked": "बिखरा, पर जमा हुआ",
-    "not always at the bottom": "हमेशा नीचे नहीं",
     "old glass is solid": "पुराना शीशा ठोस है",
     "the age of the universe": "ब्रह्मांड की उम्र",
     "uneven from the start": "शुरू से असमान"

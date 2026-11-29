@@ -5,13 +5,13 @@
   "share": {
     "myth": "You suck the drink up the straw.",
     "truth": "You lower the pressure inside the straw; the atmosphere pushing on the drink's surface drives it up, which is why even a perfect vacuum can lift water only about 10.3 m (LibreTexts; OpenStax Chemistry 2e).",
-    "line": "आप स्ट्रॉ के अंदर दबाव घटाते हैं, और आपके गिलास के ऊपर की हवा पानी को ऊपर धकेलती है।"
+    "line": "पानी आप नहीं खींचते। दस टन हवा उसे धकेलती है।"
   },
   "facts": [
     "You lower the pressure inside the straw; the atmosphere pushing on the drink's surface drives it up, which is why even a perfect vacuum can lift water only about 10.3 m (LibreTexts; OpenStax Chemistry 2e)."
   ],
   "sources": "LibreTexts Chemistry: Extra-Long Straws; OpenStax Chemistry 2e, 8.1",
-  "description": "आप स्ट्रॉ के अंदर दबाव घटाते हैं, और आपके गिलास के ऊपर की हवा पानी को ऊपर धकेलती है। #shorts #hindi #science",
+  "description": "पानी आप नहीं खींचते। दस टन हवा उसे धकेलती है। #shorts #hindi #science",
   "tags": [
     "air pressure",
     "physics",
@@ -23,25 +23,22 @@
   ],
   "scenes": [
     {
-      "narration": "स्ट्रॉ से आप पानी ऊपर खींचते नहीं हैं।"
+      "narration": "स्ट्रॉ से आप पानी नहीं खींचते। हवा उसे धकेलती है।"
     },
     {
-      "narration": "हवा हर समय आपके गिलास पर दबाव डाल रही है, हर वर्ग मीटर पर लगभग दस टन जितना।"
+      "narration": "आपके गिलास पर हवा हर वक़्त दबाती है, हर वर्ग मीटर पर करीब दस टन।"
     },
     {
-      "narration": "जब आप घूँट लेते हैं, तो स्ट्रॉ के अंदर दबाव घटा देते हैं। आप थोड़ी हवा हटाते हैं, पानी को खींचते नहीं।"
+      "narration": "घूँट लेने से बस स्ट्रॉ के अंदर दबाव कम होता है।"
     },
     {
-      "narration": "अब बाहर की हवा अंदर की हवा से ज़्यादा ज़ोर से धकेलती है, और वही धक्का पानी को ऊपर चढ़ाता है।"
+      "narration": "बाहर की हवा ज़्यादा ज़ोर से धकेलती है, और पानी ऊपर चढ़ जाता है।"
     },
     {
-      "narration": "इसीलिए एक सीमा है। पूरा vacuum हो तब भी, हवा पानी को लगभग दस मीटर तक ही ऊपर धकेल सकती है।"
+      "narration": "इसीलिए सीमा है। पूरे vacuum में भी पानी करीब दस मीटर पर रुक जाता है। तीन मंज़िल।"
     },
     {
-      "narration": "लगभग तीन मंज़िला इमारत जितना, और एक centimetre भी ज़्यादा नहीं।"
-    },
-    {
-      "narration": "आप स्ट्रॉ के अंदर दबाव घटाते हैं, और आपके गिलास के ऊपर की हवा पानी को ऊपर धकेलती है।"
+      "narration": "पानी आप नहीं खींचते। दस टन हवा उसे धकेलती है।"
     }
   ]
 }

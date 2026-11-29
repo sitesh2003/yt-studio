@@ -5,13 +5,13 @@
   "share": {
     "myth": "Steel is colder than wood when both sit in the same room.",
     "truth": "Both sit at room temperature; steel conducts heat roughly 100 times better than wood (OpenStax College Physics Table 14.3: stainless steel 14, wood 0.08-0.16 W/m K), so it draws heat from your finger faster and feels cold.",
-    "line": "Steel isn't colder than wood; it just carries heat away from your finger much faster."
+    "line": "Same temperature. Steel just moves your heat a hundred times faster."
   },
   "facts": [
     "Both sit at room temperature; steel conducts heat roughly 100 times better than wood (OpenStax College Physics Table 14.3: stainless steel 14, wood 0.08-0.16 W/m K), so it draws heat from your finger faster and feels cold."
   ],
   "sources": "OpenStax College Physics 2e, Table 14.3",
-  "description": "Steel isn't colder than wood; it just carries heat away from your finger much faster. #shorts #science",
+  "description": "Same temperature. Steel just moves your heat a hundred times faster. #shorts #science",
   "tags": [
     "heat",
     "thermal conductivity",
@@ -21,25 +21,22 @@
   ],
   "scenes": [
     {
-      "narration": "A steel spoon isn't colder than a wooden one."
+      "narration": "A steel spoon isn't colder than a wooden one. It steals your heat faster."
     },
     {
-      "narration": "Leave them on the same table, and both settle to the same temperature as the room."
+      "narration": "On the same table, both sit at room temperature."
     },
     {
-      "narration": "But touch them, and the steel feels cold. What you feel is how fast heat leaves your skin."
+      "narration": "What you feel is heat leaving your skin, not the spoon's temperature."
     },
     {
-      "narration": "Steel conducts heat about a hundred times better than wood, so it pulls heat out of your fingertip fast."
+      "narration": "Steel carries heat about a hundred times better than wood, so it drains your fingertip fast."
     },
     {
-      "narration": "Wood barely carries heat away, so the spot under your finger warms up and feels comfortable."
+      "narration": "That's why a metal bench in the sun feels hotter than a wooden one."
     },
     {
-      "narration": "It's the same reason a metal bench in the sun feels hotter than a wooden one."
-    },
-    {
-      "narration": "Steel isn't colder than wood; it just carries heat away from your finger much faster."
+      "narration": "Same temperature. Steel just moves your heat a hundred times faster."
     }
   ]
 }

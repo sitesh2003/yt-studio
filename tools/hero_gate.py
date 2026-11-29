@@ -89,18 +89,22 @@ if stage == "script":
     if not long_film:
         n_words = sum(len(sc["narration"].split()) for sc in script["scenes"])
         secs = words[-1]["end"] if words else n_words / (3.0 if hindi else 3.6)
-        cap = 32 if hindi else 30          # the biggest drop is at ~13-15% of runtime; Hindi ran 38-40 s at 34-42% watched
+        # 30 Nov council (ChatGPT + Gemini, research/council/2026-11-30.md): 22-28 s main and Hindi, 18-25 s Why It
+        # Works; the biggest drop is at ~13-15% of runtime and Hindi ran 38-40 s at 34-42% watched
+        cap = 25 if name.startswith("wiw_") else 28
         (notes if secs <= cap else fails).append(f"short length ~{secs:.0f} s (cap {cap} s from the growth check)")
         first = re.split(r"(?<=[.!?।])\s", script["scenes"][0]["narration"].strip())[0]
         nf = len(first.split())
         (notes if nf <= 12 else fails).append(f"first line {nf} words (max 12: the myth breaks in the first 4-6)")
         last = script["scenes"][-1]["narration"]
         if not re.search(r"\d|one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|"
-                         r"एक|दो|तीन|चार|पांच|दस|सौ|हज़ार|लाख", last):
+                         r"एक|दो|तीन|चार|पांच|दस|सौ|हज़ार|लाख", last, re.I):
             notes.append("WARN closing line has no number: a quotable line with a number gets shared")
 elif stage == "voice":
     dur = words[-1]["end"]
     wpm = len(words) / (dur / 60)
+    if dur < 90:   # Shorts: the claim is spoken at once, never after the camera settles (30 Nov council: within ~0.2 s)
+        (notes if words[0]["start"] <= 0.3 else fails).append(f"first word at {words[0]['start']:.2f} s (max 0.30)")
     (notes if BAND[0] <= wpm <= BAND[1] else fails).append(f"speed {wpm:.0f} words a minute (band {BAND[0]}-{BAND[1]})")
     from faster_whisper import WhisperModel
     m = WhisperModel("medium" if hindi else "medium.en", device="cpu", compute_type="int8")
