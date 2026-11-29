@@ -13,9 +13,9 @@
         "SAME TEMPERATURE",
         "both at room temperature"
       ],
-      "seconds": 3.276,
-      "render_seconds": 3.376,
-      "event_seconds": 1.962
+      "seconds": 5.783,
+      "render_seconds": 5.883,
+      "event_seconds": 3.582
     },
     {
       "kind": "dy_spoon",
@@ -23,9 +23,9 @@
       "lens": 30,
       "look": "v2",
       "mode": "touch",
-      "seconds": 4.803,
-      "render_seconds": 4.903,
-      "event_seconds": 3.465
+      "seconds": 3.006,
+      "render_seconds": 3.106,
+      "event_seconds": 2.336
     },
     {
       "kind": "dy_spoon",
@@ -37,9 +37,9 @@
         "YOU FEEL HEAT FLOW",
         "not temperature"
       ],
-      "seconds": 7.52,
-      "render_seconds": 7.62,
-      "event_seconds": 4.812
+      "seconds": 4.044,
+      "render_seconds": 4.144,
+      "event_seconds": 3.72
     },
     {
       "kind": "dy_spoon",
@@ -52,9 +52,9 @@
         "steel vs wood"
       ],
       "source": "OpenStax College Physics 2e, Table 14.3",
-      "seconds": 7.071,
-      "render_seconds": 7.171,
-      "event_seconds": 4.75
+      "seconds": 5.644,
+      "render_seconds": 5.744,
+      "event_seconds": 4.177
     },
     {
       "kind": "dy_spoon",
@@ -66,9 +66,9 @@
         "WOOD",
         "heat stays near your skin"
       ],
-      "seconds": 6.766,
-      "render_seconds": 6.866,
-      "event_seconds": 4.21
+      "seconds": 4.173,
+      "render_seconds": 4.273,
+      "event_seconds": 2.914
     },
     {
       "kind": "dy_spoon",
@@ -80,9 +80,9 @@
         "SAME REASON",
         "the hot metal bench"
       ],
-      "seconds": 4.613,
-      "render_seconds": 4.713,
-      "event_seconds": 3.404
+      "seconds": 5.176,
+      "render_seconds": 5.276,
+      "event_seconds": 3.463
     },
     {
       "kind": "dy_spoon",
@@ -90,9 +90,9 @@
       "lens": 30,
       "look": "v2",
       "mode": "heat",
-      "seconds": 6.373,
-      "render_seconds": 6.473,
-      "event_seconds": 4.7
+      "seconds": 6.973,
+      "render_seconds": 7.073,
+      "event_seconds": 5.3
     }
   ],
   "hi_labels": {
