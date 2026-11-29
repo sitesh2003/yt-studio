@@ -1,16 +1,14 @@
 {
-  "summary": "1. Keep total video duration under 25 seconds; videos over 30 seconds suffer severe drops in stayed percentage despite rewatches. 2. Write first sentence hooks under 12 words that state an immediate counter-intuitive fact or put the viewer directly into a scenario (e.g., 'You're a baby tyrannosaur...'). 3. Align topic framing around high-interest pop culture (T. rex) or relatable driver/everyday physical safety (car crashes, driving speed). 4. Eliminate long multi-clause preamble hooks like 'Fossilized bones can last millions of years...' which reduce stayed_pct below 45% and stall views under 500. 5. Format titles as direct, highly clickable question or rule formats with a relevant emoji to surpass the 1,200 view threshold.",
+  "summary": "1. High-stayed videos (>50% stayed_pct) deliver an immediate, counter-intuitive fact in sentence one without any setup, whereas low-stayed videos (<36% stayed_pct) waste early seconds on generic background context like 'Fossilized bones can last millions of years'.\n2. Top-performing titles pair high-interest visual anchors (T. rex, car crashes, physical sensory tricks) with direct questions or stark physics contradictions.\n3. High-stayed hooks rely on second-person engagement ('Your eyes are leaking right now', 'You're a baby tyrannosaur') or instant physical scale comparisons ('stacked on its teeth', 'four times as far to stop').\n4. Abstract science news items (Kuiper belt extension, James Webb image secrets) suffer low stayed_pct (24-44%), whereas concrete everyday physics and pop-paleontology consistently hold 50-59% stayed_pct.\n5. Keeping script length under 30 seconds paired with a sub-2-second direct conflict line is the non-negotiable threshold to clear the 1,200-view feed gatekeeper on this channel.",
   "winning_hooks": [
-    "Immediate counter-fact under 12 words: 'The real T. rex probably couldn't run. Not even a jog.' (52.4% stayed / 2.7k views)",
-    "Direct viewer second-person framing: 'You're a baby tyrannosaur, no bigger than a small dog.' (53.0% stayed / 1.5k views)",
-    "Concrete physical trade-off/paradox: 'A car that folds up in a crash keeps you safer than one that doesn't.' (59.4% stayed / 1.2k views)",
-    "Mathematical/action punch: 'Drive twice as fast, and your car needs four times as far to stop.' (55.4% stayed / 1.3k views)"
+    "Immediate counter-fact hook: 'The real [Subject] couldn't [Action]. Not even a [Lesser Action].' (e.g., 'The real T. rex probably couldn't run. Not even a jog.')",
+    "Direct physical consequence hook: '[Action], and [Subject] needs [X times] as far to [Outcome].' (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')",
+    "Second-person sensory hook: 'Your [body part] is [unexpected state] right now, and your brain is hiding it.' (e.g., 'Your eyes are leaking right now, and your brain is hiding it.')"
   ],
   "avoid": [
-    "Multi-clause academic preamble setup (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Vague high-level tease statements with no immediate payoff (e.g., 'Most James Webb images hold secrets.')",
-    "Passive background explanation hooks before delivering the surprise (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
-    "Total video lengths exceeding 30 seconds without an ultra-high initial hook threshold (>55% stayed)"
+    "Vague contextual preamble hooks that state obvious facts before the point (e.g., 'Fossilized bones can last millions of years...').",
+    "Passive observational openings (e.g., 'Most James Webb images hold secrets' or 'Pluto seemed like our solar system's edge...').",
+    "Niche mechanical explanations in titles that lack immediate stakes or relatable subjects (e.g., guardrail box mechanics or salmon meat coloring)."
   ],
-  "next_experiment": "A/B test the exact same script topic (e.g. physics of guardrails) with two different hook structures: Arm A uses a multi-clause visual setup ('Your car swerves off the highway right toward a steel guardrail') vs. Arm B using a short, second-person bold paradox under 8 words ('This steel box is designed to crush your car'). Measure if Arm B pushes stayed_pct above 55% to clear the 1,200 view threshold."
+  "next_experiment": "A/B test the same topic (e.g., animal bite force) with two hook structures: Arm A uses a setup preamble ('Animals have powerful jaws, but...'), Arm B uses an immediate extreme physical comparison ('A hippopotamus bite can snap a speedboat in half before you can blink'). Measure stayed_pct difference at 24 hours."
 }

@@ -508,15 +508,15 @@
   "DZJ8Lw4NZhc": {
     "title": "How Hard Could A T. rex Bite? 🦖",
     "hook_line": "One T.",
-    "kept_at_10pct": 1.0714,
-    "kept_at_50pct": 0.325,
-    "kept_at_end": 0.1464,
+    "kept_at_10pct": 1.0717,
+    "kept_at_50pct": 0.3262,
+    "kept_at_end": 0.147,
     "vs_similar_start": 0.34,
     "vs_similar_end": 0.64,
     "biggest_drops": [
       {
         "at": 0.18,
-        "lost": 0.239,
+        "lost": 0.24,
         "line": "Scientists rebuilt its jaw muscles from its closest living relatives, crocodiles and birds."
       },
       {

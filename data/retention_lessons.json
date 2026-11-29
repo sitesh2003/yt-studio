@@ -1,20 +1,21 @@
 {
   "lessons": [
-    "Lead scripts with immediate, concrete benchmarks or stark visual contrasts (e.g. 'older than the United States', tuna vs. cod meat color) rather than generic questions.",
-    "Eliminate explicit pause-and-guess prompts or interactive countdowns, as viewer drops spike during these moments (e.g. lost 15.2% on 'Pause and guess... three, two, one').",
-    "Cut filler bridge sentences immediately following the hook (e.g. 'They look like similar fruits' dropped 30.0% of viewers; 'They are not just there to look cool' dropped 31.5%).",
-    "Avoid repeating the video title or re-asking the main premise in the first 10 seconds (e.g. repeating the potato sprout question lost 31.9% at 0.09s).",
-    "Focus on extreme comparative science (ancient longevity, outer space density, apex predator physics) which drive high overall retention (vs_similar_end ratings of 0.84 to 0.87)."
+    "Never repeat the video title in the opening hook, as repeating the title causes immediate drop-offs of over 30% (e.g., Garlic and Potato videos).",
+    "Eliminate 'Pause and guess' prompts and countdowns mid-video, as explicit pauses consistently trigger viewer drop-off.",
+    "Cut filler lines that state the obvious directly after the hook (e.g., 'They look like similar fruits' or 'They are not just there to look cool' lost ~30% of viewers).",
+    "Open with bold, provocative facts or stark visual contrasts rather than slow descriptive setups or simple scenario descriptions.",
+    "Ensure script line uniqueness; duplicate lines or repeated phrasing mid-script correlate directly with significant retention drops."
   ],
   "worst_moment_types": [
-    "Interactive callouts and countdown pauses ('Pause and guess... three, two, one')",
-    "Non-informative buffer lines directly after the hook ('They look like similar fruits', 'They are not just there to look cool')",
-    "Restating the title question early in the script ('Why do potatoes sprout shoots from those tiny dents...', 'At negative fifteen degrees, why doesn't it freeze solid?')"
+    "Verbatim repetition of the title in the opening spoken sentence",
+    "Interactive countdowns or 'Pause and guess' calls-to-action",
+    "Fluff/filler lines that state the obvious right after the hook",
+    "Repeated lines or duplicated narrative points"
   ],
   "best_hook_types": [
-    "Provocative historical or scale benchmarks ('This shark is older than the United States')",
-    "Stark side-by-side contrast between familiar subjects ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "Challenging established common knowledge ('Pluto seemed like our solar system's edge...')"
+    "Surprising comparative facts (e.g., 'This shark is older than the United States')",
+    "Challenging established beliefs or introducing scientific mysteries",
+    "Stark visual contrasts between familiar objects (e.g., tuna steak vs. cod fillet)"
   ],
   "studied": "2026-11-29",
   "videos": 26
