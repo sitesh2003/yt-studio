@@ -18,7 +18,9 @@
         "how fast big raindrops land"
       ],
       "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
-      "seconds": 0
+      "seconds": 4.221,
+      "render_seconds": 4.321,
+      "event_seconds": 4.221
     },
     {
       "kind": "rain_graph",
@@ -28,7 +30,9 @@
         "from a 2 km cloud base"
       ],
       "source": "Kinematics: v = sqrt(2gh)",
-      "seconds": 0
+      "seconds": 6.491,
+      "render_seconds": 6.591,
+      "event_seconds": 6.491
     },
     {
       "kind": "rain_graph",
@@ -38,14 +42,18 @@
         "the biggest ones"
       ],
       "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
-      "seconds": 0
+      "seconds": 7.111,
+      "render_seconds": 7.211,
+      "event_seconds": 7.111
     },
     {
       "kind": "rain_fall",
       "overlay": "none",
       "start": "terminal",
       "d": 3.0,
-      "seconds": 0
+      "seconds": 5.958,
+      "render_seconds": 6.058,
+      "event_seconds": 5.958
     },
     {
       "kind": "rain_fall",
@@ -56,7 +64,9 @@
         "CHAPTER 1",
         "If Gravity Pulls Non-Stop, Why Doesn't Rain Hit Like Bullets?"
       ],
-      "seconds": 0
+      "seconds": 5.372,
+      "render_seconds": 5.472,
+      "event_seconds": 5.372
     },
     {
       "kind": "rain_fall",
@@ -67,7 +77,9 @@
         "WEIGHT",
         "the same all the way down"
       ],
-      "seconds": 0
+      "seconds": 6.288,
+      "render_seconds": 6.388,
+      "event_seconds": 6.288
     },
     {
       "kind": "rain_fall",
@@ -79,7 +91,9 @@
         "speed added each second"
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
-      "seconds": 0
+      "seconds": 6.635,
+      "render_seconds": 6.735,
+      "event_seconds": 6.635
     },
     {
       "kind": "rain_graph",
@@ -89,14 +103,18 @@
         "a straight line, no limit"
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
-      "seconds": 0
+      "seconds": 8.855,
+      "render_seconds": 8.955,
+      "event_seconds": 8.855
     },
     {
       "kind": "rain_fall",
       "overlay": "none",
       "start": "rest",
       "d": 3.0,
-      "seconds": 0
+      "seconds": 6.345,
+      "render_seconds": 6.445,
+      "event_seconds": 6.345
     },
     {
       "kind": "rain_fall",
@@ -107,7 +125,9 @@
         "DRAG",
         "air pushing back"
       ],
-      "seconds": 0
+      "seconds": 7.59,
+      "render_seconds": 7.69,
+      "event_seconds": 7.59
     },
     {
       "kind": "rain_fall",
@@ -118,7 +138,9 @@
         "CHAPTER 2",
         "How Does Drag Grow As The Drop Speeds Up?"
       ],
-      "seconds": 0
+      "seconds": 4.254,
+      "render_seconds": 4.354,
+      "event_seconds": 4.254
     },
     {
       "kind": "rain_fall",
@@ -126,7 +148,9 @@
       "start": "rest",
       "d": 3.0,
       "slow": 0.5,
-      "seconds": 0
+      "seconds": 5.274,
+      "render_seconds": 5.374,
+      "event_seconds": 5.274
     },
     {
       "kind": "rain_skydiver",
@@ -136,7 +160,9 @@
         "HAND OUT OF A WINDOW",
         "faster, much harder push"
       ],
-      "seconds": 0
+      "seconds": 7.664,
+      "render_seconds": 7.764,
+      "event_seconds": 7.664
     },
     {
       "kind": "rain_fall",
@@ -148,7 +174,17 @@
         "MORE AIR, HIT HARDER",
         "×  ×  = v²"
       ],
-      "seconds": 0
+      "seconds": 7.552,
+      "render_seconds": 7.652,
+      "event_seconds": 7.552
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "none",
+      "only": "belly",
+      "seconds": 9.487,
+      "render_seconds": 9.587,
+      "event_seconds": 9.487
     },
     {
       "kind": "rain_graph",
@@ -159,7 +195,9 @@
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
       "noair": false,
-      "seconds": 0
+      "seconds": 7.011,
+      "render_seconds": 7.111,
+      "event_seconds": 7.011
     },
     {
       "kind": "rain_fall",
@@ -171,7 +209,9 @@
         "density, shape, area, speed²"
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
-      "seconds": 0
+      "seconds": 5.828,
+      "render_seconds": 5.928,
+      "event_seconds": 5.828
     },
     {
       "kind": "rain_fall",
@@ -183,7 +223,9 @@
         "CHAPTER 3",
         "What Happens When Drag Equals Weight?"
       ],
-      "seconds": 0
+      "seconds": 3.987,
+      "render_seconds": 4.087,
+      "event_seconds": 3.987
     },
     {
       "kind": "rain_fall",
@@ -195,7 +237,9 @@
         "DRAG = WEIGHT",
         "the forces cancel"
       ],
-      "seconds": 0
+      "seconds": 5.388,
+      "render_seconds": 5.488,
+      "event_seconds": 5.388
     },
     {
       "kind": "rain_fall",
@@ -206,7 +250,9 @@
         "TERMINAL SPEED",
         "no faster, no slower"
       ],
-      "seconds": 0
+      "seconds": 7.606,
+      "render_seconds": 7.706,
+      "event_seconds": 7.606
     },
     {
       "kind": "rain_fall",
@@ -218,7 +264,9 @@
         "balanced = steady speed"
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
-      "seconds": 0
+      "seconds": 6.311,
+      "render_seconds": 6.411,
+      "event_seconds": 6.311
     },
     {
       "kind": "rain_graph",
@@ -228,7 +276,9 @@
         "then steady all the way"
       ],
       "source": "v(t) = vT tanh(g t / vT)",
-      "seconds": 0
+      "seconds": 9.425,
+      "render_seconds": 9.525,
+      "event_seconds": 9.425
     },
     {
       "kind": "rain_graph",
@@ -237,7 +287,9 @@
         "TERMINAL SPEED",
         "the curve goes flat"
       ],
-      "seconds": 0
+      "seconds": 5.748,
+      "render_seconds": 5.848,
+      "event_seconds": 5.748
     },
     {
       "kind": "rain_graph",
@@ -248,7 +300,9 @@
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
       "noair": false,
-      "seconds": 0
+      "seconds": 8.8,
+      "render_seconds": 8.9,
+      "event_seconds": 8.8
     },
     {
       "kind": "rain_shapes",
@@ -257,7 +311,9 @@
         "CHAPTER 4",
         "Why Do Small Drops Fall Slower Than Big Ones?"
       ],
-      "seconds": 0
+      "seconds": 4.24,
+      "render_seconds": 4.34,
+      "event_seconds": 4.24
     },
     {
       "kind": "rain_shapes",
@@ -266,7 +322,9 @@
         "2x WIDER",
         "8x weight, 4x area"
       ],
-      "seconds": 0
+      "seconds": 7.246,
+      "render_seconds": 7.346,
+      "event_seconds": 7.246
     },
     {
       "kind": "rain_shapes",
@@ -275,7 +333,9 @@
         "BIGGER = FASTER",
         "more weight per area"
       ],
-      "seconds": 0
+      "seconds": 4.869,
+      "render_seconds": 4.969,
+      "event_seconds": 4.869
     },
     {
       "kind": "rain_graph",
@@ -286,7 +346,23 @@
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
       "noair": false,
-      "seconds": 0
+      "seconds": 8.503,
+      "render_seconds": 8.603,
+      "event_seconds": 8.503
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "start": "terminal",
+      "d": 4.0,
+      "label": [
+        "1 mm → 4 mm",
+        "~4 → ~8.8 m/s"
+      ],
+      "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
+      "seconds": 10.907,
+      "render_seconds": 11.007,
+      "event_seconds": 10.907
     },
     {
       "kind": "rain_fall",
@@ -298,7 +374,9 @@
         "about 14 km/h"
       ],
       "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
-      "seconds": 0
+      "seconds": 4.083,
+      "render_seconds": 4.183,
+      "event_seconds": 4.083
     },
     {
       "kind": "rain_fall",
@@ -310,7 +388,9 @@
         "about 33 km/h"
       ],
       "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
-      "seconds": 0
+      "seconds": 5.492,
+      "render_seconds": 5.592,
+      "event_seconds": 5.492
     },
     {
       "kind": "rain_fall",
@@ -323,7 +403,9 @@
         "it seems to hang"
       ],
       "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
-      "seconds": 0
+      "seconds": 7.515,
+      "render_seconds": 7.615,
+      "event_seconds": 7.515
     },
     {
       "kind": "rain_density",
@@ -333,7 +415,9 @@
         "~1 cm per second"
       ],
       "source": "Stokes' law (textbook)",
-      "seconds": 0
+      "seconds": 7.263,
+      "render_seconds": 7.363,
+      "event_seconds": 7.263
     },
     {
       "kind": "rain_density",
@@ -342,7 +426,9 @@
         "CLOUDS FALL TOO",
         "very, very slowly"
       ],
-      "seconds": 0
+      "seconds": 6.763,
+      "render_seconds": 6.863,
+      "event_seconds": 6.763
     },
     {
       "kind": "rain_breakup",
@@ -351,7 +437,9 @@
         "CHAPTER 5",
         "So Why Don't Huge Drops Get Even Faster?"
       ],
-      "seconds": 0
+      "seconds": 4.81,
+      "render_seconds": 4.91,
+      "event_seconds": 4.81
     },
     {
       "kind": "rain_breakup",
@@ -361,7 +449,9 @@
         "above ~9 mm across"
       ],
       "source": "USGS Water Science School: raindrop shapes",
-      "seconds": 0
+      "seconds": 6.127,
+      "render_seconds": 6.227,
+      "event_seconds": 6.127
     },
     {
       "kind": "rain_breakup",
@@ -370,7 +460,9 @@
         "A TUG OF WAR",
         "surface tension vs air"
       ],
-      "seconds": 0
+      "seconds": 7.35,
+      "render_seconds": 7.45,
+      "event_seconds": 7.35
     },
     {
       "kind": "rain_breakup",
@@ -380,7 +472,9 @@
         "a thin film, a thick rim"
       ],
       "source": "Villermaux & Bossa 2009, Nature Physics 5:697",
-      "seconds": 0
+      "seconds": 4.487,
+      "render_seconds": 4.587,
+      "event_seconds": 4.487
     },
     {
       "kind": "rain_breakup",
@@ -390,7 +484,9 @@
         "mist + a ring of drops"
       ],
       "source": "Villermaux & Bossa 2009, Nature Physics 5:697",
-      "seconds": 0
+      "seconds": 6.577,
+      "render_seconds": 6.677,
+      "event_seconds": 6.577
     },
     {
       "kind": "rain_fall",
@@ -402,7 +498,9 @@
         "under 10 m/s"
       ],
       "source": "Gunn & Kinzer 1949, J Meteorol 6:243",
-      "seconds": 0
+      "seconds": 6.85,
+      "render_seconds": 6.95,
+      "event_seconds": 6.85
     },
     {
       "kind": "rain_shapes",
@@ -412,7 +510,9 @@
         "CHAPTER 6",
         "What Shape Is A Raindrop, Really?"
       ],
-      "seconds": 0
+      "seconds": 3.974,
+      "render_seconds": 4.074,
+      "event_seconds": 3.974
     },
     {
       "kind": "rain_shapes",
@@ -423,7 +523,9 @@
         "that's just a drawing"
       ],
       "source": "USGS Water Science School: raindrop shapes",
-      "seconds": 0
+      "seconds": 4.032,
+      "render_seconds": 4.132,
+      "event_seconds": 4.032
     },
     {
       "kind": "rain_shapes",
@@ -433,7 +535,9 @@
         "surface tension wins"
       ],
       "source": "USGS Water Science School: raindrop shapes",
-      "seconds": 0
+      "seconds": 4.986,
+      "render_seconds": 5.086,
+      "event_seconds": 4.986
     },
     {
       "kind": "rain_shapes",
@@ -443,7 +547,9 @@
         "flat underneath"
       ],
       "source": "USGS Water Science School: raindrop shapes",
-      "seconds": 0
+      "seconds": 5.201,
+      "render_seconds": 5.301,
+      "event_seconds": 5.201
     },
     {
       "kind": "rain_breakup",
@@ -453,7 +559,9 @@
         "the start of the bag"
       ],
       "source": "USGS Water Science School: raindrop shapes",
-      "seconds": 0
+      "seconds": 4.435,
+      "render_seconds": 4.535,
+      "event_seconds": 4.435
     },
     {
       "kind": "rain_skydiver",
@@ -462,7 +570,9 @@
         "CHAPTER 7",
         "Why Does A Skydiver Fall Faster Head Down?"
       ],
-      "seconds": 0
+      "seconds": 4.355,
+      "render_seconds": 4.455,
+      "event_seconds": 4.355
     },
     {
       "kind": "rain_skydiver",
@@ -471,7 +581,9 @@
         "SAME RULE",
         "weight vs drag"
       ],
-      "seconds": 0
+      "seconds": 5.585,
+      "render_seconds": 5.685,
+      "event_seconds": 5.585
     },
     {
       "kind": "rain_skydiver",
@@ -482,7 +594,9 @@
         "big area, more drag"
       ],
       "source": "OpenStax College Physics 2e, 5.2",
-      "seconds": 0
+      "seconds": 6.687,
+      "render_seconds": 6.787,
+      "event_seconds": 6.687
     },
     {
       "kind": "rain_skydiver",
@@ -493,7 +607,9 @@
         "small area, less drag"
       ],
       "source": "OpenStax College Physics 2e, 5.2",
-      "seconds": 0
+      "seconds": 6.791,
+      "render_seconds": 6.891,
+      "event_seconds": 6.791
     },
     {
       "kind": "rain_skydiver",
@@ -502,7 +618,20 @@
         "ONLY THE AREA CHANGED",
         "same weight"
       ],
-      "seconds": 0
+      "seconds": 5.735,
+      "render_seconds": 5.835,
+      "event_seconds": 5.735
+    },
+    {
+      "kind": "rain_skydiver",
+      "overlay": "label",
+      "label": [
+        "SAME WEIGHT",
+        "different arrival"
+      ],
+      "seconds": 7.404,
+      "render_seconds": 7.504,
+      "event_seconds": 7.404
     },
     {
       "kind": "rain_skydiver",
@@ -511,7 +640,9 @@
         "CHANGE SHAPE",
         "change speed"
       ],
-      "seconds": 0
+      "seconds": 6.17,
+      "render_seconds": 6.27,
+      "event_seconds": 6.17
     },
     {
       "kind": "rain_skydiver",
@@ -521,7 +652,9 @@
         "PARACHUTE",
         "huge area, gentle landing"
       ],
-      "seconds": 0
+      "seconds": 7.424,
+      "render_seconds": 7.524,
+      "event_seconds": 7.424
     },
     {
       "kind": "rain_density",
@@ -530,7 +663,9 @@
         "CHAPTER 8",
         "Does Thinner Air Change The Speed?"
       ],
-      "seconds": 0
+      "seconds": 3.655,
+      "render_seconds": 3.755,
+      "event_seconds": 3.655
     },
     {
       "kind": "rain_density",
@@ -539,7 +674,9 @@
         "THIN AIR",
         "less drag"
       ],
-      "seconds": 0
+      "seconds": 4.638,
+      "render_seconds": 4.738,
+      "event_seconds": 4.638
     },
     {
       "kind": "rain_density",
@@ -549,7 +686,9 @@
         "~60% as dense"
       ],
       "source": "US Standard Atmosphere 1976",
-      "seconds": 0
+      "seconds": 4.477,
+      "render_seconds": 4.577,
+      "event_seconds": 4.477
     },
     {
       "kind": "rain_density",
@@ -559,7 +698,9 @@
         "√(1/0.6) ≈ 1.29"
       ],
       "source": "OpenStax University Physics Vol 1, 6.4",
-      "seconds": 0
+      "seconds": 6.46,
+      "render_seconds": 6.56,
+      "event_seconds": 6.46
     },
     {
       "kind": "rain_density",
@@ -568,7 +709,9 @@
         "SLOWS AGAIN",
         "in thicker air"
       ],
-      "seconds": 0
+      "seconds": 4.966,
+      "render_seconds": 5.066,
+      "event_seconds": 4.966
     },
     {
       "kind": "rain_skydiver",
@@ -579,7 +722,9 @@
         "from ~39 km up"
       ],
       "source": "FAI record, Felix Baumgartner, 14 Oct 2012",
-      "seconds": 0
+      "seconds": 10.317,
+      "render_seconds": 10.417,
+      "event_seconds": 10.317
     },
     {
       "kind": "rain_skydiver",
@@ -589,7 +734,9 @@
         "THICKER AIR",
         "drag slowed him"
       ],
-      "seconds": 0
+      "seconds": 5.977,
+      "render_seconds": 6.077,
+      "event_seconds": 5.977
     },
     {
       "kind": "rain_energy",
@@ -598,7 +745,9 @@
         "CHAPTER 9",
         "If It Isn't Speeding Up, Where Does The Energy Go?"
       ],
-      "seconds": 0
+      "seconds": 5.08,
+      "render_seconds": 5.18,
+      "event_seconds": 5.08
     },
     {
       "kind": "rain_energy",
@@ -607,7 +756,9 @@
         "ENERGY LOST",
         "every metre it falls"
       ],
-      "seconds": 0
+      "seconds": 6.332,
+      "render_seconds": 6.432,
+      "event_seconds": 6.332
     },
     {
       "kind": "rain_energy",
@@ -616,7 +767,9 @@
         "SAME SPEED",
         "same kinetic energy"
       ],
-      "seconds": 0
+      "seconds": 5.434,
+      "render_seconds": 5.534,
+      "event_seconds": 5.434
     },
     {
       "kind": "rain_energy",
@@ -625,7 +778,9 @@
         "INTO THE AIR",
         "swirls, then heat"
       ],
-      "seconds": 0
+      "seconds": 5.546,
+      "render_seconds": 5.646,
+      "event_seconds": 5.546
     },
     {
       "kind": "rain_energy",
@@ -635,7 +790,9 @@
         "m × g × h"
       ],
       "source": "m g h = 0.001 × 9.81 × 1000",
-      "seconds": 0
+      "seconds": 7.577,
+      "render_seconds": 7.677,
+      "event_seconds": 7.577
     },
     {
       "kind": "rain_energy",
@@ -644,7 +801,21 @@
         "CONSERVED",
         "moved, not lost"
       ],
-      "seconds": 0
+      "seconds": 7.952,
+      "render_seconds": 8.052,
+      "event_seconds": 7.952
+    },
+    {
+      "kind": "rain_energy",
+      "overlay": "label",
+      "label": [
+        "CONDENSING 1 g",
+        "~2,260 J released"
+      ],
+      "source": "Latent heat of vaporisation, OpenStax",
+      "seconds": 9.018,
+      "render_seconds": 9.118,
+      "event_seconds": 9.018
     },
     {
       "kind": "rain_fall",
@@ -656,7 +827,9 @@
         "CHAPTER 10",
         "So Why Can Hail Hurt, When Rain Can't?"
       ],
-      "seconds": 0
+      "seconds": 4.189,
+      "render_seconds": 4.289,
+      "event_seconds": 4.189
     },
     {
       "kind": "rain_fall",
@@ -668,7 +841,9 @@
         "SOLID ICE",
         "it can't break up"
       ],
-      "seconds": 0
+      "seconds": 8.69,
+      "render_seconds": 8.79,
+      "event_seconds": 8.69
     },
     {
       "kind": "rain_fall",
@@ -680,7 +855,9 @@
         "LAYER ON LAYER",
         "it keeps growing"
       ],
-      "seconds": 0
+      "seconds": 7.203,
+      "render_seconds": 7.303,
+      "event_seconds": 7.203
     },
     {
       "kind": "rain_fall",
@@ -693,7 +870,9 @@
         "small hail"
       ],
       "source": "NOAA National Severe Storms Laboratory: Severe Weather 101, hail",
-      "seconds": 0
+      "seconds": 7.086,
+      "render_seconds": 7.186,
+      "event_seconds": 7.086
     },
     {
       "kind": "rain_fall",
@@ -706,7 +885,24 @@
         "big hail"
       ],
       "source": "NOAA National Severe Storms Laboratory: Severe Weather 101, hail",
-      "seconds": 0
+      "seconds": 9.612,
+      "render_seconds": 9.712,
+      "event_seconds": 9.612
+    },
+    {
+      "kind": "rain_fall",
+      "overlay": "label",
+      "hail": true,
+      "d": 44.0,
+      "start": "terminal",
+      "label": [
+        "GOLF BALL: ~4.4 cm",
+        "5x the widest raindrop"
+      ],
+      "source": "NOAA National Severe Storms Laboratory: Severe Weather 101, hail",
+      "seconds": 8.12,
+      "render_seconds": 8.22,
+      "event_seconds": 8.12
     },
     {
       "kind": "rain_shapes",
@@ -715,21 +911,27 @@
         "RAIN: A LIMIT",
         "hail: none"
       ],
-      "seconds": 0
+      "seconds": 5.866,
+      "render_seconds": 5.966,
+      "event_seconds": 5.866
     },
     {
       "kind": "rain_fall",
       "overlay": "none",
       "start": "terminal",
       "d": 3.0,
-      "seconds": 0
+      "seconds": 8.236,
+      "render_seconds": 8.336,
+      "event_seconds": 8.236
     },
     {
       "kind": "rain_fall",
       "overlay": "none",
       "start": "terminal",
       "d": 5.0,
-      "seconds": 0
+      "seconds": 9.222,
+      "render_seconds": 9.322,
+      "event_seconds": 9.222
     }
   ]
 }

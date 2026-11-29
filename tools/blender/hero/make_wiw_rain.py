@@ -71,6 +71,8 @@ SC = [
       only="belly", label=["HAND OUT OF A WINDOW", "faster, much harder push"]),
     S("rain_fall", "Go faster and you hit more air every second, and you hit each bit of it harder. Those two effects multiply, and that is where the square comes from.",
       start="rest", d=3.0, slow=0.6, label=["MORE AIR, HIT HARDER", "×  ×  = v²"]),
+    S("rain_skydiver", "That is why drag hardly matters for a ball you gently toss to a friend, but matters enormously for a car on the motorway, or a raindrop that has fallen a kilometre.",
+      only="belly"),
     S("rain_graph", "For a raindrop, drag grows with the square of speed. Double the speed and the drag becomes four times bigger.",
       label=["DRAG ∝ v²", "2x speed, 4x drag"], source=OS_UP, noair=False),
     S("rain_fall", "Drag depends on the air's density, the drop's size and shape, and above all on how fast it is going.",
@@ -98,6 +100,8 @@ SC = [
       label=["BIGGER = FASTER", "more weight per area"]),
     S("rain_graph", "Put that into the formula: mass grows with diameter cubed, area with diameter squared, so terminal speed grows roughly with the square root of the diameter.",
       label=["vT ∝ √d", "roughly, for round drops"], source=OS_UP, noair=False),
+    S("rain_fall", "Check it against the measurements. From one millimetre to four, four times wider, the speed goes from about four to almost nine metres a second. Roughly double, as the square root says.",
+      start="terminal", d=4.0, label=["1 mm → 4 mm", "~4 → ~8.8 m/s"], source=GK),
     S("rain_fall", "A drop one millimetre across settles at about four metres a second.", start="terminal", d=1.0,
       label=["1 mm: ~4 m/s", "about 14 km/h"], source=GK),
     S("rain_fall", "Two millimetres, about six and a half. Five millimetres, about nine.", start="terminal", d=5.0,
@@ -139,6 +143,8 @@ SC = [
       only="head", label=["HEAD-DOWN: ~350 km/h", "small area, less drag"], source=OS_CP),
     S("rain_skydiver", "Same person, same weight. Only the area changed, and it nearly doubled the top speed.",
       label=["ONLY THE AREA CHANGED", "same weight"]),
+    S("rain_skydiver", "Drop both from the same height at the same moment, and the head-down diver arrives first, even though both weigh exactly the same.",
+      label=["SAME WEIGHT", "different arrival"]),
     S("rain_skydiver", "That is how skydivers control their speed in the air: spread out to slow down, tuck in to catch up with a friend.",
       label=["CHANGE SHAPE", "change speed"]),
     S("rain_skydiver", "A parachute takes the idea to the extreme. A huge area means drag matches weight at only a few metres a second.",
@@ -168,6 +174,8 @@ SC = [
     S("rain_energy", "None of the energy is lost. Energy is always conserved. It just ends up somewhere less obvious: in the moving, warming air.",
       label=["CONSERVED", "moved, not lost"]),
     # 10 hail
+    S("rain_energy", "To keep it in proportion: when one gram of water vapour first condensed into the cloud, it released about two thousand two hundred joules, over two hundred times more.",
+      label=["CONDENSING 1 g", "~2,260 J released"], source="Latent heat of vaporisation, OpenStax"),
     S("rain_fall", "Chapter ten. So why can hail hurt, when rain can't?", hail=True, d=20.0, start="terminal",
       **C(10, "So Why Can Hail Hurt, When Rain Can't?")),
     S("rain_fall", "Hail falls through the same air and follows the same rule. But hail is solid ice, so it cannot break apart the way a big raindrop does.",
@@ -178,6 +186,8 @@ SC = [
       hail=True, d=20.0, start="terminal", label=["< 2.5 cm: ~15-40 km/h", "small hail"], source=NSSL),
     S("rain_fall", "Hail five to ten centimetres across can fall at seventy to over one hundred kilometres an hour. And it is heavy. That is why it dents cars.",
       hail=True, d=60.0, start="terminal", label=["5-10 cm: ~70-115 km/h", "big hail"], source=NSSL),
+    S("rain_fall", "A golf ball sized hailstone is about four and a half centimetres across, five times wider than the biggest raindrop that survives.",
+      hail=True, d=44.0, start="terminal", label=["GOLF BALL: ~4.4 cm", "5x the widest raindrop"], source=NSSL),
     S("rain_shapes", "Rain has a built in limit: grow too big and it tears itself apart. Hail has no such limit.",
       label=["RAIN: A LIMIT", "hail: none"]),
     # ending
@@ -202,6 +212,7 @@ FACTS = [
     "Hand out of a car window / parachutes: qualitative drag examples (OpenStax 6.4 / 5.2).",
     "Time to terminal: v(t) = vT tanh(g t / vT); for a 5 mm drop (vT 9.1 m/s) ~96% of vT after ~11 m; for 1 mm (4 m/s) after ~2 m.",
     "Drizzle 0.2 mm: 0.72 m/s (Gunn & Kinzer 1949 table).",
+    "Latent heat of vaporisation of water ~2.26 MJ/kg = ~2,260 J per gram (OpenStax), vs 9.8 J for 1 g falling 1 km: ~230x. NSSL: golf-ball hail = 1.75 in = 4.4 cm; biggest surviving raindrops ~9 mm (USGS) -> ~5x.",
     "Energy: at constant speed KE is constant, so the lost potential energy (m g h = 9.8 J for 1 g over 1 km) goes to the air (turbulent wake, then heat).",
 ]
 

@@ -14,7 +14,9 @@
         "YOU DON'T SUCK",
         "the air pushes"
       ],
-      "seconds": 0
+      "seconds": 1.875,
+      "render_seconds": 2.822,
+      "event_seconds": 1.875
     },
     {
       "kind": "dy_straw",
@@ -28,7 +30,9 @@
         "~10 tonnes per m²"
       ],
       "source": "OpenStax Chemistry 2e, 8.1",
-      "seconds": 0
+      "seconds": 4.691,
+      "render_seconds": 5.579,
+      "event_seconds": 4.691
     },
     {
       "kind": "dy_straw",
@@ -41,7 +45,9 @@
         "LOWER PRESSURE",
         "inside the straw"
       ],
-      "seconds": 0
+      "seconds": 5.574,
+      "render_seconds": 7.012,
+      "event_seconds": 5.574
     },
     {
       "kind": "dy_straw",
@@ -55,7 +61,9 @@
         "from the outside air"
       ],
       "source": "LibreTexts Chemistry: Extra-Long Straws",
-      "seconds": 0
+      "seconds": 3.706,
+      "render_seconds": 6.264,
+      "event_seconds": 3.706
     },
     {
       "kind": "dy_straw",
@@ -68,7 +76,9 @@
         "the ceiling for water"
       ],
       "source": "LibreTexts Chemistry: Extra-Long Straws",
-      "seconds": 0
+      "seconds": 5.149,
+      "render_seconds": 7.009,
+      "event_seconds": 5.149
     },
     {
       "kind": "dy_straw",
@@ -80,7 +90,9 @@
         "3 STOREYS",
         "then it stops"
       ],
-      "seconds": 0
+      "seconds": 3.03,
+      "render_seconds": 4.431,
+      "event_seconds": 3.03
     },
     {
       "kind": "dy_straw",
@@ -89,7 +101,9 @@
       "look": "v2",
       "mode": "sip",
       "rise": 8.5,
-      "seconds": 0
+      "seconds": 4.22,
+      "render_seconds": 6.831,
+      "event_seconds": 4.22
     }
   ]
 }

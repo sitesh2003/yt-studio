@@ -13,7 +13,9 @@
         "TWO PAINS",
         "one stubbed toe"
       ],
-      "seconds": 1.917
+      "seconds": 1.917,
+      "render_seconds": 2.489,
+      "event_seconds": 1.917
     },
     {
       "kind": "body_nerve",
@@ -26,7 +28,9 @@
         "two separate signals"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 3.707
+      "seconds": 3.707,
+      "render_seconds": 5.558,
+      "event_seconds": 3.707
     },
     {
       "kind": "body_nerve",
@@ -39,7 +43,9 @@
         "the signal jumps"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 4.578
+      "seconds": 4.578,
+      "render_seconds": 6.643,
+      "event_seconds": 4.578
     },
     {
       "kind": "body_nerve",
@@ -52,7 +58,9 @@
         "the sharp-pain fibres"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 3.341
+      "seconds": 3.341,
+      "render_seconds": 5.197,
+      "event_seconds": 3.341
     },
     {
       "kind": "body_nerve",
@@ -65,7 +73,9 @@
         "thin, bare fibres"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 4.624
+      "seconds": 4.624,
+      "render_seconds": 7.0,
+      "event_seconds": 4.624
     },
     {
       "kind": "body_nerve",
@@ -73,7 +83,9 @@
       "lens": 22,
       "look": "v2",
       "mode": "race",
-      "seconds": 3.038
+      "seconds": 3.038,
+      "render_seconds": 5.416,
+      "event_seconds": 3.038
     },
     {
       "kind": "body_nerve",
@@ -81,7 +93,9 @@
       "lens": 22,
       "look": "v2",
       "mode": "race",
-      "seconds": 6.02
+      "seconds": 6.02,
+      "render_seconds": 7.989,
+      "event_seconds": 6.02
     }
   ]
 }

@@ -15,7 +15,9 @@
         "an artery, ~0.05 mm wide"
       ],
       "speed": 46,
-      "seconds": 0
+      "seconds": 7.001,
+      "render_seconds": 7.101,
+      "event_seconds": 6.365
     },
     {
       "kind": "body_census",
@@ -25,13 +27,17 @@
         "new cells, every second"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 6.753,
+      "render_seconds": 6.853,
+      "event_seconds": 5.299
     },
     {
       "kind": "body_nucleus",
       "overlay": "none",
       "dive": true,
-      "seconds": 0
+      "seconds": 5.697,
+      "render_seconds": 5.801,
+      "event_seconds": 5.697
     },
     {
       "kind": "body_census",
@@ -40,7 +46,9 @@
         "अध्याय एक",
         "आप असल में किस चीज़ से बने हैं?"
       ],
-      "seconds": 0
+      "seconds": 3.428,
+      "render_seconds": 3.767,
+      "event_seconds": 3.428
     },
     {
       "kind": "body_census",
@@ -50,7 +58,9 @@
         "human cells in an adult"
       ],
       "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
-      "seconds": 0
+      "seconds": 5.029,
+      "render_seconds": 5.129,
+      "event_seconds": 4.762
     },
     {
       "kind": "body_census",
@@ -59,12 +69,16 @@
         "~1 MILLION YEARS",
         "counting one a second"
       ],
-      "seconds": 0
+      "seconds": 5.357,
+      "render_seconds": 5.762,
+      "event_seconds": 5.357
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.964,
+      "render_seconds": 6.243,
+      "event_seconds": 5.964
     },
     {
       "kind": "body_census",
@@ -74,12 +88,16 @@
         "are red blood cells"
       ],
       "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
-      "seconds": 0
+      "seconds": 4.52,
+      "render_seconds": 4.62,
+      "event_seconds": 4.076
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 6.186,
+      "render_seconds": 6.286,
+      "event_seconds": 5.354
     },
     {
       "kind": "body_vessel",
@@ -91,7 +109,9 @@
       "source": "Evans & Fung 1972, Microvasc Res 4:335",
       "speed": 20,
       "count": 120,
-      "seconds": 0
+      "seconds": 6.234,
+      "render_seconds": 6.334,
+      "event_seconds": 6.091
     },
     {
       "kind": "body_vessel",
@@ -102,7 +122,9 @@
       ],
       "speed": 26,
       "look_back": true,
-      "seconds": 0
+      "seconds": 8.867,
+      "render_seconds": 8.967,
+      "event_seconds": 7.238
     },
     {
       "kind": "body_vessel",
@@ -113,14 +135,18 @@
         "OUR RED CELL",
         "follow it"
       ],
-      "seconds": 0
+      "seconds": 4.747,
+      "render_seconds": 4.847,
+      "event_seconds": 3.32
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
       "hero": true,
-      "seconds": 0
+      "seconds": 3.395,
+      "render_seconds": 3.495,
+      "event_seconds": 3.051
     },
     {
       "kind": "body_vessel",
@@ -130,7 +156,9 @@
         "अध्याय दो",
         "आपका ख़ून कितनी तेज़ी से चक्कर लगाता है?"
       ],
-      "seconds": 0
+      "seconds": 4.071,
+      "render_seconds": 4.171,
+      "event_seconds": 3.591
     },
     {
       "kind": "body_vessel",
@@ -141,7 +169,9 @@
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "speed": 50,
-      "seconds": 0
+      "seconds": 4.51,
+      "render_seconds": 4.61,
+      "event_seconds": 3.739
     },
     {
       "kind": "body_vessel",
@@ -154,21 +184,27 @@
       "speed": 60,
       "white": true,
       "hero": true,
-      "seconds": 0
+      "seconds": 6.586,
+      "render_seconds": 6.686,
+      "event_seconds": 5.623
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 55,
       "look_back": true,
-      "seconds": 0
+      "seconds": 5.186,
+      "render_seconds": 5.286,
+      "event_seconds": 5.141
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 30,
       "dark": true,
-      "seconds": 0
+      "seconds": 5.562,
+      "render_seconds": 5.662,
+      "event_seconds": 4.675
     },
     {
       "kind": "body_vessel",
@@ -179,7 +215,9 @@
         "BLUE BLOOD?",
         "an old myth"
       ],
-      "seconds": 0
+      "seconds": 4.592,
+      "render_seconds": 4.692,
+      "event_seconds": 3.731
     },
     {
       "kind": "body_vessel",
@@ -191,7 +229,9 @@
         "darker when low in oxygen"
       ],
       "source": "Kienle et al. 1996, Appl Opt 35:1151",
-      "seconds": 0
+      "seconds": 5.445,
+      "render_seconds": 5.545,
+      "event_seconds": 4.829
     },
     {
       "kind": "body_vessel",
@@ -203,24 +243,32 @@
         "skin, depth, your eyes"
       ],
       "source": "Kienle et al. 1996, Appl Opt 35:1151",
-      "seconds": 0
+      "seconds": 11.988,
+      "render_seconds": 12.088,
+      "event_seconds": 7.36
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
-      "seconds": 0
+      "seconds": 5.848,
+      "render_seconds": 6.058,
+      "event_seconds": 5.848
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 34,
-      "seconds": 0
+      "seconds": 7.052,
+      "render_seconds": 7.318,
+      "event_seconds": 7.052
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 4.327,
+      "render_seconds": 4.427,
+      "event_seconds": 3.611
     },
     {
       "kind": "body_capillary",
@@ -229,7 +277,9 @@
         "अध्याय तीन",
         "नली से चौड़ी कोशिका निकलती कैसे है?"
       ],
-      "seconds": 0
+      "seconds": 4.653,
+      "render_seconds": 4.753,
+      "event_seconds": 3.967
     },
     {
       "kind": "body_capillary",
@@ -241,7 +291,9 @@
       "source": "Guyton & Hall, Textbook of Medical Physiology",
       "look_y": 10,
       "hero": true,
-      "seconds": 0
+      "seconds": 4.992,
+      "render_seconds": 5.757,
+      "event_seconds": 4.992
     },
     {
       "kind": "body_capillary",
@@ -250,7 +302,9 @@
         "CELL ~7.8",
         "pipe often less"
       ],
-      "seconds": 0
+      "seconds": 4.45,
+      "render_seconds": 4.55,
+      "event_seconds": 4.005
     },
     {
       "kind": "body_capillary",
@@ -262,19 +316,25 @@
       "look_y": -34,
       "speed": 10,
       "hero": true,
-      "seconds": 0
+      "seconds": 8.229,
+      "render_seconds": 8.587,
+      "event_seconds": 8.229
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
       "look_y": 20,
-      "seconds": 0
+      "seconds": 5.057,
+      "render_seconds": 5.157,
+      "event_seconds": 4.613
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
       "look_y": 60,
-      "seconds": 0
+      "seconds": 4.306,
+      "render_seconds": 4.406,
+      "event_seconds": 3.479
     },
     {
       "kind": "body_capillary",
@@ -283,12 +343,16 @@
         "FLEXIBLE",
         "or it gets stuck"
       ],
-      "seconds": 0
+      "seconds": 5.556,
+      "render_seconds": 5.656,
+      "event_seconds": 5.21
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 2.839,
+      "render_seconds": 2.939,
+      "event_seconds": 2.558
     },
     {
       "kind": "body_spleen",
@@ -297,7 +361,9 @@
         "अध्याय चार",
         "पुरानी लाल कोशिकाएँ कहाँ जाती हैं?"
       ],
-      "seconds": 0
+      "seconds": 3.568,
+      "render_seconds": 3.668,
+      "event_seconds": 3.229
     },
     {
       "kind": "body_spleen",
@@ -307,7 +373,9 @@
         "then it is worn out"
       ],
       "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
-      "seconds": 0
+      "seconds": 6.682,
+      "render_seconds": 6.782,
+      "event_seconds": 6.29
     },
     {
       "kind": "body_spleen",
@@ -318,14 +386,18 @@
       ],
       "source": "Moreau et al. 2023, PNAS 120:e2300095120",
       "hero": true,
-      "seconds": 0
+      "seconds": 8.074,
+      "render_seconds": 8.174,
+      "event_seconds": 6.447
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
       "old": false,
       "hero": true,
-      "seconds": 0
+      "seconds": 7.345,
+      "render_seconds": 7.445,
+      "event_seconds": 5.927
     },
     {
       "kind": "body_spleen",
@@ -334,7 +406,9 @@
         "STUCK",
         "an old, stiff cell"
       ],
-      "seconds": 0
+      "seconds": 4.56,
+      "render_seconds": 4.66,
+      "event_seconds": 3.944
     },
     {
       "kind": "body_spleen",
@@ -344,12 +418,16 @@
         "the clean-up cell"
       ],
       "source": "Mebius & Kraal 2005, Nat Rev Immunol 5:606",
-      "seconds": 0
+      "seconds": 5.043,
+      "render_seconds": 5.143,
+      "event_seconds": 4.638
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 7.485,
+      "render_seconds": 7.585,
+      "event_seconds": 5.936
     },
     {
       "kind": "body_spleen",
@@ -358,12 +436,16 @@
         "IRON",
         "recycled"
       ],
-      "seconds": 0
+      "seconds": 5.28,
+      "render_seconds": 5.38,
+      "event_seconds": 4.258
     },
     {
       "kind": "body_marrow",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 3.853,
+      "render_seconds": 3.953,
+      "event_seconds": 3.301
     },
     {
       "kind": "body_marrow",
@@ -372,7 +454,9 @@
         "अध्याय पाँच",
         "आप हर सेकंड कितनी नई कोशिकाएँ बनाते हैं?"
       ],
-      "seconds": 0
+      "seconds": 4.249,
+      "render_seconds": 4.78,
+      "event_seconds": 4.249
     },
     {
       "kind": "body_marrow",
@@ -382,7 +466,9 @@
         "cells replaced a day"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 6.989,
+      "render_seconds": 7.089,
+      "event_seconds": 6.218
     },
     {
       "kind": "body_marrow",
@@ -393,13 +479,17 @@
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
       "every": 2,
-      "seconds": 0
+      "seconds": 2.465,
+      "render_seconds": 3.47,
+      "event_seconds": 2.465
     },
     {
       "kind": "body_marrow",
       "overlay": "none",
       "every": 2,
-      "seconds": 0
+      "seconds": 4.426,
+      "render_seconds": 4.66,
+      "event_seconds": 4.426
     },
     {
       "kind": "body_marrow",
@@ -409,24 +499,32 @@
         "are blood cells"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 5.69,
+      "render_seconds": 5.79,
+      "event_seconds": 5.331
     },
     {
       "kind": "body_marrow",
       "overlay": "none",
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 6.872,
+      "render_seconds": 6.972,
+      "event_seconds": 4.41
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.572,
+      "render_seconds": 6.143,
+      "event_seconds": 5.572
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 44,
-      "seconds": 0
+      "seconds": 6.011,
+      "render_seconds": 6.152,
+      "event_seconds": 6.011
     },
     {
       "kind": "atp_mito",
@@ -437,7 +535,9 @@
         "अध्याय छह",
         "ऑक्सीजन जाती कहाँ है?"
       ],
-      "seconds": 0
+      "seconds": 2.974,
+      "render_seconds": 3.481,
+      "event_seconds": 2.974
     },
     {
       "kind": "atp_mito",
@@ -448,7 +548,9 @@
       ],
       "cold": true,
       "lens": 20,
-      "seconds": 0
+      "seconds": 4.698,
+      "render_seconds": 5.255,
+      "event_seconds": 4.698
     },
     {
       "kind": "atp_chain",
@@ -457,7 +559,9 @@
         "OXYGEN + ELECTRONS",
         "becomes water"
       ],
-      "seconds": 0
+      "seconds": 7.034,
+      "render_seconds": 7.134,
+      "event_seconds": 6.282
     },
     {
       "kind": "atp_synthase",
@@ -469,21 +573,27 @@
         "shown slowed down"
       ],
       "source": "Watt et al. 2010, PNAS 107:16823",
-      "seconds": 0
+      "seconds": 7.839,
+      "render_seconds": 7.939,
+      "event_seconds": 6.98
     },
     {
       "kind": "atp_synthase",
       "overlay": "none",
       "mode": "orbit",
       "slow": 0.4,
-      "seconds": 0
+      "seconds": 6.789,
+      "render_seconds": 6.889,
+      "event_seconds": 6.43
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 30,
       "white": true,
-      "seconds": 0
+      "seconds": 3.952,
+      "render_seconds": 4.899,
+      "event_seconds": 3.952
     },
     {
       "kind": "body_chase",
@@ -492,7 +602,9 @@
         "अध्याय सात",
         "सफ़ेद कोशिकाएँ शिकार कैसे करती हैं?"
       ],
-      "seconds": 0
+      "seconds": 3.789,
+      "render_seconds": 3.889,
+      "event_seconds": 3.536
     },
     {
       "kind": "body_chase",
@@ -501,7 +613,9 @@
         "NEUTROPHIL",
         "the commonest white cell"
       ],
-      "seconds": 0
+      "seconds": 6.654,
+      "render_seconds": 6.754,
+      "event_seconds": 6.144
     },
     {
       "kind": "body_chase",
@@ -510,7 +624,9 @@
         "FOLLOWING THE TRAIL",
         "chemicals from bacteria"
       ],
-      "seconds": 0
+      "seconds": 5.661,
+      "render_seconds": 5.761,
+      "event_seconds": 3.786
     },
     {
       "kind": "body_chase",
@@ -520,12 +636,16 @@
         "here sped up"
       ],
       "source": "Butler et al. 2010, PLoS One 5:e11921",
-      "seconds": 0
+      "seconds": 6.981,
+      "render_seconds": 7.081,
+      "event_seconds": 5.952
     },
     {
       "kind": "body_chase",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.346,
+      "render_seconds": 5.579,
+      "event_seconds": 5.346
     },
     {
       "kind": "body_chase",
@@ -535,18 +655,24 @@
         "SWALLOWED",
         "and destroyed inside"
       ],
-      "seconds": 0
+      "seconds": 3.565,
+      "render_seconds": 3.887,
+      "event_seconds": 3.565
     },
     {
       "kind": "body_chase",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.233,
+      "render_seconds": 5.383,
+      "event_seconds": 5.233
     },
     {
       "kind": "body_chase",
       "overlay": "none",
       "engulf": true,
-      "seconds": 0
+      "seconds": 4.972,
+      "render_seconds": 5.323,
+      "event_seconds": 4.972
     },
     {
       "kind": "body_clot",
@@ -556,7 +682,9 @@
         "अध्याय आठ",
         "platelets कट को कैसे बंद करते हैं?"
       ],
-      "seconds": 0
+      "seconds": 3.786,
+      "render_seconds": 3.886,
+      "event_seconds": 3.277
     },
     {
       "kind": "body_clot",
@@ -567,7 +695,9 @@
         "fragments of giant cells"
       ],
       "source": "Machlus & Italiano 2013, J Cell Biol 201:785",
-      "seconds": 0
+      "seconds": 7.239,
+      "render_seconds": 7.339,
+      "event_seconds": 6.045
     },
     {
       "kind": "body_clot",
@@ -578,7 +708,9 @@
         "smooth, flat, waiting"
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
-      "seconds": 0
+      "seconds": 5.286,
+      "render_seconds": 5.386,
+      "event_seconds": 4.214
     },
     {
       "kind": "body_clot",
@@ -588,7 +720,9 @@
         "COLLAGEN EXPOSED",
         "the signal to stick"
       ],
-      "seconds": 0
+      "seconds": 7.112,
+      "render_seconds": 7.212,
+      "event_seconds": 5.741
     },
     {
       "kind": "body_clot",
@@ -598,7 +732,9 @@
         "SPIKY AND STICKY",
         "more and more pile on"
       ],
-      "seconds": 0
+      "seconds": 6.382,
+      "render_seconds": 6.482,
+      "event_seconds": 4.52
     },
     {
       "kind": "body_clot",
@@ -609,7 +745,9 @@
         "within minutes"
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
-      "seconds": 0
+      "seconds": 3.142,
+      "render_seconds": 3.242,
+      "event_seconds": 2.981
     },
     {
       "kind": "body_clot",
@@ -620,19 +758,25 @@
         "a net that traps red cells"
       ],
       "source": "Guyton & Hall, Textbook of Medical Physiology",
-      "seconds": 0
+      "seconds": 6.845,
+      "render_seconds": 6.945,
+      "event_seconds": 5.624
     },
     {
       "kind": "body_clot",
       "overlay": "none",
       "stage": "mesh",
-      "seconds": 0
+      "seconds": 6.685,
+      "render_seconds": 6.785,
+      "event_seconds": 6.163
     },
     {
       "kind": "body_nerve",
       "overlay": "none",
       "mode": "race",
-      "seconds": 0
+      "seconds": 5.381,
+      "render_seconds": 5.481,
+      "event_seconds": 3.738
     },
     {
       "kind": "body_nerve",
@@ -642,7 +786,9 @@
         "अध्याय नौ",
         "दर्द दो बार क्यों पहुँचता है?"
       ],
-      "seconds": 0
+      "seconds": 3.197,
+      "render_seconds": 3.954,
+      "event_seconds": 3.197
     },
     {
       "kind": "body_nerve",
@@ -653,13 +799,17 @@
         "then: a slow ache"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 6.444,
+      "render_seconds": 6.544,
+      "event_seconds": 5.911
     },
     {
       "kind": "body_nerve",
       "overlay": "none",
       "mode": "race",
-      "seconds": 0
+      "seconds": 5.489,
+      "render_seconds": 5.589,
+      "event_seconds": 4.809
     },
     {
       "kind": "body_nerve",
@@ -670,7 +820,9 @@
         "the signal jumps gaps"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 8.403,
+      "render_seconds": 8.503,
+      "event_seconds": 5.89
     },
     {
       "kind": "body_nerve",
@@ -681,7 +833,9 @@
         "the sharp-pain fibres"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 5.305,
+      "render_seconds": 5.528,
+      "event_seconds": 5.305
     },
     {
       "kind": "body_nerve",
@@ -692,7 +846,9 @@
         "thin, bare fibres"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 6.547,
+      "render_seconds": 6.647,
+      "event_seconds": 6.13
     },
     {
       "kind": "body_nerve",
@@ -703,13 +859,17 @@
         "fast jab, slow ache"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 6.674,
+      "render_seconds": 6.795,
+      "event_seconds": 6.674
     },
     {
       "kind": "body_nerve",
       "overlay": "none",
       "mode": "race",
-      "seconds": 0
+      "seconds": 7.472,
+      "render_seconds": 7.572,
+      "event_seconds": 6.597
     },
     {
       "kind": "body_nerve",
@@ -720,13 +880,17 @@
         "through the spinal cord"
       ],
       "source": "Purves et al., Neuroscience (2nd ed.)",
-      "seconds": 0
+      "seconds": 8.698,
+      "render_seconds": 8.798,
+      "event_seconds": 7.812
     },
     {
       "kind": "body_nucleus",
       "overlay": "none",
       "dive": false,
-      "seconds": 0
+      "seconds": 5.161,
+      "render_seconds": 5.764,
+      "event_seconds": 5.161
     },
     {
       "kind": "body_nucleus",
@@ -735,7 +899,9 @@
         "अध्याय दस",
         "हर कोशिका में दो मीटर DNA कैसे समाता है?"
       ],
-      "seconds": 0
+      "seconds": 4.497,
+      "render_seconds": 4.824,
+      "event_seconds": 4.497
     },
     {
       "kind": "body_nucleus",
@@ -745,7 +911,9 @@
         "of DNA in one cell"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 0
+      "seconds": 5.575,
+      "render_seconds": 5.675,
+      "event_seconds": 4.994
     },
     {
       "kind": "body_nucleus",
@@ -755,7 +923,9 @@
         "a few micrometres"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 0
+      "seconds": 4.584,
+      "render_seconds": 4.684,
+      "event_seconds": 3.926
     },
     {
       "kind": "body_nucleus",
@@ -765,7 +935,9 @@
         "each in its own space"
       ],
       "dive": false,
-      "seconds": 0
+      "seconds": 4.239,
+      "render_seconds": 4.589,
+      "event_seconds": 4.239
     },
     {
       "kind": "body_dna",
@@ -776,7 +948,9 @@
         "a spool of 8 proteins"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 0
+      "seconds": 7.749,
+      "render_seconds": 7.924,
+      "event_seconds": 7.749
     },
     {
       "kind": "body_dna",
@@ -787,13 +961,17 @@
         "1.65 turns per spool"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 0
+      "seconds": 5.575,
+      "render_seconds": 5.906,
+      "event_seconds": 5.575
     },
     {
       "kind": "body_dna",
       "overlay": "none",
       "mode": "string",
-      "seconds": 0
+      "seconds": 9.834,
+      "render_seconds": 9.934,
+      "event_seconds": 9.53
     },
     {
       "kind": "body_dna",
@@ -803,13 +981,17 @@
         "LOOSEN TO READ",
         "tighten to hide"
       ],
-      "seconds": 0
+      "seconds": 5.533,
+      "render_seconds": 5.633,
+      "event_seconds": 4.581
     },
     {
       "kind": "body_nucleus",
       "overlay": "none",
       "dive": true,
-      "seconds": 0
+      "seconds": 5.545,
+      "render_seconds": 5.645,
+      "event_seconds": 5.236
     },
     {
       "kind": "body_census",
@@ -818,44 +1000,58 @@
         "NO DNA",
         "red cells gave it up"
       ],
-      "seconds": 0
+      "seconds": 4.21,
+      "render_seconds": 4.31,
+      "event_seconds": 3.708
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 40,
       "hero": true,
-      "seconds": 0
+      "seconds": 4.643,
+      "render_seconds": 5.113,
+      "event_seconds": 4.643
     },
     {
       "kind": "body_capillary",
       "overlay": "none",
       "look_y": -30,
-      "seconds": 0
+      "seconds": 3.355,
+      "render_seconds": 3.455,
+      "event_seconds": 3.265
     },
     {
       "kind": "atp_synthase",
       "overlay": "none",
       "mode": "spin",
       "slow": 0.6,
-      "seconds": 0
+      "seconds": 2.807,
+      "render_seconds": 2.907,
+      "event_seconds": 2.761
     },
     {
       "kind": "body_spleen",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 5.71,
+      "render_seconds": 5.81,
+      "event_seconds": 4.256
     },
     {
       "kind": "body_census",
       "overlay": "none",
-      "seconds": 0
+      "seconds": 6.753,
+      "render_seconds": 6.853,
+      "event_seconds": 5.299
     },
     {
       "kind": "body_vessel",
       "overlay": "none",
       "speed": 46,
       "hero": true,
-      "seconds": 0
+      "seconds": 12.04,
+      "render_seconds": 12.14,
+      "event_seconds": 9.44
     }
   ],
   "hi_labels": {

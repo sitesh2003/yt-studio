@@ -7047,5 +7047,100 @@
     "video_id": "4Xpoak0IBCY",
     "publish_at": "2026-12-11T19:00:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_redcells_most",
+    "topic": "Most Of Your Cells Are Red Blood Cells 🩸",
+    "title": "Most Of Your Cells Are Red Blood Cells 🩸",
+    "description": "About eighty four of every hundred cells in your body are red blood cells. #shorts #science\n\nSources: Evans & Fung 1972, Microvasc Res 4:335; Sender & Milo 2021, Nat Med 27:45; Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "red blood cells",
+      "cell biology",
+      "human body",
+      "science",
+      "shorts"
+    ],
+    "hook": "Most of your cells are red blood cells. Not muscle, not brain.",
+    "status": "scheduled",
+    "narration": "Most of your cells are red blood cells. Not muscle, not brain. Count your thirty trillion human cells. About eighty four of every hundred cells in your body are red blood cells. Each one is a tiny bendy disc, about eight thousandths of a millimetre wide, with no nucleus inside. They're so small that they're only a slice of your weight. But by count, nothing comes close. And you keep replacing them. Your body makes nearly four million new cells every second, mostly blood cells. So the thing you're made of most is tumbling through you right now.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "So the thing you're made of most is tumbling through you right now.",
+    "video_id": "2X-8YxkOFx4",
+    "publish_at": "2026-12-13T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_veins_not_blue",
+    "topic": "Your Veins Aren't Full Of Blue Blood 🩸",
+    "title": "Your Veins Aren't Full Of Blue Blood 🩸",
+    "description": "Your veins look blue, but your blood is always red; it is a trick of skin and light. #shorts #science\n\nSources: Kienle et al. 1996, Appl Opt 35:1151\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "blood",
+      "veins",
+      "optics",
+      "human body",
+      "science",
+      "shorts"
+    ],
+    "hook": "Your blood is never blue.",
+    "status": "scheduled",
+    "narration": "Your blood is never blue. Blood low in oxygen, heading back to your heart, is a darker red. But it is always red. Packed with oxygen in an artery, the same cells just look brighter. So why do veins look blue? A 1996 study measured how light travels through skin. Skin scatters and absorbs each colour differently, and how deep the vein sits changes what comes back. Then your eyes judge it against the skin around it, and it reads as blue. Your veins look blue, but your blood is always red; it is a trick of skin and light.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Your veins look blue, but your blood is always red; it is a trick of skin and light.",
+    "video_id": "sc5FjZYuu5s",
+    "publish_at": "2026-12-14T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_pain_twice",
+    "topic": "Why Pain Arrives Twice When You Stub Your Toe 🦶",
+    "title": "Why Pain Arrives Twice When You Stub Your Toe 🦶",
+    "description": "When you stub your toe, pain arrives twice: a fast jab on quick fibres, then a slow ache on bare ones. #shorts #science\n\nSources: Purves et al., Neuroscience (2nd ed.)\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "pain",
+      "nerves",
+      "neuroscience",
+      "human body",
+      "science",
+      "shorts"
+    ],
+    "hook": "One injury, two pain signals.",
+    "status": "scheduled",
+    "narration": "One injury, two pain signals. Stub your toe: a sharp jab first, then a slow, deep ache a moment later. The jab rides on faster fibres wrapped in myelin. The signal jumps from gap to gap. Those fibres carry the sharp signal at about five to thirty metres a second. The ache rides on thin, bare fibres. Their signal crawls at half a metre to two metres a second. From your toe, that slow message can lag by a second or more. When you stub your toe, pain arrives twice: a fast jab on quick fibres, then a slow ache on bare ones.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "When you stub your toe, pain arrives twice: a fast jab on quick fibres, then a slow ache on bare ones.",
+    "video_id": "P8SgSkbQ1qI",
+    "publish_at": "2026-12-15T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_dna_2m",
+    "topic": "One Tiny Nucleus Holds 2 Metres Of DNA 🧬",
+    "title": "One Tiny Nucleus Holds 2 Metres Of DNA 🧬",
+    "description": "The DNA in one typical cell of yours is about two metres long, folded into a nucleus too small to see. #shorts #science\n\nSources: Luger et al. 1997, Nature 389:251; Milo & Phillips, Cell Biology by the Numbers\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "DNA",
+      "chromosomes",
+      "cell biology",
+      "genetics",
+      "science",
+      "shorts"
+    ],
+    "hook": "One tiny nucleus holds two metres of DNA.",
+    "status": "scheduled",
+    "narration": "One tiny nucleus holds two metres of DNA. The DNA in one typical cell of yours is about two metres long, folded into a nucleus too small to see. So it's wound around the outside of spools. Each is eight histone proteins, two of each of four kinds. Each spool takes about a hundred and forty six base pairs, wrapped one and two thirds times. Spool after spool, like beads on a string, and then folded again and again. Two metres, packed and still readable, in almost every cell that has a nucleus.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Two metres, packed and still readable, in almost every cell that has a nucleus.",
+    "video_id": "Kitp_ipx5qo",
+    "publish_at": "2026-12-16T19:00:00-05:00",
+    "thumbnail_set": true
   }
 ]

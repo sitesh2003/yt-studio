@@ -22,6 +22,7 @@
     "Hand out of a car window / parachutes: qualitative drag examples (OpenStax 6.4 / 5.2).",
     "Time to terminal: v(t) = vT tanh(g t / vT); for a 5 mm drop (vT 9.1 m/s) ~96% of vT after ~11 m; for 1 mm (4 m/s) after ~2 m.",
     "Drizzle 0.2 mm: 0.72 m/s (Gunn & Kinzer 1949 table).",
+    "Latent heat of vaporisation of water ~2.26 MJ/kg = ~2,260 J per gram (OpenStax), vs 9.8 J for 1 g falling 1 km: ~230x. NSSL: golf-ball hail = 1.75 in = 4.4 cm; biggest surviving raindrops ~9 mm (USGS) -> ~5x.",
     "Energy: at constant speed KE is constant, so the lost potential energy (m g h = 9.8 J for 1 g over 1 km) goes to the air (turbulent wake, then heat)."
   ],
   "sources": "Gunn & Kinzer 1949, J Meteorol 6:243; OpenStax University Physics Vol 1, 6.4; OpenStax College Physics 2e, 5.2; USGS Water Science School: raindrop shapes; Villermaux & Bossa 2009, Nature Physics 5:697; US Standard Atmosphere 1976; NOAA National Severe Storms Laboratory: Severe Weather 101, hail; FAI record, Felix Baumgartner, 14 Oct 2012",
@@ -80,6 +81,9 @@
       "narration": "Go faster and you hit more air every second, and you hit each bit of it harder. Those two effects multiply, and that is where the square comes from."
     },
     {
+      "narration": "That is why drag hardly matters for a ball you gently toss to a friend, but matters enormously for a car on the motorway, or a raindrop that has fallen a kilometre."
+    },
+    {
       "narration": "For a raindrop, drag grows with the square of speed. Double the speed and the drag becomes four times bigger."
     },
     {
@@ -117,6 +121,9 @@
     },
     {
       "narration": "Put that into the formula: mass grows with diameter cubed, area with diameter squared, so terminal speed grows roughly with the square root of the diameter."
+    },
+    {
+      "narration": "Check it against the measurements. From one millimetre to four, four times wider, the speed goes from about four to almost nine metres a second. Roughly double, as the square root says."
     },
     {
       "narration": "A drop one millimetre across settles at about four metres a second."
@@ -182,6 +189,9 @@
       "narration": "Same person, same weight. Only the area changed, and it nearly doubled the top speed."
     },
     {
+      "narration": "Drop both from the same height at the same moment, and the head-down diver arrives first, even though both weigh exactly the same."
+    },
+    {
       "narration": "That is how skydivers control their speed in the air: spread out to slow down, tuck in to catch up with a friend."
     },
     {
@@ -227,6 +237,9 @@
       "narration": "None of the energy is lost. Energy is always conserved. It just ends up somewhere less obvious: in the moving, warming air."
     },
     {
+      "narration": "To keep it in proportion: when one gram of water vapour first condensed into the cloud, it released about two thousand two hundred joules, over two hundred times more."
+    },
+    {
       "narration": "Chapter ten. So why can hail hurt, when rain can't?"
     },
     {
@@ -240,6 +253,9 @@
     },
     {
       "narration": "Hail five to ten centimetres across can fall at seventy to over one hundred kilometres an hour. And it is heavy. That is why it dents cars."
+    },
+    {
+      "narration": "A golf ball sized hailstone is about four and a half centimetres across, five times wider than the biggest raindrop that survives."
     },
     {
       "narration": "Rain has a built in limit: grow too big and it tears itself apart. Hail has no such limit."

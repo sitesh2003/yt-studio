@@ -13,7 +13,9 @@
         "NOT FLOWING",
         "old glass is solid"
       ],
-      "seconds": 0
+      "seconds": 2.601,
+      "render_seconds": 2.701,
+      "event_seconds": 2.104
     },
     {
       "kind": "dy_glass",
@@ -25,7 +27,9 @@
         "THE MYTH",
         "glass slowly runs down"
       ],
-      "seconds": 0
+      "seconds": 6.671,
+      "render_seconds": 6.771,
+      "event_seconds": 5.253
     },
     {
       "kind": "dy_glass",
@@ -38,7 +42,9 @@
         "jumbled, but locked"
       ],
       "source": "Zanotto 1998, Am J Phys 66:392",
-      "seconds": 0
+      "seconds": 5.791,
+      "render_seconds": 5.891,
+      "event_seconds": 4.338
     },
     {
       "kind": "dy_glass",
@@ -51,7 +57,9 @@
         "the age of the universe"
       ],
       "source": "Zanotto 1998, Am J Phys 66:392",
-      "seconds": 0
+      "seconds": 10.084,
+      "render_seconds": 10.184,
+      "event_seconds": 6.858
     },
     {
       "kind": "dy_glass",
@@ -64,7 +72,9 @@
         "uneven from the start"
       ],
       "source": "DoITPoMS, University of Cambridge",
-      "seconds": 0
+      "seconds": 6.159,
+      "render_seconds": 6.259,
+      "event_seconds": 4.281
     },
     {
       "kind": "dy_glass",
@@ -77,7 +87,9 @@
         "not always at the bottom"
       ],
       "source": "DoITPoMS, University of Cambridge",
-      "seconds": 0
+      "seconds": 6.997,
+      "render_seconds": 7.097,
+      "event_seconds": 5.486
     },
     {
       "kind": "dy_glass",
@@ -85,7 +97,9 @@
       "lens": 30,
       "look": "v2",
       "mode": "window",
-      "seconds": 0
+      "seconds": 7.01,
+      "render_seconds": 7.11,
+      "event_seconds": 4.44
     }
   ],
   "hi_labels": {

@@ -14,7 +14,9 @@
         "NEVER BLUE",
         "not even in veins"
       ],
-      "seconds": 1.598
+      "seconds": 1.598,
+      "render_seconds": 2.338,
+      "event_seconds": 1.598
     },
     {
       "kind": "body_vessel",
@@ -28,7 +30,9 @@
         "DARKER RED",
         "low in oxygen"
       ],
-      "seconds": 5.487
+      "seconds": 5.487,
+      "render_seconds": 6.617,
+      "event_seconds": 5.487
     },
     {
       "kind": "body_vessel",
@@ -40,7 +44,9 @@
         "BRIGHT RED",
         "full of oxygen"
       ],
-      "seconds": 3.29
+      "seconds": 3.29,
+      "render_seconds": 4.589,
+      "event_seconds": 3.29
     },
     {
       "kind": "body_vessel",
@@ -54,7 +60,9 @@
         "light through skin"
       ],
       "source": "Kienle et al. 1996, Appl Opt 35:1151",
-      "seconds": 5.136
+      "seconds": 5.136,
+      "render_seconds": 7.172,
+      "event_seconds": 5.136
     },
     {
       "kind": "body_vessel",
@@ -69,7 +77,9 @@
         "change the colour"
       ],
       "source": "Kienle et al. 1996, Appl Opt 35:1151",
-      "seconds": 4.571
+      "seconds": 4.571,
+      "render_seconds": 7.327,
+      "event_seconds": 4.571
     },
     {
       "kind": "body_vessel",
@@ -82,7 +92,9 @@
         "A TRICK OF LIGHT",
         "and of your eyes"
       ],
-      "seconds": 3.516
+      "seconds": 3.516,
+      "render_seconds": 5.192,
+      "event_seconds": 3.516
     },
     {
       "kind": "body_vessel",
@@ -91,7 +103,9 @@
       "look": "v2",
       "speed": 30,
       "dark": true,
-      "seconds": 5.26
+      "seconds": 5.26,
+      "render_seconds": 6.968,
+      "event_seconds": 5.26
     }
   ]
 }

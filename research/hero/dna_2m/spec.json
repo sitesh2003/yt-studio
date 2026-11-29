@@ -14,7 +14,9 @@
         "in one nucleus"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 2.599
+      "seconds": 2.599,
+      "render_seconds": 2.96,
+      "event_seconds": 2.599
     },
     {
       "kind": "body_nucleus",
@@ -27,7 +29,9 @@
         "a few micrometres"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 5.22
+      "seconds": 5.22,
+      "render_seconds": 6.633,
+      "event_seconds": 5.22
     },
     {
       "kind": "body_dna",
@@ -40,7 +44,9 @@
         "8 proteins per spool"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 5.267
+      "seconds": 5.267,
+      "render_seconds": 6.799,
+      "event_seconds": 5.267
     },
     {
       "kind": "body_dna",
@@ -53,7 +59,9 @@
         "1.65 turns"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 4.095
+      "seconds": 4.095,
+      "render_seconds": 5.509,
+      "event_seconds": 4.095
     },
     {
       "kind": "body_dna",
@@ -61,7 +69,9 @@
       "lens": 28,
       "look": "v2",
       "mode": "string",
-      "seconds": 3.807
+      "seconds": 3.807,
+      "render_seconds": 4.755,
+      "event_seconds": 3.807
     },
     {
       "kind": "body_nucleus",
@@ -69,7 +79,9 @@
       "lens": 26,
       "look": "v2",
       "dive": false,
-      "seconds": 4.87
+      "seconds": 4.87,
+      "render_seconds": 6.136,
+      "event_seconds": 4.87
     }
   ]
 }

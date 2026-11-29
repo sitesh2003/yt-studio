@@ -14,7 +14,9 @@
         "in one nucleus"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 2.86
+      "seconds": 2.86,
+      "render_seconds": 2.96,
+      "event_seconds": 2.599
     },
     {
       "kind": "body_nucleus",
@@ -27,7 +29,9 @@
         "a few micrometres"
       ],
       "source": "Milo & Phillips, Cell Biology by the Numbers",
-      "seconds": 6.533
+      "seconds": 6.533,
+      "render_seconds": 6.633,
+      "event_seconds": 5.22
     },
     {
       "kind": "body_dna",
@@ -40,7 +44,9 @@
         "8 proteins per spool"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 6.699
+      "seconds": 6.699,
+      "render_seconds": 6.799,
+      "event_seconds": 5.267
     },
     {
       "kind": "body_dna",
@@ -53,7 +59,9 @@
         "1.65 turns"
       ],
       "source": "Luger et al. 1997, Nature 389:251",
-      "seconds": 5.409
+      "seconds": 5.409,
+      "render_seconds": 5.509,
+      "event_seconds": 4.095
     },
     {
       "kind": "body_dna",
@@ -61,7 +69,9 @@
       "lens": 28,
       "look": "v2",
       "mode": "string",
-      "seconds": 4.655
+      "seconds": 4.655,
+      "render_seconds": 4.755,
+      "event_seconds": 3.807
     },
     {
       "kind": "body_nucleus",
@@ -69,17 +79,19 @@
       "lens": 26,
       "look": "v2",
       "dive": false,
-      "seconds": 6.036
+      "seconds": 6.036,
+      "render_seconds": 6.136,
+      "event_seconds": 4.87
     }
   ],
   "hi_labels": {
-    "1.65 turns": "1.65 \u0932\u092a\u0947\u091f",
+    "1.65 turns": "1.65 लपेट",
     "146 BASE PAIRS": "146 base pairs",
-    "8 proteins per spool": "\u0939\u0930 \u091a\u0930\u0916\u0940 \u092e\u0947\u0902 8 proteins",
+    "8 proteins per spool": "हर चरखी में 8 proteins",
     "HISTONES": "HISTONES",
     "THE NUCLEUS": "NUCLEUS",
-    "a few micrometres": "\u0915\u0941\u091b micrometre",
-    "in one nucleus": "\u090f\u0915 nucleus \u092e\u0947\u0902",
-    "~2 METRES": "~2 \u092e\u0940\u091f\u0930"
+    "a few micrometres": "कुछ micrometre",
+    "in one nucleus": "एक nucleus में",
+    "~2 METRES": "~2 मीटर"
   }
 }

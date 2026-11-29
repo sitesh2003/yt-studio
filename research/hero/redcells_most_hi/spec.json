@@ -13,7 +13,9 @@
         "MOST OF YOU",
         "is this"
       ],
-      "seconds": 0
+      "seconds": 5.267,
+      "render_seconds": 5.367,
+      "event_seconds": 3.399
     },
     {
       "kind": "body_census",
@@ -25,7 +27,9 @@
         "are red blood cells"
       ],
       "source": "Sender, Fuchs & Milo 2016, PLoS Biol 14:e1002533",
-      "seconds": 0
+      "seconds": 8.047,
+      "render_seconds": 8.147,
+      "event_seconds": 5.665
     },
     {
       "kind": "body_vessel",
@@ -39,14 +43,18 @@
         "and no nucleus"
       ],
       "source": "Evans & Fung 1972, Microvasc Res 4:335",
-      "seconds": 0
+      "seconds": 6.176,
+      "render_seconds": 6.276,
+      "event_seconds": 4.992
     },
     {
       "kind": "body_census",
       "overlay": "none",
       "lens": 22,
       "look": "v2",
-      "seconds": 0
+      "seconds": 5.527,
+      "render_seconds": 5.627,
+      "event_seconds": 4.637
     },
     {
       "kind": "body_marrow",
@@ -59,7 +67,9 @@
         "mostly blood cells"
       ],
       "source": "Sender & Milo 2021, Nat Med 27:45",
-      "seconds": 0
+      "seconds": 8.095,
+      "render_seconds": 8.195,
+      "event_seconds": 6.277
     },
     {
       "kind": "body_vessel",
@@ -67,7 +77,9 @@
       "lens": 22,
       "look": "v2",
       "speed": 44,
-      "seconds": 0
+      "seconds": 6.544,
+      "render_seconds": 6.644,
+      "event_seconds": 3.6
     }
   ],
   "hi_labels": {
