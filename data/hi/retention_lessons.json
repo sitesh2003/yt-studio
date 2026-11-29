@@ -1,21 +1,18 @@
 {
   "lessons": [
-    "Prioritize immediate, visual-heavy stakes: Videos like 'Can a T. rex outrun your car?' (1.02 at 10%) use relatable objects to set a high-stakes hook, showing stronger start-retention than purely scientific or abstract intros.",
-    "Avoid redundant explanations or repetition: The 'T. rex Bite' and 'Car Crash' videos show significant drop-offs when repeating complex scientific explanations or long-winded setups; keep the transition from hook to data under 5 seconds.",
-    "Maintain high pacing in the first 15%: Drop-off points are concentrated between 10% and 30% of the video length, suggesting that if a video doesn't provide a payoff or a significant twist within the first 15%, viewers disengage rapidly.",
-    "Use high-contrast comparisons: The videos that held the best interest at 50% (T. rex speed, T. rex vision) directly compared human limitations to animal capabilities, confirming that relatable benchmarks boost mid-video retention.",
-    "Ensure scientific complexity does not stall momentum: 'Biggest drops' consistently occur when the script transitions into dense technical details (e.g., bone mechanics, physics laws); simplify complex phenomena into direct consequences rather than detailed processes."
+    "Use direct second-person hypotheticals ('Socho, tum...') to maximize early retention (1.048-1.054 kept at 10%).",
+    "Avoid launching into heavy technical metrics or physics terms early in the video, as seen by the 23% drop at 0.23 in the bite video and 19.2% drop in the car crash video.",
+    "Dinosaur/paleontology topics consistently outperform everyday road safety topics in end retention (0.11-0.21 vs 0.04-0.05).",
+    "Keep visuals and explanations action-oriented rather than formulaic (e.g., bone-by-bone muscle reconstruction held 49.1% at mid-video versus 16.9% for force estimates)."
   ],
   "worst_moment_types": [
-    "Extended technical explanations following the hook",
-    "Repetitive phrasing of the initial premise",
-    "Slow-paced transitions that do not introduce a new visual or conceptual shift",
-    "Technical segments that lack direct comparison to the viewer's experience"
+    "Dense scientific measurements and heavy numbers (e.g., 34,500 Newton calculations).",
+    "Explicit textbook law name-dropping early in the script (e.g., referencing 'Newton's second law').",
+    "Abrupt transitions from hook setup directly into technical explanation without narrative bridge."
   ],
   "best_hook_types": [
-    "High-stakes relatable comparisons (e.g., T. rex vs. your car)",
-    "Direct challenges to common myths (e.g., 'T. rex might not be able to run')",
-    "Immediate visual scenarios that invite the viewer to place themselves in the scene"
+    "Second-person roleplay hypotheticals ('Socho, tum...').",
+    "Direct comparative questions contrasting prehistoric creatures with everyday modern objects (e.g., T. rex vs Car)."
   ],
   "studied": "2026-11-29",
   "videos": 6
