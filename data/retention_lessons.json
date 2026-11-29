@@ -1,20 +1,21 @@
 {
   "lessons": [
-    "Start with striking comparative anchors or bold historic/scale facts ('older than the United States', 'tuna vs cod look like different animals') to push initial retention above 1.2-1.8.",
-    "Eliminate filler setup lines and stating the obvious (e.g., 'They look like similar fruits' or 'They are not just there to look cool'); these cause massive immediate drops between 28% and 33%.",
-    "Avoid middle-of-video pauses and explicit countdown prompts (e.g., 'Pause and guess... three, two, one'), as they create predictable drop-offs rather than engagement.",
-    "Frame scientific explanations around active visual contrast rather than abstract mental exercises ('think about what happens when...'), which severely hurt mid-to-end retention."
+    "Lead scripts with immediate, concrete benchmarks or stark visual contrasts (e.g. 'older than the United States', tuna vs. cod meat color) rather than generic questions.",
+    "Eliminate explicit pause-and-guess prompts or interactive countdowns, as viewer drops spike during these moments (e.g. lost 15.2% on 'Pause and guess... three, two, one').",
+    "Cut filler bridge sentences immediately following the hook (e.g. 'They look like similar fruits' dropped 30.0% of viewers; 'They are not just there to look cool' dropped 31.5%).",
+    "Avoid repeating the video title or re-asking the main premise in the first 10 seconds (e.g. repeating the potato sprout question lost 31.9% at 0.09s).",
+    "Focus on extreme comparative science (ancient longevity, outer space density, apex predator physics) which drive high overall retention (vs_similar_end ratings of 0.84 to 0.87)."
   ],
   "worst_moment_types": [
-    "Obvious statements and filler commentary ('They are not just there to look cool', 'They look like similar fruits').",
-    "Mid-script interactive pauses and countdowns ('Pause and guess... three, two, one').",
-    "Abstract thought prompts and passive rhetorical setups ('Now think about what happens when...')."
+    "Interactive callouts and countdown pauses ('Pause and guess... three, two, one')",
+    "Non-informative buffer lines directly after the hook ('They look like similar fruits', 'They are not just there to look cool')",
+    "Restating the title question early in the script ('Why do potatoes sprout shoots from those tiny dents...', 'At negative fifteen degrees, why doesn't it freeze solid?')"
   ],
   "best_hook_types": [
-    "Extreme comparative anchors comparing subject to surprising benchmarks ('older than the United States').",
-    "Direct sensory/visual paradoxes between two familiar objects ('bluefin tuna and cod look like two completely different animals').",
-    "Subversion of widespread scientific assumptions ('Pluto seemed like our edge, yet Kuiper Belt extends much further')."
+    "Provocative historical or scale benchmarks ('This shark is older than the United States')",
+    "Stark side-by-side contrast between familiar subjects ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "Challenging established common knowledge ('Pluto seemed like our solar system's edge...')"
   ],
-  "studied": "2026-11-28",
-  "videos": 25
+  "studied": "2026-11-29",
+  "videos": 26
 }

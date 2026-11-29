@@ -20,7 +20,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "a8Kooq5Sswk": {
     "title": "Why Onions Make You Cry",
@@ -43,7 +43,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "yF1Dj5F1icM": {
     "title": "Why Cold Water Fails Against Spicy Food 🌶️🥛",
@@ -319,7 +319,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "nnxCKv3odg4": {
     "title": "Why Car Windshields Have Black Dots 🤔",
@@ -365,7 +365,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "qAcYz-fodfU": {
     "title": "How 400 Degree Foil Stays Safe 🤔",
@@ -434,7 +434,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "omCteTHNw_Q": {
     "title": "What Actually Happens When Your Leg Falls Asleep",
@@ -457,7 +457,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "ZBu29NHzbYo": {
     "title": "Why Scientists Missed an Outer Kuiper Belt 🤯",
@@ -480,98 +480,121 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
     "hook_line": "The real T.",
-    "kept_at_10pct": 1.1822,
-    "kept_at_50pct": 0.685,
-    "kept_at_end": 0.5065999999999999,
+    "kept_at_10pct": 1.1811,
+    "kept_at_50pct": 0.6811,
+    "kept_at_end": 0.5038,
     "vs_similar_start": 0.53,
     "vs_similar_end": 0.87,
     "biggest_drops": [
       {
         "at": 0.11,
-        "lost": 0.199,
+        "lost": 0.198,
         "line": "It weighed about eight tonnes."
       },
       {
         "at": 0.23,
-        "lost": 0.063,
+        "lost": 0.064,
         "line": "Scientists rebuilt it in a computer, bone by bone and muscle by muscle, then asked it to sprint."
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "DZJ8Lw4NZhc": {
     "title": "How Hard Could A T. rex Bite? 🦖",
     "hook_line": "One T.",
-    "kept_at_10pct": 1.0766,
-    "kept_at_50pct": 0.3404,
-    "kept_at_end": 0.1574,
-    "vs_similar_start": 0.36,
-    "vs_similar_end": 0.67,
+    "kept_at_10pct": 1.0714,
+    "kept_at_50pct": 0.325,
+    "kept_at_end": 0.1464,
+    "vs_similar_start": 0.34,
+    "vs_similar_end": 0.64,
     "biggest_drops": [
       {
         "at": 0.18,
-        "lost": 0.23,
+        "lost": 0.239,
         "line": "Scientists rebuilt its jaw muscles from its closest living relatives, crocodiles and birds."
       },
       {
-        "at": 0.36,
-        "lost": 0.081,
+        "at": 0.35,
+        "lost": 0.086,
         "line": "Their estimate: up to thirty-four thousand five hundred newtons at the back teeth."
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "vfAuBGc5cVA": {
     "title": "Why Cars Are Built To Crumple 🚗",
     "hook_line": "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "kept_at_10pct": 1.0185,
-    "kept_at_50pct": 0.3704,
-    "kept_at_end": 0.0556,
-    "vs_similar_start": 0.19,
+    "kept_at_10pct": 1.0179,
+    "kept_at_50pct": 0.375,
+    "kept_at_end": 0.0536,
+    "vs_similar_start": 0.18,
     "vs_similar_end": 0.16,
     "biggest_drops": [
       {
-        "at": 0.14,
-        "lost": 0.222,
+        "at": 0.13,
+        "lost": 0.214,
         "line": "Both of these cars hit the wall at the same speed, and both of them stop."
       },
       {
         "at": 0.53,
-        "lost": 0.167,
+        "lost": 0.179,
         "line": "The folding front makes the stop last longer, so the force on the people inside drops."
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
   },
   "z0CKlJTp69A": {
     "title": "You're A Baby T. rex. How Do You Survive? 🦖",
     "hook_line": "You're a baby tyrannosaur, no bigger than a small dog.",
-    "kept_at_10pct": 1.1233,
-    "kept_at_50pct": 0.5205,
-    "kept_at_end": 0.35619999999999996,
-    "vs_similar_start": 0.44,
-    "vs_similar_end": 0.6,
+    "kept_at_10pct": 1.0924,
+    "kept_at_50pct": 0.4622,
+    "kept_at_end": 0.3109,
+    "vs_similar_start": 0.39,
+    "vs_similar_end": 0.57,
     "biggest_drops": [
       {
-        "at": 0.14,
-        "lost": 0.178,
-        "line": "So you don't fight."
+        "at": 0.16,
+        "lost": 0.168,
+        "line": "You run."
       },
       {
-        "at": 0.9,
-        "lost": 0.096,
-        "line": "So would you rather be the fast teenager, or the giant adult?"
+        "at": 0.35,
+        "lost": 0.109,
+        "line": "But your bite can't crush bone like an adult's."
       }
     ],
     "countdown": false,
-    "checked": "2026-11-28"
+    "checked": "2026-11-29"
+  },
+  "Z5c8Kt8Br9Q": {
+    "title": "Why Double Speed Means 4x Braking Distance 🚗",
+    "hook_line": "Drive twice as fast, and your car needs four times as far to stop.",
+    "kept_at_10pct": 1.1,
+    "kept_at_50pct": 0.54,
+    "kept_at_end": 0.34,
+    "vs_similar_start": 0.43,
+    "vs_similar_end": 0.43,
+    "biggest_drops": [
+      {
+        "at": 0.12,
+        "lost": 0.12,
+        "line": "Both of these cars brake hard at the same line."
+      },
+      {
+        "at": 0.33,
+        "lost": 0.1,
+        "line": "On a dry road, the slow car stops in about five metres."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-11-29"
   }
 }
