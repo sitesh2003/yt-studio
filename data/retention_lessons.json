@@ -1,19 +1,18 @@
 {
   "lessons": [
-    "Keep hooks concise and direct: data shows videos with short, high-impact statements (like the Greenland shark and tuna pieces) achieve strong start retention, whereas overly long background context or incomplete phrases lead to high early drop-offs.",
-    "Eliminate redundant phrasing: repetitions or rephrasing the same point immediately (seen in the guardrail and fruit float videos) cause sharp viewer loss around the 10% to 30% marks.",
-    "Deliver the core mechanism quickly: videos that dive straight into the scientific cause rather than delaying with setup (like the T. rex and tuna features) maintain high engagement through the 50% mark and end.",
-    "Avoid ambiguous or vague openers: hooks that lack immediate clarity or rely on filler words underperform compared to specific, curiosity-inducing statements tied directly to a tangible mystery.",
-    "Ensure mid-video pacing remains brisk: drops occurring around the 30% to 50% region correlate with slow explanations or pauses rather than continuous new information."
+    "Keep hooks concise and direct: the top-performing video ('This Shark Can Live For Centuries!') features a punchy, high-impact opening line that achieved an exceptional 1.85 retention rate at 10%.",
+    "Avoid redundant phrasing and repetitive sentences: videos featuring repetitive explanations (such as 'Why Highway Guardrails Have Heavy End Boxes' repeating the exact same line about steel boxes) suffer from severe early drop-offs.",
+    "Eliminate slow transitions and rhetorical pauses that stall momentum; phrases prompting viewers to 'pause and guess' correlate with immediate drops in retention around the 50% mark.",
+    "Ensure scientific explanations move forward briskly without overly dense caveats or background context early in the script, as viewers tend to leave when complex mechanics are introduced too slowly."
   ],
   "worst_moment_types": [
-    "Repetitive phrasing or stating the exact same concept twice within the first few lines",
-    "Slow narrative setup or ambiguous introductory context before revealing the core premise",
-    "Pauses and artificial countdowns that stall the delivery of the explanation"
+    "Redundant sentences repeating the exact same point back-to-back",
+    "Slow-paced transition phrases and interactive guessing prompts (e.g., 'pause and guess')",
+    "Dry, dense background definitions introduced right after the hook"
   ],
   "best_hook_types": [
-    "Direct, high-contrast visual or biological comparisons (e.g., contrasting two familiar animals or objects with wildly different properties)",
-    "Short, punchy declarative statements that immediately challenge a common assumption or everyday experience"
+    "Short, striking statements that challenge common assumptions or highlight extreme biological facts (e.g., age, size, or survival)",
+    "Direct, high-stakes questions or scenarios that immediately establish a relatable mystery"
   ],
   "studied": "2026-11-30",
   "videos": 27
