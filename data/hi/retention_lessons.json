@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Start with direct visual or physical analogies (cars, body parts) rather than abstract scenarios to maintain high viewer retention past 10% (proven by average 10% retention above 1.0 across all videos).",
-    "Avoid front-loading complex numbers or dense scientific explanations in the first 15% of the video, as this consistently triggers the steepest drop-offs (e.g., 17-22% viewer loss around the 0.12-0.14 mark).",
-    "Keep sentences punchy and avoid repeating the subject name (like 'T. rex') redundantly across consecutive clauses, which correlates with audience fatigue and early exits.",
-    "Maintain high engagement pacing without transitional pauses or slow definitions; videos with stronger end retention (like the T. rex arms video at 0.68 vs similar) feature direct, fast-moving assertions rather than gradual build-ups.",
-    "Not enough data to definitively score countdowns as beneficial or harmful since all analyzed shorts have 'countdown': false."
+    "Use direct interactive hypothetical framing ('सोचो, तुम...') in the first line to boost initial rewatches and early retention (e.g., T. rex arms hit 1.116 at 10% and 0.68 vs. similar at end).",
+    "Avoid dense historical timeline explanations early in the script; shifting into multi-year study comparisons (e.g., 1997 vs 2022 computer models in the Apatosaurus video) caused the single largest viewer loss of 36% at the 12% mark.",
+    "Deliver punchy, relatable scale comparisons (e.g., 'lifting 3 people' or '3 cars on teeth') early rather than long technical biomechanics explanations to sustain retention through the midpoint.",
+    "End the script on an unresolved teaser question (e.g., 'तो फिर ये इतने छोटे क्यों थे?') to maximize end retention, as seen in the T. rex arms video reaching 21.3% end retention.",
+    "Physics and driving safety topics (e.g., braking distance, crumple zones) underperform compared to dinosaur comparisons, holding 5% or less end retention vs 10-21% for dinosaur videos."
   ],
   "worst_moment_types": [
-    "Heavy technical jargon or multi-step scientific methodology drops right after the hook (around 10-15% into the video).",
-    "Dense numerical statistics and calculations clustered together before the viewer has a strong emotional or visual anchor."
+    "Dense academic timelines and methodology breakdowns (e.g., comparing 1997 computer models to 2022 models)",
+    "Heavy physics term explanations without quick visual payoffs (e.g., explaining Newton's second law and braking force physics)",
+    "Complex biological jargon strings describing jaw muscle estimation models"
   ],
   "best_hook_types": [
-    "Hypothetical scale comparisons involving everyday objects (e.g., cars, body parts, dogs) tested against extreme scenarios.",
-    "Direct challenges or surprising physical impossibilities stated immediately in the first sentence."
+    "Second-person roleplay scenario hooks ('सोचो, तुम...') that immediately put the viewer inside the story",
+    "Counter-intuitive strength or speed facts with clear real-world scale anchors (e.g., small arms lifting 200kg/3 adult humans)"
   ],
   "studied": "2026-11-30",
-  "videos": 7
+  "videos": 8
 }

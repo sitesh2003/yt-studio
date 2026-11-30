@@ -1,14 +1,15 @@
 {
-  "summary": "1. High-performing videos use immediate, tactile real-world comparisons in the title and hook, such as crushing cars or everyday physics.\n2. Top-stayed videos maintain short, punchy declarative statements in the first sentence instead of asking drawn-out rhetorical questions.\n3. Avoid long English-scripted titles and mixed-language Hinglish hooks, as they drastically lower the initial stayed percentage.\n4. Prioritize car and safety mechanics topics over complex historical or scientific inquiries to immediately capture viewer attention.\n5. Keep video structures tightly focused on a single localized problem to drive high view percentages and prevent drop-offs.",
+  "summary": "1. High-stayed videos (>64% stayed_pct) use short, punchy Hinglish titles ending with a single clear emoji rather than English-only titles. 2. Winning hooks start immediately with a direct provocative fact ('जो car crash...') or a vivid mental image using 'Socho...' ('सोचो, तुम्हारे दांतों पर...'), whereas low-stayed videos use verbose intro statements. 3. Topic framing that compares dinosaur power/weight directly to cars or everyday driving physics consistently yields 65-69% retention. 4. Video duration around 11-17 seconds drastically outperforms long-form Shorts (40-53s) which collapse below 37% stayed_pct. 5. Pure English titles and English/Roman script hooks fail to retain audiences on this channel, dropping stayed_pct as low as 6.7%.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "Start immediately with 'Socho...' (Imagine...) paired with a relatable physical scale (e.g., 'Socho, tumhare daanton par 3 choti cars...').",
+    "State a counter-intuitive physical rule in under 10 words (e.g., 'Jo car crash mein pichak jaati hai, wo tumhein zyada bachati hai').",
+    "Ask a direct question that compares an extinct creature to modern technology (e.g., 'Kya Apatosaurus ki poonch aawaaz se tez chalti thi?')."
   ],
   "avoid": [
-    "Using English titles or mixed Latin-script Hinglish text like 'Tumhare ghar ke smoke detector ke andar...'",
-    "Starting hooks with heavy academic exposition or overly complex conditional clauses like 'डायनासोर के जीवाश्मों में वैज्ञानिकों को...'",
-    "Abstract topics that do not feature concrete, everyday physical objects the viewer can immediately visualize."
+    "Do not use full English titles like 'Why Your Smoke Detector Is Radioactive' or generic topic titles without emojis.",
+    "Do not write long setup sentences exceeding 15 words before making the point.",
+    "Do not produce scripts over 40 seconds long until retention on shorter formats exceeds 70%.",
+    "Avoid abstract chemistry/engineering topics (like runway hydroplaning or radioactive decay) that lack direct sensory or relatable comparisons."
   ],
-  "next_experiment": "Test an A/B split on a new car safety topic using a direct declarative statement ('यह कार फीचर आपकी जान बचाता है') versus a question hook ('क्या आपकी कार आपको बचा सकती है?') to measure the exact impact on stayed_pct."
+  "next_experiment": "Test identical 15-second dinosaur comparison scripts using a 'Socho...' hook vs a direct question hook to determine if hypothetical scenario phrasing beats direct questions for initial swipe-away reduction."
 }
