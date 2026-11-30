@@ -1,16 +1,14 @@
 {
-  "summary": "1. Prioritize dinosaur and everyday automotive mechanics topics, as they consistently drive the highest baseline views and algorithmic distribution in this channel. 2. Craft titles that directly pose a high-curiosity question or state a counter-intuitive fact using exact target keywords rather than abstract descriptions. 3. Structure the first sentence of the hook to immediately challenge a common movie myth, physical assumption, or daily habit without using transitional filler. 4. Keep hook delivery punchy and concrete by grounding comparisons in relatable objects like cars, dogs, or household items. 5. Avoid English-Hinglish mixed scripts and overly academic phrasing, as localized, native-language phrasing dramatically outperforms mixed-language hooks.",
+  "summary": "1. High-performing videos use immediate, tactile real-world comparisons in the title and hook, such as crushing cars or everyday physics.\n2. Top-stayed videos maintain short, punchy declarative statements in the first sentence instead of asking drawn-out rhetorical questions.\n3. Avoid long English-scripted titles and mixed-language Hinglish hooks, as they drastically lower the initial stayed percentage.\n4. Prioritize car and safety mechanics topics over complex historical or scientific inquiries to immediately capture viewer attention.\n5. Keep video structures tightly focused on a single localized problem to drive high view percentages and prevent drop-offs.",
   "winning_hooks": [
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?"
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Using Hinglish or English-heavy scripts like 'Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai'",
-    "Starting hooks with abstract scientific background instead of a direct, relatable statement",
-    "Writing vague, open-ended titles that lack a specific entity (cars, T. rex, everyday items)",
-    "Relying on low-retention formats that suffer from early swipe-offs due to complex academic framing"
+    "Using English titles or mixed Latin-script Hinglish text like 'Tumhare ghar ke smoke detector ke andar...'",
+    "Starting hooks with heavy academic exposition or overly complex conditional clauses like 'डायनासोर के जीवाश्मों में वैज्ञानिकों को...'",
+    "Abstract topics that do not feature concrete, everyday physical objects the viewer can immediately visualize."
   ],
-  "next_experiment": "Test an A/B variation on a dinosaur topic comparing a pure Hindi question-based title against a direct statement hook, tracking the impact on initial stayed_pct within the first 1,200 impressions."
+  "next_experiment": "Test an A/B split on a new car safety topic using a direct declarative statement ('यह कार फीचर आपकी जान बचाता है') versus a question hook ('क्या आपकी कार आपको बचा सकती है?') to measure the exact impact on stayed_pct."
 }

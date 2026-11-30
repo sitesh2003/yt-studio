@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Prioritize dinosaur/T. rex mystery topics over general physics/car safety topics, as dinosaur videos systematically outperform on early hook retention (vs_similar_start up to 0.41 vs 0.18 for car videos).",
-    "Keep hooks extremely brief and high-impact; transitioning into dense setup lines between 10% and 25% video mark consistently causes the single biggest viewer drop (11% to 23% drop in retention).",
-    "Conclude videos with a lingering question or open curiosity loop to maximize end retention (Video 7 achieved 0.215 end retention and 0.68 vs_similar by asking 'why were they so small?').",
-    "Avoid explicitly reciting scientific formulas or technical law names (e.g., Newton's laws), as abstract physics explanations trigger steep mid-video drops."
+    "Start with direct visual or physical analogies (cars, body parts) rather than abstract scenarios to maintain high viewer retention past 10% (proven by average 10% retention above 1.0 across all videos).",
+    "Avoid front-loading complex numbers or dense scientific explanations in the first 15% of the video, as this consistently triggers the steepest drop-offs (e.g., 17-22% viewer loss around the 0.12-0.14 mark).",
+    "Keep sentences punchy and avoid repeating the subject name (like 'T. rex') redundantly across consecutive clauses, which correlates with audience fatigue and early exits.",
+    "Maintain high engagement pacing without transitional pauses or slow definitions; videos with stronger end retention (like the T. rex arms video at 0.68 vs similar) feature direct, fast-moving assertions rather than gradual build-ups.",
+    "Not enough data to definitively score countdowns as beneficial or harmful since all analyzed shorts have 'countdown': false."
   ],
   "worst_moment_types": [
-    "Dense technical unit explanations and mechanical breakdowns right after the hook (10%-25% duration)",
-    "Explicit mentions of textbook science definitions or physics laws",
-    "Protracted scenario setups before delivering the surprising visual payoff"
+    "Heavy technical jargon or multi-step scientific methodology drops right after the hook (around 10-15% into the video).",
+    "Dense numerical statistics and calculations clustered together before the viewer has a strong emotional or visual anchor."
   ],
   "best_hook_types": [
-    "Short, punchy facts challenging popular visual myths (e.g., T. rex vision distance and binocular overlap)",
-    "Surprising stat comparisons anchored in relatable numbers (e.g., lifting 200 kg / 3 adults with one small arm)"
+    "Hypothetical scale comparisons involving everyday objects (e.g., cars, body parts, dogs) tested against extreme scenarios.",
+    "Direct challenges or surprising physical impossibilities stated immediately in the first sentence."
   ],
-  "studied": "2026-11-29",
+  "studied": "2026-11-30",
   "videos": 7
 }
