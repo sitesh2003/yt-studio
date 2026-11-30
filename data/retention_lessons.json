@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Keep hooks concise and direct: the top-performing video ('This Shark Can Live For Centuries!') features a punchy, high-impact opening line that achieved an exceptional 1.85 retention rate at 10%.",
-    "Avoid redundant phrasing and repetitive sentences: videos featuring repetitive explanations (such as 'Why Highway Guardrails Have Heavy End Boxes' repeating the exact same line about steel boxes) suffer from severe early drop-offs.",
-    "Eliminate slow transitions and rhetorical pauses that stall momentum; phrases prompting viewers to 'pause and guess' correlate with immediate drops in retention around the 50% mark.",
-    "Ensure scientific explanations move forward briskly without overly dense caveats or background context early in the script, as viewers tend to leave when complex mechanics are introduced too slowly."
+    "Start the hook with a direct, surprising physical action or counter-intuitive mechanism rather than abstract context; hooks describing concrete sensory contradictions (like 'cold water fails against spicy food' or 'fresh pineapple is eating you back') retain well above 1.0 at 10%.",
+    "Avoid repeating the exact same phrasing or stating the obvious premise across consecutive sentences, as seen in the guardrail video where repeating 'Instead of impaling your vehicle...' caused heavy drop-offs.",
+    "Avoid unnecessary slow pacing, artificial pauses, or meta-commentary like 'Pause and guess...' immediately after the hook, which triggers high audience loss.",
+    "Eliminate empty setup lines or overly broad throat-clearing statements in the opening seconds; titles and hooks that immediately jump into the specific scientific mechanism hold audience attention far better."
   ],
   "worst_moment_types": [
-    "Redundant sentences repeating the exact same point back-to-back",
-    "Slow-paced transition phrases and interactive guessing prompts (e.g., 'pause and guess')",
-    "Dry, dense background definitions introduced right after the hook"
+    "Redundant or duplicate lines repeating the exact same point",
+    "Slow pacing and awkward pauses or interactive guesses ('Pause and guess...')",
+    "Abstract framing or definitions before getting to the actual science"
   ],
   "best_hook_types": [
-    "Short, striking statements that challenge common assumptions or highlight extreme biological facts (e.g., age, size, or survival)",
-    "Direct, high-stakes questions or scenarios that immediately establish a relatable mystery"
+    "Sensory contradictions ('fresh pineapple is eating you back')",
+    "Counter-intuitive physical truths ('cold water fails against spicy food')",
+    "Immediate stakes and extreme visual comparisons ('older than the United States')"
   ],
   "studied": "2026-11-30",
-  "videos": 27
+  "videos": 28
 }

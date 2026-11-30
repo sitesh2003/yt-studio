@@ -7,9 +7,9 @@
     "shares_per_1k": 2.0
   },
   "rules": [
-    "HOOK FIRST: median stayed 46% vs the 65% the feed needs. Copy the shape of: \"A car that folds up in a crash keeps you safer than one that doesn't.\" (59.4%); \"On a wet road, your car can need at least twice as far to stop.\" (57.0%); \"Drive twice as fast, and your car needs four times as far to stop.\" (55.2%). Never open like: \"Your car swerves off the highway right toward a steel guardrail.\" (30.4%); \"Most James Webb images hold secrets.\" (30.2%); \"Your frozen pond is secretly keeping fish alive.\" (24.2%).",
+    "HOOK FIRST: median stayed 46% vs the 65% the feed needs. Copy the shape of: \"A car that folds up in a crash keeps you safer than one that doesn't.\" (59.4%); \"On a wet road, your car can need at least twice as far to stop.\" (57.4%); \"Drive twice as fast, and your car needs four times as far to stop.\" (54.9%). Never open like: \"Your car swerves off the highway right toward a steel guardrail.\" (30.4%); \"Most James Webb images hold secrets.\" (30.2%); \"Your frozen pond is secretly keeping fish alive.\" (24.2%).",
     "KEEP THEM: median 52% of each video watched (target 70%); the biggest drop is at ~14% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
-    "SHAREABLE: 3 shares from 14,509 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "SHAREABLE: 3 shares from 15,061 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
     "MORE LIKE: Could A T. rex Outrun Your Car? 🦖; How Hard Could A T. rex Bite? 🦖; You're A Baby T. rex. How Do You Survive? 🦖. LESS LIKE: Did Scientists Find Real Dinosaur Blood? 🩸; Why Farmed Salmon Meat Is Gray 🐟; Why Guardrail Ends Aren't Welded to the Rail 😮.",
     "EXPERIMENT (consequence-first opening): waiting (0 of 3 videos 2+ days old)"
@@ -33,19 +33,19 @@
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 25360
+      "views": 26953
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 930
+      "views": 991
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 129
+      "views": 139
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 65
+      "views": 68
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
@@ -62,6 +62,10 @@
     {
       "insightTrafficSourceType": "EXT_URL",
       "views": 8
+    },
+    {
+      "insightTrafficSourceType": "SOUND_PAGE",
+      "views": 0
     }
   ],
   "videos": [
@@ -69,18 +73,18 @@
       "video": "fRhw3NBA-FY",
       "title": "Could A T. rex Outrun Your Car? 🦖",
       "hook": "The real T. rex probably couldn't run. Not even a jog.",
-      "age_days": 8.6,
+      "age_days": 8.8,
       "published": "2026-11-21",
-      "views": 2731,
+      "views": 2742,
       "shares": 0,
       "subs": 3,
-      "averageViewPercentage": 69.0,
-      "stayed_pct": 52.5,
+      "averageViewPercentage": 69.1,
+      "stayed_pct": 52.4,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.5028,
+      "kept_at_end": 0.5065,
       "biggest_drop": {
         "at": 0.11,
-        "lost": 0.196,
+        "lost": 0.197,
         "line": "It weighed about eight tonnes."
       },
       "misses": [
@@ -93,9 +97,9 @@
       "video": "DZJ8Lw4NZhc",
       "title": "How Hard Could A T. rex Bite? 🦖",
       "hook": "One T. rex bite pressed down like three small cars stacked on its teeth.",
-      "age_days": 7.6,
+      "age_days": 7.8,
       "published": "2026-11-22",
-      "views": 1955,
+      "views": 1956,
       "shares": 0,
       "subs": 2,
       "averageViewPercentage": 50.4,
@@ -117,18 +121,18 @@
       "video": "z0CKlJTp69A",
       "title": "You're A Baby T. rex. How Do You Survive? 🦖",
       "hook": "You're a baby tyrannosaur, no bigger than a small dog.",
-      "age_days": 5.6,
+      "age_days": 5.8,
       "published": "2026-11-24",
-      "views": 1554,
+      "views": 1609,
       "shares": 0,
       "subs": 1,
-      "averageViewPercentage": 69.3,
-      "stayed_pct": 53.2,
+      "averageViewPercentage": 69.1,
+      "stayed_pct": 53.1,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.3333,
+      "kept_at_end": 0.3232,
       "biggest_drop": {
         "at": 0.16,
-        "lost": 0.181,
+        "lost": 0.162,
         "line": "You run."
       },
       "misses": [
@@ -141,18 +145,18 @@
       "video": "WYNZ5UNtfjY",
       "title": "Could A T. rex See You Standing Still? 🦖",
       "hook": "Standing still probably wouldn't hide you from a T. rex.",
-      "age_days": 3.6,
+      "age_days": 3.8,
       "published": "2026-11-26",
-      "views": 1451,
+      "views": 1517,
       "shares": 0,
       "subs": 1,
-      "averageViewPercentage": 73.3,
-      "stayed_pct": 44.0,
+      "averageViewPercentage": 75.1,
+      "stayed_pct": 44.4,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.5583,
+      "kept_at_end": 0.6,
       "biggest_drop": {
         "at": 0.03,
-        "lost": 0.158,
+        "lost": 0.142,
         "line": "Standing still probably wouldn't hide you from a T."
       },
       "misses": [
@@ -164,19 +168,19 @@
       "video": "Z5c8Kt8Br9Q",
       "title": "Why Double Speed Means 4x Braking Distance 🚗",
       "hook": "Drive twice as fast, and your car needs four times as far to stop.",
-      "age_days": 4.6,
+      "age_days": 4.8,
       "published": "2026-11-25",
-      "views": 1390,
+      "views": 1462,
       "shares": 2,
       "subs": 0,
-      "averageViewPercentage": 50.5,
-      "stayed_pct": 55.2,
-      "shares_per_1k": 1.44,
-      "kept_at_end": 0.2469,
+      "averageViewPercentage": 50.6,
+      "stayed_pct": 54.9,
+      "shares_per_1k": 1.37,
+      "kept_at_end": 0.2328,
       "biggest_drop": {
-        "at": 0.27,
-        "lost": 0.136,
-        "line": "One is doing thirty kilometres an hour, the other sixty."
+        "at": 0.12,
+        "lost": 0.155,
+        "line": "Both of these cars brake hard at the same line."
       },
       "misses": [
         "stayed_pct",
@@ -188,7 +192,7 @@
       "video": "vfAuBGc5cVA",
       "title": "Why Cars Are Built To Crumple 🚗",
       "hook": "A car that folds up in a crash keeps you safer than one that doesn't.",
-      "age_days": 6.6,
+      "age_days": 6.8,
       "published": "2026-11-23",
       "views": 1247,
       "shares": 0,
@@ -209,10 +213,34 @@
       ]
     },
     {
+      "video": "tzljUTBCOUw",
+      "title": "Why Rain Doubles Your Braking Distance 🌧️",
+      "hook": "On a wet road, your car can need at least twice as far to stop.",
+      "age_days": 2.8,
+      "published": "2026-11-28",
+      "views": 1216,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 39.9,
+      "stayed_pct": 57.4,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.064,
+      "biggest_drop": {
+        "at": 0.23,
+        "lost": 0.153,
+        "line": "One on a dry road, one on a wet road."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
       "video": "a8Kooq5Sswk",
       "title": "Why Onions Make You Cry",
       "hook": "You are not sad when you chop an onion.",
-      "age_days": 19.6,
+      "age_days": 19.8,
       "published": "2026-11-10",
       "views": 1212,
       "shares": 1,
@@ -233,28 +261,10 @@
       ]
     },
     {
-      "video": "tzljUTBCOUw",
-      "title": "Why Rain Doubles Your Braking Distance 🌧️",
-      "hook": "On a wet road, your car can need at least twice as far to stop.",
-      "age_days": 2.6,
-      "published": "2026-11-28",
-      "views": 869,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 39.6,
-      "stayed_pct": 57.0,
-      "shares_per_1k": 0.0,
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "ZBu29NHzbYo",
       "title": "Why Scientists Missed an Outer Kuiper Belt 🤯",
       "hook": "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-      "age_days": 8.9,
+      "age_days": 9.1,
       "published": "2026-11-21",
       "views": 519,
       "shares": 0,
@@ -277,7 +287,7 @@
       "video": "omCteTHNw_Q",
       "title": "What Actually Happens When Your Leg Falls Asleep",
       "hook": "Your leg doesn't actually fall asleep because of blood loss. It's not blood.",
-      "age_days": 9.6,
+      "age_days": 9.8,
       "published": "2026-11-20",
       "views": 474,
       "shares": 0,
@@ -301,7 +311,7 @@
       "video": "7CxPpDW31G0",
       "title": "Why Ponds Don't Freeze Solid 🤔",
       "hook": "Your frozen pond is secretly keeping fish alive.",
-      "age_days": 12.9,
+      "age_days": 13.1,
       "published": "2026-11-17",
       "views": 454,
       "shares": 0,
@@ -325,7 +335,7 @@
       "video": "3HaBsuVSlmA",
       "title": "Why Highway Guardrails Have Heavy End Boxes 🤯",
       "hook": "Your car swerves off the highway right toward a steel guardrail.",
-      "age_days": 14.6,
+      "age_days": 14.8,
       "published": "2026-11-15",
       "views": 296,
       "shares": 0,
@@ -349,7 +359,7 @@
       "video": "I9iv5BWMDLA",
       "title": "How James Webb Spots Hidden Planets In Plain Sight",
       "hook": "Most James Webb images hold secrets.",
-      "age_days": 9.9,
+      "age_days": 10.1,
       "published": "2026-11-20",
       "views": 202,
       "shares": 0,
@@ -372,7 +382,7 @@
       "video": "G3nRCuOkhG8",
       "title": "Did Scientists Find Real Dinosaur Blood? 🩸",
       "hook": "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-      "age_days": 10.6,
+      "age_days": 10.8,
       "published": "2026-11-19",
       "views": 107,
       "shares": 0,
@@ -390,7 +400,7 @@
       "video": "U4jbYRwloHM",
       "title": "Why Farmed Salmon Meat Is Gray 🐟",
       "hook": "That fresh farm salmon you bought is actually completely gray under its skin.",
-      "age_days": 7.9,
+      "age_days": 8.1,
       "published": "2026-11-22",
       "views": 47,
       "shares": 0,
@@ -407,7 +417,7 @@
       "video": "TQ2oyk_3U2o",
       "title": "Why Guardrail Ends Aren't Welded to the Rail 😮",
       "hook": "That steel box on the guardrail isn't welded on.",
-      "age_days": 10.9,
+      "age_days": 11.1,
       "published": "2026-11-19",
       "views": 1,
       "shares": 0,
@@ -424,8 +434,8 @@
     {
       "date": "2026-11-30",
       "videos": 16,
-      "views_28d": 26533,
-      "stayed_med": 45.8,
+      "views_28d": 28200,
+      "stayed_med": 45.9,
       "watched_med": 51.5,
       "shares_per_1k_med": 0.0,
       "shares": 3

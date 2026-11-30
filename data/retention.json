@@ -485,15 +485,15 @@
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
     "hook_line": "The real T.",
-    "kept_at_10pct": 1.1813,
-    "kept_at_50pct": 0.6785,
-    "kept_at_end": 0.5028,
+    "kept_at_10pct": 1.1855,
+    "kept_at_50pct": 0.6827,
+    "kept_at_end": 0.5065,
     "vs_similar_start": 0.53,
     "vs_similar_end": 0.87,
     "biggest_drops": [
       {
         "at": 0.11,
-        "lost": 0.196,
+        "lost": 0.197,
         "line": "It weighed about eight tonnes."
       },
       {
@@ -555,20 +555,20 @@
     "title": "You're A Baby T. rex. How Do You Survive? 🦖",
     "hook_line": "You're a baby tyrannosaur, no bigger than a small dog.",
     "kept_at_10pct": 1.1111,
-    "kept_at_50pct": 0.47369999999999995,
-    "kept_at_end": 0.3333,
-    "vs_similar_start": 0.42,
-    "vs_similar_end": 0.62,
+    "kept_at_50pct": 0.48479999999999995,
+    "kept_at_end": 0.3232,
+    "vs_similar_start": 0.41,
+    "vs_similar_end": 0.59,
     "biggest_drops": [
       {
         "at": 0.16,
-        "lost": 0.181,
+        "lost": 0.162,
         "line": "You run."
       },
       {
-        "at": 0.28,
-        "lost": 0.105,
-        "line": "rex had long, slim legs, built for speed."
+        "at": 0.35,
+        "lost": 0.096,
+        "line": "But your bite can't crush bone like an adult's."
       }
     ],
     "countdown": false,
@@ -577,21 +577,21 @@
   "Z5c8Kt8Br9Q": {
     "title": "Why Double Speed Means 4x Braking Distance 🚗",
     "hook_line": "Drive twice as fast, and your car needs four times as far to stop.",
-    "kept_at_10pct": 1.0741,
-    "kept_at_50pct": 0.46909999999999996,
-    "kept_at_end": 0.2469,
-    "vs_similar_start": 0.35,
-    "vs_similar_end": 0.48,
+    "kept_at_10pct": 1.0862,
+    "kept_at_50pct": 0.46549999999999997,
+    "kept_at_end": 0.2328,
+    "vs_similar_start": 0.38,
+    "vs_similar_end": 0.62,
     "biggest_drops": [
       {
-        "at": 0.27,
-        "lost": 0.136,
-        "line": "One is doing thirty kilometres an hour, the other sixty."
+        "at": 0.12,
+        "lost": 0.155,
+        "line": "Both of these cars brake hard at the same line."
       },
       {
-        "at": 0.12,
-        "lost": 0.123,
-        "line": "Both of these cars brake hard at the same line."
+        "at": 0.28,
+        "lost": 0.121,
+        "line": "One is doing thirty kilometres an hour, the other sixty."
       }
     ],
     "countdown": false,
@@ -600,21 +600,44 @@
   "WYNZ5UNtfjY": {
     "title": "Could A T. rex See You Standing Still? 🦖",
     "hook_line": "Standing still probably wouldn't hide you from a T.",
-    "kept_at_10pct": 1.2083,
-    "kept_at_50pct": 0.7167,
-    "kept_at_end": 0.5583,
-    "vs_similar_start": 0.56,
-    "vs_similar_end": 0.74,
+    "kept_at_10pct": 1.2838999999999998,
+    "kept_at_50pct": 0.7806000000000001,
+    "kept_at_end": 0.6,
+    "vs_similar_start": 0.57,
+    "vs_similar_end": 0.87,
     "biggest_drops": [
       {
         "at": 0.03,
-        "lost": 0.158,
+        "lost": 0.142,
         "line": "Standing still probably wouldn't hide you from a T."
       },
       {
-        "at": 0.16,
-        "lost": 0.15,
+        "at": 0.17,
+        "lost": 0.142,
         "line": "Scientists rebuilt its head and traced where each eye could look."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-11-30"
+  },
+  "tzljUTBCOUw": {
+    "title": "Why Rain Doubles Your Braking Distance 🌧️",
+    "hook_line": "On a wet road, your car can need at least twice as far to stop.",
+    "kept_at_10pct": 1.0393999999999999,
+    "kept_at_50pct": 0.3251,
+    "kept_at_end": 0.064,
+    "vs_similar_start": 0.21,
+    "vs_similar_end": 0.32,
+    "biggest_drops": [
+      {
+        "at": 0.23,
+        "lost": 0.153,
+        "line": "One on a dry road, one on a wet road."
+      },
+      {
+        "at": 0.11,
+        "lost": 0.133,
+        "line": "On a wet road, your car can need at least twice as far to stop."
       }
     ],
     "countdown": false,

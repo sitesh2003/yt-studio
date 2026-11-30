@@ -1,21 +1,22 @@
 {
   "summary": [
-    "Prioritize dinosaur and vehicle safety physics topics, as they consistently capture the highest view counts and healthy retention above 50%.",
-    "Open every script with a direct counter-intuitive negation or immediate stakes statement rather than a descriptive background fact.",
-    "Keep titles punchy and inquisitive, utilizing direct questions, emojis, or bold claims without sounding overly academic.",
-    "Ensure hook sentences drop the viewer directly into a scenario or tangible comparison (e.g., cars, teeth, weight) within the first three seconds.",
-    "Avoid dry scientific introductions or passive statements that prompt the YouTube Shorts swipe-away threshold to trigger under 45%."
+    "Prioritize high-performing dinosaur and automotive mechanics topics, as they consistently drive the highest view counts and viewer retention.",
+    "Draft titles that use direct, curiosity-inducing statements or relatable object comparisons (e.g., cars, teeth) rather than abstract scientific jargon.",
+    "Ensure the first sentence directly subverts a common assumption or creates an immediate physical dilemma to keep the stayed percentage above 50%.",
+    "Keep video durations tightly paced around 15 to 30 seconds to prevent drop-offs and maximize average view percentages.",
+    "Eliminate slow, descriptive introductions about general scientific background in favor of immediate, high-stakes personal or biological claims."
   ],
   "winning_hooks": [
     "The real T. rex probably couldn't run. Not even a jog.",
     "Drive twice as fast, and your car needs four times as far to stop.",
     "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "On a wet road, your car can need at least twice as far to stop."
+    "You're a baby tyrannosaur, no bigger than a small dog."
   ],
   "avoid": [
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-    "Right now, inside almost every cell of your body, there are tiny turbines spinning.",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals."
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that...",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Most James Webb images hold secrets.",
+    "That fresh farm salmon you bought is actually completely gray under its skin."
   ],
-  "next_experiment": "A/B test a dinosaur physics topic (e.g., T. rex bite force) with a direct negative hook ('Your bones wouldn't stand a chance against a T. rex') against an inquisitive hook ('How much pressure does a T. rex jaw create?') to isolate whether conflict or curiosity drives a higher stayed_pct."
+  "next_experiment": "A/B test two hooks on a new dinosaur topic: one hook framing the fact as a direct counter-intuitive statement ('T. rex couldn't bite through wood') versus one framing it as a physical comparison ('One T. rex jaw weighed as much as a grand piano')."
 }
