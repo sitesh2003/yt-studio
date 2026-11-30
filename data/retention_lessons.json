@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Keep hooks extremely concise and direct; hooks that waste words or describe trivial visual contexts (e.g., 'Drop an apple or a pear') suffer severe drops over 20-30% at the start.",
-    "Eliminate redundant scripting immediately; videos with repeated sentences or restated premises (like the guardrail video repeating the exact same impact line) suffer heavy viewer attrition.",
-    "Avoid unnecessary pauses, deliberate countdowns, or slow transition lines mid-video, as they consistently trigger sharp secondary drop-offs around the 30% to 50% marks.",
-    "Lead with high-contrast, counterintuitive biological or physical phenomena (e.g., Greenland sharks, tuna vs. cod meat) to consistently secure above-average start and end retention compared to typical YouTube shorts.",
-    "Ensure technical explanations progress forward without stalling; spending too much time on basic definitions rather than mechanics causes viewers to leave in large numbers past the 10% mark."
+    "Keep hooks concise and direct: data shows videos with short, high-impact statements (like the Greenland shark and tuna pieces) achieve strong start retention, whereas overly long background context or incomplete phrases lead to high early drop-offs.",
+    "Eliminate redundant phrasing: repetitions or rephrasing the same point immediately (seen in the guardrail and fruit float videos) cause sharp viewer loss around the 10% to 30% marks.",
+    "Deliver the core mechanism quickly: videos that dive straight into the scientific cause rather than delaying with setup (like the T. rex and tuna features) maintain high engagement through the 50% mark and end.",
+    "Avoid ambiguous or vague openers: hooks that lack immediate clarity or rely on filler words underperform compared to specific, curiosity-inducing statements tied directly to a tangible mystery.",
+    "Ensure mid-video pacing remains brisk: drops occurring around the 30% to 50% region correlate with slow explanations or pauses rather than continuous new information."
   ],
   "worst_moment_types": [
-    "Redundant text or repeating the exact same core premise twice in immediate succession",
-    "Deliberate countdown prompts or awkward pauses ('three, two, one') that break momentum",
-    "Slow, overly descriptive introductory setups that delay the core scientific mechanism",
-    "Abstract or overly generalized statements instead of immediate physical stakes"
+    "Repetitive phrasing or stating the exact same concept twice within the first few lines",
+    "Slow narrative setup or ambiguous introductory context before revealing the core premise",
+    "Pauses and artificial countdowns that stall the delivery of the explanation"
   ],
   "best_hook_types": [
-    "Extreme, hyper-specific biological contrasts (e.g., ancient Greenland sharks or divergent muscle types in fish)",
-    "Direct, high-stakes physiological mysteries that challenge common everyday assumptions",
-    "Bite-sized, punchy premises that immediately frame a counterintuitive physical truth without filler"
+    "Direct, high-contrast visual or biological comparisons (e.g., contrasting two familiar animals or objects with wildly different properties)",
+    "Short, punchy declarative statements that immediately challenge a common assumption or everyday experience"
   ],
-  "studied": "2026-11-29",
-  "videos": 26
+  "studied": "2026-11-30",
+  "videos": 27
 }

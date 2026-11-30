@@ -1,14 +1,15 @@
 {
-  "summary": "1. High-performing videos by views rely heavily on pop-culture comparisons like cars or dogs in both the title and hook to instantly contextualize scale. 2. High-stayed videos feature titles that directly challenge common assumptions or highlight hidden secrets using punchy, curiosity-inducing statements. 3. The opening sentence of high-stayed content immediately subverts expectations or drops a jarring physical fact without any introductory fluff. 4. Bottom-tier videos suffer from abstract scientific framing and lack a relatable physical anchor in the first three seconds, leading to immediate swipe-aways. 5. High view-count videos heavily skew toward engaging prehistoric or automotive topics, whereas niche astrophysical or biological topics fail to break out past initial impressions.",
+  "summary": "1. Prioritize dinosaur, everyday physics, and human biology topics over obscure scientific discoveries because they drive high view counts.\n2. Keep the first sentence direct and absolute by debunking a common myth or stating a surprising physical reality immediately.\n3. Design titles with high curiosity gaps or direct questions using emojis to capture attention in the feed.\n4. Avoid long, complex scientific explanations in the hook, as they lead to higher swipe-away rates and lower overall reach.\n5. Maintain video pacing and content structure that naturally encourages viewers to stay past the critical initial seconds.",
   "winning_hooks": [
+    "The real T. rex probably couldn't run. Not even a jog.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "You're a baby tyrannosaur, no bigger than a small dog."
+    "Your eyes are leaking right now, and your brain is hiding it.",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Starting hooks with broad historical setup or academic phrases like 'Pluto seemed like our solar system's edge'.",
-    "Using generic, non-comparative titles that fail to hook casual scrollers with a relatable scale object.",
-    "Relying on complex anatomical or astronomical terminology in the first sentence before establishing a physical stake."
+    "Starting with long historical or contextual background sentences like 'Pluto seemed like our solar system's edge...'",
+    "Using vague, low-stakes questions in the hook instead of definitive statements",
+    "Selecting niche topics without a direct, relatable physical comparison"
   ],
-  "next_experiment": "Test two distinct hooks for a new dinosaur video: Hook A using a direct car-weight comparison in the title and first sentence, versus Hook B using a generic historical timeline approach, while holding duration and topic constant."
+  "next_experiment": "Test two distinct hooks on a new dinosaur physics video: one using a direct negative debunking statement versus one using a direct numerical comparison question."
 }
