@@ -1,20 +1,19 @@
 {
   "lessons": [
-    "Start the hook with a direct, surprising physical action or counter-intuitive mechanism rather than abstract context; hooks describing concrete sensory contradictions (like 'cold water fails against spicy food' or 'fresh pineapple is eating you back') retain well above 1.0 at 10%.",
-    "Avoid repeating the exact same phrasing or stating the obvious premise across consecutive sentences, as seen in the guardrail video where repeating 'Instead of impaling your vehicle...' caused heavy drop-offs.",
-    "Avoid unnecessary slow pacing, artificial pauses, or meta-commentary like 'Pause and guess...' immediately after the hook, which triggers high audience loss.",
-    "Eliminate empty setup lines or overly broad throat-clearing statements in the opening seconds; titles and hooks that immediately jump into the specific scientific mechanism hold audience attention far better."
+    "Keep hooks concise and direct: the top-performing Green shark and Kuiper Belt videos feature punchy premises that immediately contextualize scale without filler.",
+    "Eliminate redundant phrasing: videos with repetitive explanations (such as Highway Guardrails repeating 'Instead of impaling your vehicle') experience sharp early drop-offs.",
+    "Avoid meta-pauses and countdown calls: explicit prompts like 'Pause and guess... three, two, one' correlate with increased drop-offs compared to seamless narrative flow.",
+    "Ground scientific mechanisms instantly: videos that delay core explanations behind vague setups (like the potato and finger pruning videos) struggle significantly past the 50% mark."
   ],
   "worst_moment_types": [
-    "Redundant or duplicate lines repeating the exact same point",
-    "Slow pacing and awkward pauses or interactive guesses ('Pause and guess...')",
-    "Abstract framing or definitions before getting to the actual science"
+    "Redundant or repeated lines of dialogue",
+    "Slow-paced setup sentences before revealing the core mechanism",
+    "Explicit countdowns and pause-for-guess prompts"
   ],
   "best_hook_types": [
-    "Sensory contradictions ('fresh pineapple is eating you back')",
-    "Counter-intuitive physical truths ('cold water fails against spicy food')",
-    "Immediate stakes and extreme visual comparisons ('older than the United States')"
+    "Direct statements of extreme scale or counter-intuitive biological facts",
+    "Concise premises that contrast two familiar things with unexpected differences"
   ],
-  "studied": "2026-11-30",
+  "studied": "2026-12-01",
   "videos": 28
 }

@@ -20,7 +20,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "a8Kooq5Sswk": {
     "title": "Why Onions Make You Cry",
@@ -43,7 +43,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "yF1Dj5F1icM": {
     "title": "Why Cold Water Fails Against Spicy Food 🌶️🥛",
@@ -319,7 +319,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "nnxCKv3odg4": {
     "title": "Why Car Windshields Have Black Dots 🤔",
@@ -365,7 +365,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "qAcYz-fodfU": {
     "title": "How 400 Degree Foil Stays Safe 🤔",
@@ -434,7 +434,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "omCteTHNw_Q": {
     "title": "What Actually Happens When Your Leg Falls Asleep",
@@ -457,7 +457,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "ZBu29NHzbYo": {
     "title": "Why Scientists Missed an Outer Kuiper Belt 🤯",
@@ -480,7 +480,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
@@ -503,7 +503,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "DZJ8Lw4NZhc": {
     "title": "How Hard Could A T. rex Bite? 🦖",
@@ -526,7 +526,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "vfAuBGc5cVA": {
     "title": "Why Cars Are Built To Crumple 🚗",
@@ -549,15 +549,15 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "z0CKlJTp69A": {
     "title": "You're A Baby T. rex. How Do You Survive? 🦖",
     "hook_line": "You're a baby tyrannosaur, no bigger than a small dog.",
-    "kept_at_10pct": 1.1111,
-    "kept_at_50pct": 0.48479999999999995,
-    "kept_at_end": 0.3232,
-    "vs_similar_start": 0.41,
+    "kept_at_10pct": 1.1117,
+    "kept_at_50pct": 0.48729999999999996,
+    "kept_at_end": 0.3249,
+    "vs_similar_start": 0.42,
     "vs_similar_end": 0.59,
     "biggest_drops": [
       {
@@ -567,12 +567,12 @@
       },
       {
         "at": 0.35,
-        "lost": 0.096,
+        "lost": 0.097,
         "line": "But your bite can't crush bone like an adult's."
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "Z5c8Kt8Br9Q": {
     "title": "Why Double Speed Means 4x Braking Distance 🚗",
@@ -595,7 +595,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "WYNZ5UNtfjY": {
     "title": "Could A T. rex See You Standing Still? 🦖",
@@ -618,7 +618,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   },
   "tzljUTBCOUw": {
     "title": "Why Rain Doubles Your Braking Distance 🌧️",
@@ -641,6 +641,6 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-11-30"
+    "checked": "2026-12-01"
   }
 }
