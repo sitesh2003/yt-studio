@@ -1,15 +1,14 @@
 {
-  "summary": "1. High-stayed videos (>64% stayed_pct) use short, punchy Hinglish titles ending with a single clear emoji rather than English-only titles. 2. Winning hooks start immediately with a direct provocative fact ('जो car crash...') or a vivid mental image using 'Socho...' ('सोचो, तुम्हारे दांतों पर...'), whereas low-stayed videos use verbose intro statements. 3. Topic framing that compares dinosaur power/weight directly to cars or everyday driving physics consistently yields 65-69% retention. 4. Video duration around 11-17 seconds drastically outperforms long-form Shorts (40-53s) which collapse below 37% stayed_pct. 5. Pure English titles and English/Roman script hooks fail to retain audiences on this channel, dropping stayed_pct as low as 6.7%.",
+  "summary": "1. Write titles and script hooks in conversational Devanagari Hindi with key English words rather than pure Romanized Hinglish or overly formal textbook Hindi. 2. Craft titles as direct single-sentence questions ending with a relevant emoji (e.g., 'T. rex का Bite कितना ताकतवर था? 🦖'). 3. Open the video immediately in sentence one with a counter-intuitive statement or a vivid visual scale comparison using everyday objects (e.g., stacking 3 cars on teeth). 4. Target video durations that result in 11 to 16-second average view durations, as longer standard-length videos (40-50s) see stayed rates drop below 38%. 5. Never start with passive background setups like 'Scientists discovered...' or general descriptions which trigger immediate swipes.",
   "winning_hooks": [
-    "Start immediately with 'Socho...' (Imagine...) paired with a relatable physical scale (e.g., 'Socho, tumhare daanton par 3 choti cars...').",
-    "State a counter-intuitive physical rule in under 10 words (e.g., 'Jo car crash mein pichak jaati hai, wo tumhein zyada bachati hai').",
-    "Ask a direct question that compares an extinct creature to modern technology (e.g., 'Kya Apatosaurus ki poonch aawaaz se tez chalti thi?')."
+    "Counter-intuitive statement starting with the payoff: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
+    "Vivid, scalable visual analogy: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।'",
+    "Direct, practical scenario callout: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।'"
   ],
   "avoid": [
-    "Do not use full English titles like 'Why Your Smoke Detector Is Radioactive' or generic topic titles without emojis.",
-    "Do not write long setup sentences exceeding 15 words before making the point.",
-    "Do not produce scripts over 40 seconds long until retention on shorter formats exceeds 70%.",
-    "Avoid abstract chemistry/engineering topics (like runway hydroplaning or radioactive decay) that lack direct sensory or relatable comparisons."
+    "Romanized English/Hinglish scripted hooks ('Kuch everyday objects mein secretly radioactive materials hote hain...')",
+    "Formal academic or passive phrasing ('डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
+    "Long-winded narrative intros that delay the core visual focus past the 2-second mark"
   ],
-  "next_experiment": "Test identical 15-second dinosaur comparison scripts using a 'Socho...' hook vs a direct question hook to determine if hypothetical scenario phrasing beats direct questions for initial swipe-away reduction."
+  "next_experiment": "A/B test a short ~15-second script against a ~45-second script using the exact same Devanagari hook and title format to isolate the effect of video length on feed stayed_pct."
 }
