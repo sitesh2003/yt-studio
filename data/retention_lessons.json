@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Keep hooks concise and direct: the top-performing Green shark and Kuiper Belt videos feature punchy premises that immediately contextualize scale without filler.",
-    "Eliminate redundant phrasing: videos with repetitive explanations (such as Highway Guardrails repeating 'Instead of impaling your vehicle') experience sharp early drop-offs.",
-    "Avoid meta-pauses and countdown calls: explicit prompts like 'Pause and guess... three, two, one' correlate with increased drop-offs compared to seamless narrative flow.",
-    "Ground scientific mechanisms instantly: videos that delay core explanations behind vague setups (like the potato and finger pruning videos) struggle significantly past the 50% mark."
+    "Avoid starting scripts with abrupt or truncated titles/fragment sentences (like 'The real T.' or 'One T.'), which correlate with lower start retention (~0.34 vs_similar_start) compared to complete, compelling premise hooks.",
+    "Eliminate mid-video slow explanations, pauses, or obvious guessing prompts (e.g., 'Pause and guess...', 'three, two, one'), which directly trigger viewer drop-offs ranging from 8% to 17% in the middle of the video.",
+    "Do not rely on countdown gimmicks to save retention; videos marked with countdowns span both high and low performing tiers, meaning the core narrative pacing matters more than artificial pacing devices.",
+    "Keep initial conceptual transitions tight; the highest-retention videos (such as the Greenland shark or T. rex vision videos, reaching >1.2 at 10% and >0.5 at start) maintain immediate narrative momentum without filler words in the first 10-20%."
   ],
   "worst_moment_types": [
-    "Redundant or repeated lines of dialogue",
-    "Slow-paced setup sentences before revealing the core mechanism",
-    "Explicit countdowns and pause-for-guess prompts"
+    "Abrupt sentence fragments or cut-off introductory hook lines that fail to establish a clear context",
+    "Mid-script slowdowns featuring explicit guessing pauses or countdown prompts",
+    "Dry academic clarifications or repetitive restatements of a premise that stall momentum"
   ],
   "best_hook_types": [
-    "Direct statements of extreme scale or counter-intuitive biological facts",
-    "Concise premises that contrast two familiar things with unexpected differences"
+    "Direct, surprising scientific premise statements that challenge common assumptions (e.g., about foods, animals, or physics)",
+    "Intriguing contextual questions or vivid physical sensations that connect immediately to everyday life"
   ],
   "studied": "2026-12-01",
-  "videos": 28
+  "videos": 29
 }

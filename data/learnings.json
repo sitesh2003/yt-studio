@@ -1,15 +1,17 @@
 {
-  "summary": "High-stayed videos (52%-59% stayed) open with a direct, surprising claim or punchline in under 12 words (e.g., 'The real T. rex probably couldn't run'), whereas low-stayed videos (24%-36% stayed) waste seconds on slow setup, background narrative, or vague teasing ('Fossilized bones can last millions...'). High-performing titles frame content as direct head-to-head comparisons or relatable daily physics ('Could A T. rex Outrun Your Car?', 'Why Cars Are Built To Crumple') using visual emojis. Low-performing videos cover passive scientific news or niche mechanics (James Webb, Kuiper Belt, Guardrail boxes) lacking immediate human relevance. High-stayed videos immediately connect two familiar concepts in sentence 1 (e.g., T. rex + running/cars or driving speed + distance), driving immediate curiosity before the user swipes. Longer explanations (>30s duration) consistently drop stayed_pct below 45% unless the topic has extreme initial novelty.",
+  "summary": "1. Titles must be concise question/concept headlines (under 8 words) formatted in Title Case with exactly one emoji at the end, avoiding long news-style headlines. 2. Topic selection must blend famous iconic subjects (e.g., T. rex, driving physics) with relatable everyday scale (cars, small dogs, braking distances) rather than abstract niche science (Kuiper belt, guardrails, pond physics). 3. The first sentence hook must deliver an instant provocative statement or vivid comparison within 10 words, avoiding setup background fluff. 4. Video duration must stay strictly under 25 seconds; videos over 30 seconds show severe drop-offs in stayed percentage (dropping to 24-44%). 5. Second-person framing ('You're a baby tyrannosaur...') and active present-tense claims ('Your eyes are leaking right now...') generate the highest retention compared to passive storytelling.",
   "winning_hooks": [
-    "State a bold counter-intuitive fact in the very first 8 words (e.g., 'The real T. rex probably couldn't run. Not even a jog.').",
-    "Use direct second-person immediate stakes (e.g., 'You're a baby tyrannosaur, no bigger than a small dog.').",
-    "Pair everyday action with an extreme physical outcome in sentence one (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')."
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Preamble hooks that set context before the point (e.g., 'Fossilized bones can last millions of years...').",
-    "Vague mystery statements without a specific concrete object (e.g., 'Most James Webb images hold secrets.').",
-    "Hypothetical scenario setups that delay the core fact (e.g., 'Your car swerves off the highway right toward...').",
-    "Passive news topics like Kuiper belt extensions or guardrail box mechanics that lack direct everyday impact."
+    "Wordy preamble hooks that set up context before the point (e.g., 'Fossilized bones can last millions of years, but...').",
+    "Niche engineering/astronomy topics lacking relatable daily anchors (e.g., Kuiper Belt, Guardrail end boxes, Farmed salmon meat).",
+    "Overly long titles over 10 words without clean emoji visual markers.",
+    "Video durations exceeding 30 seconds that degrade stayed percentage below 50%."
   ],
-  "next_experiment": "Test 'Direct Fact Hook' vs 'Hypothetical Hook' on the exact same topic: Video A starts with 'A gorilla could bench press a pickup truck.' vs Video B starting with 'If you fought a gorilla in the gym...'; measure stayed_pct difference."
+  "next_experiment": "A/B test video duration and hook style on the same topic (e.g., 'Could a Megalodon Swallow a Car? 🦈'): Version A uses an 18-second script with an immediate direct comparison hook ('A Megalodon could swallow a smart car whole in one gulp.'), while Version B uses a 34-second script with a context-setting hook."
 }

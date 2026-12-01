@@ -301,20 +301,20 @@
   "3HaBsuVSlmA": {
     "title": "Why Highway Guardrails Have Heavy End Boxes 🤯",
     "hook_line": "Your car swerves off the highway right toward a steel guardrail.",
-    "kept_at_10pct": 1.0273999999999999,
-    "kept_at_50pct": 0.3014,
-    "kept_at_end": 0.1233,
+    "kept_at_10pct": 1.0270000000000001,
+    "kept_at_50pct": 0.2973,
+    "kept_at_end": 0.1216,
     "vs_similar_start": 0.31,
     "vs_similar_end": 0.3,
     "biggest_drops": [
       {
-        "at": 0.14,
-        "lost": 0.288,
-        "line": "Instead of impaling your vehicle, your car hits a heavy steel box on the end of the rail."
+        "at": 0.13,
+        "lost": 0.284,
+        "line": "Your car swerves off the highway right toward a steel guardrail."
       },
       {
         "at": 0.28,
-        "lost": 0.123,
+        "lost": 0.122,
         "line": "Instead of impaling your vehicle, your car hits a heavy steel box on the end of the rail."
       }
     ],
@@ -485,20 +485,20 @@
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
     "hook_line": "The real T.",
-    "kept_at_10pct": 1.1855,
-    "kept_at_50pct": 0.6827,
-    "kept_at_end": 0.5065,
+    "kept_at_10pct": 1.1852,
+    "kept_at_50pct": 0.6815000000000001,
+    "kept_at_end": 0.5056,
     "vs_similar_start": 0.53,
     "vs_similar_end": 0.87,
     "biggest_drops": [
       {
         "at": 0.11,
-        "lost": 0.197,
+        "lost": 0.196,
         "line": "It weighed about eight tonnes."
       },
       {
         "at": 0.23,
-        "lost": 0.067,
+        "lost": 0.069,
         "line": "Scientists rebuilt it in a computer, bone by bone and muscle by muscle, then asked it to sprint."
       }
     ],
@@ -508,20 +508,20 @@
   "DZJ8Lw4NZhc": {
     "title": "How Hard Could A T. rex Bite? 🦖",
     "hook_line": "One T.",
-    "kept_at_10pct": 1.0717,
-    "kept_at_50pct": 0.3262,
-    "kept_at_end": 0.147,
+    "kept_at_10pct": 1.0712000000000002,
+    "kept_at_50pct": 0.32380000000000003,
+    "kept_at_end": 0.1459,
     "vs_similar_start": 0.34,
     "vs_similar_end": 0.64,
     "biggest_drops": [
       {
         "at": 0.18,
-        "lost": 0.24,
+        "lost": 0.238,
         "line": "Scientists rebuilt its jaw muscles from its closest living relatives, crocodiles and birds."
       },
       {
         "at": 0.35,
-        "lost": 0.086,
+        "lost": 0.085,
         "line": "Their estimate: up to thirty-four thousand five hundred newtons at the back teeth."
       }
     ],
@@ -577,20 +577,20 @@
   "Z5c8Kt8Br9Q": {
     "title": "Why Double Speed Means 4x Braking Distance 🚗",
     "hook_line": "Drive twice as fast, and your car needs four times as far to stop.",
-    "kept_at_10pct": 1.0862,
-    "kept_at_50pct": 0.46549999999999997,
-    "kept_at_end": 0.2328,
-    "vs_similar_start": 0.38,
-    "vs_similar_end": 0.62,
+    "kept_at_10pct": 1.0791,
+    "kept_at_50pct": 0.48200000000000004,
+    "kept_at_end": 0.223,
+    "vs_similar_start": 0.37,
+    "vs_similar_end": 0.58,
     "biggest_drops": [
       {
         "at": 0.12,
-        "lost": 0.155,
+        "lost": 0.144,
         "line": "Both of these cars brake hard at the same line."
       },
       {
-        "at": 0.28,
-        "lost": 0.121,
+        "at": 0.25,
+        "lost": 0.108,
         "line": "One is doing thirty kilometres an hour, the other sixty."
       }
     ],
@@ -600,20 +600,20 @@
   "WYNZ5UNtfjY": {
     "title": "Could A T. rex See You Standing Still? 🦖",
     "hook_line": "Standing still probably wouldn't hide you from a T.",
-    "kept_at_10pct": 1.2838999999999998,
-    "kept_at_50pct": 0.7806000000000001,
-    "kept_at_end": 0.6,
+    "kept_at_10pct": 1.2682,
+    "kept_at_50pct": 0.7877,
+    "kept_at_end": 0.5866,
     "vs_similar_start": 0.57,
-    "vs_similar_end": 0.87,
+    "vs_similar_end": 0.85,
     "biggest_drops": [
       {
         "at": 0.03,
-        "lost": 0.142,
+        "lost": 0.151,
         "line": "Standing still probably wouldn't hide you from a T."
       },
       {
-        "at": 0.17,
-        "lost": 0.142,
+        "at": 0.18,
+        "lost": 0.123,
         "line": "Scientists rebuilt its head and traced where each eye could look."
       }
     ],
@@ -623,21 +623,44 @@
   "tzljUTBCOUw": {
     "title": "Why Rain Doubles Your Braking Distance 🌧️",
     "hook_line": "On a wet road, your car can need at least twice as far to stop.",
-    "kept_at_10pct": 1.0393999999999999,
-    "kept_at_50pct": 0.3251,
-    "kept_at_end": 0.064,
+    "kept_at_10pct": 1.0392000000000001,
+    "kept_at_50pct": 0.3235,
+    "kept_at_end": 0.0637,
     "vs_similar_start": 0.21,
     "vs_similar_end": 0.32,
     "biggest_drops": [
       {
-        "at": 0.23,
-        "lost": 0.153,
-        "line": "One on a dry road, one on a wet road."
+        "at": 0.14,
+        "lost": 0.157,
+        "line": "Both of these cars brake at fifty kilometres an hour."
       },
       {
-        "at": 0.11,
-        "lost": 0.133,
-        "line": "On a wet road, your car can need at least twice as far to stop."
+        "at": 0.53,
+        "lost": 0.098,
+        "line": "Braking works by grip between the tyre and the road, and water gets in between and cuts that grip."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-01"
+  },
+  "rY4YZhgYYGE": {
+    "title": "How Strong Were T. rex's Tiny Arms? 🦖",
+    "hook_line": "Those tiny T.",
+    "kept_at_10pct": 1.1606999999999998,
+    "kept_at_50pct": 0.5893,
+    "kept_at_end": 0.3393,
+    "vs_similar_start": 0.46,
+    "vs_similar_end": 0.64,
+    "biggest_drops": [
+      {
+        "at": 0.34,
+        "lost": 0.161,
+        "line": "Scientists worked it out from the arm bones and the marks where its biceps attached."
+      },
+      {
+        "at": 0.16,
+        "lost": 0.143,
+        "line": "That's like lifting three grown adults with one small arm."
       }
     ],
     "countdown": false,
