@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Use direct second-person interactive scenarios ('सोचो, तुम...') to drive initial rewatches: Hooks putting the viewer in a roleplay or imagination prompt yielded the highest 10% retention (1.04x to 1.11x) and top vs_similar_start ( up to 0.40).",
-    "Avoid launching into historical dates and technical methodology early: The biggest drop in the dataset occurred at 12% in Video 8 (-36.0%) when introducing 1997 vs 2022 computer modeling details.",
-    "Deliver counter-intuitive facts rapidly rather than step-by-step physics explanations: Car physics topics with long explanatory text blocks underperformed (vs_similar_start of 0.18 across videos 2, 3, and 6), whereas surprising stats like T. rex arm strength reached vs_similar_end of 0.68.",
-    "Trim heavy anatomical and mathematical breakdowns: Early drops occurred when delving into jaw muscle anatomy (-22.9% at 23% in Video 2) or bone force calculations (-17.3% at 10% in Video 1).",
-    "Keep hooks concise: Single short setup lines retained viewers better than multi-sentence script dumps crammed into the hook field (Video 6 had vs_similar_start of only 0.18)."
+    "Start with high-stakes hypotheticals or direct comparisons involving familiar objects like cars and teeth to secure above 1.0 retention at 10%.",
+    "Avoid immediate multi-step factual exposition early on, as drops of up to 36% occur when complex historical data or model corrections are introduced too fast.",
+    "Keep explanations concise and punchy; secondary drops heavily cluster around the 25% to 41% video marks when pacing drags or technical jargon increases.",
+    "Do not rely on countdown gimmicks or slow pacing, as all analyzed videos lack countdowns yet heavily penalize dense exposition mid-way through.",
+    "Structure scripts to maintain strong narrative momentum through the end; videos with higher ending benchmarks (like 0.49 and 0.68 vs similar) successfully sustain engagement past the 50% mark."
   ],
   "worst_moment_types": [
-    "Historical model dates and academic timeline context (e.g., '1997 model vs 2022 study')",
-    "Dense anatomical explanations (e.g., jaw muscles of crocodiles/birds, muscle attachment points)",
-    "Textbook physics namedropping without rapid visual payoff (e.g., Newton's second law explanations)",
-    "Unsegmented long explanations starting immediately after the first line"
+    "Dense technical clarifications immediately following the hook",
+    "Slow historical revisions of scientific models",
+    "Over-explaining physical forces with too many numerical statistics in a single sentence"
   ],
   "best_hook_types": [
-    "Interactive roleplay/survival scenarios ('Imagine you are a baby T. rex, how do you survive?')",
-    "Shocking strength comparison questions ('T. rex small arms lifting 200kg / 3 adult humans')",
-    "Myth-busting visual scenarios ('If you stand completely still, can T. rex still see you?')"
+    "Shocking physical capability comparisons using everyday items (cars, body weight multipliers)",
+    "Immersive second-person survival scenarios ('Imagine you are...')",
+    "Direct contrarian challenges to common myths ('What if standing still doesn't work?')"
   ],
   "studied": "2026-12-01",
   "videos": 8
