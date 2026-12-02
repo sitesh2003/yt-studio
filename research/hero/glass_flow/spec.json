@@ -8,7 +8,7 @@
       "overlay": "label",
       "lens": 30,
       "look": "v2",
-      "mode": "window",
+      "mode": "crown",
       "label": [
         "NOT FLOWING",
         "old glass is solid"
@@ -78,28 +78,13 @@
     },
     {
       "kind": "dy_glass",
-      "overlay": "label",
-      "lens": 30,
-      "look": "v2",
-      "mode": "window",
-      "label": [
-        "THICK EDGE",
-        "not always at the bottom"
-      ],
-      "source": "DoITPoMS, University of Cambridge",
-      "seconds": 5.366,
-      "render_seconds": 6.104,
-      "event_seconds": 5.366
-    },
-    {
-      "kind": "dy_glass",
       "overlay": "none",
       "lens": 30,
       "look": "v2",
       "mode": "window",
-      "seconds": 5.04,
-      "render_seconds": 8.91,
-      "event_seconds": 5.04
+      "seconds": 5.966,
+      "render_seconds": 6.704,
+      "event_seconds": 5.966
     }
   ]
 }

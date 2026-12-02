@@ -82,32 +82,17 @@
     },
     {
       "kind": "dy_straw",
-      "overlay": "label",
-      "lens": 24,
-      "look": "v2",
-      "mode": "tall",
-      "label": [
-        "3 STOREYS",
-        "then it stops"
-      ],
-      "seconds": 4.199,
-      "render_seconds": 4.299,
-      "event_seconds": 3.206
-    },
-    {
-      "kind": "dy_straw",
       "overlay": "none",
       "lens": 30,
       "look": "v2",
       "mode": "sip",
       "rise": 8.5,
-      "seconds": 7.331,
-      "render_seconds": 7.431,
-      "event_seconds": 4.82
+      "seconds": 4.799,
+      "render_seconds": 4.899,
+      "event_seconds": 3.806
     }
   ],
   "hi_labels": {
-    "3 STOREYS": "3 मंज़िल",
     "AIR PRESSURE": "हवा का दबाव",
     "LOWER PRESSURE": "कम दबाव",
     "THE PUSH": "धक्का",
@@ -116,7 +101,6 @@
     "inside the straw": "स्ट्रॉ के अंदर",
     "the air pushes": "हवा धकेलती है",
     "the ceiling for water": "पानी की ऊपरी सीमा",
-    "then it stops": "फिर रुक जाता है",
     "~10 tonnes per m²": "हर m² पर ~10 टन",
     "~10.3 m": "~10.3 m"
   }

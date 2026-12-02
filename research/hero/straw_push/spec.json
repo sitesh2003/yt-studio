@@ -82,28 +82,14 @@
     },
     {
       "kind": "dy_straw",
-      "overlay": "label",
-      "lens": 24,
-      "look": "v2",
-      "mode": "tall",
-      "label": [
-        "3 STOREYS",
-        "then it stops"
-      ],
-      "seconds": 3.206,
-      "render_seconds": 4.299,
-      "event_seconds": 3.206
-    },
-    {
-      "kind": "dy_straw",
       "overlay": "none",
       "lens": 30,
       "look": "v2",
       "mode": "sip",
       "rise": 8.5,
-      "seconds": 4.82,
-      "render_seconds": 7.431,
-      "event_seconds": 4.82
+      "seconds": 3.806,
+      "render_seconds": 4.899,
+      "event_seconds": 3.806
     }
   ]
 }

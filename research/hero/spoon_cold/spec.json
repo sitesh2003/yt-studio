@@ -8,7 +8,7 @@
       "overlay": "label",
       "lens": 30,
       "look": "v2",
-      "mode": "touch",
+      "mode": "heat",
       "label": [
         "SAME TEMPERATURE",
         "both at room temperature"
@@ -61,10 +61,10 @@
       "overlay": "label",
       "lens": 30,
       "look": "v2",
-      "mode": "heat",
+      "mode": "touch",
       "label": [
-        "WOOD",
-        "heat stays near your skin"
+        "SAME REASON",
+        "the hot metal bench"
       ],
       "seconds": 2.914,
       "render_seconds": 4.273,
@@ -72,27 +72,13 @@
     },
     {
       "kind": "dy_spoon",
-      "overlay": "label",
-      "lens": 30,
-      "look": "v2",
-      "mode": "touch",
-      "label": [
-        "SAME REASON",
-        "the hot metal bench"
-      ],
-      "seconds": 3.463,
-      "render_seconds": 5.276,
-      "event_seconds": 3.463
-    },
-    {
-      "kind": "dy_spoon",
       "overlay": "none",
       "lens": 30,
       "look": "v2",
       "mode": "heat",
-      "seconds": 5.3,
-      "render_seconds": 7.073,
-      "event_seconds": 5.3
+      "seconds": 4.063,
+      "render_seconds": 5.876,
+      "event_seconds": 4.063
     }
   ]
 }
