@@ -1,20 +1,19 @@
 {
   "lessons": [
-    "Put the viewer directly in the story using second-person hypothetical hooks ('Socho, tum...'), which drove the highest 10% retention (up to 1.053) and strong end retention.",
-    "Highlight surprising counter-intuitive facts early (e.g., T. rex's tiny arms lifting 200kg yielded the top overall video with vs_similar_end of 0.69).",
-    "Avoid front-loading heavy technical metrics or date chronologies; the Apatosaurus tail video lost 36.1% at 12% when citing historical computer models and dates.",
-    "Keep physics explanations brief and grounded in direct visual comparisons rather than abstract laws (stating Newton's second law directly led to steep drop-offs).",
-    "End videos with open curiosity questions or punchy hooks to maximize rewatches and end retention above 0.20."
+    "Use direct viewer roleplay ('Socho, tum...') in the hook to drive early retention—videos with second-person scenarios scored highest at 10% (up to 1.117) and beat benchmark starts (up to 0.41).",
+    "Avoid dumping historical dates or research years early in the script—mentioning '1997 computer model' at 12% caused the single biggest drop across all videos (-36.1%).",
+    "Keep hook copy concise instead of jamming full scientific explanations into the first sentence—videos with giant text-block hooks (e.g., Rain/Braking, Car Crash) scored low vs. similar videos at start (0.18).",
+    "Structure videos around a single vivid question rather than contradictory expert estimates—debating conflicting scientific studies on weight/estimates mid-video led to steep secondary drops (up to -13.3%).",
+    "End videos with high-retention payoff questions or relatable scale comparisons—the top performing video ('T. rex small arms') retained 21.75% at end (vs_similar_end 0.69) by keeping visual comparisons simple."
   ],
   "worst_moment_types": [
-    "Dense technical data dumps (e.g., exact Newton force numbers, complex anatomical calculations)",
-    "Historical timelines and date-based study comparisons (e.g., comparing 1997 vs 2022 computer models)",
-    "Long unbroken text explanations without immediate visual payoff or question beats"
+    "Historical citation dates and research paper references delivered early in the video.",
+    "Overly dense, multi-sentence text walls in the hook summarizing the whole scientific law upfront.",
+    "Conflicting scientific estimates and study debates that stall narrative momentum."
   ],
   "best_hook_types": [
-    "Second-person immersive roleplay ('Socho, tum... / What if you were...')",
-    "Counter-intuitive questions about famous dinosaur traits (e.g., strength of small arms, eyesight vision limit)",
-    "Direct relatable comparisons between everyday objects (cars) and prehistoric capabilities"
+    "Direct viewer roleplay prompts ('Socho, tum...') framing the viewer as the subject.",
+    "Vivid, short comparative stakes visualizer (e.g., small arms lifting 3 humans / 200kg)."
   ],
   "studied": "2026-12-02",
   "videos": 9
