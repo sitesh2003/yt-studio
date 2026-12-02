@@ -185,8 +185,8 @@ def shot_glass(cam, tgt):
                     bonds.append([(tuple(mid), 0.06), (tuple(q), 0.06)])
         _tubes("bonds", bonds, bond, empty("B"), res=3)
         area_light((-6, -16, 20), (0, 0, 8.6), 2500, (1, 0.95, 0.9), 16)
-        key_loc(cam, [(1, (0, -24, 10.4)), (N, (0, -21, 10.4))])   # aim above centre: the lattices sit below the title labels
-        key_loc(tgt, [(1, (0, 0, 10.4))])
+        key_loc(cam, [(1, (0, -28, 11.4)), (N, (0, -26, 11.4))])   # aim above centre and stay back: the dolly-in pushed the
+        key_loc(tgt, [(1, (0, 0, 11.4))])                           # crystal into the title labels (02 Dec contact sheet)
         smooth(cam)
         cam.data.dof.aperture_fstop = 16.0
         bloom(0.4, 0.85)
