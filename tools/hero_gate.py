@@ -176,10 +176,14 @@ elif stage == "video":
     key = lambda t: re.sub(r"[^a-z]", "", t.lower()) or t.strip("।,.?!-")
     heard = [key(w["text"]) for w in words]
     j = 0
+    from agents.voice import clean
+    # 02 Dec 2026: same search as timings.py - start near where the scene SHOULD begin, or a scene's opening words
+    # that also occur one scene earlier ("glass is a liquid" / "Glass is a solid") are found too early
+    written = [len(clean(sc["narration"]).split()) for sc in script["scenes"]]
     for k, sc in enumerate(script["scenes"]):
-        from agents.voice import clean
         want = [key(t) for t in clean(sc["narration"]).split()[:3]]
-        for i in range(j, len(heard)):
+        expect = int(sum(written[:k]) * len(heard) / max(1, sum(written)))
+        for i in range(max(j, expect - 4), len(heard)):
             if heard[i:i + 3] == want:
                 lag = scenes[k][0] - (0 if k == 0 else words[i]["start"])
                 (notes if abs(lag) <= 0.25 else fails).append(f"cut {k + 1} is {lag:+.2f} s from its first word")
