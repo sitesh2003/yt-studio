@@ -1,16 +1,14 @@
 {
-  "summary": "1. High-performing videos heavily feature localized or relatable vehicle/dinosaur comparisons in Hindi, driving stayed_pct above 65%. 2. The top third by views achieve 1,300+ views consistently because their titles use direct questions ending with emojis. 3. High-stayed hooks instantly state a vivid counterintuitive scenario rather than asking dry academic questions. 4. Videos with lower views suffer from English-heavy mixed phrasing or overly academic phrasing, causing early swipe-aways. 5. Keep runtime optimized and drop introductory throat-clearing to secure an initial retention rate above 65%.",
+  "summary": "1. High-stayed videos (65-69%) consistently use Devnagari Hindi titles paired with single-concept curiosity questions about Cars or Dinosaurs.\n2. Winning opening sentences immediately create a vivid physical comparison (e.g., '3 small cars stacked on your teeth') rather than asking generic background questions.\n3. Abstract technical topics (radiation, airport runway grooving, fridge leftovers) and English titles collapse retention, dropping stayed_pct below 38% and views under 100.\n4. Starting the script with 'Socho' (Imagine) combined with extreme size/force scale yields the highest view counts and retention (>66% stayed).\n5. Videos under 20 seconds focused strictly on Car/Dino physics outperform longer ~40-50s explanatory videos by over 10x in view volume.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "Start with direct, counter-intuitive visual assertions: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
+    "Use scale-comparison visualization: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।'",
+    "Ask highly specific, action-driven physics questions in Devnagari Hindi: 'क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी? 🦕'"
   ],
   "avoid": [
-    "Using Hinglish or code-mixed sentences with Latin script elements (e.g., 'Tumhare ghar ke smoke detector ke andar...')",
-    "Starting with generic background explanations or scientific definitions",
-    "Asking overly long, textbook-style rhetorical questions that lack an immediate mental image",
-    "Titles that fail to use relevant visual emojis at the end"
+    "Avoid English or mixed Hinglish text titles (e.g., 'Why Your Smoke Detector Is Radioactive' had <38% stayed).",
+    "Avoid academic, passive explanatory hooks (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
+    "Avoid generic everyday science topics like airport runways or food chemistry; stick strictly to Cars vs Dinosaurs physics."
   ],
-  "next_experiment": "Test two distinct Hindi hooks on a car physics topic: Hook A uses a direct visual comparison involving everyday objects ('सोचो...'), while Hook B uses a dramatic statistical statement ('200 km/h पर...'), measuring which one achieves a higher stayed_pct above 67%."
+  "next_experiment": "Test an A/B variation using the winning 'Socho + Car vs Dino' formula: Script A starts with 'Socho...' scale visualization vs Script B starting with a direct counter-intuitive fact assertion, keeping Devnagari title and under 20-second length constant."
 }

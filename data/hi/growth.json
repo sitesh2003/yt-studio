@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "channel": "hi",
   "targets": {
     "stayed_pct": 65.0,
@@ -7,9 +7,9 @@
     "shares_per_1k": 2.0
   },
   "rules": [
-    "HOOK FIRST: median stayed 50% vs the 65% the feed needs. Copy the shape of: \"क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?\" (68.9%); \"सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. re\" (67.7%); \"बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहि\" (67.3%). Never open like: \"सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।\" (49.9%); \"सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।\" (49.1%); \"Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता थ\" (46.6%).",
+    "HOOK FIRST: median stayed 49% vs the 65% the feed needs. Copy the shape of: \"क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?\" (68.8%); \"सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. re\" (67.8%); \"बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहि\" (67.2%). Never open like: \"सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।\" (49.8%); \"सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।\" (49.1%); \"Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता थ\" (46.6%).",
     "KEEP THEM: median 42% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
-    "SHAREABLE: 3 shares from 11,336 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "SHAREABLE: 3 shares from 12,489 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
     "MORE LIKE: Crash में Car का पिचकना क्यों ज़रूरी है? 🚗; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖; क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी? 🦕. LESS LIKE: Why Some Leftover Food Tastes Better Next Day 😋; डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वा; Common Household Items That Contain Radioactive Materials.",
     "EXPERIMENT (Hindi Shorts 23-28 s instead of 38-40 s): waiting (0 of 3 videos 2+ days old)"
@@ -33,15 +33,15 @@
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 10985
+      "views": 12101
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 378
+      "views": 410
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 17
+      "views": 26
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -61,18 +61,18 @@
       "video": "RpDhP4OX8P0",
       "title": "Crash में Car का पिचकना क्यों ज़रूरी है? 🚗",
       "hook": "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-      "age_days": 8.4,
+      "age_days": 9.0,
       "published": "2026-11-23",
-      "views": 1569,
+      "views": 1572,
       "shares": 0,
       "subs": 1,
-      "averageViewPercentage": 40.5,
-      "stayed_pct": 66.6,
+      "averageViewPercentage": 40.4,
+      "stayed_pct": 66.5,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.0395,
       "biggest_drop": {
         "at": 0.12,
-        "lost": 0.192,
+        "lost": 0.193,
         "line": "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। ये दोनों cars एक ही speed से दीवार से टकराती हैं, और दोनों रुक जाती हैं। सख़्त car लगभग एक पल में रुक जाती है, तो अंदर बैठे लोगों पर बहुत बड़ी force पड़ती है। पिचकने वाला front रुकने का time बढ़ा देता है, तो अंदर वालों पर force कम हो जाती है। यही है Newton का second law."
       },
       "misses": [
@@ -84,15 +84,15 @@
       "video": "wBAmoqMBEeg",
       "title": "क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖",
       "hook": "Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता था।",
-      "age_days": 10.2,
+      "age_days": 10.7,
       "published": "2026-11-21",
-      "views": 1552,
+      "views": 1553,
       "shares": 0,
       "subs": 1,
-      "averageViewPercentage": 53.3,
+      "averageViewPercentage": 53.2,
       "stayed_pct": 46.6,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.2075,
+      "kept_at_end": 0.2072,
       "biggest_drop": {
         "at": 0.1,
         "lost": 0.173,
@@ -108,18 +108,18 @@
       "video": "e07heJ_ZKvQ",
       "title": "क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी? 🦕",
       "hook": "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-      "age_days": 3.4,
+      "age_days": 4.0,
       "published": "2026-11-28",
-      "views": 1348,
+      "views": 1351,
       "shares": 0,
       "subs": 1,
       "averageViewPercentage": 29.2,
-      "stayed_pct": 68.9,
+      "stayed_pct": 68.8,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.0463,
       "biggest_drop": {
         "at": 0.12,
-        "lost": 0.36,
+        "lost": 0.361,
         "line": "उन्नीस सौ सत्तानवे में एक computer model ने कहा, हां, पूंछ का सिरा चाबुक की तरह, दो हज़ार किलोमीटर प्रति घंटे से भी तेज़ चल सकता था। फिर दो हज़ार बाईस में scientists ने पूरी बारह मीटर लंबी पूंछ, हिस्सा हिस्सा करके, computer में दोबारा बनाई। उसका सिरा सबसे तेज़, करीब एक सौ अठारह किलोमीटर प्रति घंटे तक पहुंचा, यानी highway पर दौड़ती car जितना। ये आवाज़ से दस गुना से भी ज़्यादा धीमा है। और चाबुक जैसा कोई सिरा अगर आवाज़ से तेज़ चलता, तो वो टूटकर बिखर जाता। फिर भी, car जितनी तेज़ घूमती पूंछ, क्या तुम उसके पीछे खड़े होते?"
       },
       "misses": [
@@ -131,18 +131,18 @@
       "video": "WxMPmmfvdrk",
       "title": "T. rex का Bite कितना ताकतवर था? 🦖",
       "hook": "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-      "age_days": 9.4,
+      "age_days": 10.0,
       "published": "2026-11-22",
-      "views": 1338,
+      "views": 1340,
       "shares": 0,
       "subs": 2,
-      "averageViewPercentage": 34.1,
-      "stayed_pct": 67.7,
+      "averageViewPercentage": 34.2,
+      "stayed_pct": 67.8,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.0525,
+      "kept_at_end": 0.052300000000000006,
       "biggest_drop": {
         "at": 0.23,
-        "lost": 0.229,
+        "lost": 0.228,
         "line": "rex काटता था। Scientists ने उसके jaw muscles उसके सबसे करीबी ज़िंदा रिश्तेदारों से समझकर बनाए, मगरमच्छ और birds। उनका estimate, पीछे के दांतों पर 34,500 newton तक। ये अब तक नापे गए सबसे ताकतवर bite, खारे पानी के मगरमच्छ से दोगुने से भी ज़्यादा है। उसके नुकीले दांत ये सारी force एक छोटी सी नोक पर डालते थे, इतनी कि bone टूट जाए। और हमें पता है उसने ऐसा किया। एक बड़ी fossil potty, जो शायद T."
       },
       "misses": [
@@ -154,13 +154,13 @@
       "video": "HJpUKOH_mKs",
       "title": "बारिश में Car को रुकने में दोगुनी दूरी क्यों लगती है? 🌧️",
       "hook": "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-      "age_days": 5.4,
+      "age_days": 6.0,
       "published": "2026-11-26",
-      "views": 1326,
+      "views": 1328,
       "shares": 0,
       "subs": 2,
       "averageViewPercentage": 42.2,
-      "stayed_pct": 67.3,
+      "stayed_pct": 67.2,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.0541,
       "biggest_drop": {
@@ -177,12 +177,12 @@
       "video": "R2EPkrApYDI",
       "title": "तुम एक Baby T. rex हो, कैसे बचोगे? 🦖",
       "hook": "सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।",
-      "age_days": 7.4,
+      "age_days": 8.0,
       "published": "2026-11-24",
-      "views": 1325,
+      "views": 1327,
       "shares": 0,
       "subs": 2,
-      "averageViewPercentage": 44.5,
+      "averageViewPercentage": 44.4,
       "stayed_pct": 49.1,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.1094,
@@ -201,13 +201,13 @@
       "video": "JlI2q0dRg4k",
       "title": "क्या खड़े रहने से T. rex तुम्हें नहीं देख पाता? 🦖",
       "hook": "सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।",
-      "age_days": 6.4,
+      "age_days": 7.0,
       "published": "2026-11-25",
-      "views": 1321,
+      "views": 1322,
       "shares": 0,
       "subs": 0,
       "averageViewPercentage": 50.5,
-      "stayed_pct": 49.9,
+      "stayed_pct": 49.8,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.1573,
       "biggest_drop": {
@@ -225,18 +225,18 @@
       "video": "SCHsg9YgRDc",
       "title": "T. rex के छोटे हाथ कितने ताकतवर थे? 🦖",
       "hook": "सोचो, T. rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था।",
-      "age_days": 4.4,
+      "age_days": 5.0,
       "published": "2026-11-27",
-      "views": 1296,
+      "views": 1312,
       "shares": 3,
       "subs": 0,
-      "averageViewPercentage": 53.1,
-      "stayed_pct": 55.2,
-      "shares_per_1k": 2.31,
-      "kept_at_end": 0.2137,
+      "averageViewPercentage": 53.5,
+      "stayed_pct": 55.3,
+      "shares_per_1k": 2.29,
+      "kept_at_end": 0.2175,
       "biggest_drop": {
         "at": 0.14,
-        "lost": 0.188,
+        "lost": 0.189,
         "line": "rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था। मतलब एक छोटे हाथ से तीन बड़े लोगों को उठाना। Scientists ने ये उसकी हड्डियों से समझा, जहां biceps जुड़ी थी, उन निशानों से। तो फिर ये इतने छोटे क्यों थे?"
       },
       "misses": [
@@ -245,10 +245,33 @@
       ]
     },
     {
+      "video": "91w1D5T6cDI",
+      "title": "एक अपैटोसॉरस का वज़न कितनी Cars के बराबर था? 🦕",
+      "hook": "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?",
+      "age_days": 3.0,
+      "published": "2026-11-29",
+      "views": 1174,
+      "shares": 0,
+      "subs": 1,
+      "averageViewPercentage": 45.3,
+      "stayed_pct": 65.1,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.07519999999999999,
+      "biggest_drop": {
+        "at": 0.16,
+        "lost": 0.181,
+        "line": "साठ साल से scientists उसका वज़न निकाल रहे हैं, और अब भी सहमत नहीं हैं। उसकी पैर की हड्डियां नापने पर करीब चौंतीस टन आता है, यानी डेढ़ टन वाली तेईस कारें। एक दूसरी study कहती है, सिर्फ़ अठारह टन, यानी बस बारह कारें। हड्डियां ढांचा बताती हैं, मांस नहीं। और उसकी गर्दन और पीठ की हड्डियों में, पक्षियों की तरह, हवा भरी जगहें थीं। सबसे हल्का अंदाज़ा भी बारह कारें हैं। तुम किस नंबर पर भरोसा करोगे?"
+      },
+      "misses": [
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
       "video": "WXx_iDFI9BA",
       "title": "Wet Runway पर Plane Hydroplaning से कैसे बचता है? 🤯",
       "hook": "250 km/h की speed से गीली runway पर plane hydroplaning से कैसे बचता है?",
-      "age_days": 14.2,
+      "age_days": 14.7,
       "published": "2026-11-17",
       "views": 72,
       "shares": 0,
@@ -266,7 +289,7 @@
       "video": "IKxuhUWfoXs",
       "title": "Why Your Smoke Detector Is Radioactive 😱",
       "hook": "Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai 😱",
-      "age_days": 9.2,
+      "age_days": 9.7,
       "published": "2026-11-22",
       "views": 64,
       "shares": 0,
@@ -281,28 +304,10 @@
       ]
     },
     {
-      "video": "91w1D5T6cDI",
-      "title": "एक अपैटोसॉरस का वज़न कितनी Cars के बराबर था? 🦕",
-      "hook": "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?",
-      "age_days": 2.4,
-      "published": "2026-11-29",
-      "views": 51,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 46.0,
-      "stayed_pct": 64.7,
-      "shares_per_1k": 0.0,
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "gdPezFuHclY",
       "title": "Why Some Leftover Food Tastes Better Next Day 😋",
       "hook": "राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?",
-      "age_days": 14.4,
+      "age_days": 15.0,
       "published": "2026-11-17",
       "views": 32,
       "shares": 0,
@@ -320,7 +325,7 @@
       "video": "2PhLJl6N1R8",
       "title": "डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?",
       "hook": "डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं जो खून की कोशिकाओं जैसी दिखती हैं?",
-      "age_days": 15.2,
+      "age_days": 15.7,
       "published": "2026-11-16",
       "views": 27,
       "shares": 0,
@@ -338,7 +343,7 @@
       "video": "XeQkO2M3sew",
       "title": "Common Household Items That Contain Radioactive Materials",
       "hook": "Kuch everyday objects mein secretly *radioactive* materials hote hain, jaise ki ek purani glow-in-the-dark watch aur smoke detector.",
-      "age_days": 12.2,
+      "age_days": 12.7,
       "published": "2026-11-19",
       "views": 15,
       "shares": 0,
@@ -375,6 +380,15 @@
       "date": "2026-12-01",
       "videos": 14,
       "views_28d": 11390,
+      "stayed_med": 49.5,
+      "watched_med": 42.5,
+      "shares_per_1k_med": 0.0,
+      "shares": 3
+    },
+    {
+      "date": "2026-12-02",
+      "videos": 14,
+      "views_28d": 12547,
       "stayed_med": 49.5,
       "watched_med": 42.5,
       "shares_per_1k_med": 0.0,
