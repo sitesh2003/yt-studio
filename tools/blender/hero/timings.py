@@ -24,6 +24,10 @@ def _first_word_starts(script, words):
     key = lambda t: norm(t) or t.strip("।,.?!-")
     heard = [key(w["text"]) for w in words]
     starts, j = [], 0
+    from agents.voice import clean
+    # 02 Dec 2026: search from near where the scene SHOULD start (words written before it), not just after the
+    # previous match: glass_flow's "Glass is a solid" matched "glass is a liquid" one scene earlier and cut early.
+    written = [len(clean(sc["narration"]).split()) for sc in script["scenes"]]
     for k, sc in enumerate(script["scenes"]):
         if k == 0:                         # the first scene always starts at 0
             starts.append(0.0)
@@ -31,7 +35,8 @@ def _first_word_starts(script, words):
         from agents.voice import clean     # the text as the voice read it ("T. rex" -> "T-rex")
         want = [key(t) for t in clean(sc["narration"]).split()[:3]]
         found = None
-        for i in range(j, len(heard)):
+        expect = int(sum(written[:k]) * len(heard) / max(1, sum(written)))
+        for i in range(max(j, expect - 4), len(heard)):
             got = heard[i:i + len(want)]
             if got == want:                    # all three opening words, in order
                 found = i

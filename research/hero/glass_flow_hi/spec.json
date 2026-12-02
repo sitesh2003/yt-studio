@@ -28,8 +28,8 @@
         "glass slowly runs down"
       ],
       "seconds": 2.936,
-      "render_seconds": 3.036,
-      "event_seconds": 0.6
+      "render_seconds": 4.553,
+      "event_seconds": 2.936
     },
     {
       "kind": "dy_glass",
@@ -43,8 +43,8 @@
       ],
       "source": "Zanotto 1998, Am J Phys 66:392",
       "seconds": 4.899,
-      "render_seconds": 7.621,
-      "event_seconds": 4.899
+      "render_seconds": 4.999,
+      "event_seconds": 3.668
     },
     {
       "kind": "dy_glass",
