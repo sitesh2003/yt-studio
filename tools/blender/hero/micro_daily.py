@@ -126,7 +126,10 @@ def shot_straw(cam, tgt):
     lathe("liq", [(0.0, 0.26), (3.04, 0.26), (3.38, 7.0), (0.0, 7.0)], juice)
     straw = P("Straw", (0.95, 0.97, 1.0), rough=0.04, alpha=0.22, coat=1.0)
     lathe("straw", [(0.32, 0.6), (0.32, 16), (0.27, 16), (0.27, 0.6)], straw, segs=48)
-    inside = lathe("sliq", [(0.0, 7.0), (0.265, 7.0), (0.265, 7.01), (0.0, 7.01)], juice, segs=48)
+    # 02 Dec: built at its own origin and moved to the surface; scaling a disc that sat 7 units above its origin
+    # threw it ~6,000 units off-screen, so the drink never rose in the straw
+    inside = lathe("sliq", [(0.0, 0.0), (0.265, 0.0), (0.265, 0.01), (0.0, 0.01)], juice, segs=48)
+    inside.location.z = 7.0
     rise = float(SHOT.get("rise", 8.5))
     for fr, h in ((1, 1.0), (int(N * 0.2), 1.0), (int(N * 0.75), rise * 100), (N, rise * 100)):
         inside.scale = (1, 1, h)
@@ -153,21 +156,22 @@ def shot_straw(cam, tgt):
 # ---------------------------------------------------------------- glass
 def shot_glass(cam, tgt):
     mode = SHOT.get("mode", "window")
-    if mode == "atoms":                                      # crystal (left) vs glass network (right): Si blue, O red
+    if mode == "atoms":                                      # crystal (top) vs glass network (below): Si blue, O red
+        # 02 Dec: stacked, not side by side; the portrait frame cut both lattices off at its edges
         world((0.01, 0.012, 0.02))
         si = P("Si", (0.35, 0.55, 1.0), rough=0.3, emit=(0.3, 0.5, 1.0), es=0.6)
         ox = P("O", (1.0, 0.3, 0.25), rough=0.3, emit=(1.0, 0.3, 0.2), es=0.4)
         from micro_anatomy import _tubes
         bond = P("Bond", (0.85, 0.85, 0.9), rough=0.4)
         bonds = []
-        for side, x0 in (("c", -9), ("g", 3)):
+        for side, z0 in (("c", 9.6), ("g", -0.4)):
             pts = {}
             for i in range(6):
                 for j in range(6):
                     if side == "c":
-                        p = Vector((x0 + i * 1.6, 0, j * 1.6))
+                        p = Vector((-4 + i * 1.6, 0, z0 + j * 1.6))
                     else:
-                        p = Vector((x0 + i * 1.6 + random.uniform(-0.45, 0.45), random.uniform(-0.3, 0.3), j * 1.6 + random.uniform(-0.45, 0.45)))
+                        p = Vector((-4 + i * 1.6 + random.uniform(-0.45, 0.45), random.uniform(-0.3, 0.3), z0 + j * 1.6 + random.uniform(-0.45, 0.45)))
                     pts[(i, j)] = p
                     blob(f"si{side}{i}{j}", 0.32, tuple(p), (1, 1, 1), si, lump=0, subdiv=2)
             for (i, j), p in pts.items():
@@ -180,9 +184,9 @@ def shot_glass(cam, tgt):
                     bonds.append([(tuple(p), 0.06), (tuple(mid), 0.06)])
                     bonds.append([(tuple(mid), 0.06), (tuple(q), 0.06)])
         _tubes("bonds", bonds, bond, empty("B"), res=3)
-        area_light((-6, -16, 14), (0, 0, 4), 2500, (1, 0.95, 0.9), 14)
-        key_loc(cam, [(1, (-1, -22, 5)), (N, (0, -19, 4.5))])
-        key_loc(tgt, [(1, (-1, 0, 4))])
+        area_light((-6, -16, 20), (0, 0, 8.6), 2500, (1, 0.95, 0.9), 16)
+        key_loc(cam, [(1, (0, -24, 10.4)), (N, (0, -21, 10.4))])   # aim above centre: the lattices sit below the title labels
+        key_loc(tgt, [(1, (0, 0, 10.4))])
         smooth(cam)
         cam.data.dof.aperture_fstop = 16.0
         bloom(0.4, 0.85)
