@@ -4117,7 +4117,7 @@
       "3D animation"
     ],
     "hook": "A popcorn kernel is a tiny pressure vessel, and when it fails, it jumps.",
-    "status": "scheduled",
+    "status": "public",
     "narration": "A popcorn kernel is a tiny pressure vessel, and when it fails, it jumps. The hard hull traps a little water inside. Heating it turns that water into steam. Same space, more gas, hotter gas: the pressure rises. The hull holds until about one hundred eighty degrees Celsius. Then almost every kernel bursts. Starch foams out, and part of it lands on the pan as a leg. The leg squashes, storing energy like a spring, then pushes the pan and the pan pushes back. And the pop? Recordings link it to the steam escaping, all in a few hundredths of a second. Popcorn is a pressure vessel that fails at one hundred eighty degrees, then jumps on a spring made of starch. So what would happen to the pressure if the hull had a tiny hole?",
     "voice_engine": "chatterbox",
     "countdown": false,
