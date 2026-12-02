@@ -363,7 +363,8 @@ def shot_spoon(cam, tgt):
         # 02 Dec: a fingertip, not a peg: pad, a knuckle dip, wider than thick, and it leans AWAY from the camera so its
         # back and nail face it (it used to lean the other way, showing only the pad, with the nail buried inside)
         f = lathe(f"finger{k}", [(0.0, -1.0), (0.5, -0.9), (0.78, -0.5), (0.86, 0.3), (0.9, 1.4), (0.83, 2.3),
-                                 (0.95, 3.0), (0.98, 4.5), (1.02, 6.0), (0.6, 6.4), (0.0, 6.5)], skin, segs=48)
+                                 (0.95, 3.0), (0.98, 4.5), (1.02, 6.0), (1.06, 9.5), (1.1, 14.0), (0.6, 14.4),
+                                 (0.0, 14.5)], skin, segs=48)   # long enough to leave the frame: no flat cap in shot
         f.location = (5.53, spoon_y, 6)
         f.rotation_euler = (0.0, -0.45, 0)
         f.scale = (0.86, 1.0, 1.0)
