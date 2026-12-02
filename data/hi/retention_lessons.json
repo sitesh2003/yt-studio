@@ -1,19 +1,16 @@
 {
   "lessons": [
-    "Use direct viewer roleplay ('Socho, tum...') in the hook to drive early retention—videos with second-person scenarios scored highest at 10% (up to 1.117) and beat benchmark starts (up to 0.41).",
-    "Avoid dumping historical dates or research years early in the script—mentioning '1997 computer model' at 12% caused the single biggest drop across all videos (-36.1%).",
-    "Keep hook copy concise instead of jamming full scientific explanations into the first sentence—videos with giant text-block hooks (e.g., Rain/Braking, Car Crash) scored low vs. similar videos at start (0.18).",
-    "Structure videos around a single vivid question rather than contradictory expert estimates—debating conflicting scientific studies on weight/estimates mid-video led to steep secondary drops (up to -13.3%).",
-    "End videos with high-retention payoff questions or relatable scale comparisons—the top performing video ('T. rex small arms') retained 21.75% at end (vs_similar_end 0.69) by keeping visual comparisons simple."
+    "Start with direct, high-stakes comparison hooks (like comparing T. rex speed or bite to cars), as all analyzed videos successfully maintained over 1.0 retention at 10%.",
+    "Avoid dry statistical breakdowns mid-video, as sharp viewer drop-offs consistently occur between 10% and 50% when explanations get dense.",
+    "Keep explanations concise and avoid redundant phrasing; the data shows significant drop-offs when lines restate basic premises.",
+    "Do not rely on countdowns since the dataset indicates zero countdown usage across these specific shorts, meaning pacing is driven entirely by narrative compression."
   ],
   "worst_moment_types": [
-    "Historical citation dates and research paper references delivered early in the video.",
-    "Overly dense, multi-sentence text walls in the hook summarizing the whole scientific law upfront.",
-    "Conflicting scientific estimates and study debates that stall narrative momentum."
+    "Dense anatomical or technical explanations (e.g., bone-by-bone modeling details or specific weight-to-muscle ratios)",
+    "Mid-video repetition where previous concepts are restated instead of pushing the narrative forward"
   ],
   "best_hook_types": [
-    "Direct viewer roleplay prompts ('Socho, tum...') framing the viewer as the subject.",
-    "Vivid, short comparative stakes visualizer (e.g., small arms lifting 3 humans / 200kg)."
+    "Immediate size or power comparisons using relatable everyday objects (cars, household items) combined with a surprising premise"
   ],
   "studied": "2026-12-02",
   "videos": 9

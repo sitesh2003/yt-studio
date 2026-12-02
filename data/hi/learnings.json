@@ -1,14 +1,14 @@
 {
-  "summary": "1. Write titles and hook scripts in Devanagari Hindi with key English terms, as English/Hinglish titles dropped stayed_pct below 38%.\n2. Open the first sentence instantly with a concrete visual analogy or high-stakes assertion (e.g., stacking 3 cars on teeth) rather than introductory setups.\n3. Focus content on high-performing topic combos like Dinosaurs or Car Mechanics/Physics while discarding general niche trivia (e.g., airport runways, smoke detectors).\n4. Formulate titles as short, intriguing question-based headlines in Hindi ending with a single relatable emoji.\n5. Keep hooks punchy and zero-fluff, cutting conversational filler words like 'Tumhare ghar ke' or 'Kuch everyday objects' in the first 2 seconds.",
+  "summary": "1. Prioritize dinosaur and car crash topics because they consistently drive high view counts and strong baseline retention.\n2. Keep the first sentence direct, provocative, and conversational without using complex jargon or English-mixed Hinglish sentences.\n3. Ensure titles match the hook context closely, using familiar objects like cars or animals as visual scales for viewers.\n4. Avoid overly academic phrasing or descriptive academic questions in the hook, as they heavily increase swipe-away rates.\n5. Keep intros concise and immediately challenge a common misconception or belief within the first three seconds.",
   "winning_hooks": [
-    "Immediate visual comparison/analogy in Hindi (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...')",
-    "Counter-intuitive statement upfront (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है')",
-    "Direct question using familiar scale (e.g., 'क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी?')"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।"
   ],
   "avoid": [
-    "Hinglish or English title text ('Why Your Smoke Detector Is Radioactive', 'Common Household Items...')",
-    "Slow introductory setup phrases ('Tumhare ghar ke...', 'Kuch everyday objects mein secretly...')",
-    "Overly academic/complex Hindi phrasing without clear relatable stakes"
+    "Using Hinglish script text or Latin script mixes like 'Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai'",
+    "Starting with long descriptive explanations like 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...'",
+    "Abstract scientific topics without a physical, easy-to-visualize comparison object"
   ],
-  "next_experiment": "A/B test the same topic (e.g., T. rex bite force) using a Devanagari question title + concrete visual hook ('3 cars stacked on teeth') vs a Hinglish title + abstract explanation hook ('T. rex bite force physics explained') to measure stayed_pct impact."
+  "next_experiment": "Test an A/B split where Video A uses a direct comparative scale hook ('सोचो, तीन कारें...') versus Video B using a direct question hook ('क्या T. rex आपकी कार से तेज़ दौड़ सकता था?'), keeping the topic and length identical to measure impact on stayed_pct."
 }
