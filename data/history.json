@@ -7190,5 +7190,28 @@
     "video_id": "wncQ1WFw6i8",
     "publish_at": "2026-12-06T11:00:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_spoon_cold",
+    "topic": "A Steel Spoon Isn't Colder Than A Wooden One 🥄",
+    "title": "A Steel Spoon Isn't Colder Than A Wooden One 🥄",
+    "description": "Same temperature. Steel just moves your heat a hundred times faster. #shorts #science\n\nSources: OpenStax College Physics 2e, Table 14.3\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "heat",
+      "thermal conductivity",
+      "physics",
+      "everyday science",
+      "shorts"
+    ],
+    "hook": "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "status": "scheduled",
+    "narration": "A steel spoon isn't colder than a wooden one. It steals your heat faster. On the same table, both sit at room temperature. What you feel is heat leaving your skin, not the spoon's temperature. Steel carries heat about a hundred times better than wood, so it drains your fingertip fast. That's why a metal bench in the sun feels hotter than a wooden one. Same temperature. Steel just moves your heat a hundred times faster.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Same temperature. Steel just moves your heat a hundred times faster.",
+    "video_id": "STfS1XC1ma0",
+    "publish_at": "2026-12-07T11:00:00-05:00",
+    "thumbnail_set": true
   }
 ]

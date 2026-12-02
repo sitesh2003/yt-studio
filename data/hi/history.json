@@ -9545,5 +9545,29 @@
     "video_id": "txDq72u0dgI",
     "publish_at": "2026-12-06T09:30:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_spoon_cold_hi",
+    "topic": "स्टील का चम्मच लकड़ी से ठंडा नहीं होता 🥄",
+    "title": "स्टील का चम्मच लकड़ी से ठंडा नहीं होता 🥄",
+    "description": "तापमान एक ही है। स्टील बस आपकी गर्मी सौ गुना तेज़ी से ले जाता है। #shorts #hindi #science\n\nSources: OpenStax College Physics 2e, Table 14.3\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "heat",
+      "thermal conductivity",
+      "physics",
+      "everyday science",
+      "shorts",
+      "hindi"
+    ],
+    "hook": "स्टील का चम्मच लकड़ी वाले से ठंडा नहीं होता। वो बस आपकी गर्मी जल्दी चुराता है।",
+    "status": "scheduled",
+    "narration": "स्टील का चम्मच लकड़ी वाले से ठंडा नहीं होता। वो बस आपकी गर्मी जल्दी चुराता है। एक ही मेज़ पर दोनों कमरे के तापमान पर रहते हैं। आप तापमान नहीं, अपनी त्वचा से जाती गर्मी महसूस करते हैं। स्टील लकड़ी से करीब सौ गुना बेहतर गर्मी ले जाता है, इसलिए उँगली जल्दी ठंडी लगती है। इसीलिए धूप में लोहे की बेंच लकड़ी वाली से ज़्यादा गर्म लगती है। तापमान एक ही है। स्टील बस आपकी गर्मी सौ गुना तेज़ी से ले जाता है।",
+    "voice_engine": "edge-tts",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "तापमान एक ही है। स्टील बस आपकी गर्मी सौ गुना तेज़ी से ले जाता है।",
+    "video_id": "haqEwgaRNvU",
+    "publish_at": "2026-12-07T09:30:00-05:00",
+    "thumbnail_set": true
   }
 ]
