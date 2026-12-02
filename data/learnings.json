@@ -1,18 +1,14 @@
 {
-  "summary": "1. Deliver the core surprising fact or scenario in sentence one without any background setup or preamble. 2. Use concise, high-contrast titles formatted as direct questions ('Could a T. rex...') or immediate physical rules ('Why Double Speed Means...'). 3. Focus on visceral, high-curiosity topics like animal survival, physics of driving, and dinosaur mechanics over passive astronomy news. 4. Keep opening hooks under 12 words with active, immediate verbs rather than descriptive setup statements. 5. Avoid long-winded background context ('Fossilized bones can last millions of years...') which causes viewers to swipe away instantly.",
+  "summary": "1. High-stayed hooks deliver a punchy, surprising counter-fact or vivid visual comparison in under 12 words without preambles.\n2. Low-stayed hooks waste the first 3 seconds on wordy background setups, academic context, or vague abstract statements.\n3. Top-performing titles follow tight, predictable formats: direct hypothetical questions ('Could A T. rex... ?') or concrete physical causes ('Why [Concept] [Result]') paired with a topic emoji.\n4. High reach/view videos focus on iconic pop-science anchors (T. rex dynamics, car crash physics) over niche astronomy or subtle biology.\n5. Concise opening statements under 15 seconds of total script pacing prevent early swiping and lift stayed_pct past the 50-55% threshold.",
   "winning_hooks": [
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "On a wet road, your car can need at least twice as far to stop.",
-    "The real T. rex probably couldn't run. Not even a jog."
+    "State a bold, unexpected claim immediately in sentence one (e.g., 'The real T. rex probably couldn't run. Not even a jog.').",
+    "Use concrete, relatable visual scale comparisons right away (e.g., 'pressed down like three small cars stacked on its teeth').",
+    "Frame physics concepts as direct personal rules (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')."
   ],
   "avoid": [
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
-    "Your car swerves off the highway right toward a steel guardrail.",
-    "Most James Webb images hold secrets.",
-    "Vague filler introductions that delay the main takeaway past the first 3 seconds."
+    "Multi-clause setup sentences that provide background before getting to the point (e.g., 'Fossilized bones can last millions of years, but...').",
+    "Generic clickbait teasers lacking immediate substance (e.g., 'Most James Webb images hold secrets.').",
+    "Niche, passive topics like agricultural salmon dye or abstract space discoveries without a direct human or dinosaur anchor."
   ],
-  "next_experiment": "Test 'Direct Bold Fact' vs. 'Second-Person Immersion' for dinosaur topics: A) 'A T. rex bite pressed down like three small cars stacked on its teeth.' vs. B) 'If a T. rex bit your car, it would crush it like a soda can.' keeping title, visuals, and length identical."
+  "next_experiment": "A/B test the first sentence framing on the same topic: Test 'Direct Paradox' ('A T. rex bite could crush a car, but it couldn't outrun one.') vs. 'Wordy Background Setup' ('65 million years ago, giant predators roamed earth, but how fast were they?'). Measure stayed_pct baseline improvement."
 }

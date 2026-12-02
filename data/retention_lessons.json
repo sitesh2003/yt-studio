@@ -1,21 +1,18 @@
 {
   "lessons": [
-    "Never repeat the video title or restate the obvious premise in the opening line, as seen in 'Why Do Potatoes Sprout' (lost 31.9% at 0.09s) and 'Why Garlic Doesn't Make You Cry' (lost 34% at 0.10s).",
-    "Eliminate explicit 'pause and guess' interactive prompts or countdowns, which directly triggered viewer drop-offs in 'How 400 Degree Foil Stays Safe' (lost 15.2% at 0.37s) and 'Why Maple Syrup Takes 40 Gallons' (lost 8.3% at 0.52s).",
-    "Avoid generic filler or transitional fluff before giving information; lines like 'They look like similar fruits' ('Why Fruits Float') and 'They are not just there to look cool' ('Car Windshields') lost 30%+ of viewers around 10-13%.",
-    "Hook viewers with extreme scalar facts or sharp visual contrasts in line one; top performers like 'This Shark Can Live For Centuries' (1.0896 end retention) and 'Why Tuna Meat Is Red' (0.86 vs similar end) anchored their hooks on bold comparative statements.",
-    "Prioritize high-curiosity prehistoric, cosmic, or extreme animal topics over mundane physical mechanics, as everyday topics ('Funny Bone', 'Leg Falls Asleep', 'Cars Crumple') consistently dropped below 0.08 end retention."
+    "Keep hooks concise and punchy; hooks with high word counts or choppy phrasing like those on 'Why Maple Syrup Takes 40 Gallons' (kept at 10% 0.958) correlate with worse retention compared to tight, direct hooks.",
+    "Eliminate countdowns and explicit pauses (like 'Pause and guess... three, two, one'); videos featuring countdown checks show poor retention at the end, such as 'Why Car Windshields Have Black Dots' dropping to 0.095 at the end.",
+    "Avoid redundant restatements or slow transitions early on; drop-offs concentrate heavily between 10% and 30% when scripts re-explain premises instead of progressing the narrative.",
+    "Prioritize high-stakes, highly specific visual comparisons or unique biological mysteries (seen in 'This Shark Can Live For Centuries!' and 'Could A T. rex See You Standing Still?'), which achieve top-tier retention past 50% and the end."
   ],
   "worst_moment_types": [
-    "Word-for-word repetition of the title/premise in the first sentence",
-    "Interactive pauses, countdowns, and 'pause and guess' prompts",
-    "Vague filler lines inserted right before the actual explanation",
-    "Dry textbook definitions immediately following the hook"
+    "Explicit pause and countdown prompts that break momentum",
+    "Slow introductory explanations or redundant premise restatements around the 10% to 30% mark",
+    "Abrupt or overly wordy opening hook lines that fail to immediately ground the viewer"
   ],
   "best_hook_types": [
-    "Extreme comparative facts that put scale into context (e.g., 'older than the United States')",
-    "Sharp visual contrast setups (e.g., comparing red tuna beef meat vs. white cod fillet)",
-    "Challenging popular scientific assumptions or myths directly in line one"
+    "Direct, high-impact paradoxes or surprising statements about familiar subjects",
+    "Concise questions framing an immediate, relatable dilemma or extreme natural phenomenon"
   ],
   "studied": "2026-12-02",
   "videos": 29
