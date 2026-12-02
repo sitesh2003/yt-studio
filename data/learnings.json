@@ -1,17 +1,18 @@
 {
-  "summary": "1. Titles must be concise question/concept headlines (under 8 words) formatted in Title Case with exactly one emoji at the end, avoiding long news-style headlines. 2. Topic selection must blend famous iconic subjects (e.g., T. rex, driving physics) with relatable everyday scale (cars, small dogs, braking distances) rather than abstract niche science (Kuiper belt, guardrails, pond physics). 3. The first sentence hook must deliver an instant provocative statement or vivid comparison within 10 words, avoiding setup background fluff. 4. Video duration must stay strictly under 25 seconds; videos over 30 seconds show severe drop-offs in stayed percentage (dropping to 24-44%). 5. Second-person framing ('You're a baby tyrannosaur...') and active present-tense claims ('Your eyes are leaking right now...') generate the highest retention compared to passive storytelling.",
+  "summary": "1. Deliver the core surprising fact or scenario in sentence one without any background setup or preamble. 2. Use concise, high-contrast titles formatted as direct questions ('Could a T. rex...') or immediate physical rules ('Why Double Speed Means...'). 3. Focus on visceral, high-curiosity topics like animal survival, physics of driving, and dinosaur mechanics over passive astronomy news. 4. Keep opening hooks under 12 words with active, immediate verbs rather than descriptive setup statements. 5. Avoid long-winded background context ('Fossilized bones can last millions of years...') which causes viewers to swipe away instantly.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "On a wet road, your car can need at least twice as far to stop.",
+    "The real T. rex probably couldn't run. Not even a jog."
   ],
   "avoid": [
-    "Wordy preamble hooks that set up context before the point (e.g., 'Fossilized bones can last millions of years, but...').",
-    "Niche engineering/astronomy topics lacking relatable daily anchors (e.g., Kuiper Belt, Guardrail end boxes, Farmed salmon meat).",
-    "Overly long titles over 10 words without clean emoji visual markers.",
-    "Video durations exceeding 30 seconds that degrade stayed percentage below 50%."
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
+    "Your car swerves off the highway right toward a steel guardrail.",
+    "Most James Webb images hold secrets.",
+    "Vague filler introductions that delay the main takeaway past the first 3 seconds."
   ],
-  "next_experiment": "A/B test video duration and hook style on the same topic (e.g., 'Could a Megalodon Swallow a Car? 🦈'): Version A uses an 18-second script with an immediate direct comparison hook ('A Megalodon could swallow a smart car whole in one gulp.'), while Version B uses a 34-second script with a context-setting hook."
+  "next_experiment": "Test 'Direct Bold Fact' vs. 'Second-Person Immersion' for dinosaur topics: A) 'A T. rex bite pressed down like three small cars stacked on its teeth.' vs. B) 'If a T. rex bit your car, it would crush it like a soda can.' keeping title, visuals, and length identical."
 }

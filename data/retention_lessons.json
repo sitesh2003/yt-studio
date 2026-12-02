@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Avoid starting scripts with abrupt or truncated titles/fragment sentences (like 'The real T.' or 'One T.'), which correlate with lower start retention (~0.34 vs_similar_start) compared to complete, compelling premise hooks.",
-    "Eliminate mid-video slow explanations, pauses, or obvious guessing prompts (e.g., 'Pause and guess...', 'three, two, one'), which directly trigger viewer drop-offs ranging from 8% to 17% in the middle of the video.",
-    "Do not rely on countdown gimmicks to save retention; videos marked with countdowns span both high and low performing tiers, meaning the core narrative pacing matters more than artificial pacing devices.",
-    "Keep initial conceptual transitions tight; the highest-retention videos (such as the Greenland shark or T. rex vision videos, reaching >1.2 at 10% and >0.5 at start) maintain immediate narrative momentum without filler words in the first 10-20%."
+    "Never repeat the video title or restate the obvious premise in the opening line, as seen in 'Why Do Potatoes Sprout' (lost 31.9% at 0.09s) and 'Why Garlic Doesn't Make You Cry' (lost 34% at 0.10s).",
+    "Eliminate explicit 'pause and guess' interactive prompts or countdowns, which directly triggered viewer drop-offs in 'How 400 Degree Foil Stays Safe' (lost 15.2% at 0.37s) and 'Why Maple Syrup Takes 40 Gallons' (lost 8.3% at 0.52s).",
+    "Avoid generic filler or transitional fluff before giving information; lines like 'They look like similar fruits' ('Why Fruits Float') and 'They are not just there to look cool' ('Car Windshields') lost 30%+ of viewers around 10-13%.",
+    "Hook viewers with extreme scalar facts or sharp visual contrasts in line one; top performers like 'This Shark Can Live For Centuries' (1.0896 end retention) and 'Why Tuna Meat Is Red' (0.86 vs similar end) anchored their hooks on bold comparative statements.",
+    "Prioritize high-curiosity prehistoric, cosmic, or extreme animal topics over mundane physical mechanics, as everyday topics ('Funny Bone', 'Leg Falls Asleep', 'Cars Crumple') consistently dropped below 0.08 end retention."
   ],
   "worst_moment_types": [
-    "Abrupt sentence fragments or cut-off introductory hook lines that fail to establish a clear context",
-    "Mid-script slowdowns featuring explicit guessing pauses or countdown prompts",
-    "Dry academic clarifications or repetitive restatements of a premise that stall momentum"
+    "Word-for-word repetition of the title/premise in the first sentence",
+    "Interactive pauses, countdowns, and 'pause and guess' prompts",
+    "Vague filler lines inserted right before the actual explanation",
+    "Dry textbook definitions immediately following the hook"
   ],
   "best_hook_types": [
-    "Direct, surprising scientific premise statements that challenge common assumptions (e.g., about foods, animals, or physics)",
-    "Intriguing contextual questions or vivid physical sensations that connect immediately to everyday life"
+    "Extreme comparative facts that put scale into context (e.g., 'older than the United States')",
+    "Sharp visual contrast setups (e.g., comparing red tuna beef meat vs. white cod fillet)",
+    "Challenging popular scientific assumptions or myths directly in line one"
   ],
-  "studied": "2026-12-01",
+  "studied": "2026-12-02",
   "videos": 29
 }
