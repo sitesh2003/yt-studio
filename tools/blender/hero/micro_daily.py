@@ -360,13 +360,17 @@ def shot_spoon(cam, tgt):
     heat = glow("Heat", (1.0, 0.5, 0.15), 5.0)
     T = N / FPS
     for k, (spoon_y, k_rate, spread) in enumerate(((-5, 1.0, 14.0), (5, 0.06, 1.2))):   # steel fast, wood slow
-        f = lathe(f"finger{k}", [(0.0, -1.0), (0.55, -0.85), (0.8, -0.4), (0.85, 0.5), (0.9, 3.0), (0.95, 6.0), (0.6, 6.4), (0.0, 6.5)], skin, segs=48)
-        f.location = (6, spoon_y, 6)
-        f.rotation_euler = (0.0, 0.45, 0)
-        nail = blob(f"nail{k}", 0.55, (0.55, 0, -0.1), (0.35, 1.0, 1.25),
-                    P("Nail", (0.92, 0.72, 0.68), rough=0.15, coat=0.8), lump=0, subdiv=3, parent=f)
+        # 02 Dec: a fingertip, not a peg: pad, a knuckle dip, wider than thick, and it leans AWAY from the camera so its
+        # back and nail face it (it used to lean the other way, showing only the pad, with the nail buried inside)
+        f = lathe(f"finger{k}", [(0.0, -1.0), (0.5, -0.9), (0.78, -0.5), (0.86, 0.3), (0.9, 1.4), (0.83, 2.3),
+                                 (0.95, 3.0), (0.98, 4.5), (1.02, 6.0), (0.6, 6.4), (0.0, 6.5)], skin, segs=48)
+        f.location = (5.53, spoon_y, 6)
+        f.rotation_euler = (0.0, -0.45, 0)
+        f.scale = (0.86, 1.0, 1.0)
+        nail = blob(f"nail{k}", 0.5, (0.74, 0, -0.35), (0.25, 0.95, 1.3),
+                    P("Nail", (0.93, 0.76, 0.72), rough=0.12, coat=0.9), lump=0, subdiv=3, parent=f)
         f_touch = int(N * 0.18)
-        key_loc(f, [(1, (6.6, spoon_y, 5.5)), (f_touch, (6.4, spoon_y, 2.0)), (N, (6.4, spoon_y, 2.0))])
+        key_loc(f, [(1, (5.73, spoon_y, 5.5)), (f_touch, (5.53, spoon_y, 2.0)), (N, (5.53, spoon_y, 2.0))])   # tip stays at x~6
         smooth(f)
         n = int(220 * k_rate) + 10
         for i in range(n):
