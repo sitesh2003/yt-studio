@@ -9269,7 +9269,7 @@
       "3D animation"
     ],
     "hook": "कुछ लोग सच में मच्छरों को ज़्यादा खींचते हैं। और इसका मीठे ख़ून से कोई लेना-देना नहीं है।",
-    "status": "public",
+    "status": "scheduled",
     "narration": "कुछ लोग सच में मच्छरों को ज़्यादा खींचते हैं। और इसका मीठे ख़ून से कोई लेना-देना नहीं है। एक research में, लोगों ने छह घंटे तक अपनी बाँहों पर nylon की आस्तीन पहनी। फिर मच्छरों को दो लोगों की आस्तीनों में से एक चुनने दिया गया। एक व्यक्ति, सबसे कम पसंद वालों से सौ गुना से भी ज़्यादा पसंद किया गया। और सालों तक, वही लोग जीतते रहे। फ़र्क़ उनकी त्वचा पर था: त्वचा के तेल से बने acids ज़्यादा थे। सूँघने के ख़ास sensor हटाए गए मच्छर भी, इन लोगों को पहचान लेते थे। और blood group? उसके सबूत मिले-जुले हैं। तो मच्छर मीठा ख़ून नहीं चुनते। वे आपकी त्वचा के तेल से बने acids की गंध के पीछे आते हैं। तो आपके घर में सबसे ज़्यादा मच्छर किसे काटते हैं?",
     "voice_engine": "edge-tts",
     "countdown": false,
@@ -9494,6 +9494,56 @@
     "question": "दो मीटर, ठुँसा हुआ और फिर भी पढ़ने लायक, nucleus वाली लगभग हर कोशिका में।",
     "video_id": "-Za-XGY_dlA",
     "publish_at": "2026-12-14T02:30:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_straw_push_hi",
+    "topic": "स्ट्रॉ से आप पानी खींचते नहीं हैं 🥤",
+    "title": "स्ट्रॉ से आप पानी खींचते नहीं हैं 🥤",
+    "description": "पानी आप नहीं खींचते। दस टन हवा उसे धकेलती है। #shorts #hindi #science\n\nSources: LibreTexts Chemistry: Extra-Long Straws; OpenStax Chemistry 2e, 8.1\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "air pressure",
+      "physics",
+      "straw",
+      "atmosphere",
+      "science",
+      "shorts",
+      "hindi"
+    ],
+    "hook": "स्ट्रॉ से आप पानी नहीं खींचते। हवा उसे धकेलती है।",
+    "status": "scheduled",
+    "narration": "स्ट्रॉ से आप पानी नहीं खींचते। हवा उसे धकेलती है। आपके गिलास पर हवा हर वक़्त दबाती है, हर वर्ग मीटर पर करीब दस टन। घूँट लेने से बस स्ट्रॉ के अंदर दबाव कम होता है। बाहर की हवा ज़्यादा ज़ोर से धकेलती है, और पानी ऊपर चढ़ जाता है। इसीलिए सीमा है। पूरे vacuum में भी पानी करीब दस मीटर पर रुक जाता है। तीन मंज़िल। पानी आप नहीं खींचते। दस टन हवा उसे धकेलती है।",
+    "voice_engine": "edge-tts",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "पानी आप नहीं खींचते। दस टन हवा उसे धकेलती है।",
+    "video_id": "fBWIb-XuU_8",
+    "publish_at": "2026-12-05T09:30:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_glass_flow_hi",
+    "topic": "पुराने शीशे धीरे-धीरे बह नहीं रहे 🪟",
+    "title": "पुराने शीशे धीरे-धीरे बह नहीं रहे 🪟",
+    "description": "शीशा बहता नहीं। इतना झुकने में ब्रह्मांड के लगभग चौदह अरब साल भी कम पड़ेंगे। #shorts #hindi #science\n\nSources: DoITPoMS, University of Cambridge; Zanotto 1998, Am J Phys 66:392\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "glass",
+      "materials science",
+      "myth",
+      "physics",
+      "science",
+      "shorts",
+      "hindi"
+    ],
+    "hook": "पुराना शीशा धीरे-धीरे बह नहीं रहा। वो बना ही टेढ़ा था।",
+    "status": "scheduled",
+    "narration": "पुराना शीशा धीरे-धीरे बह नहीं रहा। वो बना ही टेढ़ा था। कहते हैं शीशा सदियों में नीचे खिसकता है। शीशा एक amorphous ठोस है: atoms द्रव जैसे बिखरे, पर अपनी जगह जमे। कमरे के तापमान पर दिखने लायक झुकाव में ब्रह्मांड की उम्र से भी ज़्यादा समय लगेगा। पुराने शीशे हाथ से घुमाकर बनते थे, इसलिए टेढ़े निकले। कुछ ऊपर से मोटे हैं। शीशा बहता नहीं। इतना झुकने में ब्रह्मांड के लगभग चौदह अरब साल भी कम पड़ेंगे।",
+    "voice_engine": "edge-tts",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "शीशा बहता नहीं। इतना झुकने में ब्रह्मांड के लगभग चौदह अरब साल भी कम पड़ेंगे।",
+    "video_id": "txDq72u0dgI",
+    "publish_at": "2026-12-06T09:30:00-05:00",
     "thumbnail_set": true
   }
 ]

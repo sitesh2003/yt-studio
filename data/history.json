@@ -7142,5 +7142,53 @@
     "video_id": "Kitp_ipx5qo",
     "publish_at": "2026-12-16T19:00:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_straw_push",
+    "topic": "You Don't Suck Drinks Up A Straw 🥤",
+    "title": "You Don't Suck Drinks Up A Straw 🥤",
+    "description": "You don't pull the drink. Ten tonnes of air push it. #shorts #science\n\nSources: LibreTexts Chemistry: Extra-Long Straws; OpenStax Chemistry 2e, 8.1\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "air pressure",
+      "physics",
+      "straw",
+      "atmosphere",
+      "science",
+      "shorts"
+    ],
+    "hook": "You don't suck a drink up a straw. The air pushes it.",
+    "status": "scheduled",
+    "narration": "You don't suck a drink up a straw. The air pushes it. Air presses on your drink all the time, about ten tonnes on every square metre. Sipping just lowers the pressure inside the straw. The outside air pushes harder, and drives the drink up. So there's a limit. Even with a perfect vacuum, water stops at about ten metres. Three storeys. You don't pull the drink. Ten tonnes of air push it.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "You don't pull the drink. Ten tonnes of air push it.",
+    "video_id": "plIJaVImlFE",
+    "publish_at": "2026-12-05T11:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_glass_flow",
+    "topic": "Old Window Glass Isn't Slowly Flowing 🪟",
+    "title": "Old Window Glass Isn't Slowly Flowing 🪟",
+    "description": "Glass isn't flowing. A visible sag would outlast the universe's almost fourteen billion years. #shorts #science\n\nSources: DoITPoMS, University of Cambridge; Zanotto 1998, Am J Phys 66:392\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "glass",
+      "materials science",
+      "myth",
+      "physics",
+      "science",
+      "shorts"
+    ],
+    "hook": "Old window glass isn't slowly flowing. It was made uneven.",
+    "status": "scheduled",
+    "narration": "Old window glass isn't slowly flowing. It was made uneven. The myth says glass is a liquid that sinks over centuries, so old panes get thick at the bottom. Glass is a solid. Its atoms are jumbled like a liquid's, but locked in place. At room temperature, a visible sag would take longer than the age of the universe. Old panes were spun by hand from a molten blob, so they came out uneven. Some are thicker at the top. Glass isn't flowing. A visible sag would outlast the universe's almost fourteen billion years.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Glass isn't flowing. A visible sag would outlast the universe's almost fourteen billion years.",
+    "video_id": "wncQ1WFw6i8",
+    "publish_at": "2026-12-06T11:00:00-05:00",
+    "thumbnail_set": true
   }
 ]
