@@ -1,18 +1,18 @@
 {
   "lessons": [
-    "Keep hooks concise and direct; longer sentences in the hook line correlate with a higher early drop-off.",
-    "Avoid meta-language or filler questions in early drops (e.g., 'Pause and guess'); viewers leave when pacing stalls.",
-    "State the counter-intuitive scientific mechanism immediately rather than delaying with slow setup or background trivia.",
-    "Do not rely on countdowns to retain viewers at the end; videos with countdowns show no distinct advantage in final retention over non-countdown videos."
+    "Keep hooks concise and direct: the top-performing video for retention at the start ('Why Tuna Meat Is Red Meat While Cod Is Pure White') uses a straightforward contrast without unnecessary filler or repetitive setup.",
+    "Eliminate structural pauses and explicit countdown prompts like 'Pause and guess... three, two, one', as they correlate with drop-offs and low relative end retention.",
+    "Avoid meta-commentary, conversational filler, or self-evident restatements in the opening lines, which trigger immediate viewer exit during the first major drop window.",
+    "Maintain high pacing density through the middle sections; videos that experience secondary drop-offs past 30% often feature prolonged explanations of basic chemical or physical properties."
   ],
   "worst_moment_types": [
-    "Slow setup sentences describing general background information rather than immediate core conflict",
-    "Meta-commentary or explicit calls to pause and guess before the main premise is established",
-    "Repeated concepts or restatements of the premise in different phrasing"
+    "Explicit countdowns and pause prompts",
+    "Slow, multi-step explanations of basic mechanisms",
+    "Restating the premise or asking rhetorical questions immediately after the hook"
   ],
   "best_hook_types": [
-    "Direct, high-contrast statements challenging common assumptions (e.g., comparing dissimilar animals or unexpected physical properties)",
-    "Short, punchy sentences under 15 words that immediately frame a visceral or surprising conflict"
+    "Direct biological or structural contrasts (e.g., comparing two distinct materials or organisms side by side)",
+    "Immediate high-stakes premise delivery without verbal fluff"
   ],
   "studied": "2026-12-03",
   "videos": 30

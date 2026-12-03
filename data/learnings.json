@@ -1,16 +1,22 @@
 {
-  "summary": "1. High-stayed videos (>54% stayed_pct) use immediate visual/numerical comparisons in the first sentence (e.g., 'three small cars stacked', 'no bigger than a small dog', 'four times as far to stop').\n2. Low-stayed videos (<44% stayed_pct) fail by starting with slow background context or vague statements ('Fossilized bones can last millions of years...', 'Most James Webb images hold secrets.').\n3. High-view and high-stayed topics are tightly anchored in two proven niches: Pop-paleontology (T. rex/Apatosaurus) and everyday physics/driving mechanics (braking distance, crumple zones).\n4. High-performing titles frame the video as a direct question or a clear counter-intuitive rule, paired with a matching topic emoji (🦖, 🚗, 🦕).\n5. Optimal video duration for audience retention on this channel sits under 25 seconds; longer videos (30-36s) suffer steep early drop-offs unless rewatchability is exceptionally high.",
+  "summary": [
+    "Prioritize high-interest, mainstream topics like prehistoric animals and everyday physics which naturally capture high initial viewership compared to niche space or engineering topics.",
+    "Draft titles that use direct curiosity gaps or bold questions featuring emojis to immediately signal value to viewers scrolling the feed.",
+    "Construct first sentences (hooks) that drop a direct, counter-intuitive fact or vivid comparison within the first 3 seconds to push stayed_pct above 55%.",
+    "Keep video durations tightly optimized around 15 to 25 seconds to maintain high average view percentages and prevent audience drop-off.",
+    "Eliminate slow contextual setups or gradual introductions; start straight into the core conflict or surprising statement."
+  ],
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "On a wet road, your car can need at least twice as far to stop.",
+    "Drive twice as fast, and your car needs four times as far to stop."
   ],
   "avoid": [
-    "Starting with background preamble before delivering the core fact (e.g., 'Fossilized bones can last millions of years, but sometimes...').",
-    "Generic claims lacking concrete scale or sensory details (e.g., 'Most James Webb images hold secrets.').",
-    "Abstract niche topics without an everyday human or pop-culture anchor (e.g., Kuiper Belt, Guardrail mechanical end boxes).",
-    "Durations exceeding 30 seconds without an instantaneous, visual payoff within the first 2 seconds."
+    "Starting scripts with long preamble phrases like 'Pluto seemed like our solar system's edge...' or 'Fossilized bones can last...'",
+    "Choosing overly niche scientific topics with low baseline search interest that stall out under 500 views.",
+    "Using passive or purely descriptive titles without an active question, paradox, or emotional trigger.",
+    "Complex multi-clause hooks that delay the primary point past the first 3 seconds."
   ],
-  "next_experiment": "Test a direct A/B topic framing on Pop-Physics: Script A opens with a direct visual scale comparison ('If a bullet hits your windshield at double speed, it hits with four times the energy') vs. Script B opening with context ('Car windshields are engineered to withstand high impacts'). Keep both under 20 seconds with identical title structure."
+  "next_experiment": "Test two distinct hooks for a new physics short: Hook A uses a direct counter-intuitive stat ('Doubling your speed quadruples your stopping distance') versus Hook B using an immersive hypothetical ('You slam your brakes at 60mph, but physics won't let you stop in time'), measuring which achieves a higher stayed_pct."
 }
