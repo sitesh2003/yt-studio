@@ -1,14 +1,16 @@
 {
-  "summary": "1. Write titles and first-sentence hooks exclusively in native Devanagari Hindi rather than English or Roman script Hinglish, as English titles severely dropped stayed_pct (6-37%) compared to Hindi titles (55-68%).\n2. Start the hook with an immediate, counter-intuitive fact or vivid visual comparison (e.g., comparing bite force/weight to '3 small cars stacked') rather than generic backstory or long setups.\n3. Frame titles as direct, intriguing questions ending with relevant emojis (🚗, 🦖, 🦕) to maximize click-through and curiosity.\n4. Keep the core script short and fast-paced so average view duration targets under 20 seconds, avoiding standard 45+ second extended explainer scripts.\n5. Anchor hooks around high-performing core topics—specifically car physics, crash safety, and dinosaur scale comparison—which consistently hit 1,300+ views and 65%+ stayed_pct.",
+  "summary": "- Open with a vivid, imagined scenario or a direct \"क्या/सोचो\" question that flips a common belief. - Mirror that hook in the title as a concise, curiosity‑driven question and add an emoji for visual punch. - Keep the video under 30 seconds, avoid countdown timers and long intros; let the hook be the first spoken line. - Use relatable everyday analogies (cars, distance, weight) to explain dinosaur or physics facts, creating a bridge between the viewer’s world and the exotic topic. - Favor Hindi‑English mix and emojis in titles to match the high‑stayed videos, while avoiding generic statements and overly technical language.",
   "winning_hooks": [
-    "Counter-intuitive statement upfront: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (RpDhP4OX8P0 - 66.5% stayed)",
-    "Vivid visual scale comparison: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।' (WxMPmmfvdrk - 67.8% stayed)",
-    "Direct challenge question in Devanagari: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (e07heJ_ZKvQ - 68.7% stayed)"
+    "\"सोचो, T. rex के ये छोटे हाथ दो सौ किलो उठा सकते थे?\"",
+    "\"क्या T. rex तुम्हारी कार से तेज़ दौड़ सकता था?\"",
+    "\"जो कार क्रैश में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।\""
   ],
   "avoid": [
-    "English/Hinglish titles and hooks like 'Why Your Smoke Detector Is Radioactive' or 'Common Household Items...'",
-    "Long, wordy academic setups in hooks (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
-    "Scripts extending beyond 40 seconds duration that tank stayed_pct below 38%"
+    "Long intros before the hook",
+    "Using countdown timers or lengthy explanations",
+    "Titles that are statements instead of questions",
+    "Technical jargon without a simple analogy",
+    "Videos longer than 30 seconds without a strong hook"
   ],
-  "next_experiment": "A/B test identical car safety topics: Version A using a 15-second Devanagari visual scale hook ('सोचो...') vs Version B using a 40-second Hinglish documentary-style hook, measuring initial stayed_pct difference."
+  "next_experiment": "Create two versions of a new Shorts video on a dinosaur‑car analogy: Version A starts with a \"सोचो\" scenario and a question‑title with an emoji; Version B starts with a factual statement and a plain title. Keep both under 25 seconds and compare stayed_pct and view growth after 48 hours."
 }

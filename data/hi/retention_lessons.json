@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Use roleplay ('Socho, tum...') or vivid physical paradoxes in hooks to boost initial rewatches beyond 1.0 (e.g. T. rex small arms achieved 1.11 at 10%).",
-    "Never open with academic history or dates (e.g. referencing '1997 computer model' caused a massive 36.1% viewer drop at 12%).",
-    "Focus on universally recognizable pop-culture subjects like T. rex, which consistently beat niche dinosaurs or basic car physics in vs-similar benchmarks.",
-    "Replace abstract scientific units (like 34,500 Newtons) with immediate visual comparisons, as heavy jargon causes drops over 20% in the first quarter of the video.",
-    "Maintain a clear, single narrative focus rather than summarizing conflicting academic debates, which cause steady mid-video attrition."
+    "Start with a brief, curiosity‑driving hook that compares the dinosaur to a familiar object (car, teeth, etc).",
+    "Keep the opening sentence under 10 words and avoid repeating the same line later.",
+    "Introduce new visual or fact within the first 10% to maintain viewers (avoid long exposition).",
+    "Limit dense explanations before 50% – break them into shorter, varied sentences.",
+    "Use a single vivid example per segment; repeated identical lines cause biggest drops."
   ],
   "worst_moment_types": [
-    "Citing publication years and study methodology details early in the script",
-    "Dense technical unit explanations (e.g., Newtons of force)",
-    "Conflicting academic estimates presented without a clear resolution",
-    "Long text-wall hook setups that take too long to arrive at the core question"
+    "Repeated verbatim explanatory sentence",
+    "Long, detailed scientific description without new visual",
+    "Extended pause before new information"
   ],
   "best_hook_types": [
-    "Second-person hypothetical roleplay ('Socho, tum...')",
-    "Counter-intuitive questions about iconic pop-culture creatures (T. rex capabilities)",
-    "Direct relatable visual scaling ('small arms lifting 3 people')"
+    "Short surprise comparison (dinosaur vs car, bite vs cars)",
+    "Direct question that sparks imagination",
+    "Immediate mention of a striking fact (speed, force)"
   ],
   "studied": "2026-12-03",
   "videos": 9
