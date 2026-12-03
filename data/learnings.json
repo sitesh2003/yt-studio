@@ -1,22 +1,24 @@
 {
   "summary": [
-    "Prioritize high-interest, mainstream topics like prehistoric animals and everyday physics which naturally capture high initial viewership compared to niche space or engineering topics.",
-    "Draft titles that use direct curiosity gaps or bold questions featuring emojis to immediately signal value to viewers scrolling the feed.",
-    "Construct first sentences (hooks) that drop a direct, counter-intuitive fact or vivid comparison within the first 3 seconds to push stayed_pct above 55%.",
-    "Keep video durations tightly optimized around 15 to 25 seconds to maintain high average view percentages and prevent audience drop-off.",
-    "Eliminate slow contextual setups or gradual introductions; start straight into the core conflict or surprising statement."
+    "Prioritize broad-appeal science and everyday mechanical curiosities over niche topics to break the 1,500-view ceiling.",
+    "Formulate titles as direct questions or bold contradictions using familiar nouns like cars, dinosaurs, and the human body.",
+    "Deliver the first sentence as an immediate negation or myth-bust rather than an introductory or contextual statement.",
+    "Keep hooks concise, ensuring they address the viewer or a relatable object within the first 10 words.",
+    "Exclude overly academic phrasing and compound sentences from the opening line to minimize early drop-offs."
   ],
   "winning_hooks": [
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "Your eyes are leaking right now, and your brain is hiding it.",
     "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "On a wet road, your car can need at least twice as far to stop.",
-    "Drive twice as fast, and your car needs four times as far to stop."
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Starting scripts with long preamble phrases like 'Pluto seemed like our solar system's edge...' or 'Fossilized bones can last...'",
-    "Choosing overly niche scientific topics with low baseline search interest that stall out under 500 views.",
-    "Using passive or purely descriptive titles without an active question, paradox, or emotional trigger.",
-    "Complex multi-clause hooks that delay the primary point past the first 3 seconds."
+    "Opening scripts with contextual definitions or background history like 'Pluto seemed like our solar system's edge...'",
+    "Using vague titles that rely on ellipsis or lack a clear subject.",
+    "Writing multi-clause introductory sentences that delay the core premise beyond the 3-second mark.",
+    "Focusing on highly speculative or low-search astronomy topics that fail to capture initial feed interest.",
+    "Overcomplicating the hook with scientific jargon before establishing a baseline fact."
   ],
-  "next_experiment": "Test two distinct hooks for a new physics short: Hook A uses a direct counter-intuitive stat ('Doubling your speed quadruples your stopping distance') versus Hook B using an immersive hypothetical ('You slam your brakes at 60mph, but physics won't let you stop in time'), measuring which achieves a higher stayed_pct."
+  "next_experiment": "A/B test two videos on everyday physics: Video A uses a direct question title with a negative hook ('Can you actually outrun a sinking car? No, but...'), while Video B uses a declarative title with an instructional hook ('Here is how to escape a sinking car'). Measure stayed_pct at 3 seconds to see if negation outperforms direct instruction."
 }

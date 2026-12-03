@@ -485,9 +485,9 @@
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
     "hook_line": "The real T.",
-    "kept_at_10pct": 1.1848,
-    "kept_at_50pct": 0.6801999999999999,
-    "kept_at_end": 0.5046,
+    "kept_at_10pct": 1.1845,
+    "kept_at_50pct": 0.679,
+    "kept_at_end": 0.5036999999999999,
     "vs_similar_start": 0.53,
     "vs_similar_end": 0.87,
     "biggest_drops": [
@@ -531,20 +531,20 @@
   "vfAuBGc5cVA": {
     "title": "Why Cars Are Built To Crumple 🚗",
     "hook_line": "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "kept_at_10pct": 1.0179,
-    "kept_at_50pct": 0.375,
-    "kept_at_end": 0.0536,
+    "kept_at_10pct": 1.0175,
+    "kept_at_50pct": 0.36840000000000006,
+    "kept_at_end": 0.0526,
     "vs_similar_start": 0.18,
     "vs_similar_end": 0.16,
     "biggest_drops": [
       {
-        "at": 0.13,
-        "lost": 0.214,
+        "at": 0.14,
+        "lost": 0.211,
         "line": "Both of these cars hit the wall at the same speed, and both of them stop."
       },
       {
         "at": 0.53,
-        "lost": 0.179,
+        "lost": 0.176,
         "line": "The folding front makes the stop last longer, so the force on the people inside drops."
       }
     ],
@@ -623,21 +623,21 @@
   "tzljUTBCOUw": {
     "title": "Why Rain Doubles Your Braking Distance 🌧️",
     "hook_line": "On a wet road, your car can need at least twice as far to stop.",
-    "kept_at_10pct": 1.0390000000000001,
-    "kept_at_50pct": 0.322,
-    "kept_at_end": 0.0634,
+    "kept_at_10pct": 1.0338,
+    "kept_at_50pct": 0.3237,
+    "kept_at_end": 0.0676,
     "vs_similar_start": 0.21,
     "vs_similar_end": 0.32,
     "biggest_drops": [
       {
-        "at": 0.14,
-        "lost": 0.156,
+        "at": 0.12,
+        "lost": 0.155,
         "line": "Both of these cars brake at fifty kilometres an hour."
       },
       {
-        "at": 0.53,
-        "lost": 0.098,
-        "line": "Braking works by grip between the tyre and the road, and water gets in between and cuts that grip."
+        "at": 0.25,
+        "lost": 0.131,
+        "line": "One on a dry road, one on a wet road."
       }
     ],
     "countdown": false,
@@ -646,20 +646,20 @@
   "rY4YZhgYYGE": {
     "title": "How Strong Were T. rex's Tiny Arms? 🦖",
     "hook_line": "Those tiny T.",
-    "kept_at_10pct": 1.1364,
-    "kept_at_50pct": 0.5303,
-    "kept_at_end": 0.303,
+    "kept_at_10pct": 1.1286,
+    "kept_at_50pct": 0.5428999999999999,
+    "kept_at_end": 0.3,
     "vs_similar_start": 0.43,
-    "vs_similar_end": 0.6,
+    "vs_similar_end": 0.59,
     "biggest_drops": [
       {
-        "at": 0.34,
-        "lost": 0.167,
+        "at": 0.35,
+        "lost": 0.157,
         "line": "Scientists worked it out from the arm bones and the marks where its biceps attached."
       },
       {
         "at": 0.15,
-        "lost": 0.136,
+        "lost": 0.129,
         "line": "That's like lifting three grown adults with one small arm."
       }
     ],
@@ -669,21 +669,44 @@
   "mh20wPX9tck": {
     "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
     "hook_line": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "kept_at_10pct": 1.0741,
-    "kept_at_50pct": 0.5556,
-    "kept_at_end": 0.2407,
-    "vs_similar_start": 0.37,
-    "vs_similar_end": 0.41,
+    "kept_at_10pct": 1.0606,
+    "kept_at_50pct": 0.5303,
+    "kept_at_end": 0.2121,
+    "vs_similar_start": 0.33,
+    "vs_similar_end": 0.39,
     "biggest_drops": [
       {
-        "at": 0.13,
-        "lost": 0.148,
+        "at": 0.11,
+        "lost": 0.182,
         "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
       },
       {
-        "at": 0.95,
-        "lost": 0.074,
+        "at": 0.94,
+        "lost": 0.106,
         "line": "Would you stand behind it?"
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-03"
+  },
+  "tq-EV3XRopM": {
+    "title": "How Many Cars Does One Apatosaurus Weigh? 🦕",
+    "hook_line": "How many family cars would it take to balance one Apatosaurus?",
+    "kept_at_10pct": 1.1071,
+    "kept_at_50pct": 0.35710000000000003,
+    "kept_at_end": 0.17859999999999998,
+    "vs_similar_start": 0.36,
+    "vs_similar_end": 0.28,
+    "biggest_drops": [
+      {
+        "at": 0.13,
+        "lost": 0.321,
+        "line": "Scientists have argued about its weight for over sixty years, and they still don't agree."
+      },
+      {
+        "at": 0.32,
+        "lost": 0.107,
+        "line": "Measuring its leg bones gives about seventy-five thousand pounds."
       }
     ],
     "countdown": false,

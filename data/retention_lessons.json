@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Keep hooks concise and direct: the top-performing video for retention at the start ('Why Tuna Meat Is Red Meat While Cod Is Pure White') uses a straightforward contrast without unnecessary filler or repetitive setup.",
-    "Eliminate structural pauses and explicit countdown prompts like 'Pause and guess... three, two, one', as they correlate with drop-offs and low relative end retention.",
-    "Avoid meta-commentary, conversational filler, or self-evident restatements in the opening lines, which trigger immediate viewer exit during the first major drop window.",
-    "Maintain high pacing density through the middle sections; videos that experience secondary drop-offs past 30% often feature prolonged explanations of basic chemical or physical properties."
+    "Hook lines that immediately introduce a strong narrative question or tension (e.g., about danger, physical limits, or counter-intuitive science) keep retention at 10% well above average, whereas generic introductory statements trigger immediate drop-offs.",
+    "Avoid slow structural pauses (such as explicit pauses, countdowns, or summarizing what was just said) early in the video, as they consistently correlate with the highest audience loss around the 0.10 to 0.15 mark.",
+    "Videos with exceptional end retention (above 0.40) maintain high pacing throughout the mid-section instead of relying on slow explanatory tangents that cause secondary drop-offs between 0.25 and 0.35.",
+    "When comparing start versus end performance against similar YouTube content, hooks that outperform the benchmark by 0.50+ set a strong baseline that carries through to above-average end retention.",
+    "Do not rely on repetitive phrasing or recapping premises in the opening seconds; viewers drop off sharply when a line merely restates the video's title without advancing new information."
   ],
   "worst_moment_types": [
-    "Explicit countdowns and pause prompts",
-    "Slow, multi-step explanations of basic mechanisms",
-    "Restating the premise or asking rhetorical questions immediately after the hook"
+    "Restating or rephrasing the premise immediately after the hook (seen around the 10% to 15% mark)",
+    "Explicit countdowns or 'pause and guess' prompts placed too early in the narrative structure",
+    "Slow mechanical explanations of definitions or background chemistry before delivering the core payoff",
+    "Secondary drop-offs occurring near the 25% to 35% mark due to overly drawn-out context or delayed reveals"
   ],
   "best_hook_types": [
-    "Direct biological or structural contrasts (e.g., comparing two distinct materials or organisms side by side)",
-    "Immediate high-stakes premise delivery without verbal fluff"
+    "Directly challenging a common assumption or counter-intuitive everyday experience (e.g., cold water not helping spicy food, meat color anomalies)",
+    "Introducing extreme scales or biological anomalies with immediate stakes (e.g., Greenland shark age, T. rex physical capabilities)",
+    "Concise, high-tension problem statements that promise an immediate, non-obvious scientific resolution"
   ],
   "studied": "2026-12-03",
-  "videos": 30
+  "videos": 31
 }
