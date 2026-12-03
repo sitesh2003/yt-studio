@@ -1,17 +1,22 @@
 {
   "lessons": [
-    "Start with direct, high-stakes comparison hooks (like comparing T. rex speed or bite to cars), as all analyzed videos successfully maintained over 1.0 retention at 10%.",
-    "Avoid dry statistical breakdowns mid-video, as sharp viewer drop-offs consistently occur between 10% and 50% when explanations get dense.",
-    "Keep explanations concise and avoid redundant phrasing; the data shows significant drop-offs when lines restate basic premises.",
-    "Do not rely on countdowns since the dataset indicates zero countdown usage across these specific shorts, meaning pacing is driven entirely by narrative compression."
+    "Use roleplay ('Socho, tum...') or vivid physical paradoxes in hooks to boost initial rewatches beyond 1.0 (e.g. T. rex small arms achieved 1.11 at 10%).",
+    "Never open with academic history or dates (e.g. referencing '1997 computer model' caused a massive 36.1% viewer drop at 12%).",
+    "Focus on universally recognizable pop-culture subjects like T. rex, which consistently beat niche dinosaurs or basic car physics in vs-similar benchmarks.",
+    "Replace abstract scientific units (like 34,500 Newtons) with immediate visual comparisons, as heavy jargon causes drops over 20% in the first quarter of the video.",
+    "Maintain a clear, single narrative focus rather than summarizing conflicting academic debates, which cause steady mid-video attrition."
   ],
   "worst_moment_types": [
-    "Dense anatomical or technical explanations (e.g., bone-by-bone modeling details or specific weight-to-muscle ratios)",
-    "Mid-video repetition where previous concepts are restated instead of pushing the narrative forward"
+    "Citing publication years and study methodology details early in the script",
+    "Dense technical unit explanations (e.g., Newtons of force)",
+    "Conflicting academic estimates presented without a clear resolution",
+    "Long text-wall hook setups that take too long to arrive at the core question"
   ],
   "best_hook_types": [
-    "Immediate size or power comparisons using relatable everyday objects (cars, household items) combined with a surprising premise"
+    "Second-person hypothetical roleplay ('Socho, tum...')",
+    "Counter-intuitive questions about iconic pop-culture creatures (T. rex capabilities)",
+    "Direct relatable visual scaling ('small arms lifting 3 people')"
   ],
-  "studied": "2026-12-02",
+  "studied": "2026-12-03",
   "videos": 9
 }

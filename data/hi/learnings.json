@@ -1,14 +1,14 @@
 {
-  "summary": "1. Prioritize dinosaur and car crash topics because they consistently drive high view counts and strong baseline retention.\n2. Keep the first sentence direct, provocative, and conversational without using complex jargon or English-mixed Hinglish sentences.\n3. Ensure titles match the hook context closely, using familiar objects like cars or animals as visual scales for viewers.\n4. Avoid overly academic phrasing or descriptive academic questions in the hook, as they heavily increase swipe-away rates.\n5. Keep intros concise and immediately challenge a common misconception or belief within the first three seconds.",
+  "summary": "1. Write titles and first-sentence hooks exclusively in native Devanagari Hindi rather than English or Roman script Hinglish, as English titles severely dropped stayed_pct (6-37%) compared to Hindi titles (55-68%).\n2. Start the hook with an immediate, counter-intuitive fact or vivid visual comparison (e.g., comparing bite force/weight to '3 small cars stacked') rather than generic backstory or long setups.\n3. Frame titles as direct, intriguing questions ending with relevant emojis (🚗, 🦖, 🦕) to maximize click-through and curiosity.\n4. Keep the core script short and fast-paced so average view duration targets under 20 seconds, avoiding standard 45+ second extended explainer scripts.\n5. Anchor hooks around high-performing core topics—specifically car physics, crash safety, and dinosaur scale comparison—which consistently hit 1,300+ views and 65%+ stayed_pct.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।"
+    "Counter-intuitive statement upfront: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (RpDhP4OX8P0 - 66.5% stayed)",
+    "Vivid visual scale comparison: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।' (WxMPmmfvdrk - 67.8% stayed)",
+    "Direct challenge question in Devanagari: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (e07heJ_ZKvQ - 68.7% stayed)"
   ],
   "avoid": [
-    "Using Hinglish script text or Latin script mixes like 'Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai'",
-    "Starting with long descriptive explanations like 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...'",
-    "Abstract scientific topics without a physical, easy-to-visualize comparison object"
+    "English/Hinglish titles and hooks like 'Why Your Smoke Detector Is Radioactive' or 'Common Household Items...'",
+    "Long, wordy academic setups in hooks (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
+    "Scripts extending beyond 40 seconds duration that tank stayed_pct below 38%"
   ],
-  "next_experiment": "Test an A/B split where Video A uses a direct comparative scale hook ('सोचो, तीन कारें...') versus Video B using a direct question hook ('क्या T. rex आपकी कार से तेज़ दौड़ सकता था?'), keeping the topic and length identical to measure impact on stayed_pct."
+  "next_experiment": "A/B test identical car safety topics: Version A using a 15-second Devanagari visual scale hook ('सोचो...') vs Version B using a 40-second Hinglish documentary-style hook, measuring initial stayed_pct difference."
 }
