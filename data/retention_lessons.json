@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Keep hooks concise and punchy; hooks with high word counts or choppy phrasing like those on 'Why Maple Syrup Takes 40 Gallons' (kept at 10% 0.958) correlate with worse retention compared to tight, direct hooks.",
-    "Eliminate countdowns and explicit pauses (like 'Pause and guess... three, two, one'); videos featuring countdown checks show poor retention at the end, such as 'Why Car Windshields Have Black Dots' dropping to 0.095 at the end.",
-    "Avoid redundant restatements or slow transitions early on; drop-offs concentrate heavily between 10% and 30% when scripts re-explain premises instead of progressing the narrative.",
-    "Prioritize high-stakes, highly specific visual comparisons or unique biological mysteries (seen in 'This Shark Can Live For Centuries!' and 'Could A T. rex See You Standing Still?'), which achieve top-tier retention past 50% and the end."
+    "Keep hooks concise and direct; longer sentences in the hook line correlate with a higher early drop-off.",
+    "Avoid meta-language or filler questions in early drops (e.g., 'Pause and guess'); viewers leave when pacing stalls.",
+    "State the counter-intuitive scientific mechanism immediately rather than delaying with slow setup or background trivia.",
+    "Do not rely on countdowns to retain viewers at the end; videos with countdowns show no distinct advantage in final retention over non-countdown videos."
   ],
   "worst_moment_types": [
-    "Explicit pause and countdown prompts that break momentum",
-    "Slow introductory explanations or redundant premise restatements around the 10% to 30% mark",
-    "Abrupt or overly wordy opening hook lines that fail to immediately ground the viewer"
+    "Slow setup sentences describing general background information rather than immediate core conflict",
+    "Meta-commentary or explicit calls to pause and guess before the main premise is established",
+    "Repeated concepts or restatements of the premise in different phrasing"
   ],
   "best_hook_types": [
-    "Direct, high-impact paradoxes or surprising statements about familiar subjects",
-    "Concise questions framing an immediate, relatable dilemma or extreme natural phenomenon"
+    "Direct, high-contrast statements challenging common assumptions (e.g., comparing dissimilar animals or unexpected physical properties)",
+    "Short, punchy sentences under 15 words that immediately frame a visceral or surprising conflict"
   ],
-  "studied": "2026-12-02",
-  "videos": 29
+  "studied": "2026-12-03",
+  "videos": 30
 }

@@ -6863,7 +6863,7 @@
       "3D animation"
     ],
     "hook": "Chilli never actually heats your mouth. Your tongue just thinks it's on fire.",
-    "status": "scheduled",
+    "status": "public",
     "narration": "Chilli never actually heats your mouth. Your tongue just thinks it's on fire. The nerves in your tongue carry a tiny sensor called TRPV1. Its job is to warn you about burning heat. At about forty-three degrees Celsius, around a hundred and nine Fahrenheit, it springs open, and your brain hears: hot! The molecule in chilli, called capsaicin, slots into the very same sensor and opens it, with no heat at all. So your brain gets the same alarm, and you sweat and go red, as if you really were hot. Finding this sensor won the Nobel Prize in Medicine. And in a taste test, milk calmed the burn best. Even skim milk. So chilli doesn't heat your mouth. It switches on the sensor that warns you about burning heat. So what do you think mint does to the sensor for cold?",
     "voice_engine": "chatterbox",
     "countdown": false,
