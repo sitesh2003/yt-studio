@@ -1,16 +1,18 @@
 {
-  "summary": "1. Keep total video duration strictly between 15 and 22 seconds; videos over 30 seconds suffer massive early swipe-away drop-offs down to 24–44% stayed. 2. Anchor hooks on direct, tangible comparisons between prehistoric scale and modern everyday objects (e.g., T. rex vs. your car, Apatosaurus vs. family cars) rather than abstract space or biology facts. 3. Ensure the hook sentence is under 14 words and immediately delivers a concrete number, contradiction, or metric rather than background setup. 4. Align the title and opening line verbatim or near-verbatim so the viewer instantly confirms the premise they clicked on. 5. Open with direct declarative contrast statements ('Drive twice as fast, need 4x to stop') rather than narrative scene-setting ('Your car swerves off the highway').",
+  "summary": "1. High-stayed videos (55–60%+ stayed) open with an immediate, single-clause stat or everyday physical comparison, whereas low-stayed (<44%) use multi-clause setup sentences or passive background context before reaching the point. 2. Dinosaur mechanics and car crash/braking physics consistently cross 1,200+ views and 50–60% stayed, while abstract space and biology topics (Kuiper belt, JWST, pond freezing, leg falling asleep) stall under 500 views and under 44% stayed. 3. Short total durations (15–21 seconds average duration) perform best, as longer scripts (32–36s) drag the opening pace and spike early swipe-aways. 4. High-performing titles frame a simple, direct question or clear physical premise with an emoji, matching the hook within 2 seconds. 5. High-stayed hooks instantly grab attention by using active second-person POV or immediate sensory contrast ('Your eyes are leaking right now', 'How many family cars would it take').",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "Immediate everyday scale comparison: 'How many family cars would it take to balance one Apatosaurus?' (60.7% stayed)",
+    "Counter-intuitive physical law statement: 'A car that folds up in a crash keeps you safer than one that doesn't.' (59.5% stayed)",
+    "Direct actionable scenario/warning: 'On a wet road, your car can need at least twice as far to stop.' (57.0% stayed)",
+    "Action/speed question: 'Could an Apatosaurus crack its tail faster than the speed of sound?' (56.3% stayed)",
+    "Short myth-busting assertion: 'The real T. rex probably couldn't run. Not even a jog.' (52.4% stayed, 2,746 views)"
   ],
   "avoid": [
-    "Abstract, vague mystery statements like 'Most James Webb images hold secrets.'",
-    "Multi-clause throat-clearing openings like 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that...'",
-    "Narrative scenario roleplay hooks like 'Your car swerves off the highway right toward a steel guardrail.'",
-    "Slow-burn biology and space news that lack tangible everyday scale comparisons."
+    "Multi-sentence setup clauses before the main point ('Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Generic storytelling intros ('Fossilized bones can last millions of years, but sometimes they hide more than just minerals.')",
+    "Abstract science topics with no personal or high-stakes physical connection (JWST planet detection, Kuiper Belt, pond freezing physics)",
+    "Over-explained titles without clean topic keywords or simple questions",
+    "Durations over 32 seconds that force slower voiceover pacing in the first 3 seconds"
   ],
-  "next_experiment": "Test a Dinosaur vs. Modern Object comparison framed as a direct question title paired with a 12-word declarative counter-intuitive hook under 18 seconds (Arm A: 'Could A T. rex Flip A School Bus?' with hook 'A single T. rex charge packed the impact force of an 8-ton truck.') against the same script lengthened to 35 seconds (Arm B) to measure if length alone breaks the 60% stayed ceiling."
+  "next_experiment": "A/B test the first 3 seconds on a T. rex physics topic: Version A opens with an active second-person question frame ('Could your family car crush a T. rex foot?'), while Version B opens with a passive statement frame ('T. rex feet had to support five tons of weight'). Keep title, visual, and total length (18 seconds) identical."
 }
