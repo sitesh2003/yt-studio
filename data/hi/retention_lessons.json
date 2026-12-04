@@ -1,18 +1,18 @@
 {
   "lessons": [
-    "Start scripts with imaginative roleplay or direct visualization ('सोचो...'), which consistently yields the highest 10% retention (up to 1.11x) and top vs-similar performance.",
-    "Avoid launching into historical dates, technical computer models, or complex measurements around the 10-25% mark; Video 8 lost 36.1% of viewers immediately upon citing '1997 computer model' stats.",
-    "Deliver physics principles through active visuals rather than textbook terminology like 'Newton's second law' or precise angular metrics, which caused major mid-script drops in Videos 3 and 5.",
-    "Focus topics on iconic, relatable visual comparisons (e.g., T. rex arms, running vs car) as dinosaur videos with high imaginative hooks retained up to 21% of viewers at the end versus under 6% for general driving physics."
+    "Hook directly with viewer-centric imagination scenarios ('सोचो, तुम...'): Videos opening with immersive roleplay or imagination achieved the highest 10% retention (1.053 - 1.114) and strongest end-retention (up to 0.214, vs_similar_end up to 0.68).",
+    "Deliver the core myth-bust or physical punchline early before explaining methodology: Across all videos, the single largest audience drop occurs between 10% and 16% (losing 13.7% to 36.1% of viewers) precisely when deep scientific methodology ('Scientists ने computer model...', dates, bone anatomy) begins.",
+    "Avoid dense chronological or historical study backstories: The video with the heaviest drop at the start ('Apatosaurus की पूंछ', lost 36.1% at 12%) spent the setup detailing past research years ('उन्नीस सौ सत्तानवे...') rather than immediate action.",
+    "T. rex and dinosaur survival/power themes consistently outperform physics/automotive safety topics in mid-to-late retention: Car-focused topics dropped significantly by the end (0.039 - 0.054 vs_similar_end 0.21 - 0.36), whereas top T. rex shorts retained 0.157 - 0.214 at the end.",
+    "Countdown impact is not testable: Not enough data, as every video in the dataset has countdown set to False."
   ],
   "worst_moment_types": [
-    "Dense historical citations or dates introduced early in the script (e.g., '1997 computer model')",
-    "Heavy technical jargon, raw numerical force units, or anatomical degree measurements (e.g., '34,500 newtons', '55 degree overlap')",
-    "Abstract scientific law drops that sound like a textbook explanation (e.g., 'Newton's second law')"
+    "Transition into scientific research history, timeline dates, and simulation methodology (e.g., 'उन्नीस सौ सत्तानवे में...', 'Scientists ने computer में दोबारा बनाया...') which drove drops of up to 36.1% between 10-16%.",
+    "Complex quantitative physics/force explanations immediately after the hook (e.g., Newton's second law, technical braking grip explanations, and 34,500 newtons calculations losing 17-23% of viewers early on)."
   ],
   "best_hook_types": [
-    "Imaginative scenario prompts starting with 'सोचो...' ('Imagine...') that place the viewer directly into the situation",
-    "Relatable scale comparisons (e.g., small dog size, lifting 3 people) framed as an intriguing question"
+    "Second-person roleplay scenarios placing the viewer directly in danger or in the creature's perspective ('सोचो, तुम एक baby tyrannosaur हो...', 'सोचो, तुम T. rex के सामने...', yielding >1.05 at 10%).",
+    "Counterintuitive anatomical capability questions with relatable human comparisons ('T. rex के छोटे हाथ कितने ताकतवर थे?' yielding the dataset high of 1.114 at 10% and 0.68 vs similar at end)."
   ],
   "studied": "2026-12-04",
   "videos": 9

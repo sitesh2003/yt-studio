@@ -1,16 +1,14 @@
 {
-  "summary": "1. High-stayed videos (stayed_pct > 65%) consistently use Hindi Devanagari titles with key English noun anchors ('Car', 'T. rex', 'Bite'). 2. Top-performing hooks deliver a striking counter-intuitive fact or vivid visual comparison in sentence one (e.g., comparing bite force to stacking 3 cars). 3. Low-stayed videos (<40%) fail due to Romanized Hinglish scripting, full English titles, or overly academic wordy phrasing. 4. Clear, question-based titles paired with short, concrete visual imagery in the first 3 seconds drive the highest viewer retention across both Dinosaurs and Car Safety topics. 5. Keep total duration concise and immediate; videos starting with generic setup questions ('why do scientists find...') drop retention sharply.",
+  "summary": "High-stayed (>65% stayed_pct) videos consistently use Devanagari script titles with a single emoji, whereas English or Latin-script Hinglish titles dropped retention below 38%. Winning hooks open in the first 2 seconds with either a counter-intuitive paradox ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') or a sensory comparison ('सोचो, तुम्हारे दांतों पर 3 छोटी cars रख दी जाएं'). Topic mashups pairing Dinosaurs with Cars or modern safety physics dominate the top view tier (>1.3k views), while abstract science topics (radioactivity, airport grooving) completely bombed. High-performing videos maintain a fast pace under 25 seconds duration, keeping average view duration around 14-17 seconds without fluff. Low-stayed videos fail by using passive academic framing ('scientists found...') or generic setup sentences ('kuch everyday objects mein...').",
   "winning_hooks": [
-    "State a counter-intuitive premise immediately: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
-    "Use extreme physical visual analogies: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।'",
-    "Pose a direct physical scale comparison: 'एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?'",
-    "State a surprising tangible rule of physics/life: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।'"
+    "Counter-intuitive direct paradox in sentence 1: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है'",
+    "Sensory visual scale anchor: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं'",
+    "Direct topic-question mirroring the title verbatim: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?'"
   ],
   "avoid": [
-    "Avoid Romanized Hinglish script in text overlays and titles (e.g., 'Tumhare ghar ke smoke detector...').",
-    "Avoid long, academic question hooks ('डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
-    "Avoid purely English titles when spoken content is in Hindi.",
-    "Avoid passive setup intros that delay the core punchline or visual thought experiment past 3 seconds."
+    "Latin/English script titles and hooks (e.g., 'Why Your Smoke Detector Is Radioactive' had 6.7% - 37.5% stayed)",
+    "Academic passive intros starting with 'Scientists found...' or 'Researchers discovered...'",
+    "Vague introductory lists starting with 'Kuch everyday objects mein...' instead of naming the specific item immediately"
   ],
-  "next_experiment": "A/B test exact same script topic using a Devanagari visual analogy hook (e.g., 'सोचो...') vs. a direct challenge question hook (e.g., 'क्या आप जानते हैं...'), keeping title format identically in Hindi with English key nouns."
+  "next_experiment": "Test the same topic ('Why glass breaks under sound') using two hook styles: (A) Devanagari sensory visual scale ('सोचो, सिर्फ एक इंसानी आवाज़ शीशे के टुकड़े-टुकड़े कर दे') vs (B) Standard explanation question, keeping duration strictly under 20 seconds."
 }

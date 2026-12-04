@@ -1,38 +1,42 @@
 {
   "rules": [
-    "Keep total video duration strictly between 40 and 48 seconds to balance platform pacing with our required enquiry arc.",
-    "Ensure both narrators maintain a sharp conversational cadence with no dead air between speaker handoffs.",
-    "Use real-world archival footage or clear 2D animated diagrams exclusively; never use photo-real AI generation.",
-    "Open every video with a bold, high-contrast on-screen hook title in the first 3 seconds.",
-    "Formulate every script around an accurate, surprising physical or biological mechanism rather than generic trivia."
+    "Ground every script in a tangible physical mechanism (e.g., pressure differentials, kinetic dissipation) rather than sensory trivia.",
+    "Limit the opening script hook to 12 words or fewer so the explainer handoff occurs before second 4.",
+    "Script the explainer section using a direct comparative scale (e.g., comparing structural force to stacked cars or jet velocity).",
+    "Ensure the mid-video prediction question contains exactly two distinct, mutually exclusive choices for the viewer to mentally test.",
+    "Keep total spoken word count between 95 and 110 words to guarantee a clean 42-second pacing without rushing handoffs.",
+    "End the script on an open physical mystery starting with 'Ever thought why...' that seamlessly connects back to the opening visual."
   ],
   "formats_now": [
-    "Engineering hidden inside everyday objects: Explains the non-obvious physics behind items viewers interact with daily, driving high watch time.",
-    "Extreme physics survival counter-intuitively: Tests counter-intuitive physical limits (like vehicle crashes or material strains) using comparative scale.",
-    "Biological mechanisms behind everyday sensations: Unpacks biological processes like why certain foods taste better later or how the body reacts to hidden elements."
+    "Everyday Mechanical Transformations: Breaking down how consumer devices rely on jet engine or industrial physics.",
+    "Structural Failure & Crash Safety: Explaining how controlled deformation or engineering grooves prevent catastrophic accidents.",
+    "Extreme Physical Survival Mechanics: Detailing the exact biological or mechanical steps that occur during extreme physical events.",
+    "Hidden Materials in Everyday Life: Uncovering invisible physical forces or trace isotopes in standard household items."
   ],
   "hook_shapes": [
-    "X seems impossible, but Y is the exact physical reason why.",
-    "If you think X is safe or normal, Y is what is actually happening.",
-    "Why does X happen to Y when you do Z?"
+    "You think X keeps you safe, but it actually works by doing Y.",
+    "What happens when X moves faster than Y can react?",
+    "If you put X under Y amount of pressure, it does something counterintuitive."
   ],
   "title_shapes": [
-    "Why Your [Object] Does This 😱",
-    "The Hidden Science Behind [Phenomenon] 🤯",
-    "What Actually Happens When [Action] 🚗"
+    "Why [Everyday Object/System] Is Designed to [Surprising Action] 🤯",
+    "How [Vehicle/Structure] Survives [Extreme Force or Condition]",
+    "The Hidden Physics Behind [Common Failure or Phenomenon]"
   ],
   "topic_areas": [
-    "Transportation and vehicle engineering physics",
-    "Hidden everyday radioactive or chemical materials",
-    "Biological and chemical processes in food and cooking",
-    "Extreme mechanical stress and material science",
-    "Aviation and fluid dynamics phenomena"
+    "Aviation & Airport Infrastructure Engineering",
+    "Automotive Kinetic Energy Dissipation & Braking Physics",
+    "Industrial Manufacturing & Heavy Machinery Mechanics",
+    "Structural Engineering & Extreme Load Distribution",
+    "Applied Physics of Everyday Household Electronics"
   ],
   "stop_doing": [
-    "Using non-English primary language phrasing in titles for US audience targeting"
+    "Framing dinosaur mechanics purely around hypothetical race scenarios instead of concrete physical force comparisons.",
+    "Using abstract biological questions without a clear visual mechanical anchor.",
+    "Writing opening hooks longer than 15 words that delay the first handoff past 5 seconds."
   ],
-  "target_seconds": 45,
-  "experiment": "Test starting the hook directly with a first-person hypothetical scenario ('Imagine you are inside...') instead of a direct statement; we will know it worked if the 5-second retention rate increases by at least 5% compared to our baseline.",
+  "target_seconds": 44,
+  "experiment": "Test framing the mid-video question around a quantitative threshold (e.g., 'Will it withstand 100 psi or 1,000 psi?') versus a binary physical outcome, measuring if stayed_pct increases by at least 5 percentage points.",
   "facts": {
     "median_seconds_top20": 74.0,
     "median_seconds_rest": 57.0,
@@ -40,8 +44,19 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 67.0
   },
-  "studied": "2026-11-28T17:33:30",
+  "studied": "2026-12-04T17:59:19",
   "history": [
+    {
+      "studied": "2026-11-28T17:33:30",
+      "rules": [
+        "Keep total video duration strictly between 40 and 48 seconds to balance platform pacing with our required enquiry arc.",
+        "Ensure both narrators maintain a sharp conversational cadence with no dead air between speaker handoffs.",
+        "Use real-world archival footage or clear 2D animated diagrams exclusively; never use photo-real AI generation.",
+        "Open every video with a bold, high-contrast on-screen hook title in the first 3 seconds.",
+        "Formulate every script around an accurate, surprising physical or biological mechanism rather than generic trivia."
+      ],
+      "target_seconds": 45
+    },
     {
       "studied": "2026-11-22T09:46:30",
       "rules": [
