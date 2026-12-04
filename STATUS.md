@@ -1,15 +1,15 @@
 # Ever Thought Why? - status
 
-Updated Fri 04 Dec, 03:18 AM IST by the health agent (every 2 hours, and after every production run).
+Updated Fri 04 Dec, 10:21 AM IST by the health agent (every 2 hours, and after every production run).
 
-- Video bank: 27 of 14 videos ready (10 waiting in the bank, 17 scheduled on YouTube); YouTube schedule covers until Thu 17 Dec, 05:30 AM IST.
-- Next production run: Fri 04 Dec, 09:17 AM IST.
+- Video bank: 26 of 14 videos ready (10 waiting in the bank, 16 scheduled on YouTube); YouTube schedule covers until Thu 17 Dec, 05:30 AM IST.
+- Next production run: Fri 04 Dec, 12:47 PM IST (one is running now).
+- GitHub skipped the production run planned for Fri 04 Dec, 03:13 AM IST.
 
 ## Videos waiting to go public
 
 | Goes public (India) | US time |
 |---|---|
-| Fri 04 Dec, 05:30 AM IST | Thu 07:00 PM ET |
 | Sat 05 Dec, 05:30 AM IST | Fri 07:00 PM ET |
 | Sat 05 Dec, 09:30 PM IST | Sat 11:00 AM ET |
 | Sun 06 Dec, 05:30 AM IST | Sat 07:00 PM ET |

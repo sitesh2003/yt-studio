@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Hook lines that immediately introduce a strong narrative question or tension (e.g., about danger, physical limits, or counter-intuitive science) keep retention at 10% well above average, whereas generic introductory statements trigger immediate drop-offs.",
-    "Avoid slow structural pauses (such as explicit pauses, countdowns, or summarizing what was just said) early in the video, as they consistently correlate with the highest audience loss around the 0.10 to 0.15 mark.",
-    "Videos with exceptional end retention (above 0.40) maintain high pacing throughout the mid-section instead of relying on slow explanatory tangents that cause secondary drop-offs between 0.25 and 0.35.",
-    "When comparing start versus end performance against similar YouTube content, hooks that outperform the benchmark by 0.50+ set a strong baseline that carries through to above-average end retention.",
-    "Do not rely on repetitive phrasing or recapping premises in the opening seconds; viewers drop off sharply when a line merely restates the video's title without advancing new information."
+    "Never repeat the title verbatim or ask the title as a question in the opening lines (e.g., restating the title caused a 31.9% drop at 9% in Potatoes and a 32.7% drop at 14% in Ponds).",
+    "Open immediately with a shocking comparative fact or myth-busting claim rather than scene-setting (e.g., 'older than the United States' achieved 1.85 ret. at 10%; debunking T-Rex vision achieved 1.26 ret. at 10%).",
+    "Avoid interactive prompts like 'Pause and guess' or explicit countdowns, which cause noticeable drops in mid-video retention (e.g., lost 15.2% on Foil's countdown and 8.3% on Maple Syrup's pause prompt).",
+    "Cut empty transition filler lines that state the obvious (e.g., 'They are not just there to look cool' lost 31.5% of viewers at 11% in Windshield Dots).",
+    "Focus on stark visual or physical contrasts to sustain long retention (e.g., Tuna vs. Cod retained 45.9% at the end vs. single-concept physiology videos like Funny Bone ending at 6.5%)."
   ],
   "worst_moment_types": [
-    "Restating or rephrasing the premise immediately after the hook (seen around the 10% to 15% mark)",
-    "Explicit countdowns or 'pause and guess' prompts placed too early in the narrative structure",
-    "Slow mechanical explanations of definitions or background chemistry before delivering the core payoff",
-    "Secondary drop-offs occurring near the 25% to 35% mark due to overly drawn-out context or delayed reveals"
+    "Verbatim restatement of the video title or topic question in the first 5-15 seconds",
+    "Explicit audience friction prompts ('Pause and guess...', countdowns)",
+    "Vague buffer/filler lines that delay the answer ('They look like similar fruits', 'They are not just there to look cool')",
+    "Slow mechanical explanations repeating setup facts before delivering the core mechanism"
   ],
   "best_hook_types": [
-    "Directly challenging a common assumption or counter-intuitive everyday experience (e.g., cold water not helping spicy food, meat color anomalies)",
-    "Introducing extreme scales or biological anomalies with immediate stakes (e.g., Greenland shark age, T. rex physical capabilities)",
-    "Concise, high-tension problem statements that promise an immediate, non-obvious scientific resolution"
+    "Extreme comparative anchors (e.g., comparing a shark's age to a country's age)",
+    "Direct challenges to deeply held myths or pop culture tropes (e.g., standing still against a T-Rex)",
+    "Immediate visual paradoxes contrasting two extremes (e.g., red tuna meat vs. white cod meat)"
   ],
-  "studied": "2026-12-03",
+  "studied": "2026-12-04",
   "videos": 31
 }

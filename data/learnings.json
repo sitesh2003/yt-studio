@@ -1,24 +1,14 @@
 {
-  "summary": [
-    "Prioritize broad-appeal science and everyday mechanical curiosities over niche topics to break the 1,500-view ceiling.",
-    "Formulate titles as direct questions or bold contradictions using familiar nouns like cars, dinosaurs, and the human body.",
-    "Deliver the first sentence as an immediate negation or myth-bust rather than an introductory or contextual statement.",
-    "Keep hooks concise, ensuring they address the viewer or a relatable object within the first 10 words.",
-    "Exclude overly academic phrasing and compound sentences from the opening line to minimize early drop-offs."
-  ],
+  "summary": "1. High-stayed videos (>55% stayed) use concise hooks under 14 words that state a surprising, visual comparison using everyday objects (e.g., 'family cars', 'wet road', 'folds up in a crash'). 2. Low-stayed videos (<40% stayed) fail because their first sentence contains filler setup clauses ('Fossilized bones can last...', 'Pluto seemed like...') instead of delivering the immediate punch in the first 2 seconds. 3. Top-performing titles (>1,500 views) frame pop-culture science questions featuring high-interest subjects (T. rex, driving dynamics) formatted with emoji anchors (🦖, 🦕, 🚗). 4. Video length and average view duration are shorter in high-performing shorts (15–21s duration), keeping pacing tight before viewers lose interest. 5. Niche engineering/astronomy topics (guardrail end boxes, pond ice dynamics, James Webb images) heavily underperform compared to relatable physical extremes (dinosaur scale, car crashes).",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "Your eyes are leaking right now, and your brain is hiding it.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "Use direct second-person perspective or concrete visual scaling in under 12 words (e.g., 'How many family cars would it take to balance one Apatosaurus?').",
+    "Deliver an immediate counter-intuitive fact as the very first word without preamble (e.g., 'The real T. rex probably couldn't run. Not even a jog.').",
+    "Use specific everyday risk scenarios (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')."
   ],
   "avoid": [
-    "Opening scripts with contextual definitions or background history like 'Pluto seemed like our solar system's edge...'",
-    "Using vague titles that rely on ellipsis or lack a clear subject.",
-    "Writing multi-clause introductory sentences that delay the core premise beyond the 3-second mark.",
-    "Focusing on highly speculative or low-search astronomy topics that fail to capture initial feed interest.",
-    "Overcomplicating the hook with scientific jargon before establishing a baseline fact."
+    "Multi-clause introductory setups that delay the main point past second 2 (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...').",
+    "Vague, low-stakes hook statements that sound like generic documentaries (e.g., 'Most James Webb images hold secrets.').",
+    "Niche industrial/infrastructure topics without a major pop-culture hook (e.g., guardrail end boxes, backyard pond freezing)."
   ],
-  "next_experiment": "A/B test two videos on everyday physics: Video A uses a direct question title with a negative hook ('Can you actually outrun a sinking car? No, but...'), while Video B uses a declarative title with an instructional hook ('Here is how to escape a sinking car'). Measure stayed_pct at 3 seconds to see if negation outperforms direct instruction."
+  "next_experiment": "Test a 15-second T. rex scale Short comparing direct hook structures: Script A opens with an immediate contrast question ('Could a T. rex crush a minivan in one step? 🦖') vs Script B opening with a visual comparison statement ('A T. rex step had the exact weight of three minivans stacked on your foot.')."
 }
