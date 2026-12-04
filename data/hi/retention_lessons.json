@@ -1,21 +1,19 @@
 {
   "lessons": [
-    "Start with a brief, curiosity‑driving hook that compares the dinosaur to a familiar object (car, teeth, etc).",
-    "Keep the opening sentence under 10 words and avoid repeating the same line later.",
-    "Introduce new visual or fact within the first 10% to maintain viewers (avoid long exposition).",
-    "Limit dense explanations before 50% – break them into shorter, varied sentences.",
-    "Use a single vivid example per segment; repeated identical lines cause biggest drops."
+    "Start scripts with imaginative roleplay or direct visualization ('सोचो...'), which consistently yields the highest 10% retention (up to 1.11x) and top vs-similar performance.",
+    "Avoid launching into historical dates, technical computer models, or complex measurements around the 10-25% mark; Video 8 lost 36.1% of viewers immediately upon citing '1997 computer model' stats.",
+    "Deliver physics principles through active visuals rather than textbook terminology like 'Newton's second law' or precise angular metrics, which caused major mid-script drops in Videos 3 and 5.",
+    "Focus topics on iconic, relatable visual comparisons (e.g., T. rex arms, running vs car) as dinosaur videos with high imaginative hooks retained up to 21% of viewers at the end versus under 6% for general driving physics."
   ],
   "worst_moment_types": [
-    "Repeated verbatim explanatory sentence",
-    "Long, detailed scientific description without new visual",
-    "Extended pause before new information"
+    "Dense historical citations or dates introduced early in the script (e.g., '1997 computer model')",
+    "Heavy technical jargon, raw numerical force units, or anatomical degree measurements (e.g., '34,500 newtons', '55 degree overlap')",
+    "Abstract scientific law drops that sound like a textbook explanation (e.g., 'Newton's second law')"
   ],
   "best_hook_types": [
-    "Short surprise comparison (dinosaur vs car, bite vs cars)",
-    "Direct question that sparks imagination",
-    "Immediate mention of a striking fact (speed, force)"
+    "Imaginative scenario prompts starting with 'सोचो...' ('Imagine...') that place the viewer directly into the situation",
+    "Relatable scale comparisons (e.g., small dog size, lifting 3 people) framed as an intriguing question"
   ],
-  "studied": "2026-12-03",
+  "studied": "2026-12-04",
   "videos": 9
 }

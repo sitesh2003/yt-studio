@@ -1,16 +1,16 @@
 {
-  "summary": "- Open with a vivid, imagined scenario or a direct \"क्या/सोचो\" question that flips a common belief. - Mirror that hook in the title as a concise, curiosity‑driven question and add an emoji for visual punch. - Keep the video under 30 seconds, avoid countdown timers and long intros; let the hook be the first spoken line. - Use relatable everyday analogies (cars, distance, weight) to explain dinosaur or physics facts, creating a bridge between the viewer’s world and the exotic topic. - Favor Hindi‑English mix and emojis in titles to match the high‑stayed videos, while avoiding generic statements and overly technical language.",
+  "summary": "1. High-stayed videos (stayed_pct > 65%) consistently use Hindi Devanagari titles with key English noun anchors ('Car', 'T. rex', 'Bite'). 2. Top-performing hooks deliver a striking counter-intuitive fact or vivid visual comparison in sentence one (e.g., comparing bite force to stacking 3 cars). 3. Low-stayed videos (<40%) fail due to Romanized Hinglish scripting, full English titles, or overly academic wordy phrasing. 4. Clear, question-based titles paired with short, concrete visual imagery in the first 3 seconds drive the highest viewer retention across both Dinosaurs and Car Safety topics. 5. Keep total duration concise and immediate; videos starting with generic setup questions ('why do scientists find...') drop retention sharply.",
   "winning_hooks": [
-    "\"सोचो, T. rex के ये छोटे हाथ दो सौ किलो उठा सकते थे?\"",
-    "\"क्या T. rex तुम्हारी कार से तेज़ दौड़ सकता था?\"",
-    "\"जो कार क्रैश में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।\""
+    "State a counter-intuitive premise immediately: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
+    "Use extreme physical visual analogies: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।'",
+    "Pose a direct physical scale comparison: 'एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?'",
+    "State a surprising tangible rule of physics/life: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।'"
   ],
   "avoid": [
-    "Long intros before the hook",
-    "Using countdown timers or lengthy explanations",
-    "Titles that are statements instead of questions",
-    "Technical jargon without a simple analogy",
-    "Videos longer than 30 seconds without a strong hook"
+    "Avoid Romanized Hinglish script in text overlays and titles (e.g., 'Tumhare ghar ke smoke detector...').",
+    "Avoid long, academic question hooks ('डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
+    "Avoid purely English titles when spoken content is in Hindi.",
+    "Avoid passive setup intros that delay the core punchline or visual thought experiment past 3 seconds."
   ],
-  "next_experiment": "Create two versions of a new Shorts video on a dinosaur‑car analogy: Version A starts with a \"सोचो\" scenario and a question‑title with an emoji; Version B starts with a factual statement and a plain title. Keep both under 25 seconds and compare stayed_pct and view growth after 48 hours."
+  "next_experiment": "A/B test exact same script topic using a Devanagari visual analogy hook (e.g., 'सोचो...') vs. a direct challenge question hook (e.g., 'क्या आप जानते हैं...'), keeping title format identically in Hindi with English key nouns."
 }
