@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Hook directly with viewer-centric imagination scenarios ('सोचो, तुम...'): Videos opening with immersive roleplay or imagination achieved the highest 10% retention (1.053 - 1.114) and strongest end-retention (up to 0.214, vs_similar_end up to 0.68).",
-    "Deliver the core myth-bust or physical punchline early before explaining methodology: Across all videos, the single largest audience drop occurs between 10% and 16% (losing 13.7% to 36.1% of viewers) precisely when deep scientific methodology ('Scientists ने computer model...', dates, bone anatomy) begins.",
-    "Avoid dense chronological or historical study backstories: The video with the heaviest drop at the start ('Apatosaurus की पूंछ', lost 36.1% at 12%) spent the setup detailing past research years ('उन्नीस सौ सत्तानवे...') rather than immediate action.",
-    "T. rex and dinosaur survival/power themes consistently outperform physics/automotive safety topics in mid-to-late retention: Car-focused topics dropped significantly by the end (0.039 - 0.054 vs_similar_end 0.21 - 0.36), whereas top T. rex shorts retained 0.157 - 0.214 at the end.",
-    "Countdown impact is not testable: Not enough data, as every video in the dataset has countdown set to False."
+    "Use second-person roleplay or imagination hooks ('सोचो, तुम...') to boost early retention (V7, V5, V4 scored highest start performance at 0.26-0.40 vs similar, compared to 0.16-0.18 for standard facts).",
+    "Avoid multi-step methodology explanations right after the hook; laying out study procedures causes massive early dropoffs (V8 lost 36.1% at 10-12% mark discussing computer models from 1997 to 2022; V10 lost 29.2% explaining nylon sleeve tests).",
+    "Focus on single, striking visual comparisons (e.g., T. rex arm lift capacity in V7 held 21.4% at end and 0.68 vs similar) rather than listing technical measurements and Newton forces (V2 and V3 dropped significantly mid-script).",
+    "Keep narrative pacing fast; videos holding viewer curiosity around a clear payoff (V1, V5, V7) maintain 40%+ retention at the 50% mark, whereas complex stat dumps (V2, V8, V10) crash to under 18%."
   ],
   "worst_moment_types": [
-    "Transition into scientific research history, timeline dates, and simulation methodology (e.g., 'उन्नीस सौ सत्तानवे में...', 'Scientists ने computer में दोबारा बनाया...') which drove drops of up to 36.1% between 10-16%.",
-    "Complex quantitative physics/force explanations immediately after the hook (e.g., Newton's second law, technical braking grip explanations, and 34,500 newtons calculations losing 17-23% of viewers early on)."
+    "Detailed study design or research methodology setups (e.g., wearing nylon sleeves for 6 hours).",
+    "Historical timelines of scientific studies (e.g., listing dates like 1997 vs 2022).",
+    "Dense technical data dumps with heavy unit conversions (e.g., 34,500 newton forces and muscle estimates)."
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios placing the viewer directly in danger or in the creature's perspective ('सोचो, तुम एक baby tyrannosaur हो...', 'सोचो, तुम T. rex के सामने...', yielding >1.05 at 10%).",
-    "Counterintuitive anatomical capability questions with relatable human comparisons ('T. rex के छोटे हाथ कितने ताकतवर थे?' yielding the dataset high of 1.114 at 10% and 0.68 vs similar at end)."
+    "Second-person roleplay scenarios asking the viewer to imagine being in the situation ('सोचो, तुम...').",
+    "Direct counter-intuitive facts tied to striking physical visual images (e.g., small T. rex arms lifting hundreds of kilos)."
   ],
   "studied": "2026-12-04",
-  "videos": 9
+  "videos": 10
 }
