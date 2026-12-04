@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Never repeat the title verbatim or ask the title as a question in the opening lines (e.g., restating the title caused a 31.9% drop at 9% in Potatoes and a 32.7% drop at 14% in Ponds).",
-    "Open immediately with a shocking comparative fact or myth-busting claim rather than scene-setting (e.g., 'older than the United States' achieved 1.85 ret. at 10%; debunking T-Rex vision achieved 1.26 ret. at 10%).",
-    "Avoid interactive prompts like 'Pause and guess' or explicit countdowns, which cause noticeable drops in mid-video retention (e.g., lost 15.2% on Foil's countdown and 8.3% on Maple Syrup's pause prompt).",
-    "Cut empty transition filler lines that state the obvious (e.g., 'They are not just there to look cool' lost 31.5% of viewers at 11% in Windshield Dots).",
-    "Focus on stark visual or physical contrasts to sustain long retention (e.g., Tuna vs. Cod retained 45.9% at the end vs. single-concept physiology videos like Funny Bone ending at 6.5%)."
+    "Never repeat the video title or restate the question in the opening line: videos that repeated the hook/question verbatim lost 30-34% of viewers by 10-14% through the video (e.g., Garlic lost 34%, Potato lost 31.9%).",
+    "Eliminate 'pause and guess' calls to action and explicit countdowns: lines asking viewers to pause cause immediate drop-offs (e.g., 400 Degree Foil lost 15.2% on its countdown line).",
+    "Use extreme comparative scale or stark visual contrasts in the hook: the top-performing videos with >100% retention at 10% used surprising scale comparisons (e.g., 'older than the United States') or sharp visual contrasts (e.g., red tuna vs. white cod).",
+    "Avoid generic filler lines immediately after the hook: weak descriptive fluff like 'They look like similar fruits' caused massive drops (30% lost at 13%).",
+    "Debunk popular myths directly rather than setting up slow hypothetical scenarios: direct myth-busting (e.g., T. rex vision) retained over 75% at 50% mark, outperforming slow scenario-building intros."
   ],
   "worst_moment_types": [
-    "Verbatim restatement of the video title or topic question in the first 5-15 seconds",
-    "Explicit audience friction prompts ('Pause and guess...', countdowns)",
-    "Vague buffer/filler lines that delay the answer ('They look like similar fruits', 'They are not just there to look cool')",
-    "Slow mechanical explanations repeating setup facts before delivering the core mechanism"
+    "Verbatim repetition of the title/question in the first script line",
+    "Interactive pauses and countdown prompts ('Pause and guess... three, two, one')",
+    "Stating the obvious / filler transition lines following the hook",
+    "Slow narrative setup describing descriptive scenarios before giving the answer"
   ],
   "best_hook_types": [
-    "Extreme comparative anchors (e.g., comparing a shark's age to a country's age)",
-    "Direct challenges to deeply held myths or pop culture tropes (e.g., standing still against a T-Rex)",
-    "Immediate visual paradoxes contrasting two extremes (e.g., red tuna meat vs. white cod meat)"
+    "Extreme comparative scale hooks ('older than the United States')",
+    "Visual contrast hooks comparing two surprising extremes ('bluefin tuna vs cod meat')",
+    "Myth-busting hooks challenging iconic pop-culture assumptions ('Standing still won't hide you')",
+    "Paradox / new discovery hooks revealing established facts were wrong ('Kuiper Belt extends much further')"
   ],
   "studied": "2026-12-04",
   "videos": 31

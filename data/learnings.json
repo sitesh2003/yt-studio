@@ -1,14 +1,16 @@
 {
-  "summary": "1. High-stayed videos (>55% stayed) use concise hooks under 14 words that state a surprising, visual comparison using everyday objects (e.g., 'family cars', 'wet road', 'folds up in a crash'). 2. Low-stayed videos (<40% stayed) fail because their first sentence contains filler setup clauses ('Fossilized bones can last...', 'Pluto seemed like...') instead of delivering the immediate punch in the first 2 seconds. 3. Top-performing titles (>1,500 views) frame pop-culture science questions featuring high-interest subjects (T. rex, driving dynamics) formatted with emoji anchors (🦖, 🦕, 🚗). 4. Video length and average view duration are shorter in high-performing shorts (15–21s duration), keeping pacing tight before viewers lose interest. 5. Niche engineering/astronomy topics (guardrail end boxes, pond ice dynamics, James Webb images) heavily underperform compared to relatable physical extremes (dinosaur scale, car crashes).",
+  "summary": "1. Keep total video duration strictly between 15 and 22 seconds; videos over 30 seconds suffer massive early swipe-away drop-offs down to 24–44% stayed. 2. Anchor hooks on direct, tangible comparisons between prehistoric scale and modern everyday objects (e.g., T. rex vs. your car, Apatosaurus vs. family cars) rather than abstract space or biology facts. 3. Ensure the hook sentence is under 14 words and immediately delivers a concrete number, contradiction, or metric rather than background setup. 4. Align the title and opening line verbatim or near-verbatim so the viewer instantly confirms the premise they clicked on. 5. Open with direct declarative contrast statements ('Drive twice as fast, need 4x to stop') rather than narrative scene-setting ('Your car swerves off the highway').",
   "winning_hooks": [
-    "Use direct second-person perspective or concrete visual scaling in under 12 words (e.g., 'How many family cars would it take to balance one Apatosaurus?').",
-    "Deliver an immediate counter-intuitive fact as the very first word without preamble (e.g., 'The real T. rex probably couldn't run. Not even a jog.').",
-    "Use specific everyday risk scenarios (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')."
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Multi-clause introductory setups that delay the main point past second 2 (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...').",
-    "Vague, low-stakes hook statements that sound like generic documentaries (e.g., 'Most James Webb images hold secrets.').",
-    "Niche industrial/infrastructure topics without a major pop-culture hook (e.g., guardrail end boxes, backyard pond freezing)."
+    "Abstract, vague mystery statements like 'Most James Webb images hold secrets.'",
+    "Multi-clause throat-clearing openings like 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that...'",
+    "Narrative scenario roleplay hooks like 'Your car swerves off the highway right toward a steel guardrail.'",
+    "Slow-burn biology and space news that lack tangible everyday scale comparisons."
   ],
-  "next_experiment": "Test a 15-second T. rex scale Short comparing direct hook structures: Script A opens with an immediate contrast question ('Could a T. rex crush a minivan in one step? 🦖') vs Script B opening with a visual comparison statement ('A T. rex step had the exact weight of three minivans stacked on your foot.')."
+  "next_experiment": "Test a Dinosaur vs. Modern Object comparison framed as a direct question title paired with a 12-word declarative counter-intuitive hook under 18 seconds (Arm A: 'Could A T. rex Flip A School Bus?' with hook 'A single T. rex charge packed the impact force of an 8-ton truck.') against the same script lengthened to 35 seconds (Arm B) to measure if length alone breaks the 60% stayed ceiling."
 }
