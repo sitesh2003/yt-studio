@@ -7157,7 +7157,7 @@
       "shorts"
     ],
     "hook": "You don't suck a drink up a straw. The air pushes it.",
-    "status": "scheduled",
+    "status": "public",
     "narration": "You don't suck a drink up a straw. The air pushes it. Air presses on your drink all the time, about ten tonnes on every square metre. Sipping just lowers the pressure inside the straw. The outside air pushes harder, and drives the drink up. So there's a limit. Even with a perfect vacuum, water stops at about ten metres. Three storeys. You don't pull the drink. Ten tonnes of air push it.",
     "voice_engine": "chatterbox",
     "countdown": false,
