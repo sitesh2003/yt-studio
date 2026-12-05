@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Cut immediately to the payoff instead of describing research methodology: lines detailing scientific setup or computer modeling ('Scientists rebuilt it...', 'Scientists have argued for sixty years') cause major early drop-offs of 15% to 36%.",
-    "Avoid descriptive filler and stating the obvious in the first 15%: lines like 'They look like similar fruits' (-30%) or 'Both of these cars hit the wall' (-21%) trigger the sharpest retention collapses.",
-    "Do not use explicit 'Pause and guess' prompts: countdown and pause prompts consistently trigger mid-video drop-offs (e.g., losing 15.2% on Foil and 8.3% on Maple Syrup).",
-    "Anchor hooks with punchy, high-contrast claims or cultural myth-busting: videos opening with shocking comparisons ('older than the United States') or subverted expectations ('Standing still wouldn't hide you') achieve the highest rewatch and 50% retention rates (>65% to >130%).",
-    "Keep hook lines brief and punchy: dense, multi-clause hook lines that explain the mechanism right away (e.g., Garlic at -34% drop at 10%) perform worse than simple, provocative statements."
+    "Never repeat the video title in the first sentence: repeating title text verbatim (e.g., Potato and Garlic videos) caused immediate drops over 30%.",
+    "Avoid meta-pauses and explicit interactive countdowns: lines like 'Pause and guess... three, two, one' caused sharp drop-offs up to 15%.",
+    "Cut generic filler sentences: stating obvious setup facts (e.g., 'They look like similar fruits' in Fruits Float) resulted in a 30% instant drop.",
+    "Frame hooks around surprising paradoxes or popular myth-busting: videos contrasting extreme facts (e.g., sharks older than the US, T-rex vision vs. movie tropes) retained over 100% of viewers past 10%.",
+    "Deliver immediate setup rather than abstract technical preambles: explaining dense mechanics (e.g., intracellular gas structures or skin cell swelling) before cementing the mystery causes viewers to abandon the short early."
   ],
   "worst_moment_types": [
-    "Meta-science explanations and methodology ('Scientists rebuilt...', 'Measuring its leg bones gives...')",
-    "Slow setup lines describing everyday observations rather than delivering new information ('You feel that pins-and-needles sensation...')",
-    "Interactive pauses and countdown calls ('Pause and guess... three, two, one')",
-    "Heavy technical jargon or cellular terminology placed too early in the script"
+    "Verbatim repetition of the video title as the opening line",
+    "Meta interaction prompts, guessing games, and countdown pauses ('Pause and guess... 3, 2, 1')",
+    "Obvious filler setup sentences that add no new information",
+    "Abrupt shifts into dense academic jargon or abstract mechanics before establishing narrative tension"
   ],
   "best_hook_types": [
-    "Extreme comparative scale (e.g., 'This shark is older than the United States')",
-    "Direct visual or categorical paradox (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "Pop culture myth-busting and immediate conflict (e.g., 'Standing still probably wouldn't hide you from a T. rex')",
-    "Frontier discoveries and hidden secrets (e.g., 'Most James Webb images hold secrets', solar system boundary challenges)"
+    "Shocking scale/temporal contrasts ('older than the United States')",
+    "Direct challenges to widely believed pop-culture myths (e.g., standing still to hide from T-Rex)",
+    "Challenging established baseline knowledge ('Pluto seemed like our solar system's edge...')",
+    "Strong visual/sensory dualities ('tuna steak looks like deep red beef, while cod is bright white')"
   ],
   "studied": "2026-12-05",
   "videos": 31

@@ -1,14 +1,18 @@
 {
-  "summary": "1. Keep the first sentence under 14 words and deliver the central claim or comparison immediately without any introductory setup. 2. Frame titles as direct, relatable questions or clear physical rules using high-contrast everyday anchors (e.g., T. rex vs. cars, braking distance). 3. Eliminate academic context and preamble phrases like 'Scientists just found' or 'Astronomers are investigating' from the first 3 seconds. 4. Anchor abstract topics to concrete physical scales (e.g., expressing dinosaur weight in number of family cars) to trigger instant mental visualization. 5. Keep scripts tightly paced between 15 and 22 seconds to sustain high retention alongside feed retention above 55%.",
+  "summary": "1. High-stayed Shorts (54–61% stayed) open with an instant, punchy physical contrast or counter-intuitive measurement under 15 words, whereas low-stayed Shorts (<44% stayed) waste the first 3 seconds on vague preamble or abstract background context. 2. Top-viewed titles explicitly pit familiar everyday objects against extreme forces (e.g., 'T. rex vs. Your Car', 'Double Speed vs. 4x Braking'), creating immediate visual stakes rather than passive trivia. 3. Target video length must stay tightly between 15–22 seconds; videos exceeding 30 seconds consistently collapse in stayed rate and stall under 500 views despite high rewatch loops. 4. Dinosaur biomechanics and tactile vehicle physics dominate viewer retention, while space/astronomy news and slow biology topics show massive drop-off on swipe. 5. High-performing hooks repeat the exact core premise of the title immediately, while bottom hooks introduce disjointed side-statements before reaching the point.",
   "winning_hooks": [
-    "Immediate physical comparisons: comparing dinosaur metrics directly to familiar items ('How many family cars would it take to balance one Apatosaurus?')",
-    "Direct rule-based paradoxes: stating a non-intuitive physical law in line one ('Drive twice as fast, and your car needs four times as far to stop')",
-    "Ultra-short second-person claims: keeping the hook under 12 words with direct address ('Your eyes are leaking right now, and your brain is hiding it')"
+    "The real T. rex probably couldn't run. Not even a jog. (Directly flips expectation in 11 words)",
+    "One T. rex bite pressed down like three small cars stacked on its teeth. (Instant concrete physical scale)",
+    "Drive twice as fast, and your car needs four times as far to stop. (High stakes, mathematical contrast delivered simply)",
+    "A car that folds up in a crash keeps you safer than one that doesn't. (Immediate counter-intuitive paradox)",
+    "How many family cars would it take to balance one Apatosaurus? (Single-question hook matching title 1:1 with tangible units)"
   ],
   "avoid": [
-    "Narrative backstory or academic preambles before the point ('Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Vague mystery teasers that lack concrete facts in sentence one ('Most James Webb images hold secrets')",
-    "Abstract astronomical concepts that lack a relatable human or vehicle scale"
+    "Abstract science preamble hooks (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...')",
+    "Empty mystery phrases with zero sensory detail (e.g., 'Most James Webb images hold secrets.')",
+    "Double-negative negation openings that take two clauses to explain (e.g., 'Your leg doesn't actually fall asleep because of blood loss. It's not blood.')",
+    "Titles using passive news framing or generic curiosity emojis (e.g., 'Why Scientists Missed...', 'How James Webb Spots...')",
+    "Scripts extending beyond 25 seconds before resolving the primary question."
   ],
-  "next_experiment": "A/B test Hook Framing on the same topic: Test 'Direct Question Hook' ('Could a T. rex outrun your car?') vs. 'Immediate Fact/Paradox Hook' ('The real T. rex couldn't run—not even a slow jog') while keeping the title, visual pacing, and total video length identical."
+  "next_experiment": "A/B test a single 18-second script on vehicle physics: Version A opens with a direct punchy paradox ('Hitting a wall at 60 mph hits four times harder than 30 mph.') vs. Version B opening with a story-style premise ('You are driving on the highway when suddenly you have to slam the brakes.') to quantify if immediate mathematical shock pushes stayed_pct past the 60% algorithmic threshold."
 }
