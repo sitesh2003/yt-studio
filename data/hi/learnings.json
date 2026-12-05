@@ -1,15 +1,15 @@
 {
-  "summary": "1. Write titles strictly in Devanagari Hindi with familiar loanwords ('Car', 'Crash', 'T. rex') plus one relevant emoji, abandoning pure English titles which collapsed stayed rates below 38%.\n2. Open the first sentence with an immediate visceral contradiction ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') or a relatable physical anchor ('3 छोटी cars दांतों पर') rather than abstract setups.\n3. Never use Romanized Hinglish or multi-syllabic academic jargon ('hydroplaning', 'radioactive', 'सूक्ष्म आकृतियां') in the opening 3 seconds.\n4. Keep total video duration under 25–30 seconds; 40–54 second videos had stayed percentages crash to 6–37% and stalled under 100 views.\n5. Front-load immediate stakes to you/the viewer ('तुम्हें बचाती है', 'तुम्हारे दांतों पर') instead of movie references or passive third-person statements ('Movies में T. rex गाड़ी का पीछा करता है').",
+  "summary": "1. Frame every hook around visceral physical intuition using everyday reference objects (cars, scale weights) rather than textbook scientific terms. 2. Start the first sentence with an immediate counter-intuitive paradox (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') or an exact physical simulation ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...'). 3. Keep total video duration under 25 seconds with an expected viewing time of 11-16s, avoiding the 40-55s standard formats that saw stayed_pct crater below 38%. 4. Use pure Devanagari script for titles and hooks; mixed Romanized Hinglish/English technical titles (e.g., 'Hydroplaning', 'Radioactive') consistently repelled audience retention. 5. Keep titles framed as direct, punchy curiosity questions (10 words max) ending with a relevant single emoji.",
   "winning_hooks": [
-    "Paradox assertion: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (66.5% stayed, 1,572 views)",
-    "Visceral, sensory physical scale: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।' (67.8% stayed, 1,340 views)",
-    "Direct, single-clause challenge: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।' (67.2% stayed, 1,328 views)"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "English titles and Roman script hooks ('Why Your Smoke Detector Is Radioactive' / 'Tumhare ghar ke smoke detector...'), which yielded channel-low stayed rates of 6.7%–37.5%.",
-    "Abstract science terms in the hook like 'Hydroplaning' (30.6% stayed) or formal academic Hindi like 'सूक्ष्म आकृतियां' (37.0% stayed).",
-    "Expository runway intros referencing movies or slow setups ('Movies में T. rex गाड़ी का पीछा करता है...', 46.6% stayed vs 67%+ on direct dino hooks).",
-    "Videos structured longer than 40 seconds (durations 41s–53s generated only 15–72 total views)."
+    "Academic or dry documentary setups ('डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
+    "Romanized Hinglish mixed with English jargon ('Tumhare ghar ke smoke detector ke andar ek radioactive element...')",
+    "Passive/generic curiosity questions with no scale or shock value ('राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?')",
+    "Pacing that requires long runtimes (>40 seconds) to explain a single trivia point"
   ],
-  "next_experiment": "Run an A/B hook test on a 20-second script about lightning/cars: Version A tests an immediate paradox hook ('कार पर बिजली गिरने पर भी आप अंदर क्यों सुरक्षित रहते हैं? ⚡'), while Version B tests a scale hook ('सोचो, सूरज की सतह से 5 गुना गर्म बिजली तुम्हारी कार की छत से टकराए ⚡'). Measure which variant holds >65% stayed_pct."
+  "next_experiment": "A/B test Hook Structure on the same topic: Script A opens with a visceral scenario comparison ('सोचो, [X] का वजन [Y] कारों के बराबर है'), while Script B opens with a paradoxical fact statement ('जो चीज़ सबसे भारी दिखती है, वो असल में [Z] करती है'), holding duration constant at 20-22 seconds."
 }

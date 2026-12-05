@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Use direct second-person hypotheticals ('सोचो, तुम...') to maximize initial retention; videos using this hook achieved the highest 10% retention rates (up to 1.11) and strongest start scores (0.30–0.40 vs similar).",
-    "Cut academic methodology and study timelines immediately after the hook; citing specific research setups and dates triggered the largest viewer drop-offs (e.g., a 36.1% drop at 12% on '1997 computer model' and a 29.2% drop at 10% on the nylon sleeve study).",
-    "Anchor scientific claims to visual, relatable physical equivalents (e.g., lifting 3 grown adults or comparing to cars) to preserve mid-to-end retention, where videos doing so retained 20%+ at the end vs 3-5% for dry explanations.",
-    "Dinosaurs and cinematic myth-busting consistently retain audiences better across the entire duration (kept at 50%: 40-49%) compared to everyday physics or biology topics like road friction and mosquitoes (kept at 50%: 16-35%).",
-    "Not enough data to assess the impact of countdowns or visual pauses, as zero videos in the dataset had countdowns enabled."
+    "Use second-person immersive framing ('सोचो, तुम...' / 'सोचो...'): videos using this format achieved the highest 10% retention (1.05 to 1.11) and top start scores (0.30 to 0.40 vs similar).",
+    "Avoid starting immediately with study methodology, test setups, or historical dates: citing experimental procedures caused massive drop-offs between 9% and 13% (losing 31% to 40% of viewers in Woodpecker, Mosquito, and Apatosaurus videos).",
+    "Focus on dinosaur mechanics and direct visual comparisons (e.g., T. rex vs cars/bite force): T. rex videos held 15% to 21% of viewers at the end, compared to non-T. rex science topics which collapsed to 3% to 7%.",
+    "Avoid dense technical metrics and physics explanations in the early script (e.g., Newton's laws or newton measurements), which triggered drops of 17% to 23% by 12-25% duration.",
+    "There is not enough data to evaluate the effect of countdowns, as all 11 videos had countdown set to False."
   ],
   "worst_moment_types": [
-    "Academic citations and research history (e.g., introducing dates like '1997 में' or '60 साल से scientists').",
-    "Elaborate descriptions of experimental setups (e.g., wearing nylon sleeves for 6 hours, lab muscle modeling).",
-    "Dense technical units and physics jargon (e.g., citing '34,500 newton' or abstract braking force mechanics) without an immediate narrative payoff."
+    "Experimental setup descriptions and methodology walkthroughs (e.g., nylon sleeves on arms, camera filming setups, computer model years) causing 31-40% drops at 9-12% progress.",
+    "Abstract negative statements or refutations without immersive hooks (e.g., stating a woodpecker skull is not a cushion led to 40.3% loss at 9%).",
+    "Technical unit and formula dumps (e.g., 34,500 newtons, Newton's second law) occurring in the first quarter of the video."
   ],
   "best_hook_types": [
-    "Second-person roleplay and direct visualization ('सोचो, तुम...').",
-    "Pop-culture/movie myth confrontations (e.g., questioning movie depictions vs scientific reality).",
-    "Extreme, counter-intuitive visual comparisons (e.g., small arms lifting 200 kg / 3 people)."
+    "Immersive second-person roleplay scenarios ('सोचो, तुम...' putting the viewer directly in the scene, yielding >1.04-1.11 retention at 10%).",
+    "Extreme tactile sensory comparisons ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...').",
+    "Direct competitive head-to-head questions pitting an animal against everyday human objects ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?')."
   ],
   "studied": "2026-12-05",
-  "videos": 10
+  "videos": 11
 }
