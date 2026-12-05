@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Use second-person roleplay or imagination hooks ('सोचो, तुम...') to boost early retention (V7, V5, V4 scored highest start performance at 0.26-0.40 vs similar, compared to 0.16-0.18 for standard facts).",
-    "Avoid multi-step methodology explanations right after the hook; laying out study procedures causes massive early dropoffs (V8 lost 36.1% at 10-12% mark discussing computer models from 1997 to 2022; V10 lost 29.2% explaining nylon sleeve tests).",
-    "Focus on single, striking visual comparisons (e.g., T. rex arm lift capacity in V7 held 21.4% at end and 0.68 vs similar) rather than listing technical measurements and Newton forces (V2 and V3 dropped significantly mid-script).",
-    "Keep narrative pacing fast; videos holding viewer curiosity around a clear payoff (V1, V5, V7) maintain 40%+ retention at the 50% mark, whereas complex stat dumps (V2, V8, V10) crash to under 18%."
+    "Start with hypothetical roleplay hooks ('सोचो, तुम...'): Videos starting with 'सोचो' had the highest 10% retention (1.04 to 1.11) and top vs_similar_start scores (up to 0.40), whereas dry statements scored as low as 1.00 and 0.16.",
+    "Do not cite research methodology or history in the first 15%: The steepest single drops in the dataset occurred when introducing study setups (e.g., Apatosaurus tail lost 36.1% at 12% on '1997 में एक computer model ने कहा', Mosquito lost 29.2% at 10% on 'एक research में nylon की आस्तीन').",
+    "Anchor science to visceral, human-scale comparisons: Videos framing stats through absurdly clear visuals (e.g., T. rex arms lifting 3 people, T. rex racing cars) maintained the highest end retention (20.8% - 21.4% vs. 3.9% - 5.4% for car physics and biology).",
+    "Avoid technical mechanics right after the hook: Audience loss between 10% and 25% consistently occurs when pivoting immediately into dense mechanical physics or anatomy (e.g., jaw muscles, bone force calculations, braking friction).",
+    "Not enough data to evaluate countdown structures, as all sample videos had countdown set to False."
   ],
   "worst_moment_types": [
-    "Detailed study design or research methodology setups (e.g., wearing nylon sleeves for 6 hours).",
-    "Historical timelines of scientific studies (e.g., listing dates like 1997 vs 2022).",
-    "Dense technical data dumps with heavy unit conversions (e.g., 34,500 newton forces and muscle estimates)."
+    "Academic study descriptions and historical dates (e.g., '1997 computer model', 'six hours in nylon sleeves')",
+    "Abstract physics and anatomical force breakdowns without immediate visual payoff (e.g., Newton's laws, jaw muscle anatomy)",
+    "Pivots into dry technical explanations between 10% and 25% that interrupt hook momentum"
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios asking the viewer to imagine being in the situation ('सोचो, तुम...').",
-    "Direct counter-intuitive facts tied to striking physical visual images (e.g., small T. rex arms lifting hundreds of kilos)."
+    "Second-person roleplay scenarios ('सोचो, तुम एक baby tyrannosaur हो', 'सोचो, तुम T. rex के सामने खड़े रह जाओ')",
+    "Absurd, vivid visual comparisons in the first line ('छोटा हाथ 200 किलो उठा सकता था', 'movies vs reality')"
   ],
-  "studied": "2026-12-04",
+  "studied": "2026-12-05",
   "videos": 10
 }
