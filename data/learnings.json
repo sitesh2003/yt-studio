@@ -1,18 +1,14 @@
 {
-  "summary": "1. High-stayed videos (55–60%+ stayed) open with an immediate, single-clause stat or everyday physical comparison, whereas low-stayed (<44%) use multi-clause setup sentences or passive background context before reaching the point. 2. Dinosaur mechanics and car crash/braking physics consistently cross 1,200+ views and 50–60% stayed, while abstract space and biology topics (Kuiper belt, JWST, pond freezing, leg falling asleep) stall under 500 views and under 44% stayed. 3. Short total durations (15–21 seconds average duration) perform best, as longer scripts (32–36s) drag the opening pace and spike early swipe-aways. 4. High-performing titles frame a simple, direct question or clear physical premise with an emoji, matching the hook within 2 seconds. 5. High-stayed hooks instantly grab attention by using active second-person POV or immediate sensory contrast ('Your eyes are leaking right now', 'How many family cars would it take').",
+  "summary": "1. Keep the first sentence under 14 words and deliver the central claim or comparison immediately without any introductory setup. 2. Frame titles as direct, relatable questions or clear physical rules using high-contrast everyday anchors (e.g., T. rex vs. cars, braking distance). 3. Eliminate academic context and preamble phrases like 'Scientists just found' or 'Astronomers are investigating' from the first 3 seconds. 4. Anchor abstract topics to concrete physical scales (e.g., expressing dinosaur weight in number of family cars) to trigger instant mental visualization. 5. Keep scripts tightly paced between 15 and 22 seconds to sustain high retention alongside feed retention above 55%.",
   "winning_hooks": [
-    "Immediate everyday scale comparison: 'How many family cars would it take to balance one Apatosaurus?' (60.7% stayed)",
-    "Counter-intuitive physical law statement: 'A car that folds up in a crash keeps you safer than one that doesn't.' (59.5% stayed)",
-    "Direct actionable scenario/warning: 'On a wet road, your car can need at least twice as far to stop.' (57.0% stayed)",
-    "Action/speed question: 'Could an Apatosaurus crack its tail faster than the speed of sound?' (56.3% stayed)",
-    "Short myth-busting assertion: 'The real T. rex probably couldn't run. Not even a jog.' (52.4% stayed, 2,746 views)"
+    "Immediate physical comparisons: comparing dinosaur metrics directly to familiar items ('How many family cars would it take to balance one Apatosaurus?')",
+    "Direct rule-based paradoxes: stating a non-intuitive physical law in line one ('Drive twice as fast, and your car needs four times as far to stop')",
+    "Ultra-short second-person claims: keeping the hook under 12 words with direct address ('Your eyes are leaking right now, and your brain is hiding it')"
   ],
   "avoid": [
-    "Multi-sentence setup clauses before the main point ('Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Generic storytelling intros ('Fossilized bones can last millions of years, but sometimes they hide more than just minerals.')",
-    "Abstract science topics with no personal or high-stakes physical connection (JWST planet detection, Kuiper Belt, pond freezing physics)",
-    "Over-explained titles without clean topic keywords or simple questions",
-    "Durations over 32 seconds that force slower voiceover pacing in the first 3 seconds"
+    "Narrative backstory or academic preambles before the point ('Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Vague mystery teasers that lack concrete facts in sentence one ('Most James Webb images hold secrets')",
+    "Abstract astronomical concepts that lack a relatable human or vehicle scale"
   ],
-  "next_experiment": "A/B test the first 3 seconds on a T. rex physics topic: Version A opens with an active second-person question frame ('Could your family car crush a T. rex foot?'), while Version B opens with a passive statement frame ('T. rex feet had to support five tons of weight'). Keep title, visual, and total length (18 seconds) identical."
+  "next_experiment": "A/B test Hook Framing on the same topic: Test 'Direct Question Hook' ('Could a T. rex outrun your car?') vs. 'Immediate Fact/Paradox Hook' ('The real T. rex couldn't run—not even a slow jog') while keeping the title, visual pacing, and total video length identical."
 }

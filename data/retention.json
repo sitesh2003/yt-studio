@@ -20,7 +20,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "a8Kooq5Sswk": {
     "title": "Why Onions Make You Cry",
@@ -43,7 +43,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "yF1Dj5F1icM": {
     "title": "Why Cold Water Fails Against Spicy Food 🌶️🥛",
@@ -319,7 +319,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "nnxCKv3odg4": {
     "title": "Why Car Windshields Have Black Dots 🤔",
@@ -365,7 +365,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "qAcYz-fodfU": {
     "title": "How 400 Degree Foil Stays Safe 🤔",
@@ -434,7 +434,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "omCteTHNw_Q": {
     "title": "What Actually Happens When Your Leg Falls Asleep",
@@ -457,7 +457,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "ZBu29NHzbYo": {
     "title": "Why Scientists Missed an Outer Kuiper Belt 🤯",
@@ -480,7 +480,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
@@ -503,7 +503,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "DZJ8Lw4NZhc": {
     "title": "How Hard Could A T. rex Bite? 🦖",
@@ -526,7 +526,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "vfAuBGc5cVA": {
     "title": "Why Cars Are Built To Crumple 🚗",
@@ -549,7 +549,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "z0CKlJTp69A": {
     "title": "You're A Baby T. rex. How Do You Survive? 🦖",
@@ -572,53 +572,53 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "Z5c8Kt8Br9Q": {
     "title": "Why Double Speed Means 4x Braking Distance 🚗",
     "hook_line": "Drive twice as fast, and your car needs four times as far to stop.",
-    "kept_at_10pct": 1.0791,
-    "kept_at_50pct": 0.48200000000000004,
-    "kept_at_end": 0.223,
-    "vs_similar_start": 0.37,
+    "kept_at_10pct": 1.0786,
+    "kept_at_50pct": 0.47859999999999997,
+    "kept_at_end": 0.2214,
+    "vs_similar_start": 0.36,
     "vs_similar_end": 0.58,
     "biggest_drops": [
       {
         "at": 0.12,
-        "lost": 0.144,
+        "lost": 0.143,
         "line": "Both of these cars brake hard at the same line."
       },
       {
         "at": 0.25,
-        "lost": 0.108,
+        "lost": 0.107,
         "line": "One is doing thirty kilometres an hour, the other sixty."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "WYNZ5UNtfjY": {
     "title": "Could A T. rex See You Standing Still? 🦖",
     "hook_line": "Standing still probably wouldn't hide you from a T.",
-    "kept_at_10pct": 1.2581,
-    "kept_at_50pct": 0.7687999999999999,
-    "kept_at_end": 0.5753,
+    "kept_at_10pct": 1.262,
+    "kept_at_50pct": 0.7701,
+    "kept_at_end": 0.5775,
     "vs_similar_start": 0.57,
     "vs_similar_end": 0.84,
     "biggest_drops": [
       {
         "at": 0.03,
-        "lost": 0.156,
+        "lost": 0.155,
         "line": "Standing still probably wouldn't hide you from a T."
       },
       {
         "at": 0.17,
-        "lost": 0.135,
+        "lost": 0.134,
         "line": "Scientists rebuilt its head and traced where each eye could look."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "tzljUTBCOUw": {
     "title": "Why Rain Doubles Your Braking Distance 🌧️",
@@ -641,75 +641,75 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "rY4YZhgYYGE": {
     "title": "How Strong Were T. rex's Tiny Arms? 🦖",
     "hook_line": "Those tiny T.",
-    "kept_at_10pct": 1.1286,
-    "kept_at_50pct": 0.5428999999999999,
-    "kept_at_end": 0.3,
-    "vs_similar_start": 0.43,
-    "vs_similar_end": 0.59,
+    "kept_at_10pct": 1.125,
+    "kept_at_50pct": 0.5278,
+    "kept_at_end": 0.2917,
+    "vs_similar_start": 0.42,
+    "vs_similar_end": 0.58,
     "biggest_drops": [
       {
         "at": 0.35,
-        "lost": 0.157,
+        "lost": 0.153,
         "line": "Scientists worked it out from the arm bones and the marks where its biceps attached."
       },
       {
-        "at": 0.15,
-        "lost": 0.129,
+        "at": 0.21,
+        "lost": 0.125,
         "line": "That's like lifting three grown adults with one small arm."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "mh20wPX9tck": {
     "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
     "hook_line": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "kept_at_10pct": 1.0606,
-    "kept_at_50pct": 0.5303,
-    "kept_at_end": 0.2121,
+    "kept_at_10pct": 1.0658,
+    "kept_at_50pct": 0.5263,
+    "kept_at_end": 0.2237,
     "vs_similar_start": 0.33,
-    "vs_similar_end": 0.39,
+    "vs_similar_end": 0.4,
     "biggest_drops": [
       {
-        "at": 0.11,
-        "lost": 0.182,
+        "at": 0.13,
+        "lost": 0.184,
         "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
       },
       {
         "at": 0.94,
-        "lost": 0.106,
+        "lost": 0.105,
         "line": "Would you stand behind it?"
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   },
   "tq-EV3XRopM": {
     "title": "How Many Cars Does One Apatosaurus Weigh? 🦕",
     "hook_line": "How many family cars would it take to balance one Apatosaurus?",
-    "kept_at_10pct": 1.1071,
-    "kept_at_50pct": 0.35710000000000003,
-    "kept_at_end": 0.17859999999999998,
-    "vs_similar_start": 0.36,
+    "kept_at_10pct": 1.1111,
+    "kept_at_50pct": 0.3611,
+    "kept_at_end": 0.16670000000000001,
+    "vs_similar_start": 0.37,
     "vs_similar_end": 0.28,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.321,
+        "lost": 0.361,
         "line": "Scientists have argued about its weight for over sixty years, and they still don't agree."
       },
       {
         "at": 0.32,
-        "lost": 0.107,
+        "lost": 0.083,
         "line": "Measuring its leg bones gives about seventy-five thousand pounds."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-04"
+    "checked": "2026-12-05"
   }
 }

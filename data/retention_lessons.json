@@ -1,23 +1,23 @@
 {
   "lessons": [
-    "Hook with a concrete, surprising benchmark or bold comparative statement rather than repeating the video title.",
-    "Eliminate filler transition lines (e.g., 'They are not just there to look cool' or 'They look like similar fruits') immediately following the opening line, as these create sharp 20-35% drops in the first 15 seconds.",
-    "Avoid calling for interactive pauses or countdowns ('Pause and guess...', 'three, two, one'); these prompt viewers to swipe away rather than wait.",
-    "Deliver counter-intuitive comparisons or myth-busting facts early (e.g., comparing tuna vs. cod meat, or testing Jurassic Park T. rex myths) to maintain retention above 50% through the midpoint.",
-    "Do not end videos with rhetorical setup questions about unrelated topics (e.g., asking about fruit juice at the end of a spicy food video), as viewers leave immediately when the primary promise is resolved."
+    "Cut immediately to the payoff instead of describing research methodology: lines detailing scientific setup or computer modeling ('Scientists rebuilt it...', 'Scientists have argued for sixty years') cause major early drop-offs of 15% to 36%.",
+    "Avoid descriptive filler and stating the obvious in the first 15%: lines like 'They look like similar fruits' (-30%) or 'Both of these cars hit the wall' (-21%) trigger the sharpest retention collapses.",
+    "Do not use explicit 'Pause and guess' prompts: countdown and pause prompts consistently trigger mid-video drop-offs (e.g., losing 15.2% on Foil and 8.3% on Maple Syrup).",
+    "Anchor hooks with punchy, high-contrast claims or cultural myth-busting: videos opening with shocking comparisons ('older than the United States') or subverted expectations ('Standing still wouldn't hide you') achieve the highest rewatch and 50% retention rates (>65% to >130%).",
+    "Keep hook lines brief and punchy: dense, multi-clause hook lines that explain the mechanism right away (e.g., Garlic at -34% drop at 10%) perform worse than simple, provocative statements."
   ],
   "worst_moment_types": [
-    "Verbatim restatement of the video title as the opening line",
-    "Generic filler commentary immediately after the hook (e.g., 'They are not just there to look cool')",
-    "Interactive prompts, calls to action, or countdowns ('Pause and guess... 3, 2, 1')",
-    "Trailing outbound questions at the final 10% mark"
+    "Meta-science explanations and methodology ('Scientists rebuilt...', 'Measuring its leg bones gives...')",
+    "Slow setup lines describing everyday observations rather than delivering new information ('You feel that pins-and-needles sensation...')",
+    "Interactive pauses and countdown calls ('Pause and guess... three, two, one')",
+    "Heavy technical jargon or cellular terminology placed too early in the script"
   ],
   "best_hook_types": [
-    "High-stakes historical/scale benchmark facts ('This shark is older than the United States')",
-    "Challenging deeply ingrained pop-culture myths ('Standing still probably wouldn't hide you from a T. rex')",
-    "Direct visual contrast statements ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "Subverting established scientific consensus ('Pluto seemed like our solar system's edge, yet astronomers...')"
+    "Extreme comparative scale (e.g., 'This shark is older than the United States')",
+    "Direct visual or categorical paradox (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "Pop culture myth-busting and immediate conflict (e.g., 'Standing still probably wouldn't hide you from a T. rex')",
+    "Frontier discoveries and hidden secrets (e.g., 'Most James Webb images hold secrets', solar system boundary challenges)"
   ],
-  "studied": "2026-12-04",
+  "studied": "2026-12-05",
   "videos": 31
 }
