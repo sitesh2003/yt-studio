@@ -1,14 +1,15 @@
 {
-  "summary": "1. Write titles and hooks entirely in Devanagari Hindi rather than English or Hinglish, as English/Hinglish titles collapsed stayed_pct to 6-37%. 2. Frame the first sentence using direct 2nd-person sensory framing ('तुम्हारी Car', 'तुम्हारे दांतों पर') to instantly lock viewer attention. 3. Anchor scale/physics concepts to everyday objects like cars (e.g., measuring dinosaur bite force in '3 small cars stacked on your teeth'). 4. Focus strictly on core proven topics—Cars and Dinosaurs—while ditching generic trivia like leftover food or airport engineering. 5. Keep first-sentence hooks short, assertive, and paradox-driven ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') rather than setup-heavy questions.",
+  "summary": "1. Write titles strictly in Devanagari Hindi with familiar loanwords ('Car', 'Crash', 'T. rex') plus one relevant emoji, abandoning pure English titles which collapsed stayed rates below 38%.\n2. Open the first sentence with an immediate visceral contradiction ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') or a relatable physical anchor ('3 छोटी cars दांतों पर') rather than abstract setups.\n3. Never use Romanized Hinglish or multi-syllabic academic jargon ('hydroplaning', 'radioactive', 'सूक्ष्म आकृतियां') in the opening 3 seconds.\n4. Keep total video duration under 25–30 seconds; 40–54 second videos had stayed percentages crash to 6–37% and stalled under 100 views.\n5. Front-load immediate stakes to you/the viewer ('तुम्हें बचाती है', 'तुम्हारे दांतों पर') instead of movie references or passive third-person statements ('Movies में T. rex गाड़ी का पीछा करता है').",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "Paradox assertion: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (66.5% stayed, 1,572 views)",
+    "Visceral, sensory physical scale: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।' (67.8% stayed, 1,340 views)",
+    "Direct, single-clause challenge: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।' (67.2% stayed, 1,328 views)"
   ],
   "avoid": [
-    "Avoid English title scripts ('Why Your Smoke Detector Is Radioactive') which yielded abysmal stayed_pct (<38%).",
-    "Avoid passive academic phrasing mentioning 'scientists' or 'microscopic shapes' in the first 3 seconds.",
-    "Avoid multi-topic listicles or vague topics like leftover food and everyday household items."
+    "English titles and Roman script hooks ('Why Your Smoke Detector Is Radioactive' / 'Tumhare ghar ke smoke detector...'), which yielded channel-low stayed rates of 6.7%–37.5%.",
+    "Abstract science terms in the hook like 'Hydroplaning' (30.6% stayed) or formal academic Hindi like 'सूक्ष्म आकृतियां' (37.0% stayed).",
+    "Expository runway intros referencing movies or slow setups ('Movies में T. rex गाड़ी का पीछा करता है...', 46.6% stayed vs 67%+ on direct dino hooks).",
+    "Videos structured longer than 40 seconds (durations 41s–53s generated only 15–72 total views)."
   ],
-  "next_experiment": "Test Devanagari 2nd-person direct hypothesis hook ('क्या तुम्हारी car...') vs. 3rd-person visual contrast hook ('T. rex की दौड़ vs. आम car...') across 5 dinosaur/car physics Shorts to measure if direct personal reference increases stayed_pct past 70%."
+  "next_experiment": "Run an A/B hook test on a 20-second script about lightning/cars: Version A tests an immediate paradox hook ('कार पर बिजली गिरने पर भी आप अंदर क्यों सुरक्षित रहते हैं? ⚡'), while Version B tests a scale hook ('सोचो, सूरज की सतह से 5 गुना गर्म बिजली तुम्हारी कार की छत से टकराए ⚡'). Measure which variant holds >65% stayed_pct."
 }
