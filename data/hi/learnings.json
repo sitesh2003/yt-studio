@@ -1,17 +1,16 @@
 {
-  "summary": "Sort data by stayed_pct (feed-gate metric): top tier (>65% stayed) vs bottom tier (<38% stayed) reveals that hook style drives algorithmic distribution far more than video topic alone. High-stayed hooks drop formal setup entirely and use immediate sensory contradiction or concrete visceral scale ('car crush protects you', '3 cars stacked on your teeth') rather than academic questions or Hinglish jargon. Winning titles are short, direct Hindi/Devanagari questions under 10 words featuring a single everyday comparative anchor (Car, Teeth, Rain) paired with an emoji. Bottom-third videos suffer from English/Roman-script titles, abstract engineering terms ('hydroplaning', 'radioactive materials'), and long-winded setup clauses ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं'). Keep total duration lean: top performers maintain an average view duration between 11-16 seconds; exceeding 40s total runtime correlates with massive initial swiping and near-zero algorithmic lift.",
+  "summary": "1. Keep total video duration strictly under 25-30 seconds (average view duration of 11-16s correlates directly with 65%+ stayed rate and 1,300+ views, whereas 40-50s videos collapse below 38% stayed). 2. Write titles entirely in Hindi Devanagari script ending with exactly one relevant emoji (e.g., 🚗, 🦖, 🌧️); avoid English or romanized Hinglish titles which tanked stayed rates to under 38%. 3. Start the first sentence with an immediate counter-intuitive paradox or hyper-tangible scale comparison within the first 6 words (e.g., 'crushed car saves you', '3 cars stacked on your teeth'). 4. Cut all warm-up preamble and abstract roleplay: hooks starting with abstract scenario setups like 'सोचो, तुम एक baby...' dropped retention by ~18% compared to physical impact hooks. 5. Anchor topics strictly to mechanical physics, extreme animal metrics, or everyday vehicle dynamics compared against cars or heavy weights, as purely biological/chemical trivia (woodpecker skull, mosquitoes, radioactive goods) consistently underperformed.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Direct counter-intuitive fact stated in under 10 words)",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Visceral mental simulation converting abstract force into everyday physical objects)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Direct personal stake starting with immediate context 'बारिश में गीली सड़क पर')",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (Ultra-crisp 1-second question framing an extreme physical feat without preamble)"
+    "Counter-intuitive mechanical fact: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (66.5% stayed, #1 views)",
+    "Extreme physical scale comparison: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।' (67.8% stayed)",
+    "Bizarre visual contradiction: 'Popcorn बस फटता नहीं है। वह एक टाँग पर उछलता है।' (67.5% stayed)",
+    "Direct physics threshold question: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (68.7% stayed)"
   ],
   "avoid": [
-    "Latin/Romanized Urdu-Hindi scripts (e.g., 'Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai 😱') which crash stayed_pct below 38%",
-    "Academic, convoluted Hindi phrasing (e.g., 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं जो खून की कोशिकाओं जैसी दिखती हैं?')",
-    "Technical jargon in titles without immediate Hindi translation (e.g., 'Hydroplaning', 'Radioactive Materials')",
-    "Open-ended food/trivia hooks that lack physical danger, scale, or contradiction (e.g., leftover rajma tasting better)",
-    "Videos with standard length (>40s total duration) that start with background context rather than the focal payoff"
+    "English and Romanized Hinglish script in titles/hooks (e.g., 'Why Your Smoke Detector Is Radioactive' yielded 37.5% stayed; 'Kuch everyday objects...' yielded 6.7% stayed).",
+    "Long, academic phrasing in titles (e.g., 'डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?' yielded 27 views, 37% stayed).",
+    "40+ second video scripts (videos with duration >40s uniformly flopped into the bottom third with 25-37% stayed).",
+    "Abstract roleplay without visceral stakes (e.g., 'सोचो, तुम एक baby tyrannosaur हो...' dropped stayed_pct to 49.1%)."
   ],
-  "next_experiment": "A/B test the first 2 seconds on the dinosaur/animal physics niche: compare 'Counter-intuitive Fact First' (e.g., 'T. rex का जबड़ा तीन कारों जितना वज़न कुचल सकता था') vs 'Direct Second-Person Question' (e.g., 'क्या T. rex आपकी कार की छत को चबा सकता था?') using identical 15-second visual cuts, keeping title format strictly to '[Everyday Object/Action] + [Extreme Fact] + Emoji'."
+  "next_experiment": "Test the same topic with two hook structures on an 18-second video: Hook A (Counter-intuitive Paradox: 'सीटबेल्ट तुम्हें बचाने के लिए पहले ढीली क्यों पड़ती है?') vs. Hook B (Visceral Weight Comparison: 'Crash के वक़्त तुम्हारा वज़न 3 हाथियों जितना भारी कैसे हो जाता है?'), measuring whether stayed_pct surpasses the 68% threshold."
 }
