@@ -1,16 +1,16 @@
 {
-  "summary": "1. High-stayed hooks (>53%) deliver a concrete contrast or quantitative comparison in under 8 words without background preamble. 2. Low-stayed hooks (<44%) fail because they use passive setup clauses (e.g., 'Fossilized bones can last millions of years, but...') or vague hype ('Most James Webb images hold secrets'). 3. Top-performing titles frame topics as direct questions comparing legendary creatures to familiar modern items (e.g., T. rex vs. cars). 4. Car safety physics (braking distance, crumple zones) and dinosaur scale consistently beat abstract space news in retention. 5. High-retention hooks instantly re-frame an intuitive assumption within the first 3 seconds rather than building up to a reveal.",
+  "summary": "1. Prioritize Dinosaur comparison questions and Everyday Car Physics topics, as these dominate both the top views (>1.2k) and highest stayed rates (>52%). 2. Keep titles strictly formatted with standard Title Case, a concise direct question or clear 'Why/How' statement, and a single matching emoji at the end. 3. Ensure the first sentence (hook) delivers an immediate, counter-intuitive visual or direct factual assertion in under 12 words without preambles. 4. Avoid passive storytelling or multi-clause setups like 'Your car swerves off...' or 'Fossilized bones can last...', which dropped stayed_pct below 35%. 5. Keep total script length under 20-25 seconds, as shorter high-density scripts maintain view percentage while high stayed_pct (>55%) unlocks YouTube Shorts feed push.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "How many family cars would it take to balance one Apatosaurus?"
+    "Immediate visual comparison: 'How many family cars would it take to balance one Apatosaurus?' (60.6% stayed)",
+    "Counter-intuitive rule statement: 'Drive twice as fast, and your car needs four times as far to stop.' (54.8% stayed)",
+    "Direct myth-bust punchline: 'The real T. rex probably couldn't run. Not even a jog.' (52.4% stayed)",
+    "Second-person roleplay hook: 'You're a baby tyrannosaur, no bigger than a small dog.' (53.1% stayed)"
   ],
   "avoid": [
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
-    "Most James Webb images hold secrets.",
-    "Your car swerves off the highway right toward a steel guardrail."
+    "Narrative scene-setting intros (e.g., 'Your car swerves off the highway right toward...' -> 30.6% stayed)",
+    "Vague high-level statements (e.g., 'Most James Webb images hold secrets.' -> 30.2% stayed)",
+    "Long compound setup sentences (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...' -> 44.2% stayed)",
+    "Niche astronomy/biology topics without everyday stakes (e.g., Ponds freezing at -15°C -> 24.2% stayed)"
   ],
-  "next_experiment": "Test 'Direct Second-Person Question + Familiar Scale' vs 'Bold Negative Fact' hook structure across 4 dinosaur physics topics while keeping video duration under 20 seconds."
+  "next_experiment": "A/B test the first sentence delivery on a Dinosaur physics topic: Version A uses a direct visual comparison hook ('A T. rex bite could crush three family cars stacked on top of you.'), while Version B uses a scenario narrative intro ('Imagine standing in front of a hungry T. rex as it opens its jaws.'). Keep title, visuals, and remaining 20-second script identical to isolate the impact on stayed_pct."
 }

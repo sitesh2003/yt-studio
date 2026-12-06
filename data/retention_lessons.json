@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Lead with extreme contrast, scale, or counter-intuitive facts (e.g., 'older than the United States' hit 1.85 retention at 10%, vs generic sensory hooks at ~1.03-1.04).",
-    "Never repeat the video title or question immediately after the hook (verbatim repetition in Garlic, Potato, and Pond videos caused huge 31-34% drop-offs around 0.10s).",
-    "Eliminate artificial interactive pauses like 'Pause and guess...' or countdowns (directly triggered major drops in Maple Syrup at 0.52 and Foil at 0.37).",
-    "Cut empty filler transitions that state the obvious (lines like 'They look like similar fruits' and 'They are not just there to look cool' lost over 30% of viewers instantly).",
-    "Sustain mid-video retention with continuous visual and anatomical comparisons (e.g., T. rex vision and Tuna vs. Cod held >84% vs. similar videos through the end)."
+    "Never repeat the video title word-for-word in the opening seconds; repeating the title causes immediate drop-offs exceeding 30%.",
+    "Anchor hooks in vivid, unexpected comparisons rather than general statements (e.g., 'older than the United States' vs generic descriptions).",
+    "Avoid interactive delays like 'Pause and guess...' or countdowns, as these cause noticeable mid-video viewer drop-offs.",
+    "Delay technical jargon and chemical/biological names until after establishing the concrete phenomenon, as early jargon drops over 30% of viewers.",
+    "Eliminate low-information filler sentences immediately following the hook (e.g., 'They are not just there to look cool')."
   ],
   "worst_moment_types": [
-    "Immediate verbatim restatements of the title or hook question",
-    "Interactive callouts asking viewers to 'Pause and guess' or wait for a countdown",
-    "Generic filler lines stating the obvious ('They are not just there to look cool')",
-    "Abstract or dry background explanations immediately following the opening line"
+    "Verbatim restatement of the title right after the video begins",
+    "Interactive pauses and countdown prompts ('Pause and guess...')",
+    "Immediate technical jargon or chemical names before narrative momentum is built",
+    "Generic fluff statements that add no new facts ('They look like similar fruits')"
   ],
   "best_hook_types": [
-    "Extreme temporal or historic scale comparisons ('older than the United States')",
-    "Mind-bending space/astronomy updates challenging existing beliefs ('Kuiper Belt extends much further')",
-    "Direct animal/dinosaur myth-busting with vivid scenario setups ('Standing still probably wouldn't hide you')",
-    "Stark visual contrasts between familiar objects ('bluefin tuna and a cod... look like two completely different animals')"
+    "Provocative historical or scale benchmarks ('This shark is older than the United States')",
+    "Direct challenges to pop culture myths (e.g., T. rex vision and movement speed)",
+    "Stark visual or physical paradoxes ('Slice a tuna steak and it looks like deep red beef, while a cod fillet is bright white')"
   ],
   "studied": "2026-12-06",
   "videos": 32
