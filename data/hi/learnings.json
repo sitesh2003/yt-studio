@@ -1,15 +1,17 @@
 {
-  "summary": "1. Devanagari Hindi titles structured as punchy questions with a single emoji consistently achieved 1,300+ views and 65%+ stayed_pct, while English/Romanized titles failed to exceed 38% stayed_pct.\n2. High-stayed hooks immediately establish a high-stakes visual or everyday comparison (e.g., car crash crumple zones, 3 cars stacked on teeth) within the first 10 words.\n3. Opening with 'सोचो...' (Imagine...) or a direct counter-intuitive paradox (' जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') stopped swipe-aways significantly better than passive informational intros.\n4. Videos yielding 14–17 second average view durations maintained high feed reach (~65-68% stayed_pct), whereas longer 40–54s scripts with slow setups suffered instant drop-offs (<37% stayed_pct).\n5. Dinosaur scale comparisons and everyday car safety topics dominated the top third, whereas niche engineering and radioactive materials topics landed in the bottom third.",
+  "summary": "Sort data by stayed_pct (feed-gate metric): top tier (>65% stayed) vs bottom tier (<38% stayed) reveals that hook style drives algorithmic distribution far more than video topic alone. High-stayed hooks drop formal setup entirely and use immediate sensory contradiction or concrete visceral scale ('car crush protects you', '3 cars stacked on your teeth') rather than academic questions or Hinglish jargon. Winning titles are short, direct Hindi/Devanagari questions under 10 words featuring a single everyday comparative anchor (Car, Teeth, Rain) paired with an emoji. Bottom-third videos suffer from English/Roman-script titles, abstract engineering terms ('hydroplaning', 'radioactive materials'), and long-winded setup clauses ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं'). Keep total duration lean: top performers maintain an average view duration between 11-16 seconds; exceeding 40s total runtime correlates with massive initial swiping and near-zero algorithmic lift.",
   "winning_hooks": [
-    "The 'Socho' (Imagine) + Relatable Unit Hook: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।'",
-    "The Paradox / Counter-Intuitive Truth: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
-    "Direct Question + Concrete Metric: 'क्या Apatosaurus की पूंछ आवाज़ से भी तेज़ चल सकती थी?'"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Direct counter-intuitive fact stated in under 10 words)",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Visceral mental simulation converting abstract force into everyday physical objects)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Direct personal stake starting with immediate context 'बारिश में गीली सड़क पर')",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (Ultra-crisp 1-second question framing an extreme physical feat without preamble)"
   ],
   "avoid": [
-    "Romanized English/Hinglish audio intros ('Kuch everyday objects mein secretly radioactive materials hote hain...')",
-    "English titles on Hindi shorts content ('Why Your Smoke Detector Is Radioactive')",
-    "Long, academic multi-clause opening sentences (>20 words before reaching the core surprise)",
-    "Standard 40+ second video scripts with slow introductory background info"
+    "Latin/Romanized Urdu-Hindi scripts (e.g., 'Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai 😱') which crash stayed_pct below 38%",
+    "Academic, convoluted Hindi phrasing (e.g., 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं जो खून की कोशिकाओं जैसी दिखती हैं?')",
+    "Technical jargon in titles without immediate Hindi translation (e.g., 'Hydroplaning', 'Radioactive Materials')",
+    "Open-ended food/trivia hooks that lack physical danger, scale, or contradiction (e.g., leftover rajma tasting better)",
+    "Videos with standard length (>40s total duration) that start with background context rather than the focal payoff"
   ],
-  "next_experiment": "Test 'Socho...' visual imagery hooks vs. Direct Paradox hooks across 6 short-form videos (15-20s duration) using Devanagari question titles with 1 emoji, keeping topic domain strictly on Dinosaur scale comparisons."
+  "next_experiment": "A/B test the first 2 seconds on the dinosaur/animal physics niche: compare 'Counter-intuitive Fact First' (e.g., 'T. rex का जबड़ा तीन कारों जितना वज़न कुचल सकता था') vs 'Direct Second-Person Question' (e.g., 'क्या T. rex आपकी कार की छत को चबा सकता था?') using identical 15-second visual cuts, keeping title format strictly to '[Everyday Object/Action] + [Extreme Fact] + Emoji'."
 }

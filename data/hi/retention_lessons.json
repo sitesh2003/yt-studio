@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Start immediately with direct viewer immersion ('सोचो, तुम...') or a concrete visual contrast to maximize early hold; videos using immersive hooks averaged >104% retention at 10% and scored highest vs similar start (0.26-0.40).",
-    "Avoid frontloading dense research methodology, setup, or study descriptions (e.g., '1997 computer model', 'scientists filmed with high-speed camera', 'nylon sleeve test') early on, as this triggered the channel's largest drops (31% to 40% lost around 9-12%).",
-    "Keep dinosaur/T. rex comparative biomechanics front and center; dinosaur anatomy topics averaged 33-49% retention at 50% and 11-21% at the end, consistently outperforming biology/physics topics (which plummeted to 3-5% at the end).",
-    "Short, punchy hooks outperform long multi-sentence narrative hooks: videos whose recorded hook line contained the full explanation had the steepest drops between 10% and 50% (e.g., car crash dropped from 102% to 33%, rain braking to 35%).",
-    "Regarding countdowns, there is not enough data to determine their impact as all analyzed videos have 'countdown: False'."
+    "Start with vivid imagination or pop-culture scenarios ('सोचो...', 'Movies में...') rather than factual debunking statements; 'सोचो' hooks averaged over 1.05 at 10% mark and lower early drops.",
+    "Do not cram dense methodology, study procedures, or scientific build-up immediately into the opening (0.09-0.16); lines referencing setup details ('Scientists ने computer में...', 'nylon की आस्तीन पहनी', 'high-speed camera') consistently triggered the single largest audience drop-offs (17% to 40% lost).",
+    "Focus on high-curiosity anatomy/myth-busting topics like T. rex capabilities; T. rex videos strongly outperform physics/nature topics, holding up to 0.49 at 50% and reaching 0.68 vs similar videos at the end.",
+    "Avoid flat factual declarations as the hook line (e.g., 'कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है'); this generated the worst 10% retention (0.898) and a massive 40.3% drop at 9% of the video.",
+    "Impact of countdowns cannot be evaluated: not enough data (countdown was False for all 11 videos in the dataset)."
   ],
   "worst_moment_types": [
-    "Early transitions into experimental methodology and scientific test setups (e.g., 'Scientists ne computer model banaya', 'Nylon sleeves pehni', 'High-speed camera se film kiya') between 9% and 16% duration.",
-    "Academic history or timeline recaps ('Unnees sau sattanve mein ek computer model ne kaha...') causing immediate 36% audience loss.",
-    "Mid-video mechanical explanations of force/laws (Newton's second law, braking grip mechanics) leading to secondary drop-offs of 10-17%."
+    "Opening factual/debunking claims without a scenario or narrative frame (caused up to 40.3% drop in the first 10%).",
+    "Dense experimental procedures and methodology explanations arriving early between 10% and 25% (e.g., computer models, sleeve experiments, measuring bone forces).",
+    "Technical mechanics and physics explanations in the mid-video (25% to 55%), causing secondary drops between 8% and 17%."
   ],
   "best_hook_types": [
-    "Second-person hypothetical roleplay ('सोचो, तुम एक baby tyrannosaur ho...' and 'सोचो, तुम T. rex ke saamne...'), which achieved the highest 10% retention (1.048 - 1.053).",
-    "Extreme tactile/physical scale comparisons ('सोचो, T. rex ke ye chhote haath...', 'Movies mein T. rex...'), achieving the highest end retention (>20%) and vs-similar benchmarks (up to 0.68)."
+    "Hypothetical viewer-immersion hooks starting with 'सोचो' (e.g., 'सोचो, T. rex के ये छोटे हाथ...', 'सोचो, तुम एक baby tyrannosaur ho', 'सोचो, तुम T. rex के सामने...'), achieving >1.04 retention at 10%.",
+    "Challenging popular media tropes (e.g., 'Movies में T. rex...'), keeping 1.02 at 10% and driving the highest 50% retention (0.492)."
   ],
   "studied": "2026-12-06",
   "videos": 11
