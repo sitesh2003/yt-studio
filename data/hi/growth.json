@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "channel": "hi",
   "targets": {
     "stayed_pct": 65.0,
@@ -7,12 +7,12 @@
     "shares_per_1k": 2.0
   },
   "rules": [
-    "HOOK FIRST: median stayed 50% vs the 65% the feed needs. Copy the shape of: \"क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?\" (68.7%); \"सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. re\" (67.8%); \"बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहि\" (67.2%). Never open like: \"सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।\" (49.1%); \"कुछ लोग सच में मच्छरों को ज़्यादा खींचते हैं। और इसका मीठे ख़ून से कोई लेना-देना\" (47.5%); \"Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता थ\" (46.6%).",
-    "KEEP THEM: median 40% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
-    "SHAREABLE: 3 shares from 14,014 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "HOOK FIRST: median stayed 50% vs the 65% the feed needs. Copy the shape of: \"क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?\" (68.7%); \"सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. re\" (67.8%); \"बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहि\" (67.2%). Never open like: \"सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।\" (49.1%); \"कुछ लोग सच में मच्छरों को ज़्यादा खींचते हैं। और इसका मीठे ख़ून से कोई लेना-देना\" (47.7%); \"Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता थ\" (46.6%).",
+    "KEEP THEM: median 37% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
+    "SHAREABLE: 3 shares from 14,331 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
     "MORE LIKE: Crash में Car का पिचकना क्यों ज़रूरी है? 🚗; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖; क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी? 🦕. LESS LIKE: डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वा; Common Household Items That Contain Radioactive Materials; मिर्च आपके मुँह को सच में गर्म नहीं करती 🌶️.",
-    "EXPERIMENT (Hindi Shorts 23-28 s instead of 38-40 s): waiting (0 of 3 videos 2+ days old)"
+    "EXPERIMENT (Hindi Shorts 23-28 s instead of 38-40 s): waiting (1 of 3 videos 2+ days old)"
   ],
   "experiment": {
     "name": "Hindi Shorts 23-28 s instead of 38-40 s",
@@ -27,17 +27,19 @@
       "stayed_pct": 55.0,
       "averageViewPercentage": 65.0
     },
-    "videos": [],
-    "verdict": "waiting (0 of 3 videos 2+ days old)"
+    "videos": [
+      "छिपकली शीशे पर कैसे चलती है? (न suction, न गोंद) 🦎"
+    ],
+    "verdict": "waiting (1 of 3 videos 2+ days old)"
   },
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 13888
+      "views": 13889
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 462
+      "views": 461
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
@@ -65,7 +67,7 @@
       "video": "RpDhP4OX8P0",
       "title": "Crash में Car का पिचकना क्यों ज़रूरी है? 🚗",
       "hook": "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-      "age_days": 12.6,
+      "age_days": 13.1,
       "published": "2026-11-23",
       "views": 1572,
       "shares": 0,
@@ -88,7 +90,7 @@
       "video": "wBAmoqMBEeg",
       "title": "क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖",
       "hook": "Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता था।",
-      "age_days": 14.3,
+      "age_days": 14.8,
       "published": "2026-11-21",
       "views": 1556,
       "shares": 0,
@@ -112,7 +114,7 @@
       "video": "e07heJ_ZKvQ",
       "title": "क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी? 🦕",
       "hook": "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-      "age_days": 7.6,
+      "age_days": 8.1,
       "published": "2026-11-28",
       "views": 1354,
       "shares": 0,
@@ -135,7 +137,7 @@
       "video": "SCHsg9YgRDc",
       "title": "T. rex के छोटे हाथ कितने ताकतवर थे? 🦖",
       "hook": "सोचो, T. rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था।",
-      "age_days": 8.6,
+      "age_days": 9.1,
       "published": "2026-11-27",
       "views": 1340,
       "shares": 3,
@@ -158,7 +160,7 @@
       "video": "WxMPmmfvdrk",
       "title": "T. rex का Bite कितना ताकतवर था? 🦖",
       "hook": "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-      "age_days": 13.6,
+      "age_days": 14.1,
       "published": "2026-11-22",
       "views": 1340,
       "shares": 0,
@@ -181,7 +183,7 @@
       "video": "HJpUKOH_mKs",
       "title": "बारिश में Car को रुकने में दोगुनी दूरी क्यों लगती है? 🌧️",
       "hook": "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-      "age_days": 9.6,
+      "age_days": 10.1,
       "published": "2026-11-26",
       "views": 1328,
       "shares": 0,
@@ -204,7 +206,7 @@
       "video": "R2EPkrApYDI",
       "title": "तुम एक Baby T. rex हो, कैसे बचोगे? 🦖",
       "hook": "सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने।",
-      "age_days": 11.6,
+      "age_days": 12.1,
       "published": "2026-11-24",
       "views": 1327,
       "shares": 0,
@@ -228,7 +230,7 @@
       "video": "JlI2q0dRg4k",
       "title": "क्या खड़े रहने से T. rex तुम्हें नहीं देख पाता? 🦖",
       "hook": "सोचो, तुम T. rex के सामने बिल्कुल खड़े रह जाओ। शायद फिर भी वो तुम्हें देख लेता।",
-      "age_days": 10.6,
+      "age_days": 11.1,
       "published": "2026-11-25",
       "views": 1322,
       "shares": 0,
@@ -252,7 +254,7 @@
       "video": "91JakAmVm_g",
       "title": "कठफोड़वा की खोपड़ी Shock Absorber नहीं है 🪶",
       "hook": "कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है। वह एक सख़्त हथौड़ा है।",
-      "age_days": 2.6,
+      "age_days": 3.1,
       "published": "2026-12-03",
       "views": 1265,
       "shares": 0,
@@ -276,7 +278,7 @@
       "video": "91w1D5T6cDI",
       "title": "एक अपैटोसॉरस का वज़न कितनी Cars के बराबर था? 🦕",
       "hook": "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?",
-      "age_days": 6.6,
+      "age_days": 7.1,
       "published": "2026-11-29",
       "views": 1200,
       "shares": 0,
@@ -296,16 +298,34 @@
       ]
     },
     {
+      "video": "ll0Vt3Ytm2s",
+      "title": "छिपकली शीशे पर कैसे चलती है? (न suction, न गोंद) 🦎",
+      "hook": "Gecko छिपकली सीधे शीशे पर दौड़ सकती है। न suction cup, न गोंद।",
+      "age_days": 2.1,
+      "published": "2026-12-04",
+      "views": 318,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 28.6,
+      "stayed_pct": 49.7,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
       "video": "fRAb53Ui1ZE",
       "title": "मच्छर आपको दूसरों से ज़्यादा क्यों काटते हैं? 🦟",
       "hook": "कुछ लोग सच में मच्छरों को ज़्यादा खींचते हैं। और इसका मीठे ख़ून से कोई लेना-देना नहीं है।",
-      "age_days": 3.6,
+      "age_days": 4.1,
       "published": "2026-12-02",
-      "views": 198,
+      "views": 197,
       "shares": 0,
       "subs": 1,
       "averageViewPercentage": 26.6,
-      "stayed_pct": 47.5,
+      "stayed_pct": 47.7,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.0345,
       "biggest_drop": {
@@ -323,7 +343,7 @@
       "video": "WXx_iDFI9BA",
       "title": "Wet Runway पर Plane Hydroplaning से कैसे बचता है? 🤯",
       "hook": "250 km/h की speed से गीली runway पर plane hydroplaning से कैसे बचता है?",
-      "age_days": 18.3,
+      "age_days": 18.8,
       "published": "2026-11-17",
       "views": 72,
       "shares": 0,
@@ -341,7 +361,7 @@
       "video": "IKxuhUWfoXs",
       "title": "Why Your Smoke Detector Is Radioactive 😱",
       "hook": "Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai 😱",
-      "age_days": 13.3,
+      "age_days": 13.8,
       "published": "2026-11-22",
       "views": 64,
       "shares": 0,
@@ -359,7 +379,7 @@
       "video": "gdPezFuHclY",
       "title": "Why Some Leftover Food Tastes Better Next Day 😋",
       "hook": "राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?",
-      "age_days": 18.6,
+      "age_days": 19.1,
       "published": "2026-11-17",
       "views": 32,
       "shares": 0,
@@ -377,7 +397,7 @@
       "video": "2PhLJl6N1R8",
       "title": "डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?",
       "hook": "डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं जो खून की कोशिकाओं जैसी दिखती हैं?",
-      "age_days": 19.3,
+      "age_days": 19.8,
       "published": "2026-11-16",
       "views": 27,
       "shares": 0,
@@ -395,7 +415,7 @@
       "video": "XeQkO2M3sew",
       "title": "Common Household Items That Contain Radioactive Materials",
       "hook": "Kuch everyday objects mein secretly *radioactive* materials hote hain, jaise ki ek purani glow-in-the-dark watch aur smoke detector.",
-      "age_days": 16.3,
+      "age_days": 16.8,
       "published": "2026-11-19",
       "views": 15,
       "shares": 0,
@@ -412,7 +432,7 @@
       "video": "cEoJF98x1S8",
       "title": "मिर्च आपके मुँह को सच में गर्म नहीं करती 🌶️",
       "hook": "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।",
-      "age_days": 4.6,
+      "age_days": 5.1,
       "published": "2026-12-01",
       "views": 2,
       "shares": 0,
@@ -487,6 +507,15 @@
       "views_28d": 14389,
       "stayed_med": 49.8,
       "watched_med": 40.4,
+      "shares_per_1k_med": 0.0,
+      "shares": 3
+    },
+    {
+      "date": "2026-12-06",
+      "videos": 18,
+      "views_28d": 14389,
+      "stayed_med": 49.8,
+      "watched_med": 37.3,
       "shares_per_1k_med": 0.0,
       "shares": 3
     }
