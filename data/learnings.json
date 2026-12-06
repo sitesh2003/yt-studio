@@ -1,16 +1,16 @@
 {
-  "summary": "1. Anchor every topic to familiar, visceral benchmarks (e.g., dinosaurs vs. everyday cars, driving physics) rather than abstract astronomy or niche biology. 2. Cut all introductory throat-clearing and state the counterintuitive core metric or punchline in the first 10 words. 3. Align the video title and the first spoken sentence tightly so viewers instantly confirm the video's premise before swiping. 4. Keep scripts trimmed for a 15–20 second run-time; longer 30+ second scripts suffered massive swipe-away rates on this channel. 5. Frame titles as direct contrast questions or mathematical shocks with an emoji (e.g., 'Double Speed Means 4x Braking Distance 🚗') instead of curiosity-bait clickbait.",
+  "summary": "1. High-stayed hooks (>53%) deliver a concrete contrast or quantitative comparison in under 8 words without background preamble. 2. Low-stayed hooks (<44%) fail because they use passive setup clauses (e.g., 'Fossilized bones can last millions of years, but...') or vague hype ('Most James Webb images hold secrets'). 3. Top-performing titles frame topics as direct questions comparing legendary creatures to familiar modern items (e.g., T. rex vs. cars). 4. Car safety physics (braking distance, crumple zones) and dinosaur scale consistently beat abstract space news in retention. 5. High-retention hooks instantly re-frame an intuitive assumption within the first 3 seconds rather than building up to a reveal.",
   "winning_hooks": [
+    "The real T. rex probably couldn't run. Not even a jog.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "The real T. rex probably couldn't run. Not even a jog."
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Multi-clause academic setups with zero instant imagery (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...')",
-    "Empty teaser hooks that promise mystery without concrete detail (e.g., 'Most James Webb images hold secrets.')",
-    "Negative-definition setups that stall the reveal (e.g., 'Your leg doesn't actually fall asleep because of blood loss. It's not blood.')",
-    "Niche industrial or passive topics that lack immediate relatability (e.g., guardrail end boxes, pond ice layers, farmed salmon gray flesh)"
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
+    "Most James Webb images hold secrets.",
+    "Your car swerves off the highway right toward a steel guardrail."
   ],
-  "next_experiment": "A/B test the first 3 seconds on a dinosaur vs vehicle topic: Test a Direct Provocative Statement hook ('A T. rex could never catch a Honda Civic, even at full sprint.') versus an Open Question hook ('Could a T. rex outrun a family sedan?'), keeping title, runtime (18s), and animation identical to measure swipe-away rate delta."
+  "next_experiment": "Test 'Direct Second-Person Question + Familiar Scale' vs 'Bold Negative Fact' hook structure across 4 dinosaur physics topics while keeping video duration under 20 seconds."
 }
