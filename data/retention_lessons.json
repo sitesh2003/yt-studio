@@ -1,22 +1,23 @@
 {
   "lessons": [
-    "Lead immediately with a bold, specific comparison or extreme claim (e.g., 'This shark is older than the United States'); hooks with vivid contrasts drive start retention up to 1.85x.",
-    "Eliminate generic filler and preamble lines immediately following the hook (e.g., 'They look like similar fruits' or 'They are not just there to look cool'), which regularly trigger 30%+ viewer drops in the first 15% of the video.",
-    "Remove explicit interactive delays like 'Pause and guess' or countdowns, as retention data shows immediate audience drop-offs of 8% to 15% during these pauses.",
-    "Maintain a fast explanation pace by avoiding meta-history or scientific debate context (e.g., 'Scientists have argued for sixty years'); viewers leave when the payoff is delayed.",
-    "Focus topics on visceral animal, space, or physical science comparisons (e.g., T. rex capabilities, Greenland shark, Tuna vs. Cod), which consistently sustain 50%+ retention past the midpoint."
+    "Never restate the title or question after the hook: re-asking the premise between 8% and 15% caused massive dropoffs (e.g., Garlic lost 34.0%, Frozen Ponds lost 32.7%, and Potatoes lost 31.9%).",
+    "Eliminate low-information filler lines in the setup: generic bridging phrases trigger instant exits (e.g., 'They look like similar fruits' dropped 30.0%; 'They are not just there to look cool' dropped 31.5%).",
+    "Delay scientific jargon and sensor/chemical names: introducing technical terms too early creates steep cliffs (e.g., introducing 'TRPV1' at 11% lost 34.6% of viewers).",
+    "Anchor hooks with tangible comparisons or historical scales: top-retaining videos compared two familiar objects or extreme benchmarks (Tuna vs. Cod at 45.9% end retention; Shark older than the US at 109.0% end retention; T. rex vision/speed at 50.4%-57.8% end retention).",
+    "Remove 'pause and guess' or trivia stalls: active engagement pauses cause mid-video churn rather than retention (e.g., Foil dropped 15.2% during 'Pause and guess... three, two, one', and Maple Syrup lost 8.3% on 'Pause and guess...')."
   ],
   "worst_moment_types": [
-    "Generic transitional filler right after the hook (e.g., 'They are not just there to look cool', 'They look like similar fruits').",
-    "Explicit pause and guess prompts or countdowns (e.g., 'Pause and guess... three, two, one').",
-    "Slow historical context or background setup prior to answering the question (e.g., 'Scientists have argued about its weight...').",
-    "Rhetorical questions that restate the video title instead of adding new information."
+    "Re-asking the premise or hook question right after the opening (lost 31.9% - 34.0% of viewers).",
+    "Generic filler transitions that delay delivery of facts (lost 30.0% - 31.5% of viewers).",
+    "Early technical nomenclature and enzyme/receptor jargon (e.g., TRPV1, intracellular gas spaces) introduced before context is established.",
+    "Academic or meta-scientific backstory (e.g., 'Scientists have argued for 60 years' lost 34.9%).",
+    "Interactive pacing pauses such as 'Pause and guess' prompts (lost 8.3% - 15.2% at mid-roll)."
   ],
   "best_hook_types": [
-    "Extreme historical or scale comparisons (e.g., 'This shark is older than the United States').",
-    "Direct pop-culture myth busting (e.g., 'Standing still probably wouldn't hide you from a T. rex').",
-    "Vivid side-by-side physical contrasts (e.g., tuna steak looking like beef vs. cod being bright white)."
+    "Extreme historical or scale benchmarks (e.g., 'This shark is older than the United States' maintained 1.09 end retention and 0.84 vs similar).",
+    "Direct side-by-side contrast between familiar items (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals' maintained 0.46 end retention and 0.86 vs similar).",
+    "Direct pop-culture/scenario myth tests (e.g., 'Standing still probably wouldn't hide you from a T. rex' reached 0.58 end retention and 0.84 vs similar)."
   ],
-  "studied": "2026-12-05",
-  "videos": 31
+  "studied": "2026-12-06",
+  "videos": 32
 }
