@@ -130,6 +130,7 @@ jobs:
           python studio.py daily
           python studio.py learn || true
           python tools/growth_check.py || true
+          python tools/upload_check.py || echo "::warning::an uploaded video never finished on YouTube (see upload_check above)"
 
       - name: Keep the videos for 7 days (download from this run's page)
         if: always()

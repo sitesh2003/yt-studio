@@ -299,8 +299,8 @@
       "kind": "body_capillary",
       "overlay": "label",
       "label": [
-        "CELL ~7.8",
-        "pipe often less"
+        "CELL ~7.8 MICROMETRES",
+        "wider than many capillaries"
       ],
       "seconds": 4.45,
       "render_seconds": 4.55,
@@ -1064,7 +1064,7 @@
     "ALWAYS RED": "हमेशा लाल",
     "BLUE BLOOD?": "नीला ख़ून?",
     "CAPILLARIES": "CAPILLARIES",
-    "CELL ~7.8": "कोशिका ~7.8",
+    "CELL ~7.8 MICROMETRES": "कोशिका ~7.8 micrometre",
     "CHAPTER 1": "अध्याय एक",
     "CHAPTER 10": "अध्याय दस",
     "CHAPTER 2": "अध्याय दो",
@@ -1141,7 +1141,7 @@
     "new cells, every second": "नई कोशिकाएँ, हर सेकंड",
     "of DNA in one cell": "एक कोशिका में DNA",
     "or it gets stuck": "वरना अटक जाती है",
-    "pipe often less": "नली अक्सर कम",
+    "wider than many capillaries": "कई नलियों से चौड़ी",
     "recycled": "फिर इस्तेमाल",
     "red cells gave it up": "लाल कोशिकाओं ने छोड़ा",
     "room for haemoglobin": "haemoglobin के लिए जगह",

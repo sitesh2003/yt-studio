@@ -299,8 +299,8 @@
       "kind": "body_capillary",
       "overlay": "label",
       "label": [
-        "CELL ~7.8",
-        "pipe often less"
+        "CELL ~7.8 MICROMETRES",
+        "wider than many capillaries"
       ],
       "seconds": 4.005,
       "render_seconds": 4.55,

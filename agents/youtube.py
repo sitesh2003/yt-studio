@@ -112,11 +112,24 @@ def upload(job_dir, meta, when=None):
             part += ",localizations"
     except Exception as e:
         log(f"youtube: translations skipped ({str(e)[:80]})")
+    # 07 Dec 2026: one-piece uploads (chunksize -1, no retry) died on "connection reset" twice (glass_flow
+    # 02 Dec, book_body 07 Dec) and left an EMPTY video on YouTube (duration P0D, stuck "processing") that
+    # then went public. Send 8 MB pieces and resume a dropped piece from where YouTube says it stopped.
+    import time
     req = yt().videos().insert(part=part, body=body,
-                               media_body=MediaFileUpload(str(job_dir / "final.mp4"), resumable=True))
-    resp = None
+                               media_body=MediaFileUpload(str(job_dir / "final.mp4"), resumable=True,
+                                                          chunksize=8 * 1024 * 1024))
+    resp, fails = None, 0
     while resp is None:
-        _, resp = req.next_chunk()
+        try:
+            _, resp = req.next_chunk(num_retries=5)
+            fails = 0
+        except (ConnectionError, OSError, TimeoutError) as e:
+            fails += 1
+            if fails > 8:
+                raise
+            log(f"youtube: upload piece failed ({str(e)[:60]}), resuming in {10 * fails} s")
+            time.sleep(10 * fails)
     vid = resp["id"]
     thumb = job_dir / meta.get("thumbnail", "thumbnail.jpg")
     # 16 Nov 2026: whether the thumbnail went on was only in the run log (sign-in needed); it is now kept
