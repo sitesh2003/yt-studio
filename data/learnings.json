@@ -1,16 +1,18 @@
 {
-  "summary": "1. Keep hooks under 12 words and deliver an immediate, punchy claim without background setups or preamble.\n2. Anchor all abstract science facts to familiar visual scales like family cars, small dogs, or everyday driving actions.\n3. Write titles that state a direct, high-stakes question or counter-intuitive mechanic matching the first spoken sentence.\n4. Focus topic selection strictly on dinosaurs (T. rex, Apatosaurus) and tangible everyday physics/car safety over general astronomy news.\n5. Avoid multi-clause sentences in the hook that delay the core surprise past the first 3 seconds.",
+  "summary": "1. Replace academic topic framing with visceral, real-world mechanical comparisons (e.g., cars, collisions, bite force, stopping distance) instead of astronomy or slow biology. 2. Cut all introductory throat-clearing from the first sentence; deliver the shocking conclusion or hard physical metric in the first 8 words. 3. Frame titles as high-stakes questions or counterintuitive rules with everyday anchors ('Cars', 'Double Speed', 'Outrun') rather than vague curiosity tags. 4. Keep total target length under 25 seconds, as shorter high-pace scripts (14–20s retention) consistently outperform bloated 30–36s videos on swipe-through. 5. Discontinue passive narrative openers ('Pluto seemed like...', 'Fossilized bones can last...') in favor of direct declarative myth-busting ('The real T. rex couldn't run. Not even a jog.').",
   "winning_hooks": [
+    "The real T. rex probably couldn't run. Not even a jog.",
     "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "You're a baby tyrannosaur, no bigger than a small dog."
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Abstract space discovery intros (e.g., Pluto/Kuiper Belt, James Webb secrets)",
-    "Wordy multi-clause setup sentences ('Fossilized bones can last millions of years, but sometimes...')",
-    "Generic question/narrative teasers that don't state a immediate concrete metric ('Your car swerves off the highway right toward...')"
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Most James Webb images hold secrets.",
+    "Your car swerves off the highway right toward a steel guardrail.",
+    "Your frozen pond is secretly keeping fish alive."
   ],
-  "next_experiment": "Test Hook Frame: Compare a direct physical anchor hook ('A T. rex bite force equals 3 stacked cars') vs a roleplay setup ('Imagine putting 3 cars on one teeth spot') while keeping title and script identical on a dinosaur physics topic."
+  "next_experiment": "A/B test the first 2 seconds on the same car-safety topic: Version A opens with an immediate physical counter-statement ('A car that folds like paper saves your life in a crash.'), while Version B opens with a situational setup ('Imagine crashing your car directly into a concrete wall.'). Measure stayed_pct across the first 1,000 impressions."
 }

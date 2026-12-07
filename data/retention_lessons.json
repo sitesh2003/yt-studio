@@ -1,24 +1,22 @@
 {
   "lessons": [
-    "Open with a vivid, surprising hook that poses a question or contrast; videos with such hooks kept >1.0 of viewers past 10%.",
-    "Keep the hook sentence short (≤20 words) and deliver it within the first 5 seconds; all top‑retention videos have concise hooks.",
-    "Delay detailed explanations – the biggest audience drops occur at 10‑15% when a factual statement follows the hook.",
-    "Re‑engage later with a prompt (“Pause and guess…”, “Think about…”) after the midway point, not as the first drop.",
-    "Do not rely on countdown timers for early hold – videos with countdowns show mixed 10% and 50% retention.",
-    "Add an emoji or a striking adjective in the hook to increase intrigue; high‑holding videos frequently use emojis."
+    "Debunk familiar pop-culture myths or state bold paradoxes in the first 3 seconds (e.g., T-Rex vision myth or straw physics), driving initial retention above 1.2x YouTube benchmarks.",
+    "Cut all interactive callouts like 'Pause and guess...' or countdowns, as data shows direct viewer drop-offs during these artificial delays.",
+    "Never repeat sentences verbatim; identical repeated lines cause immediate mid-video viewer churn.",
+    "Avoid generic setup sentences after the hook (such as 'They are not just there to look cool'); jump straight into the mechanism to prevent 25-33% drop-offs at the 10% mark.",
+    "Leverage extreme comparative framing (e.g., 'older than the United States' or comparing tuna meat to beef) to maintain high retention to the end."
   ],
   "worst_moment_types": [
-    "Early detailed factual explanation",
-    "Repetition of the hook as a bland statement",
-    "Long pause without visual or rhetorical cue",
-    "Countdown intro without a strong hook"
+    "Artificial interactive friction ('Pause and guess...', countdowns)",
+    "Verbatim sentence repetition",
+    "Generic filler setup sentences directly after the hook",
+    "Slow academic/methodology explanations before delivering the core payoff"
   ],
   "best_hook_types": [
-    "Surprising contrast or question hook",
-    "Vivid sensory description hook",
-    "Extreme‑claim hook (e.g., age, size, speed)",
-    "Concise hook with emoji or strong adjective"
+    "Direct myth-busting of pop-culture/everyday assumptions",
+    "Extreme scale and time comparisons to familiar benchmarks",
+    "Stark visual paradoxes comparing two common objects"
   ],
   "studied": "2026-12-07",
-  "videos": 33
+  "videos": 35
 }

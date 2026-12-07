@@ -485,15 +485,15 @@
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
     "hook_line": "The real T.",
-    "kept_at_10pct": 1.1842,
-    "kept_at_50pct": 0.6777,
-    "kept_at_end": 0.5028,
+    "kept_at_10pct": 1.1838,
+    "kept_at_50pct": 0.6765000000000001,
+    "kept_at_end": 0.5018,
     "vs_similar_start": 0.53,
     "vs_similar_end": 0.87,
     "biggest_drops": [
       {
         "at": 0.11,
-        "lost": 0.195,
+        "lost": 0.197,
         "line": "It weighed about eight tonnes."
       },
       {
@@ -669,20 +669,20 @@
   "mh20wPX9tck": {
     "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
     "hook_line": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "kept_at_10pct": 1.0649,
-    "kept_at_50pct": 0.5195000000000001,
-    "kept_at_end": 0.2208,
+    "kept_at_10pct": 1.0633,
+    "kept_at_50pct": 0.519,
+    "kept_at_end": 0.2278,
     "vs_similar_start": 0.33,
-    "vs_similar_end": 0.39,
+    "vs_similar_end": 0.4,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.182,
+        "lost": 0.177,
         "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
       },
       {
         "at": 0.94,
-        "lost": 0.104,
+        "lost": 0.101,
         "line": "Would you stand behind it?"
       }
     ],
@@ -692,21 +692,21 @@
   "tq-EV3XRopM": {
     "title": "How Many Cars Does One Apatosaurus Weigh? 🦕",
     "hook_line": "How many family cars would it take to balance one Apatosaurus?",
-    "kept_at_10pct": 1.1111,
-    "kept_at_50pct": 0.3778,
-    "kept_at_end": 0.2,
+    "kept_at_10pct": 1.1087,
+    "kept_at_50pct": 0.3696,
+    "kept_at_end": 0.1957,
     "vs_similar_start": 0.37,
     "vs_similar_end": 0.33,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.333,
+        "lost": 0.326,
         "line": "Scientists have argued about its weight for over sixty years, and they still don't agree."
       },
       {
-        "at": 0.51,
-        "lost": 0.089,
-        "line": "Another study says as little as forty thousand pounds."
+        "at": 0.32,
+        "lost": 0.109,
+        "line": "Measuring its leg bones gives about seventy-five thousand pounds."
       }
     ],
     "countdown": false,
@@ -715,11 +715,11 @@
   "WrvR9alRTcU": {
     "title": "Chilli Never Actually Heats Your Mouth 🌶️",
     "hook_line": "Chilli never actually heats your mouth.",
-    "kept_at_10pct": 1.0372,
-    "kept_at_50pct": 0.3431,
-    "kept_at_end": 0.1011,
+    "kept_at_10pct": 1.0371,
+    "kept_at_50pct": 0.3448,
+    "kept_at_end": 0.1008,
     "vs_similar_start": 0.25,
-    "vs_similar_end": 0.28,
+    "vs_similar_end": 0.27,
     "biggest_drops": [
       {
         "at": 0.11,
@@ -738,21 +738,67 @@
   "JdyaALqatdA": {
     "title": "Why Mosquitoes Bite You More Than Your Friends 🦟",
     "hook_line": "Some people really are mosquito magnets.",
-    "kept_at_10pct": 1.069,
-    "kept_at_50pct": 0.5287,
-    "kept_at_end": 0.2241,
+    "kept_at_10pct": 1.0682,
+    "kept_at_50pct": 0.5341,
+    "kept_at_end": 0.2216,
     "vs_similar_start": 0.33,
     "vs_similar_end": 0.55,
     "biggest_drops": [
       {
         "at": 0.12,
-        "lost": 0.276,
+        "lost": 0.273,
         "line": "In one study, volunteers wore nylon sleeves on their arms for six hours."
       },
       {
         "at": 0.65,
-        "lost": 0.08,
+        "lost": 0.091,
         "line": "Even mosquitoes bred without key smell sensors could still pick out the magnets."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-07"
+  },
+  "9KtJpLjn02A": {
+    "title": "A Woodpecker's Skull Is NOT a Shock Absorber 🪶",
+    "hook_line": "A woodpecker's skull isn't a crash helmet.",
+    "kept_at_10pct": 1.0,
+    "kept_at_50pct": 0.35090000000000005,
+    "kept_at_end": 0.10529999999999999,
+    "vs_similar_start": 0.17,
+    "vs_similar_end": 0.21,
+    "biggest_drops": [
+      {
+        "at": 0.11,
+        "lost": 0.316,
+        "line": "Scientists filmed three kinds of woodpecker with high-speed cameras, and tracked the beak and the head on every hit."
+      },
+      {
+        "at": 0.4,
+        "lost": 0.105,
+        "line": "A cushion would soak up the energy and make every peck weaker."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-07"
+  },
+  "plIJaVImlFE": {
+    "title": "You Don't Suck Drinks Up A Straw 🥤",
+    "hook_line": "You don't suck a drink up a straw.",
+    "kept_at_10pct": 1.3131,
+    "kept_at_50pct": 0.5744,
+    "kept_at_end": 0.391,
+    "vs_similar_start": 0.53,
+    "vs_similar_end": 0.62,
+    "biggest_drops": [
+      {
+        "at": 0.19,
+        "lost": 0.266,
+        "line": "Air presses on your drink all the time, about ten tonnes on every square metre."
+      },
+      {
+        "at": 0.32,
+        "lost": 0.076,
+        "line": "Air presses on your drink all the time, about ten tonnes on every square metre."
       }
     ],
     "countdown": false,

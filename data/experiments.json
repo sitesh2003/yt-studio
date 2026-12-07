@@ -9,9 +9,9 @@
         "avg_views": null
       },
       "turn": {
-        "videos": 19,
-        "avg_view_pct": 58.3,
-        "avg_views": 1091
+        "videos": 20,
+        "avg_view_pct": 58.9,
+        "avg_views": 1109
       }
     }
   },
@@ -21,7 +21,7 @@
     "arms": {
       "short": {
         "videos": 1,
-        "avg_views": 454,
+        "avg_views": 455,
         "avg_view_pct": 48.9,
         "avg_seconds": 32.3
       },
