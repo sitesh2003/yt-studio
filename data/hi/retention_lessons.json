@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Keep hooks extremely punchy and under 15 characters to maintain strong early retention, as evidenced by videos starting with ultra-short hooks like 'सोचो, T.' achieving over 1.05 at 10%.",
-    "Avoid starting with descriptive filler or lengthy scene-setting; titles and hooks that immediately introduce a direct physical mystery or paradox perform much better at the start.",
-    "Eliminate repetitive phrasing or lingering explanations mid-video, as sharp drops occur when lines reiterate concepts rather than advancing the narrative quickly.",
-    "Do not rely on countdown elements; the dataset shows countdowns are completely absent yet audience drop-off remains heavily tied to pacing stalls in mid-script sections.",
-    "Structure scripts to maintain high narrative density throughout; the best-holding videos (like the Gecko and T. rex small hands shorts) sustain high engagement by rapidly sequencing fascinating micro-facts rather than slowing down for deep exposition."
+    "Start with a short, curiosity‑driving question that ties the subject to a familiar object (e.g., cars, babies) – videos with such hooks have 10% retention >1.02 and the highest 50% retention (0.49).",
+    "Keep the first 10‑15% of the script under 30 seconds and avoid long, dense exposition – the biggest drops (0.17‑0.40 loss) all occur at 0.1‑0.13 with a full paragraph of detail.",
+    "Use one vivid fact or visual analogy per segment; repeated verbatim sentences cause early churn (same line repeated in biggest_drops).",
+    "Deliver a clear, concise payoff before 50% – videos that maintain >0.35 at 50% also score >0.6 vs_similar_end.",
+    "Skip countdown timers or pauses; none of the videos with countdown true were present, suggesting they are unnecessary for this channel."
   ],
   "worst_moment_types": [
-    "Over-explaining mechanical details or repeating previously stated measurements",
-    "Mid-script narrative stalls where the pacing slows down to summarize rather than progress the science",
-    "Complex historical context or citation of past scientific models instead of focusing on the immediate physical outcome"
+    "Long, uninterrupted explanatory paragraph delivered at ~10‑15% of runtime",
+    "Verbatim repetition of the same sentence or paragraph",
+    "Heavy technical jargon without a visual hook before 30 seconds"
   ],
   "best_hook_types": [
-    "Ultra-short direct address prompts (e.g., 'सोचो, T.') that create immediate cognitive dissonance",
-    "Counter-intuitive physical comparisons involving familiar objects like cars",
-    "Visually striking biological impossibilities stated within the first few words"
+    "A direct “what‑if” question that compares the dinosaur to a modern object (car, baby, etc.)",
+    "A brief “सोचो, …” imagination prompt that puts the viewer in the scenario",
+    "A single striking visual fact presented in fewer than 5 words"
   ],
-  "studied": "2026-12-06",
+  "studied": "2026-12-07",
   "videos": 12
 }

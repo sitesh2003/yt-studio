@@ -1,16 +1,22 @@
 {
-  "summary": "1. Keep total video duration strictly under 25-30 seconds (average view duration of 11-16s correlates directly with 65%+ stayed rate and 1,300+ views, whereas 40-50s videos collapse below 38% stayed). 2. Write titles entirely in Hindi Devanagari script ending with exactly one relevant emoji (e.g., 🚗, 🦖, 🌧️); avoid English or romanized Hinglish titles which tanked stayed rates to under 38%. 3. Start the first sentence with an immediate counter-intuitive paradox or hyper-tangible scale comparison within the first 6 words (e.g., 'crushed car saves you', '3 cars stacked on your teeth'). 4. Cut all warm-up preamble and abstract roleplay: hooks starting with abstract scenario setups like 'सोचो, तुम एक baby...' dropped retention by ~18% compared to physical impact hooks. 5. Anchor topics strictly to mechanical physics, extreme animal metrics, or everyday vehicle dynamics compared against cars or heavy weights, as purely biological/chemical trivia (woodpecker skull, mosquitoes, radioactive goods) consistently underperformed.",
+  "summary": [
+    "High-stayed videos use a 'counter-intuitive fact' structure, immediately contradicting a common belief (e.g., 'crashing is good', 'x is not a shock absorber').",
+    "Effective titles must directly state the core curiosity or mystery without being overly formal or academic.",
+    "The first sentence must be a direct statement of fact or a 'thought experiment' that positions the viewer as a participant (e.g., 'Imagine you are a baby T. rex').",
+    "Avoid technical or abstract headers; ensure the hook and title align perfectly on a single concrete, relatable physical phenomenon.",
+    "Prioritize topics that connect biology or mechanics to everyday objects (cars, household items, food) rather than abstract paleontology or complex engineering."
+  ],
   "winning_hooks": [
-    "Counter-intuitive mechanical fact: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (66.5% stayed, #1 views)",
-    "Extreme physical scale comparison: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।' (67.8% stayed)",
-    "Bizarre visual contradiction: 'Popcorn बस फटता नहीं है। वह एक टाँग पर उछलता है।' (67.5% stayed)",
-    "Direct physics threshold question: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (68.7% stayed)"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "English and Romanized Hinglish script in titles/hooks (e.g., 'Why Your Smoke Detector Is Radioactive' yielded 37.5% stayed; 'Kuch everyday objects...' yielded 6.7% stayed).",
-    "Long, academic phrasing in titles (e.g., 'डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?' yielded 27 views, 37% stayed).",
-    "40+ second video scripts (videos with duration >40s uniformly flopped into the bottom third with 25-37% stayed).",
-    "Abstract roleplay without visceral stakes (e.g., 'सोचो, तुम एक baby tyrannosaur हो...' dropped stayed_pct to 49.1%)."
+    "Using English-Hindi transliteration (Hinglish) which correlates with lower engagement in this dataset.",
+    "Overly long, wordy hooks that explain the science before stating the curiosity.",
+    "Academic or clinical language in the title (e.g., 'hidden engineering', 'radioactive materials').",
+    "Vague questions that don't imply a physical demonstration or immediate visual payoff."
   ],
-  "next_experiment": "Test the same topic with two hook structures on an 18-second video: Hook A (Counter-intuitive Paradox: 'सीटबेल्ट तुम्हें बचाने के लिए पहले ढीली क्यों पड़ती है?') vs. Hook B (Visceral Weight Comparison: 'Crash के वक़्त तुम्हारा वज़न 3 हाथियों जितना भारी कैसे हो जाता है?'), measuring whether stayed_pct surpasses the 68% threshold."
+  "next_experiment": "A/B test the same dinosaur-fact video using two hooks: one that starts with 'Imagine you are...' (personal narrative) versus one that starts with 'Why does X actually do Y?' (direct science fact) to determine if personalization increases stayed_pct."
 }
