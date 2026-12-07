@@ -206,6 +206,23 @@ elif stage == "video":
         (fails if overlap else notes).append(f"captions on screen at once (doubling): {len(overlap)}")
     else:
         fails.append("no captions file found to check")
+    # 07 Dec 2026: wiw_rain's labels used ρ and ∝, which the label font cannot draw (an empty box on screen), and
+    # long chapter titles ran off both edges. Neither is visible in timings, so check both here.
+    spec_p = d / "spec.json"
+    if spec_p.exists() and not hindi:          # Hindi labels go through libass in the Hindi font
+        from PIL import ImageFont
+        fnt = ImageFont.truetype(str(ROOT / "assets" / "fonts" / "ArchivoBlack-Regular.ttf"), 40)
+        box = bytes(fnt.getmask(""))
+        spec = json.loads(spec_p.read_text(encoding="utf-8"))
+        miss = sorted({c for sh in spec["shots"] for t in (sh.get("label") or []) if isinstance(t, str)
+                       for c in t if not c.isspace() and bytes(fnt.getmask(c)) == box})
+        (fails if miss else notes).append(f"label characters the font cannot draw: {' '.join(miss) or 'none'}")
+        if spec.get("aspect") == "landscape":
+            m_ = 'tsize = min(104 * big, 0.92 * fw / (0.46'
+            src = (ROOT / "tools" / "blender" / "hero" / "compose.py").read_text(encoding="utf-8")
+            longest = max((len(sh["chapter"][1]) for sh in spec["shots"] if sh.get("chapter")), default=0)
+            (notes if m_ in src or longest <= 40 else fails).append(
+                f"chapter titles fit the width (longest {longest} characters)")
 
 for n_ in notes:
     print("  ok  ", n_)

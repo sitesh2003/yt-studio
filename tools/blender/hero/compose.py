@@ -50,9 +50,12 @@ def card_events(shot, t0, t1):
         if HINDI["on"]:                    # 28 Nov 2026: the Hindi film had English chapter cards
             small, title = _hindi_of(small) or small, _hindi_of(title) or title
         end = min(t1, t0 + float(shot.get("card_s", 3.2)))
+        # 07 Dec 2026: a fixed 104 px title ran off both edges at 44+ characters (book_body chapters 3 and 5,
+        # wiw_rain chapter 9). Measured ~0.42 x size per character in this font; shrink to fit 92% of the width.
+        tsize = min(104 * big, 0.92 * fw / (0.46 * max(1, len(title))))
         out.append((t0, end, f"{{\\an5\\pos({fw // 2},{int(fh * 0.13)})\\fn{font_}\\fs{int(46 * big)}\\c&H0000E5FF&"
                              f"\\bord5\\shad0\\fad(350,350)}}{small}"))
-        out.append((t0, end, f"{{\\an5\\pos({fw // 2},{int(fh * 0.23)})\\fn{font_}\\fs{int(104 * big)}\\c&H00FFFFFF&"
+        out.append((t0, end, f"{{\\an5\\pos({fw // 2},{int(fh * 0.23)})\\fn{font_}\\fs{int(tsize)}\\c&H00FFFFFF&"
                              f"\\bord7\\shad0\\fad(350,350)}}{title}"))
     if shot.get("source"):
         out.append((t0 + 0.3, t1, f"{{\\an1\\pos({int(fw * 0.02)},{int(fh * 0.985)})\\fn{font_}\\fs{int(26 * big)}"
