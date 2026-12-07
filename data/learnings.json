@@ -1,16 +1,16 @@
 {
-  "summary": "High-stayed Shorts use direct, punchy hooks under 15 words that immediately frame a concrete physical comparison (e.g., dinosaurs vs. cars or braking distance). Winning titles consistently use clear 'Why/How' questions or statements paired with a single relevant emoji (🦖, 🦕, 🚗). Low-performing videos suffer from wordy preambles (over 20 words) and abstract scientific backstory before reaching the core point. Videos with an average view duration under 21 seconds retain audience attention significantly better than longer 34+ second scripts. Structuring hooks as immediate, provocative counter-facts ('Drive twice as fast...', 'A car that folds up...') maximizes initial feed retention.",
+  "summary": "1. Keep hooks under 12 words and deliver an immediate, punchy claim without background setups or preamble.\n2. Anchor all abstract science facts to familiar visual scales like family cars, small dogs, or everyday driving actions.\n3. Write titles that state a direct, high-stakes question or counter-intuitive mechanic matching the first spoken sentence.\n4. Focus topic selection strictly on dinosaurs (T. rex, Apatosaurus) and tangible everyday physics/car safety over general astronomy news.\n5. Avoid multi-clause sentences in the hook that delay the core surprise past the first 3 seconds.",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "The real T. rex probably couldn't run. Not even a jog."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "You're a baby tyrannosaur, no bigger than a small dog."
   ],
   "avoid": [
-    "Long explanatory background clauses before the hook ('Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Hypothetical run-on setups over 20 words ('If you raced a Tyrannosaurus rex, you wouldn't need a sports car to escape...')",
-    "Vague high-level hooks without concrete numbers or visual imagery ('Most James Webb images hold secrets')",
-    "Titles missing visual subject identifiers or emojis"
+    "Abstract space discovery intros (e.g., Pluto/Kuiper Belt, James Webb secrets)",
+    "Wordy multi-clause setup sentences ('Fossilized bones can last millions of years, but sometimes...')",
+    "Generic question/narrative teasers that don't state a immediate concrete metric ('Your car swerves off the highway right toward...')"
   ],
-  "next_experiment": "Test Short Hook Length & Structure: A/B test a 10-word direct physical comparison hook against a 25-word narrative setup on the same dinosaur topic, keeping video length under 20 seconds."
+  "next_experiment": "Test Hook Frame: Compare a direct physical anchor hook ('A T. rex bite force equals 3 stacked cars') vs a roleplay setup ('Imagine putting 3 cars on one teeth spot') while keeping title and script identical on a dinosaur physics topic."
 }

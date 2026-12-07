@@ -1,22 +1,23 @@
 {
   "lessons": [
-    "Never repeat the video title or hook question verbatim in the second line (e.g., Potatoes and Garlic lost over 30% of viewers at ~10% by repeating the question).",
-    "Cut artificial pauses and 'pause and guess' countdowns immediately (e.g., Foil lost 15.2% and Maple Syrup lost 8.3% right at the guess prompt).",
-    "Avoid generic filler lines like 'They look like similar fruits' or 'They are not just there to look cool' (Fruits and Windshield Dots dropped ~30-31% on filler context).",
-    "Hook with extreme counter-intuitive scale or pop-culture myth busting (e.g., Greenland shark 'older than the United States' and T. rex vision myth kept retention >0.84 vs similar).",
-    "Use stark visual/physical contrasts in the hook (e.g., Tuna red meat vs Cod white meat achieved 0.86 vs similar at the end)."
+    "Open with a vivid, surprising hook that poses a question or contrast; videos with such hooks kept >1.0 of viewers past 10%.",
+    "Keep the hook sentence short (≤20 words) and deliver it within the first 5 seconds; all top‑retention videos have concise hooks.",
+    "Delay detailed explanations – the biggest audience drops occur at 10‑15% when a factual statement follows the hook.",
+    "Re‑engage later with a prompt (“Pause and guess…”, “Think about…”) after the midway point, not as the first drop.",
+    "Do not rely on countdown timers for early hold – videos with countdowns show mixed 10% and 50% retention.",
+    "Add an emoji or a striking adjective in the hook to increase intrigue; high‑holding videos frequently use emojis."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the title/hook in the following sentence",
-    "Interactive prompts and countdown pauses ('Pause and guess... 3, 2, 1')",
-    "Vague fluff lines that delay getting to the scientific mechanism",
-    "Obvious/redundant context setup lines ('They look like similar fruits')"
+    "Early detailed factual explanation",
+    "Repetition of the hook as a bland statement",
+    "Long pause without visual or rhetorical cue",
+    "Countdown intro without a strong hook"
   ],
   "best_hook_types": [
-    "Surprising historical/temporal comparisons ('older than the United States')",
-    "Debunking famous pop-culture or movie tropes ('Standing still probably wouldn't hide you from a T. rex')",
-    "Challenging established scientific boundary assumptions ('Pluto seemed like our solar system's edge')",
-    "Sharp visual paradoxes between similar subjects ('Tuna meat is red while cod is pure white')"
+    "Surprising contrast or question hook",
+    "Vivid sensory description hook",
+    "Extreme‑claim hook (e.g., age, size, speed)",
+    "Concise hook with emoji or strong adjective"
   ],
   "studied": "2026-12-07",
   "videos": 33

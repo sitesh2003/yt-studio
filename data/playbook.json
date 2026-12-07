@@ -1,39 +1,43 @@
 {
   "rules": [
-    "Keep total script length strictly between 70 and 80 words so spoken delivery lands under 40 seconds.",
-    "The host hook line must be a single declarative sentence under 12 words that directly contradicts common intuition.",
-    "Place the mid-video prediction prompt between second 18 and second 22 of the timeline.",
-    "Limit titles to under 55 characters and include one high-contrast emoji at the end.",
-    "Focus visual notes on macro engineering mechanisms or micro biological processes shown through clear cross-section diagrams.",
-    "Explainer sections must use concrete real-world scale comparisons rather than abstract metric units."
+    "Keep total script length strictly between 65 and 75 words to achieve the target 35-40 second playback runtime.",
+    "The host hook must be a single statement under 12 words declaring a direct counter-intuitive fact about an everyday object or body function.",
+    "Place the mid-video prediction question precisely between second 18 and second 22 of the timeline.",
+    "Explainer delivery must convert all metric measurements into concrete visual scale comparisons, such as family cars or bowling balls.",
+    "Limit titles to under 50 characters, ending with a single relevant emoji.",
+    "Include explicit visual direction for 2D cutaway diagrams whenever explaining internal mechanical or biological forces."
   ],
   "formats_now": [
-    "Hidden mechanical engineering behind everyday public infrastructure because it appeals to deep curiosity about how the physical world operates.",
-    "Counterintuitive biological quirks of the human body because they directly challenge viewers' assumptions about themselves.",
-    "Extreme prehistoric scale and physics comparisons because visualising massive forces relative to modern objects drives high engagement."
+    "Hidden Structural Safety Engineering: Explains why everyday infrastructure is designed to fail intentionally during impacts.",
+    "Body Glitches & Biological Secrets: Uncovers counter-intuitive bodily functions that happen automatically without conscious awareness.",
+    "Extreme Biomechanics & Animal Limits: Analyzes physical force limits and structural features of prehistoric or living animals.",
+    "Everyday Manufacturing Chemical Inversions: Reveals surprising raw material transformations behind common household goods."
   ],
   "hook_shapes": [
-    "The real [X] probably couldn't [Y]. Not even a [Z].",
-    "Drive [X] times as fast, and your car needs [Y] times as far to stop.",
-    "Your [X] is leaking right now, and your brain is hiding it."
+    "Your [body part] is [surprising action] right now, and [reason] is hiding it.",
+    "[Object] is designed to [counter-intuitive action] so that [disaster] doesn't happen.",
+    "A [animal] doesn't use its [body part] to [action]—it's actually a [thing].",
+    "That [everyday item] you use every day is completely [unexpected property] under the surface."
   ],
   "title_shapes": [
-    "Could A [X] Outrun Your [Y]? 🦖",
-    "Why Double Speed Means [X]x Braking Distance 🚗",
-    "Why Guardrails Have Heavy End Boxes 🤯"
+    "Why [Everyday Object] Is Built To [Action] 😳",
+    "How [Animal/Body Part] Actually [Action] 🦴",
+    "The Secret Engineering Behind [Item/Structure] 🚗"
   ],
   "topic_areas": [
-    "Automotive and highway safety physics",
-    "Hidden structural engineering in modern buildings and infrastructure",
-    "Counterintuitive human physiological reflexes and sensory illusions",
-    "Prehistoric animal biomechanics and scale comparisons",
-    "Deep-earth or oceanic physical phenomena"
+    "Vehicle crash safety mechanisms and deformation zones",
+    "Human sensory optical illusions and subtle biological leaks",
+    "Prehistoric biomechanics and bite force physics",
+    "Everyday product manufacturing material transformations",
+    "Structural engineering tricks in extreme architecture and facilities"
   ],
   "stop_doing": [
-    "Using vague, abstract metric measurements instead of tangible physical scale equivalents in the explainer section."
+    "Stop writing multi-sentence hook scripts over 15 words that delay the central claim.",
+    "Stop using abstract metric units like kilograms or kilometers per hour without concrete physical equivalents.",
+    "Stop covering deep-space astronomy topics that lack direct everyday physical interaction."
   ],
   "target_seconds": 38,
-  "experiment": "Test using a direct numerical multiplier in the mid-video prediction question (e.g., 'Does it take 2x or 4x?') compared to an open-ended question; we will know it worked if the average view duration increases by at least 3 seconds.",
+  "experiment": "Test starting half of this week's scripts with a direct physical mechanism hook against a body function hook to see if body topics maintain stayed_pct above 55%.",
   "facts": {
     "median_seconds_top20": 58.0,
     "median_seconds_rest": 62,
@@ -41,8 +45,20 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 56.0
   },
-  "studied": "2026-12-01T10:16:00",
+  "studied": "2026-12-07T14:19:28",
   "history": [
+    {
+      "studied": "2026-12-01T10:16:00",
+      "rules": [
+        "Keep total script length strictly between 70 and 80 words so spoken delivery lands under 40 seconds.",
+        "The host hook line must be a single declarative sentence under 12 words that directly contradicts common intuition.",
+        "Place the mid-video prediction prompt between second 18 and second 22 of the timeline.",
+        "Limit titles to under 55 characters and include one high-contrast emoji at the end.",
+        "Focus visual notes on macro engineering mechanisms or micro biological processes shown through clear cross-section diagrams.",
+        "Explainer sections must use concrete real-world scale comparisons rather than abstract metric units."
+      ],
+      "target_seconds": 38
+    },
     {
       "studied": "2026-11-25T04:41:23",
       "rules": [
