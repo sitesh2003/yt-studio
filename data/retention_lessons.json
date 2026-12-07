@@ -1,22 +1,23 @@
 {
   "lessons": [
-    "Never repeat the video title word-for-word in the opening seconds; repeating the title causes immediate drop-offs exceeding 30%.",
-    "Anchor hooks in vivid, unexpected comparisons rather than general statements (e.g., 'older than the United States' vs generic descriptions).",
-    "Avoid interactive delays like 'Pause and guess...' or countdowns, as these cause noticeable mid-video viewer drop-offs.",
-    "Delay technical jargon and chemical/biological names until after establishing the concrete phenomenon, as early jargon drops over 30% of viewers.",
-    "Eliminate low-information filler sentences immediately following the hook (e.g., 'They are not just there to look cool')."
+    "Never repeat the video title or hook question verbatim in the second line (e.g., Potatoes and Garlic lost over 30% of viewers at ~10% by repeating the question).",
+    "Cut artificial pauses and 'pause and guess' countdowns immediately (e.g., Foil lost 15.2% and Maple Syrup lost 8.3% right at the guess prompt).",
+    "Avoid generic filler lines like 'They look like similar fruits' or 'They are not just there to look cool' (Fruits and Windshield Dots dropped ~30-31% on filler context).",
+    "Hook with extreme counter-intuitive scale or pop-culture myth busting (e.g., Greenland shark 'older than the United States' and T. rex vision myth kept retention >0.84 vs similar).",
+    "Use stark visual/physical contrasts in the hook (e.g., Tuna red meat vs Cod white meat achieved 0.86 vs similar at the end)."
   ],
   "worst_moment_types": [
-    "Verbatim restatement of the title right after the video begins",
-    "Interactive pauses and countdown prompts ('Pause and guess...')",
-    "Immediate technical jargon or chemical names before narrative momentum is built",
-    "Generic fluff statements that add no new facts ('They look like similar fruits')"
+    "Verbatim repetition of the title/hook in the following sentence",
+    "Interactive prompts and countdown pauses ('Pause and guess... 3, 2, 1')",
+    "Vague fluff lines that delay getting to the scientific mechanism",
+    "Obvious/redundant context setup lines ('They look like similar fruits')"
   ],
   "best_hook_types": [
-    "Provocative historical or scale benchmarks ('This shark is older than the United States')",
-    "Direct challenges to pop culture myths (e.g., T. rex vision and movement speed)",
-    "Stark visual or physical paradoxes ('Slice a tuna steak and it looks like deep red beef, while a cod fillet is bright white')"
+    "Surprising historical/temporal comparisons ('older than the United States')",
+    "Debunking famous pop-culture or movie tropes ('Standing still probably wouldn't hide you from a T. rex')",
+    "Challenging established scientific boundary assumptions ('Pluto seemed like our solar system's edge')",
+    "Sharp visual paradoxes between similar subjects ('Tuna meat is red while cod is pure white')"
   ],
-  "studied": "2026-12-06",
-  "videos": 32
+  "studied": "2026-12-07",
+  "videos": 33
 }
