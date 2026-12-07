@@ -1,22 +1,22 @@
 {
   "summary": [
-    "High-stayed videos use a 'counter-intuitive fact' structure, immediately contradicting a common belief (e.g., 'crashing is good', 'x is not a shock absorber').",
-    "Effective titles must directly state the core curiosity or mystery without being overly formal or academic.",
-    "The first sentence must be a direct statement of fact or a 'thought experiment' that positions the viewer as a participant (e.g., 'Imagine you are a baby T. rex').",
-    "Avoid technical or abstract headers; ensure the hook and title align perfectly on a single concrete, relatable physical phenomenon.",
-    "Prioritize topics that connect biology or mechanics to everyday objects (cars, household items, food) rather than abstract paleontology or complex engineering."
+    "• Open with a single vivid statement or a prompt like “सोचो,” that delivers a surprising fact in the first 2‑3 seconds",
+    "• Keep the hook under 20 words and limit it to one sentence – no multi‑sentence explanations",
+    "• Write the title as a concise question that mirrors the hook’s promise without restating the answer",
+    "• Favor topics that pair everyday items with extreme physics or dinosaurs and keep total video length ≤15 seconds",
+    "• Use a single emoji to reinforce the hook’s visual cue, avoiding cluttered titles"
   ],
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "सोचो, बारिश में गीली सड़क पर कार को रुकने के लिए दोगुनी दूरी चाहिए।",
+    "जो कार क्रैश में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी?"
   ],
   "avoid": [
-    "Using English-Hindi transliteration (Hinglish) which correlates with lower engagement in this dataset.",
-    "Overly long, wordy hooks that explain the science before stating the curiosity.",
-    "Academic or clinical language in the title (e.g., 'hidden engineering', 'radioactive materials').",
-    "Vague questions that don't imply a physical demonstration or immediate visual payoff."
+    "Multi‑sentence or overly detailed hooks (e.g., >2 sentences)",
+    "Titles that are statements instead of questions",
+    "Videos longer than 20 seconds",
+    "Technical jargon without a visceral hook",
+    "Using multiple emojis that distract from the core question"
   ],
-  "next_experiment": "A/B test the same dinosaur-fact video using two hooks: one that starts with 'Imagine you are...' (personal narrative) versus one that starts with 'Why does X actually do Y?' (direct science fact) to determine if personalization increases stayed_pct."
+  "next_experiment": "Create two versions of a high‑interest dinosaur video: Version A uses a 5‑word hook starting with “सोचो,” and a 7‑word question title; Version B uses a 15‑word explanatory hook and a statement title. A/B test stayed_pct to see which format retains viewers better."
 }
