@@ -1,19 +1,21 @@
 {
   "lessons": [
-    "Hook with a personal, imaginative scenario ('सोचो, तुम...') or a direct comparison rather than a scientific thesis statement: 'सोचो' hooks consistently exceeded 1.04 retention at 10% (up to 1.11 for T. rex arms) and achieved the highest 50% retention (0.30 - 0.49), whereas flat factual corrections ('कठफोड़वे की खोपड़ी...', 'Gecko छिपकली...') suffered the worst sub-1.0 drops at 10% (0.86 - 0.89).",
-    "Deliver the hook line rapidly and avoid front-loading dense scientific explanation into the first 10-15%: massive drops between 30% and 40% viewer loss occurred at 8-12% in scripts where long explanatory setup was bundled into the opening chunk (e.g., Woodpecker lost 40.3% at at=0.09; Popcorn lost 40% at at=0.10; Apatosaurus lost 36.1% at at=0.12).",
-    "Keep dinosaur and biomechanical combat/strength themes prioritized: the top 3 videos holding viewers above 0.15 at the end and hitting 0.40-0.68 vs similar channels at the end were all T. rex physical capability questions (Car speed, Standing still, Arm strength). Everyday physical objects (Mosquito, Woodpecker, Straw, Popcorn) fell to ~0.03 - 0.06 retention at the end.",
-    "Avoid resolving the central question or diving into technical history midway (20-30% mark): second-tier drop-offs consistently struck around at=0.20-0.25 when shifting into complex historical dates or anatomical metrics (e.g., 22.8% drop on T. rex bite jaw muscle model, 13.9% drop on baby T. rex speed analysis, 22.2% drop on atmospheric pressure limits)."
+    "Open with second-person experiential prompts ('सोचो, तुम...'): videos using this framing had the highest 10% retention (1.05 - 1.11) and top start scores vs similar videos (up to 0.40).",
+    "Do not cite research dates or study methodology in the first 15%: mentioning years and experimental setups triggered the largest immediate drop-offs (e.g., losing 36.1% at 12% in the Apatosaurus tail video, and 31.0% at 10% in Mosquitoes).",
+    "Focus on creature biology and paleontology over domestic everyday physics: creature/dinosaur topics consistently maintained stronger end performance vs competitors (up to 0.68 vs similar end), while domestic physics topics had the lowest end performance (0.13 - 0.19).",
+    "End the hook with an open question before the explanation: 'T. rex arms' sustained 0.68 vs similar end and 21.4% final retention by pivoting from a surprising stat directly to a mystery question ('तो फिर ये इतने छोटे क्यों थे?').",
+    "Countdowns and pauses cannot be evaluated as drivers of drop-off because all 16 videos have countdown set to False (not enough data)."
   ],
   "worst_moment_types": [
-    "Opening blocks that jump straight into academic experiments or technical mechanics (e.g., high-speed camera setup, nylon sleeve tests, van der Waals forces) within the first 10% of runtime.",
-    "Detailed calculations or historical citations (e.g., '1997 computer model', '2002 experiments', '34,500 newtons') occurring around the 20-30% mark.",
-    "Immediate revelation and resolution of the core mystery right at the hook without open curiosity (e.g., stating 'हथौड़ा है' or 'हवा धकेलती है' right away)."
+    "Early methodology and citation drops at 8-15% mark (e.g., citing '1997 computer model' or 'researchers tested nylon sleeves')",
+    "Abstract metric conversions and dense force units introduced in the first quarter (e.g., citing '34,500 newton' or computer bone-by-bone modeling)",
+    "Flat expository myth-busting hooks with no immersive visual scenario (Woodpecker skull lost 40.3% by 9%; Gecko lost 32.9% by 8%)"
   ],
   "best_hook_types": [
-    "Imaginative, second-person roleplay scenarios starting with 'सोचो' (e.g., 'सोचो, तुम T. rex के सामने...', 'सोचो, तुम एक baby tyrannosaur हो...').",
-    "Extreme, tangible visual analogies scaled to everyday objects (e.g., '3 छोटी cars एक के ऊपर एक', '200 किलो उठाना - तीन बड़े लोग', '6 cars सिर्फ दो पैरों पर')."
+    "Second-person roleplay/thought experiments ('सोचो, तुम...' placing the viewer directly in the scenario)",
+    "Extreme tactile comparisons anchored to viewer intuition ('तुम्हारे दांतों पर 3 छोटी cars', 'Car से तेज़ दौड़ सकता था')",
+    "Counter-intuitive creature capability questions paired with immediate visual stakes"
   ],
   "studied": "2026-12-08",
-  "videos": 14
+  "videos": 16
 }
