@@ -1,16 +1,17 @@
 {
-  "summary": "1. Script hooks must state a concrete, surprising counter-intuitive fact or vivid comparison within the first 6 words rather than building up background context. 2. Anchor abstract scientific concepts to everyday tangible objects like cars, small dogs, or speed of sound to maximize viewer retention. 3. Frame video titles as short, direct question-driven hypotheticals pairing pop-culture/dinosaur icons with modern objects. 4. Eliminate broad explanatory preamble phrases like 'Fossilized bones can last millions of years' that drive immediate swiping. 5. Keep target durations under 25 seconds unless topic engagement is pre-validated, as shorter focused scripts preserve average view percentage.",
+  "summary": "1. High-stayed videos (55-60%+ stayed) use relatable, everyday anchors (e.g., family cars, dogs) to explain complex physics or biology rather than abstract concepts. 2. Winning titles feature direct questions or clear 'Why...' formulations paired with single relevant emojis, perfectly matching the video's core metric comparison. 3. First-sentence hooks must state a bold, concrete fact or counter-intuitive claim within 10–12 words without preamble or broad context setup. 4. Videos under 20 seconds with immediate premise delivery systematically beat longer videos (>30 seconds) in view counts and audience retention. 5. Avoid academic setups ('astronomers are investigating evidence...') which drive stayed_pct down to 24–36% and stall distribution.",
   "winning_hooks": [
-    "Direct comparative visual: 'One T. rex bite pressed down like three small cars stacked on its teeth.' (50.6% stayed)",
-    "Concrete physical relational question: 'How many family cars would it take to balance one Apatosaurus?' (60.4% stayed)",
-    "Immediate counter-fact: 'The real T. rex probably couldn't run. Not even a jog.' (52.5% stayed, 2.7k views)",
-    "Direct rule-of-thumb physics statement: 'Drive twice as fast, and your car needs four times as far to stop.' (54.8% stayed)"
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "You're a baby tyrannosaur, no bigger than a small dog."
   ],
   "avoid": [
-    "Slow-burn contextual setups like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...' (44.2% stayed)",
-    "Generic suspense statements like 'Most James Webb images hold secrets' (30.2% stayed, 202 views)",
-    "Abstract biological topics without relatable human anchors like 'The Tiny Turbine That Powers Your Body'",
-    "Overly long title strings derived from topic summaries instead of punchy question hooks"
+    "Broad academic setups before the main point (e.g., 'Fossilized bones can last millions of years, but...').",
+    "Long video durations over 30 seconds when the hook takes more than 5 seconds to deliver.",
+    "Abstract astronomical news topics without direct human or relatable real-world scales.",
+    "Title formats that use vague shock-face emojis without a clear, specific question."
   ],
-  "next_experiment": "Test Hook Frame A (Direct Comparative Scale: 'A T. rex heart was the size of a ride-on lawnmower') vs Hook Frame B (Question Challenge: 'Could your heart pump blood to a T. rex brain?') using identical visual edits to measure stayed_pct impact."
+  "next_experiment": "A/B test a dinosaur comparison short at under 18 seconds where Hook A uses an abstract unit of measurement vs Hook B anchored to a common household object (e.g., 'weighs 40 tons' vs 'weighs 25 SUV cars')."
 }

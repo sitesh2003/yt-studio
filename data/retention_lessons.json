@@ -1,22 +1,24 @@
 {
   "lessons": [
-    "Never repeat the video title word-for-word in the opening hook; videos doing this (e.g., Potatoes Sprout, Garlic Crying) lost over 30% of viewers in the first 10 seconds.",
-    "Open with strong counter-intuitive claims, bold scale comparisons, or myth-debunking (e.g., Greenland Shark age, straw physics, T. rex vision) to achieve peak initial retention (1.30x–1.85x at 10%).",
-    "Eliminate explicit interactive pauses and countdowns (e.g., 'Pause and guess...', '3, 2, 1'); these artificially halt narrative momentum and trigger sharp drop-offs.",
-    "Skip administrative study setups and methodology (e.g., 'In one study, volunteers wore...', 'Scientists filmed three kinds of woodpecker...'); viewers leave when presented with lab protocols instead of immediate scientific insights.",
-    "Focus on visual contrasts and biological mystery over dry physical explanations—videos contrasting vivid imagery (Tuna vs. Cod meat color) sustained strong end-retention (0.46–0.86 vs similar)."
+    "Never repeat the video title or hook question verbatim as the next sentence; titles like 'Why Do Potatoes Sprout...' lost 31.9% when repeating the question.",
+    "Eliminate filler buffer phrases like 'They are not just there to look cool' or 'They look like similar fruits', which trigger drops up to 31.5% immediately after the hook.",
+    "Cut scientific meta-talk (e.g., 'Scientists have argued for 60 years...' or 'Scientists filmed three kinds of woodpecker...') and go straight to the core mechanism.",
+    "Avoid interactive delays like 'Pause and guess... 3, 2, 1', which lost 15.2% of viewers during the prompt.",
+    "Hook viewers by reframing common experiences ('You don't suck a drink up a straw') or making extreme concrete comparisons ('Older than the United States'), which yielded 1.3x–1.8x retention at 10%."
   ],
   "worst_moment_types": [
-    "Title repetition hooks (restating the video title as the first sentence)",
-    "Methodological and study-setup lines ('In one study...', 'Scientists filmed...')",
-    "Interactive guessing prompts and explicit countdown pauses ('Pause and guess...', 'three, two, one')",
-    "Generic filler lines restating obvious observations ('They look like similar fruits')"
+    "Verbatim repetition of the title question right after the start",
+    "Generic fluff statements that add no new information",
+    "Slow methodology setups or history of scientific debate before explaining the concept",
+    "Rhetorical restatements of the premise instead of delivering the mechanism",
+    "Explicit calls to pause, guess, or wait through a countdown"
   ],
   "best_hook_types": [
-    "Bold counter-intuitive stat or historical anchor ('This shark is older than the United States')",
-    "Direct challenges to everyday assumptions ('You don't suck a drink up a straw')",
-    "Debunking famous pop-culture or movie myths ('Standing still probably wouldn't hide you from a T. rex')",
-    "Vivid visual comparison of stark contrasts ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
+    "Direct reframing of everyday common sense ('You don't suck a drink up a straw')",
+    "Extreme historical or scale comparisons ('This shark is older than the United States')",
+    "Popular pop-culture myth busting ('Standing still probably wouldn't hide you from a T. rex')",
+    "Stark visual contrast pairs ('Slice a tuna steak and it looks like deep red beef, while a cod fillet is bright white')",
+    "Challenging established solar system or scientific boundary assumptions ('Kuiper Belt extends much further than we thought')"
   ],
   "studied": "2026-12-08",
   "videos": 35
