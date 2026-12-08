@@ -1,22 +1,16 @@
 {
-  "summary": [
-    "• Open with a single vivid statement or a prompt like “सोचो,” that delivers a surprising fact in the first 2‑3 seconds",
-    "• Keep the hook under 20 words and limit it to one sentence – no multi‑sentence explanations",
-    "• Write the title as a concise question that mirrors the hook’s promise without restating the answer",
-    "• Favor topics that pair everyday items with extreme physics or dinosaurs and keep total video length ≤15 seconds",
-    "• Use a single emoji to reinforce the hook’s visual cue, avoiding cluttered titles"
-  ],
+  "summary": "1. High-stayed videos (>65% stayed_pct) use pure Devanagari Hindi with short, punchy hooks rather than Roman Hinglish or English. 2. Top-performing hooks immediately anchor the visual using relatable scale comparisons like cars, weight, or 'socho' (imagine) prompts within the first 3 words. 3. Short duration videos (~10–17 seconds) consistently achieve 55–68% stayed rates and 1,200–1,500 views, whereas longer videos (>40 seconds) drop stayed_pct to 25–37%. 4. Questions and curiosity-gap statements in the title ('क्यों', 'कितने', 'क्या') drastically outperform dry descriptive English titles. 5. Bottom-tier videos fail due to slow academic setups, Hinglish text, and lack of immediate physical visual framing in the opening sentence.",
   "winning_hooks": [
-    "सोचो, बारिश में गीली सड़क पर कार को रुकने के लिए दोगुनी दूरी चाहिए।",
-    "जो कार क्रैश में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी?"
+    "Start with direct scale comparisons using daily objects (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...').",
+    "Use 'सोचो' (Imagine) as the very first word to force immediate active viewer immersion.",
+    "State counter-intuitive physical facts directly in line 1 (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है').",
+    "Keep hook sentence under 12 words and deliverable in under 3 seconds."
   ],
   "avoid": [
-    "Multi‑sentence or overly detailed hooks (e.g., >2 sentences)",
-    "Titles that are statements instead of questions",
-    "Videos longer than 20 seconds",
-    "Technical jargon without a visceral hook",
-    "Using multiple emojis that distract from the core question"
+    "Mixing Roman/Hinglish text in hooks or titles (e.g., 'Tumhare ghar ke smoke detector...').",
+    "Academic or passive intros that sound like textbook questions (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
+    "Over-explaining topic context before stating the surprising core fact.",
+    "Script durations over 30 seconds until stayed_pct baseline reaches >65% consistently."
   ],
-  "next_experiment": "Create two versions of a high‑interest dinosaur video: Version A uses a 5‑word hook starting with “सोचो,” and a 7‑word question title; Version B uses a 15‑word explanatory hook and a statement title. A/B test stayed_pct to see which format retains viewers better."
+  "next_experiment": "Test the word 'सोचो' (Imagine) + physical comparison vs Direct Counter-Intuitive Fact statement in line 1 across 5 identical 15-second dinosaur/physics Shorts using identical Hindi title formats."
 }

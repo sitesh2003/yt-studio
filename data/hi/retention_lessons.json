@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Use direct viewer roleplay ('Socho, tum...'): Framing the scenario around the viewer produced the highest 10% retention (e.g., T. rex vision at 105.3% and T. rex arms at 111.3%).",
-    "Avoid launching into study methodology or historical dates early on: Mentioning dates like '1997 में' or experimental setups caused massive early dropoffs of over 30% by the 10-12% mark (e.g., Apatosaurus tail lost 36.1%, Mosquito lost 31.0%).",
-    "Frame abstract scientific facts using everyday object scale: Videos comparing dinosaur stats directly to cars and human weights sustained significantly higher end retention (up to 21.4%) compared to abstract concepts like atmospheric pressure.",
-    "Eliminate dense anatomical or mathematical setup lines in the middle section: Heavy drops (up to 22.8% lost) occurred between 12-25% timestamp whenever scripts listed scientific muscle names or exact newton calculations.",
-    "Keep hooks active rather than purely statement-based: Stating dry facts as the opening sentence (e.g., 'Woodpecker skull isn't a shock absorber') resulted in 10% retention dipping below 90%."
+    "Start scripts with hypothetical roleplay or 'Imagine' ('सोचो...') hooks: framing the viewer as a character consistently achieved >100% retention at 10% (up to 1.11x due to rewinds).",
+    "Avoid starting with direct factual declarations or technical corrections: videos that began directly with facts (e.g., Woodpecker skull, Popcorn mechanics) suffered massive drops of 30% to 40% in the first 10 seconds.",
+    "Use familiar real-world scaling objects (cars, human weight, people) early to sustain mid-video retention: top-performing videos across both 50% retention and end retention relied heavily on vivid visual comparisons.",
+    "Cut back on dense historical/methodological context (e.g., 'In 1997 a study showed...'): explanations involving research methodology or computer models caused the largest mid-script drop-offs (20%–36% loss).",
+    "Keep answer transitions brief: shift immediately from hook to dynamic visual proof before viewers drop at the 12%–25% mark."
   ],
   "worst_moment_types": [
-    "Citing research years, paper dates, or methodology details ('1997 में', 'एक research में')",
-    "Dense anatomical and physics math calculations mid-script (e.g., 34,500 newtons, jaw muscle breakdowns)",
-    "Dry factual statements lacking a viewer hook ('Woodpecker skull is a hard hammer')"
+    "Immediate declarative statements/facts at the very beginning without a scenario setup (causes 30-40% viewer drop at 0.08s-0.10s).",
+    "Dense methodological or historical study explanations (e.g., citations of research years or computer model construction).",
+    "Abstract physics definitions without immediate visual benchmarks (e.g., vacuum pressure limits or molecular force names)."
   ],
   "best_hook_types": [
-    "Second-person hypothetical roleplay ('Socho, tum...')",
-    "Extreme visual stat comparisons with relatable objects (e.g., T. rex short arm lifting three adults)"
+    "Hypothetical viewer-centric scenarios ('Imagine you are a...', 'Imagine standing in front of...').",
+    "Contrasting personal capability questions paired with extreme visuals ('T. Rex arms lifting 3 people', 'Car speed comparison')."
   ],
-  "studied": "2026-12-07",
+  "studied": "2026-12-08",
   "videos": 14
 }
