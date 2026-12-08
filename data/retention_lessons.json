@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Debunk familiar pop-culture myths or state bold paradoxes in the first 3 seconds (e.g., T-Rex vision myth or straw physics), driving initial retention above 1.2x YouTube benchmarks.",
-    "Cut all interactive callouts like 'Pause and guess...' or countdowns, as data shows direct viewer drop-offs during these artificial delays.",
-    "Never repeat sentences verbatim; identical repeated lines cause immediate mid-video viewer churn.",
-    "Avoid generic setup sentences after the hook (such as 'They are not just there to look cool'); jump straight into the mechanism to prevent 25-33% drop-offs at the 10% mark.",
-    "Leverage extreme comparative framing (e.g., 'older than the United States' or comparing tuna meat to beef) to maintain high retention to the end."
+    "Start with high-stakes counter-intuitive facts (e.g., Greenland sharks, T. rex vision) to consistently push start retention well above 0.5 compared to similar YouTube videos.",
+    "Eliminate empty hook lines or vague statements, as videos with missing or weak hooks suffer early drop-offs exceeding 30% by the 10% mark.",
+    "Avoid redundant explanations or repetition mid-video, as shown by drop-offs on lines that restate previous points (like the straw or fruit float examples).",
+    "Keep mid-video pacing tight around 30% to 50% progress, where viewers drop off if the explanation transitions into slow or dry mechanical descriptions."
   ],
   "worst_moment_types": [
-    "Artificial interactive friction ('Pause and guess...', countdowns)",
-    "Verbatim sentence repetition",
-    "Generic filler setup sentences directly after the hook",
-    "Slow academic/methodology explanations before delivering the core payoff"
+    "Redundant phrasing that repeats a previously stated premise",
+    "Slow-paced scientific definitions and mechanical breakdowns around the 25% to 40% timeline",
+    "Empty or missing hook lines that fail to immediately challenge common assumptions"
   ],
   "best_hook_types": [
-    "Direct myth-busting of pop-culture/everyday assumptions",
-    "Extreme scale and time comparisons to familiar benchmarks",
-    "Stark visual paradoxes comparing two common objects"
+    "Direct challenges to everyday misconceptions (e.g., cold water failing against spicy food, woodpecker skulls not being shock absorbers)",
+    "Extreme superlative claims about biology or deep time (e.g., Greenland sharks living for centuries)",
+    "Urgent first-person survival scenarios (e.g., T. rex encounters or car braking distances)"
   ],
-  "studied": "2026-12-07",
+  "studied": "2026-12-08",
   "videos": 35
 }
