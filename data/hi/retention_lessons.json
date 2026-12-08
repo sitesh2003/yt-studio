@@ -1,19 +1,18 @@
 {
   "lessons": [
-    "Start scripts with hypothetical roleplay or 'Imagine' ('सोचो...') hooks: framing the viewer as a character consistently achieved >100% retention at 10% (up to 1.11x due to rewinds).",
-    "Avoid starting with direct factual declarations or technical corrections: videos that began directly with facts (e.g., Woodpecker skull, Popcorn mechanics) suffered massive drops of 30% to 40% in the first 10 seconds.",
-    "Use familiar real-world scaling objects (cars, human weight, people) early to sustain mid-video retention: top-performing videos across both 50% retention and end retention relied heavily on vivid visual comparisons.",
-    "Cut back on dense historical/methodological context (e.g., 'In 1997 a study showed...'): explanations involving research methodology or computer models caused the largest mid-script drop-offs (20%–36% loss).",
-    "Keep answer transitions brief: shift immediately from hook to dynamic visual proof before viewers drop at the 12%–25% mark."
+    "Hook with a personal, imaginative scenario ('सोचो, तुम...') or a direct comparison rather than a scientific thesis statement: 'सोचो' hooks consistently exceeded 1.04 retention at 10% (up to 1.11 for T. rex arms) and achieved the highest 50% retention (0.30 - 0.49), whereas flat factual corrections ('कठफोड़वे की खोपड़ी...', 'Gecko छिपकली...') suffered the worst sub-1.0 drops at 10% (0.86 - 0.89).",
+    "Deliver the hook line rapidly and avoid front-loading dense scientific explanation into the first 10-15%: massive drops between 30% and 40% viewer loss occurred at 8-12% in scripts where long explanatory setup was bundled into the opening chunk (e.g., Woodpecker lost 40.3% at at=0.09; Popcorn lost 40% at at=0.10; Apatosaurus lost 36.1% at at=0.12).",
+    "Keep dinosaur and biomechanical combat/strength themes prioritized: the top 3 videos holding viewers above 0.15 at the end and hitting 0.40-0.68 vs similar channels at the end were all T. rex physical capability questions (Car speed, Standing still, Arm strength). Everyday physical objects (Mosquito, Woodpecker, Straw, Popcorn) fell to ~0.03 - 0.06 retention at the end.",
+    "Avoid resolving the central question or diving into technical history midway (20-30% mark): second-tier drop-offs consistently struck around at=0.20-0.25 when shifting into complex historical dates or anatomical metrics (e.g., 22.8% drop on T. rex bite jaw muscle model, 13.9% drop on baby T. rex speed analysis, 22.2% drop on atmospheric pressure limits)."
   ],
   "worst_moment_types": [
-    "Immediate declarative statements/facts at the very beginning without a scenario setup (causes 30-40% viewer drop at 0.08s-0.10s).",
-    "Dense methodological or historical study explanations (e.g., citations of research years or computer model construction).",
-    "Abstract physics definitions without immediate visual benchmarks (e.g., vacuum pressure limits or molecular force names)."
+    "Opening blocks that jump straight into academic experiments or technical mechanics (e.g., high-speed camera setup, nylon sleeve tests, van der Waals forces) within the first 10% of runtime.",
+    "Detailed calculations or historical citations (e.g., '1997 computer model', '2002 experiments', '34,500 newtons') occurring around the 20-30% mark.",
+    "Immediate revelation and resolution of the core mystery right at the hook without open curiosity (e.g., stating 'हथौड़ा है' or 'हवा धकेलती है' right away)."
   ],
   "best_hook_types": [
-    "Hypothetical viewer-centric scenarios ('Imagine you are a...', 'Imagine standing in front of...').",
-    "Contrasting personal capability questions paired with extreme visuals ('T. Rex arms lifting 3 people', 'Car speed comparison')."
+    "Imaginative, second-person roleplay scenarios starting with 'सोचो' (e.g., 'सोचो, तुम T. rex के सामने...', 'सोचो, तुम एक baby tyrannosaur हो...').",
+    "Extreme, tangible visual analogies scaled to everyday objects (e.g., '3 छोटी cars एक के ऊपर एक', '200 किलो उठाना - तीन बड़े लोग', '6 cars सिर्फ दो पैरों पर')."
   ],
   "studied": "2026-12-08",
   "videos": 14

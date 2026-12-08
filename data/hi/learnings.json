@@ -1,16 +1,14 @@
 {
-  "summary": "1. High-stayed videos (>65% stayed_pct) use pure Devanagari Hindi with short, punchy hooks rather than Roman Hinglish or English. 2. Top-performing hooks immediately anchor the visual using relatable scale comparisons like cars, weight, or 'socho' (imagine) prompts within the first 3 words. 3. Short duration videos (~10–17 seconds) consistently achieve 55–68% stayed rates and 1,200–1,500 views, whereas longer videos (>40 seconds) drop stayed_pct to 25–37%. 4. Questions and curiosity-gap statements in the title ('क्यों', 'कितने', 'क्या') drastically outperform dry descriptive English titles. 5. Bottom-tier videos fail due to slow academic setups, Hinglish text, and lack of immediate physical visual framing in the opening sentence.",
+  "summary": "1. High-stayed videos (>65% stayed_pct) use high-stakes, relatable physical comparisons between dinosaurs and everyday objects like cars in the very first sentence. 2. Winning hooks start immediately with active visualization ('सोचो...') or a direct counter-intuitive statement ('जो car crash में पिचक जाती है...') without filler intros. 3. Titles formatted as direct, short Hindi/Hinglish questions with relevant emojis (🚗, 🦖, 🦕) outshine long descriptive titles. 4. Videos published in English titles/hooks perform poorly (stayed_pct drops below 38%), proving the core audience requires natural Devanagari Hindi hook scripts. 5. Keep video topics centered around cars, physics of impacts, and dinosaur strength, as everyday physics micro-facts fail when presented abstractly without extreme scale/danger.",
   "winning_hooks": [
-    "Start with direct scale comparisons using daily objects (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...').",
-    "Use 'सोचो' (Imagine) as the very first word to force immediate active viewer immersion.",
-    "State counter-intuitive physical facts directly in line 1 (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है').",
-    "Keep hook sentence under 12 words and deliverable in under 3 seconds."
+    "High-concept comparison hook: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...'",
+    "Direct paradox statement: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
+    "Direct question hook: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?'"
   ],
   "avoid": [
-    "Mixing Roman/Hinglish text in hooks or titles (e.g., 'Tumhare ghar ke smoke detector...').",
-    "Academic or passive intros that sound like textbook questions (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
-    "Over-explaining topic context before stating the surprising core fact.",
-    "Script durations over 30 seconds until stayed_pct baseline reaches >65% consistently."
+    "English text titles or Hinglish titles using English script (e.g., 'Why Your Smoke Detector Is Radioactive')",
+    "Long, passive introductory sentences with scientific preamble before delivering the core question",
+    "Abstract everyday facts without a high-stakes, extreme physical metaphor (e.g., fridge food taste, airport runways)"
   ],
-  "next_experiment": "Test the word 'सोचो' (Imagine) + physical comparison vs Direct Counter-Intuitive Fact statement in line 1 across 5 identical 15-second dinosaur/physics Shorts using identical Hindi title formats."
+  "next_experiment": "Test starting 100% of hooks with the word 'सोचो' (Imagine) + an extreme physical scale comparison (e.g., 'सोचो, अगर T. rex का पैर तुम्हारे पैर पर पड़ जाए...') vs starting with a direct shock fact to see which yields >70% stayed_pct."
 }
