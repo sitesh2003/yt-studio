@@ -37,8 +37,10 @@ job.mkdir(parents=True, exist_ok=True)
 # no visible loss after YouTube's own encode); Shorts stay byte-for-byte.
 src = d / f"{name}.mp4"
 if src.stat().st_size > 400 * 1024 * 1024:
+    # CRF alone barely shrank the detailed 3D frames (1411 -> 1316 MB): cap at 10 Mbps, above YouTube's own
+    # 8 Mbps recommendation for 1080p30, so an 8-9 minute film is ~650 MB
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-c:v", "libx264", "-crf", "17",
-                    "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart",
+                    "-maxrate", "10M", "-bufsize", "20M", "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart",
                     str(job / "final.mp4")], check=True)
     print(f"upload copy: {src.stat().st_size / 1e6:.0f} MB -> {(job / 'final.mp4').stat().st_size / 1e6:.0f} MB")
 else:
