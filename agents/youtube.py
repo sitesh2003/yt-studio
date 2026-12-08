@@ -119,17 +119,24 @@ def upload(job_dir, meta, when=None):
     req = yt().videos().insert(part=part, body=body,
                                media_body=MediaFileUpload(str(job_dir / "final.mp4"), resumable=True,
                                                           chunksize=8 * 1024 * 1024))
-    resp, fails = None, 0
+    resp, fails, down_since = None, 0, None
     while resp is None:
         try:
             _, resp = req.next_chunk(num_retries=5)
-            fails = 0
-        except (ConnectionError, OSError, TimeoutError) as e:
-            fails += 1
-            if fails > 8:
+            fails, down_since = 0, None
+        except Exception as e:   # connection reset, timeout, and (07 Dec) httplib2 "server not found" when the
+            from googleapiclient.errors import HttpError   # internet drops for a minute
+            if isinstance(e, HttpError) and e.resp.status < 500:
                 raise
-            log(f"youtube: upload piece failed ({str(e)[:60]}), resuming in {10 * fails} s")
-            time.sleep(10 * fails)
+            fails += 1
+            down_since = down_since or time.time()
+            # 08 Dec 2026: a 30-minute internet outage beat "20 tries" and threw away 3 hours of a 1.4 GB upload.
+            # YouTube keeps the resumable session for days, so keep waiting up to 3 hours of continuous failure.
+            if time.time() - down_since > 3 * 3600:
+                raise
+            wait = min(120, 10 * fails)
+            log(f"youtube: upload piece failed ({str(e)[:60]}), resuming in {wait} s")
+            time.sleep(wait)
     vid = resp["id"]
     thumb = job_dir / meta.get("thumbnail", "thumbnail.jpg")
     # 16 Nov 2026: whether the thumbnail went on was only in the run log (sign-in needed); it is now kept

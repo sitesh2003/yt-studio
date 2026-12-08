@@ -32,7 +32,17 @@ script = json.loads((d / "script.json").read_text(encoding="utf-8"))
 words = json.loads((d / "words.json").read_text(encoding="utf-8"))
 job = ROOT / "jobs" / f"hero_{name}"
 job.mkdir(parents=True, exist_ok=True)
-shutil.copy(d / f"{name}.mp4", job / "final.mp4")
+# 08 Dec 2026: compose writes near-lossless CRF 12 (book_body = 1.3 GB for 8 min) and those uploads kept dying on
+# this connection. YouTube re-encodes every upload, so a big file goes up as a CRF 17 copy (about half the size,
+# no visible loss after YouTube's own encode); Shorts stay byte-for-byte.
+src = d / f"{name}.mp4"
+if src.stat().st_size > 400 * 1024 * 1024:
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-c:v", "libx264", "-crf", "17",
+                    "-preset", "slow", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart",
+                    str(job / "final.mp4")], check=True)
+    print(f"upload copy: {src.stat().st_size / 1e6:.0f} MB -> {(job / 'final.mp4').stat().st_size / 1e6:.0f} MB")
+else:
+    shutil.copy(src, job / "final.mp4")
 spec = json.loads((d / "spec.json").read_text(encoding="utf-8")) if (d / "spec.json").exists() else {}
 LONG = spec.get("aspect") == "landscape"      # 24 Nov 2026: long films (16:9, chapters), not Shorts
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(thumb_t), "-i", str(job / "final.mp4"),
