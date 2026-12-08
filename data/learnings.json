@@ -1,16 +1,16 @@
 {
-  "summary": "Focus video topics tightly on high-curiosity mechanics, everyday misconceptions, or recognizable prehistoric facts rather than obscure space discoveries. Craft titles that directly challenge common knowledge or pose a shocking direct question using evocative nouns and matching emojis. Design first-sentence hooks that immediately disrupt a false assumption or place the viewer directly into a high-stakes scenario within the first five words. Keep video durations concise and punchy to maintain high engagement and avoid early drop-offs in the vital swipe-retention window. Eliminate introductory fluff, long preamble, and complex technical descriptions from the opening lines of every script.",
+  "summary": "1. Script hooks must state a concrete, surprising counter-intuitive fact or vivid comparison within the first 6 words rather than building up background context. 2. Anchor abstract scientific concepts to everyday tangible objects like cars, small dogs, or speed of sound to maximize viewer retention. 3. Frame video titles as short, direct question-driven hypotheticals pairing pop-culture/dinosaur icons with modern objects. 4. Eliminate broad explanatory preamble phrases like 'Fossilized bones can last millions of years' that drive immediate swiping. 5. Keep target durations under 25 seconds unless topic engagement is pre-validated, as shorter focused scripts preserve average view percentage.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "That fresh farm salmon you bought is actually completely gray under its skin."
+    "Direct comparative visual: 'One T. rex bite pressed down like three small cars stacked on its teeth.' (50.6% stayed)",
+    "Concrete physical relational question: 'How many family cars would it take to balance one Apatosaurus?' (60.4% stayed)",
+    "Immediate counter-fact: 'The real T. rex probably couldn't run. Not even a jog.' (52.5% stayed, 2.7k views)",
+    "Direct rule-of-thumb physics statement: 'Drive twice as fast, and your car needs four times as far to stop.' (54.8% stayed)"
   ],
   "avoid": [
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Generic title formats that lack emotional triggers or direct curiosity gaps.",
-    "Long explanatory sentences that delay the core reveal past the first five seconds."
+    "Slow-burn contextual setups like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...' (44.2% stayed)",
+    "Generic suspense statements like 'Most James Webb images hold secrets' (30.2% stayed, 202 views)",
+    "Abstract biological topics without relatable human anchors like 'The Tiny Turbine That Powers Your Body'",
+    "Overly long title strings derived from topic summaries instead of punchy question hooks"
   ],
-  "next_experiment": "Test an A/B split where Video A uses a direct counter-intuitive misconception hook ('You are completely wrong about X') and Video B uses a direct question hook ('Did you know X?'), measuring which format achieves a higher stayed_pct above 55%."
+  "next_experiment": "Test Hook Frame A (Direct Comparative Scale: 'A T. rex heart was the size of a ride-on lawnmower') vs Hook Frame B (Question Challenge: 'Could your heart pump blood to a T. rex brain?') using identical visual edits to measure stayed_pct impact."
 }

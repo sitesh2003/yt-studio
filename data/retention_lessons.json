@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Start with high-stakes counter-intuitive facts (e.g., Greenland sharks, T. rex vision) to consistently push start retention well above 0.5 compared to similar YouTube videos.",
-    "Eliminate empty hook lines or vague statements, as videos with missing or weak hooks suffer early drop-offs exceeding 30% by the 10% mark.",
-    "Avoid redundant explanations or repetition mid-video, as shown by drop-offs on lines that restate previous points (like the straw or fruit float examples).",
-    "Keep mid-video pacing tight around 30% to 50% progress, where viewers drop off if the explanation transitions into slow or dry mechanical descriptions."
+    "Never repeat the video title word-for-word in the opening hook; videos doing this (e.g., Potatoes Sprout, Garlic Crying) lost over 30% of viewers in the first 10 seconds.",
+    "Open with strong counter-intuitive claims, bold scale comparisons, or myth-debunking (e.g., Greenland Shark age, straw physics, T. rex vision) to achieve peak initial retention (1.30x–1.85x at 10%).",
+    "Eliminate explicit interactive pauses and countdowns (e.g., 'Pause and guess...', '3, 2, 1'); these artificially halt narrative momentum and trigger sharp drop-offs.",
+    "Skip administrative study setups and methodology (e.g., 'In one study, volunteers wore...', 'Scientists filmed three kinds of woodpecker...'); viewers leave when presented with lab protocols instead of immediate scientific insights.",
+    "Focus on visual contrasts and biological mystery over dry physical explanations—videos contrasting vivid imagery (Tuna vs. Cod meat color) sustained strong end-retention (0.46–0.86 vs similar)."
   ],
   "worst_moment_types": [
-    "Redundant phrasing that repeats a previously stated premise",
-    "Slow-paced scientific definitions and mechanical breakdowns around the 25% to 40% timeline",
-    "Empty or missing hook lines that fail to immediately challenge common assumptions"
+    "Title repetition hooks (restating the video title as the first sentence)",
+    "Methodological and study-setup lines ('In one study...', 'Scientists filmed...')",
+    "Interactive guessing prompts and explicit countdown pauses ('Pause and guess...', 'three, two, one')",
+    "Generic filler lines restating obvious observations ('They look like similar fruits')"
   ],
   "best_hook_types": [
-    "Direct challenges to everyday misconceptions (e.g., cold water failing against spicy food, woodpecker skulls not being shock absorbers)",
-    "Extreme superlative claims about biology or deep time (e.g., Greenland sharks living for centuries)",
-    "Urgent first-person survival scenarios (e.g., T. rex encounters or car braking distances)"
+    "Bold counter-intuitive stat or historical anchor ('This shark is older than the United States')",
+    "Direct challenges to everyday assumptions ('You don't suck a drink up a straw')",
+    "Debunking famous pop-culture or movie myths ('Standing still probably wouldn't hide you from a T. rex')",
+    "Vivid visual comparison of stark contrasts ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
   ],
   "studied": "2026-12-08",
   "videos": 35
