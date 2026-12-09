@@ -669,20 +669,20 @@
   "mh20wPX9tck": {
     "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
     "hook_line": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "kept_at_10pct": 1.0633,
-    "kept_at_50pct": 0.519,
-    "kept_at_end": 0.2278,
-    "vs_similar_start": 0.33,
+    "kept_at_10pct": 1.0488,
+    "kept_at_50pct": 0.5122,
+    "kept_at_end": 0.2195,
+    "vs_similar_start": 0.32,
     "vs_similar_end": 0.4,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.177,
+        "lost": 0.183,
         "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
       },
       {
         "at": 0.94,
-        "lost": 0.101,
+        "lost": 0.11,
         "line": "Would you stand behind it?"
       }
     ],
@@ -738,20 +738,20 @@
   "JdyaALqatdA": {
     "title": "Why Mosquitoes Bite You More Than Your Friends 🦟",
     "hook_line": "Some people really are mosquito magnets.",
-    "kept_at_10pct": 1.067,
-    "kept_at_50pct": 0.5363,
-    "kept_at_end": 0.21789999999999998,
+    "kept_at_10pct": 1.0659,
+    "kept_at_50pct": 0.5329999999999999,
+    "kept_at_end": 0.2198,
     "vs_similar_start": 0.32,
     "vs_similar_end": 0.54,
     "biggest_drops": [
       {
         "at": 0.12,
-        "lost": 0.279,
+        "lost": 0.275,
         "line": "In one study, volunteers wore nylon sleeves on their arms for six hours."
       },
       {
         "at": 0.65,
-        "lost": 0.089,
+        "lost": 0.088,
         "line": "Even mosquitoes bred without key smell sensors could still pick out the magnets."
       }
     ],
@@ -761,11 +761,11 @@
   "9KtJpLjn02A": {
     "title": "A Woodpecker's Skull Is NOT a Shock Absorber 🪶",
     "hook_line": "A woodpecker's skull isn't a crash helmet.",
-    "kept_at_10pct": 0.9906,
-    "kept_at_50pct": 0.28300000000000003,
-    "kept_at_end": 0.0849,
-    "vs_similar_start": 0.16,
-    "vs_similar_end": 0.2,
+    "kept_at_10pct": 1.0459,
+    "kept_at_50pct": 0.3394,
+    "kept_at_end": 0.14679999999999999,
+    "vs_similar_start": 0.27,
+    "vs_similar_end": 0.63,
     "biggest_drops": [
       {
         "at": 0.11,
@@ -774,7 +774,7 @@
       },
       {
         "at": 0.41,
-        "lost": 0.123,
+        "lost": 0.119,
         "line": "A cushion would soak up the energy and make every peck weaker."
       }
     ],
@@ -807,21 +807,67 @@
   "NT5rjhKuTGI": {
     "title": "How Geckos Walk Up Glass (No Suction, No Glue) 🦎",
     "hook_line": "A gecko can run straight up glass.",
-    "kept_at_10pct": 1.1,
-    "kept_at_50pct": 0.35,
-    "kept_at_end": 0.18,
-    "vs_similar_start": 0.39,
-    "vs_similar_end": 0.76,
+    "kept_at_10pct": 1.1067,
+    "kept_at_50pct": 0.37329999999999997,
+    "kept_at_end": 0.16670000000000001,
+    "vs_similar_start": 0.38,
+    "vs_similar_end": 0.7,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.24,
+        "lost": 0.213,
         "line": "Zoom into its toes, and they're covered in millions of tiny hairs."
       },
       {
-        "at": 0.44,
-        "lost": 0.08,
-        "line": "A billion of them together hold the whole gecko."
+        "at": 0.4,
+        "lost": 0.073,
+        "line": "One tip's pull is almost nothing."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-09"
+  },
+  "P8LJAJk5v2w": {
+    "title": "Popcorn Jumps On A Leg (Slow Motion Science) 🍿",
+    "hook_line": "Popcorn doesn't just explode.",
+    "kept_at_10pct": 1.1071,
+    "kept_at_50pct": 0.39289999999999997,
+    "kept_at_end": 0.17859999999999998,
+    "vs_similar_start": 0.41,
+    "vs_similar_end": 0.67,
+    "biggest_drops": [
+      {
+        "at": 0.15,
+        "lost": 0.393,
+        "line": "Heat it, and that water turns to steam."
+      },
+      {
+        "at": 0.62,
+        "lost": 0.071,
+        "line": "And the pop you hear?"
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-09"
+  },
+  "STfS1XC1ma0": {
+    "title": "A Steel Spoon Isn't Colder Than A Wooden One 🥄",
+    "hook_line": "A steel spoon isn't colder than a wooden one.",
+    "kept_at_10pct": 1.1533,
+    "kept_at_50pct": 0.5357,
+    "kept_at_end": 0.2173,
+    "vs_similar_start": 0.43,
+    "vs_similar_end": 0.58,
+    "biggest_drops": [
+      {
+        "at": 0.26,
+        "lost": 0.193,
+        "line": "On the same table, both sit at room temperature."
+      },
+      {
+        "at": 0.52,
+        "lost": 0.1,
+        "line": "Steel carries heat about a hundred times better than wood, so it drains your fingertip fast."
       }
     ],
     "countdown": false,

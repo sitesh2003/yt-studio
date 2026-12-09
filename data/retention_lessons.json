@@ -1,22 +1,19 @@
 {
   "lessons": [
-    "Never repeat the video title in the opening hook: verbatim title repeats caused immediate viewer drops of up to 34% within the first 10% of the video (e.g., Potato Sprouts, Garlic).",
-    "Hook with bold, counter-intuitive claims or extreme scale contrasts: top-performing videos (e.g., Greenland Shark, Kuiper Belt, T. rex vision) started with astonishing facts or myth-busting statements, maintaining over 1.25x retention at 10%.",
-    "Skip interactive pause prompts and countdowns: mid-video friction like 'pause and guess' or 'three, two, one' consistently caused viewer drop-offs (e.g., 15.2% drop on the Aluminum Foil video).",
-    "Avoid immediate shifts into methodology or background setup: moving straight from the hook into slow backstory or scientific procedure (e.g., 'When maple trees wake up...', 'Scientists filmed three kinds...') lost 20-33% of viewers instantly.",
-    "Cut filler transition lines that state the obvious: low-value filler sentences like 'They look like similar fruits' caused steep drops around the 10-15% mark."
+    "Keep hooks direct and punchy: questions and concise statements (like in the shark and tuna videos) secure high retention above 1.1 at 10%, whereas multi-clause setups or delayed context cause immediate drops exceeding 30%.",
+    "Avoid meta-announcements, filler transitions, or 'pause and guess' commands near the end of videos, as these trigger clear audience exits (e.g., dropping over 11% in the final percentages).",
+    "Strip out repetitive phrasing and redundant clauses in early lines; duplicate statements or overly drawn-out explanations cause immediate viewer attrition between 10% and 30% into the Short.",
+    "Do not rely on countdown timers for retention; the numbers show no positive correlation between countdowns and keeping viewers compared to strong narrative pacing."
   ],
   "worst_moment_types": [
-    "Redundant hooks that repeat the video title or thumbnail premise",
-    "Abrupt shifts into slow methodology or backstory right after the hook",
-    "Interactive friction such as 'pause and guess' prompts or countdowns",
-    "Generic filler sentences that state obvious observations without adding new information"
+    "Filler phrases and repeated information within the first 15% of the video",
+    "Forced interaction prompts and slow pauses (e.g., 'pause and guess')",
+    "Dense technical jargon delivered too early without practical context"
   ],
   "best_hook_types": [
-    "Debunking a widely believed pop-culture myth or common intuition",
-    "Extreme visual or scale contrasts (e.g., contrasting two unexpected objects)",
-    "Mind-bending facts introducing extreme age, size, or distance parameters"
+    "Direct counter-intuitive claims that challenge common assumptions immediately",
+    "Short, high-impact curiosity statements about unusual physical phenomena or animal biology"
   ],
   "studied": "2026-12-09",
-  "videos": 36
+  "videos": 38
 }

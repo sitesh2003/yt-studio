@@ -1,16 +1,22 @@
 {
-  "summary": "1. High-stayed videos (>53% stayed) state a concrete, paradoxical fact or direct physical scale comparison in the very first sentence (under 12 words), whereas low-stayed videos (<44%) use slow setup phrases, historical context, or vague teasers.\n2. Combining pop-culture/dinosaur topics with everyday physical anchors (e.g., T. rex vs car, Apatosaurus vs family cars, crumple zones) drives top views and high stayed rates compared to generic space/astronomy topics.\n3. Titles structured as simple, direct questions matching the script's core question with a relevant emoji out-perform descriptive/academic titles.\n4. Videos under 21 seconds consistently maintain higher stayed rates than longer standard-length scripts (32–36 seconds), which fail to retain feed viewers.\n5. Opening with dramatic scene-setting ('Your car swerves off the highway...') causes immediate swipe-away compared to launching directly into the surprising scientific premise.",
+  "summary": [
+    "Prioritize high-interest, mainstream curiosity topics like prehistoric animals and everyday physics rather than niche scientific discoveries.",
+    "Formulate titles as direct questions or declarative statements that challenge conventional assumptions using specific nouns and emojis.",
+    "Deliver a first sentence that immediately contradicts a common belief or starts with a surprising physical absolute.",
+    "Keep hook sentences under 15 words to prevent early drop-off and maximize the stayed_pct metric.",
+    "Maintain high pacing across all segments to push average view percentages well above 60%."
+  ],
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "The real T. rex probably couldn't run. Not even a jog."
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "Drive twice as fast, and your car needs four times as far to stop."
   ],
   "avoid": [
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
-    "Most James Webb images hold secrets.",
-    "Your car swerves off the highway right toward a steel guardrail."
+    "Vague framing like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
+    "Opening hooks longer than 20 words that delay the core premise.",
+    "Complex academic titles that lack immediate consumer relevance or emotional triggers.",
+    "Topics focused on obscure space observations or minor biological trivia."
   ],
-  "next_experiment": "A/B test a 15-second dinosaur comparison video using an Instant Fact Hook ('A T. rex bite pressed down like three small cars stacked on its teeth') against a Narrative Setup Hook ('Imagine standing next to a T. rex as it opens its massive jaws') to measure stayed_pct impact."
+  "next_experiment": "Test two contrasting hooks for a new video about lightning: Hook A asks a direct question ('Can lightning strike the same place twice?'), while Hook B states a direct contradiction ('Lightning doesn't actually want to strike the tallest object.'). Measure which one achieves a higher stayed_pct in the first 3 seconds."
 }
