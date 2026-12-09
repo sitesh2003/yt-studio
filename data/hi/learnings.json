@@ -1,17 +1,17 @@
 {
-  "summary": "1. Keep total video duration strictly between 20 to 30 seconds (resulting in 12–16s AVD); longer videos (40–54s) consistently collapsed stayed rate below 38% and died under 100 views. 2. Write hooks as a direct paradox or immediate physical comparison in the first 8 words (e.g., car crumpling protects you, 3 cars on teeth, whip cracking faster than sound). 3. Anchor scale and impact against relatable heavy everyday physical anchors—specifically cars, extreme speeds, and bite forces—rather than invisible science concepts like atoms, ATP, or radiation. 4. Use clean Hindi Devanagari titles with 1–2 emojis; Romanized Hinglish script and academic Hindi vocabulary ('जीवाश्मों', 'सूक्ष्म आकृतियां') cut retention in half. 5. Open immediately with the core claim rather than setup lines; start with 'सोचो' (visualize) followed instantly by an extreme sensory image, or open with the direct counter-intuitive assertion.",
+  "summary": "1. Keep total video duration strictly under 25 seconds; long format Shorts (40-53s) collapsed stayed rates down to 6-37% while sub-25s videos consistently cleared 65%+. 2. Titles must be written in Devanagari script mixed with casual English nouns and an emoji, avoiding all-English titles or formal academic phrasing. 3. Anchor high-stayed hooks in extreme, tangible physical comparisons (e.g., measuring force in 'stacked cars' or speed against 'sound') rather than trivia trivia setup. 4. Cut throat-clearing preambles like 'Movies में...' or academic background in second 0; deliver the counter-intuitive paradox in the very first sentence. 5. Stick to visceral high-interest anchors (Cars, Crashes, Dinosaurs, Extreme Bite/Force) rather than chemistry/engineering trivia (runway grooves, ATP, smoke detectors).",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Direct Paradox / Counter-intuitive fact)",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Visceral physical scale using 'सोचो' + concrete everyday objects)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Direct risk/urgency statement tied to everyday survival)",
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए? (Instant scale-challenge question matching title exactly)"
   ],
   "avoid": [
-    "Romanized Hinglish script titles and hooks ('Tumhare ghar ke smoke detector ke andar...') which yielded 6.7%–37.5% stayed rate.",
-    "Academic Hindi terminology ('जीवाश्म', 'सूक्ष्म आकृतियां', 'अणु', 'हाइड्रोप्लेनिंग') that creates cognitive friction in the feed.",
-    "Videos longer than 40 seconds before mastering the 65%+ swipe-stay threshold.",
-    "Abstract chemical/molecular topics (ATP, radioactive household decay, glass viscosity, Leidenfrost effect) lacking visceral kinetic stakes.",
-    "Multi-clause hooks that spend the first 3 seconds setting up context before revealing the payoff."
+    "English-only or Romanized Hinglish titles (e.g., 'Why Your Smoke Detector Is Radioactive' got <38% stayed vs 65%+ for Devanagari titles).",
+    "Durations longer than 30 seconds (every video with duration >40s failed to cross 38% stayed).",
+    "Slow narrative preambles or myth setups like 'Movies में T. rex गाड़ी का पीछा करता है...' which dropped stayed rate to 46.6%.",
+    "Textbook academic Hindi phrasing (e.g., 'जीवाश्मों में मिली रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?').",
+    "Abstract microscopic/invisible science topics without a visible threat or mechanical scale (ATP, smoke detectors, leftover food)."
   ],
-  "next_experiment": "A/B test a 'Counter-intuitive Paradox' hook vs a 'सोचो + Heavy Concrete Anchor' hook on the exact same topic: Version A: 'Bulletproof glass गोली को रोकता नहीं, उसे तोड़ देता है 🛡️' (Paradox assertion) vs Version B: 'सोचो, एक AK-47 की गोली पर 2 हाथियों का वज़न पड़ जाए 🐘' (सोचो + extreme physical scale), keeping both videos at exactly 22 seconds."
+  "next_experiment": "A/B test a 15-second vs 22-second cut on the same script structure: Hook variant A (Direct Paradox: 'Bulletproof शीशा असल में गोली को रोकता नहीं है...') vs Hook variant B ('सोचो' scale comparison: 'सोचो, एक 9mm गोली की टक्कर...'), keeping title strictly in Devanagari + English loan words with 1 emoji."
 }
