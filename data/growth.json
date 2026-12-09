@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "channel": "main",
   "targets": {
     "stayed_pct": 65.0,
@@ -7,9 +7,9 @@
     "shares_per_1k": 2.0
   },
   "rules": [
-    "HOOK FIRST: median stayed 46% vs the 65% the feed needs. Copy the shape of: \"How many family cars would it take to balance one Apatosaurus?\" (60.4%); \"A car that folds up in a crash keeps you safer than one that doesn't.\" (59.5%); \"On a wet road, your car can need at least twice as far to stop.\" (57.0%). Never open like: \"Your car swerves off the highway right toward a steel guardrail.\" (30.6%); \"Most James Webb images hold secrets.\" (30.2%); \"Your frozen pond is secretly keeping fish alive.\" (24.2%).",
-    "KEEP THEM: median 52% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
-    "SHAREABLE: 5 shares from 23,977 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "HOOK FIRST: median stayed 47% vs the 65% the feed needs. Copy the shape of: \"How many family cars would it take to balance one Apatosaurus?\" (60.5%); \"A car that folds up in a crash keeps you safer than one that doesn't.\" (59.5%); \"On a wet road, your car can need at least twice as far to stop.\" (57.0%). Never open like: \"Your car swerves off the highway right toward a steel guardrail.\" (30.6%); \"Most James Webb images hold secrets.\" (30.2%); \"Your frozen pond is secretly keeping fish alive.\" (24.2%).",
+    "KEEP THEM: median 51% of each video watched (target 70%); the biggest drop is at ~13% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
+    "SHAREABLE: 5 shares from 25,486 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
     "MORE LIKE: Could A T. rex Outrun Your Car? 🦖; How Hard Could A T. rex Bite? 🦖; You're A Baby T. rex. How Do You Survive? 🦖. LESS LIKE: Why Farmed Salmon Meat Is Gray 🐟; Was The Real T. rex As Terrifying As The Movies?; Why Guardrail Ends Aren't Welded to the Rail 😮.",
     "EXPERIMENT (consequence-first opening): waiting (1 of 3 videos 2+ days old)"
@@ -35,35 +35,35 @@
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 34459
+      "views": 35846
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 1227
+      "views": 1242
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
-      "views": 190
+      "views": 199
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 72
+      "views": 67
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 26
+      "views": 27
     },
     {
       "insightTrafficSourceType": "EXT_URL",
       "views": 14
     },
     {
-      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "insightTrafficSourceType": "PLAYLIST",
       "views": 10
     },
     {
-      "insightTrafficSourceType": "PLAYLIST",
-      "views": 10
+      "insightTrafficSourceType": "NO_LINK_OTHER",
+      "views": 7
     },
     {
       "insightTrafficSourceType": "SOUND_PAGE",
@@ -75,7 +75,7 @@
       "video": "fRhw3NBA-FY",
       "title": "Could A T. rex Outrun Your Car? 🦖",
       "hook": "The real T. rex probably couldn't run. Not even a jog.",
-      "age_days": 16.8,
+      "age_days": 17.3,
       "published": "2026-11-21",
       "views": 2749,
       "shares": 0,
@@ -99,7 +99,7 @@
       "video": "DZJ8Lw4NZhc",
       "title": "How Hard Could A T. rex Bite? 🦖",
       "hook": "One T. rex bite pressed down like three small cars stacked on its teeth.",
-      "age_days": 15.8,
+      "age_days": 16.3,
       "published": "2026-11-22",
       "views": 1959,
       "shares": 0,
@@ -123,7 +123,7 @@
       "video": "z0CKlJTp69A",
       "title": "You're A Baby T. rex. How Do You Survive? 🦖",
       "hook": "You're a baby tyrannosaur, no bigger than a small dog.",
-      "age_days": 13.8,
+      "age_days": 14.3,
       "published": "2026-11-24",
       "views": 1607,
       "shares": 0,
@@ -147,7 +147,7 @@
       "video": "WYNZ5UNtfjY",
       "title": "Could A T. rex See You Standing Still? 🦖",
       "hook": "Standing still probably wouldn't hide you from a T. rex.",
-      "age_days": 11.8,
+      "age_days": 12.3,
       "published": "2026-11-26",
       "views": 1579,
       "shares": 0,
@@ -170,7 +170,7 @@
       "video": "Z5c8Kt8Br9Q",
       "title": "Why Double Speed Means 4x Braking Distance 🚗",
       "hook": "Drive twice as fast, and your car needs four times as far to stop.",
-      "age_days": 12.8,
+      "age_days": 13.3,
       "published": "2026-11-25",
       "views": 1506,
       "shares": 2,
@@ -194,7 +194,7 @@
       "video": "mh20wPX9tck",
       "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
       "hook": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-      "age_days": 8.8,
+      "age_days": 9.3,
       "published": "2026-11-29",
       "views": 1414,
       "shares": 0,
@@ -218,18 +218,18 @@
       "video": "tq-EV3XRopM",
       "title": "How Many Cars Does One Apatosaurus Weigh? 🦕",
       "hook": "How many family cars would it take to balance one Apatosaurus?",
-      "age_days": 7.8,
+      "age_days": 8.3,
       "published": "2026-11-30",
-      "views": 1302,
+      "views": 1303,
       "shares": 0,
       "subs": 4,
-      "averageViewPercentage": 52.5,
-      "stayed_pct": 60.4,
+      "averageViewPercentage": 52.4,
+      "stayed_pct": 60.5,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.1957,
+      "kept_at_end": 0.19149999999999998,
       "biggest_drop": {
         "at": 0.13,
-        "lost": 0.326,
+        "lost": 0.34,
         "line": "Scientists have argued about its weight for over sixty years, and they still don't agree."
       },
       "misses": [
@@ -242,15 +242,15 @@
       "video": "plIJaVImlFE",
       "title": "You Don't Suck Drinks Up A Straw 🥤",
       "hook": "You don't suck a drink up a straw. The air pushes it.",
-      "age_days": 3.2,
+      "age_days": 3.6,
       "published": "2026-12-05",
-      "views": 1295,
+      "views": 1297,
       "shares": 0,
       "subs": 1,
-      "averageViewPercentage": 71.0,
-      "stayed_pct": 44.6,
+      "averageViewPercentage": 70.9,
+      "stayed_pct": 44.7,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.391,
+      "kept_at_end": 0.3897,
       "biggest_drop": {
         "at": 0.19,
         "lost": 0.266,
@@ -265,7 +265,7 @@
       "video": "rY4YZhgYYGE",
       "title": "How Strong Were T. rex's Tiny Arms? 🦖",
       "hook": "Those tiny T. rex arms may have curled about two hundred kilos each.",
-      "age_days": 9.8,
+      "age_days": 10.3,
       "published": "2026-11-28",
       "views": 1248,
       "shares": 0,
@@ -289,7 +289,7 @@
       "video": "vfAuBGc5cVA",
       "title": "Why Cars Are Built To Crumple 🚗",
       "hook": "A car that folds up in a crash keeps you safer than one that doesn't.",
-      "age_days": 14.8,
+      "age_days": 15.3,
       "published": "2026-11-23",
       "views": 1248,
       "shares": 0,
@@ -313,7 +313,7 @@
       "video": "tzljUTBCOUw",
       "title": "Why Rain Doubles Your Braking Distance 🌧️",
       "hook": "On a wet road, your car can need at least twice as far to stop.",
-      "age_days": 10.8,
+      "age_days": 11.3,
       "published": "2026-11-28",
       "views": 1229,
       "shares": 0,
@@ -334,17 +334,59 @@
       ]
     },
     {
+      "video": "P8LJAJk5v2w",
+      "title": "Popcorn Jumps On A Leg (Slow Motion Science) 🍿",
+      "hook": "Popcorn doesn't just explode. It jumps, on a leg.",
+      "age_days": 2.3,
+      "published": "2026-12-06",
+      "views": 1212,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 46.0,
+      "stayed_pct": 53.4,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "JdyaALqatdA",
+      "title": "Why Mosquitoes Bite You More Than Your Friends 🦟",
+      "hook": "Some people really are mosquito magnets. And it has nothing to do with sweet blood.",
+      "age_days": 5.3,
+      "published": "2026-12-03",
+      "views": 1191,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 52.0,
+      "stayed_pct": 47.3,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.21789999999999998,
+      "biggest_drop": {
+        "at": 0.12,
+        "lost": 0.279,
+        "line": "In one study, volunteers wore nylon sleeves on their arms for six hours."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
       "video": "a8Kooq5Sswk",
       "title": "Why Onions Make You Cry",
       "hook": "You are not sad when you chop an onion.",
-      "age_days": 27.8,
+      "age_days": 28.3,
       "published": "2026-11-10",
-      "views": 1212,
+      "views": 1150,
       "shares": 1,
       "subs": 1,
-      "averageViewPercentage": 49.5,
-      "stayed_pct": 47.4,
-      "shares_per_1k": 0.83,
+      "averageViewPercentage": 50.1,
+      "stayed_pct": 47.5,
+      "shares_per_1k": 0.87,
       "kept_at_end": 0.2125,
       "biggest_drop": {
         "at": 0.13,
@@ -358,45 +400,21 @@
       ]
     },
     {
-      "video": "JdyaALqatdA",
-      "title": "Why Mosquitoes Bite You More Than Your Friends 🦟",
-      "hook": "Some people really are mosquito magnets. And it has nothing to do with sweet blood.",
-      "age_days": 4.8,
-      "published": "2026-12-03",
-      "views": 1181,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 52.0,
-      "stayed_pct": 47.4,
-      "shares_per_1k": 0.0,
-      "kept_at_end": 0.2216,
-      "biggest_drop": {
-        "at": 0.12,
-        "lost": 0.273,
-        "line": "In one study, volunteers wore nylon sleeves on their arms for six hours."
-      },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "WrvR9alRTcU",
       "title": "Chilli Never Actually Heats Your Mouth 🌶️",
       "hook": "Chilli never actually heats your mouth. Your tongue just thinks it's on fire.",
-      "age_days": 5.8,
+      "age_days": 6.3,
       "published": "2026-12-02",
-      "views": 956,
+      "views": 958,
       "shares": 1,
       "subs": 2,
-      "averageViewPercentage": 42.4,
+      "averageViewPercentage": 42.3,
       "stayed_pct": 54.3,
-      "shares_per_1k": 1.05,
-      "kept_at_end": 0.1011,
+      "shares_per_1k": 1.04,
+      "kept_at_end": 0.1008,
       "biggest_drop": {
         "at": 0.11,
-        "lost": 0.295,
+        "lost": 0.297,
         "line": "The nerves in your tongue carry a tiny sensor called TRPV1."
       },
       "misses": [
@@ -409,18 +427,18 @@
       "video": "9KtJpLjn02A",
       "title": "A Woodpecker's Skull Is NOT a Shock Absorber 🪶",
       "hook": "A woodpecker's skull isn't a crash helmet. It's a stiff hammer.",
-      "age_days": 3.8,
+      "age_days": 4.3,
       "published": "2026-12-04",
-      "views": 843,
+      "views": 950,
       "shares": 0,
       "subs": 2,
-      "averageViewPercentage": 45.8,
-      "stayed_pct": 42.7,
+      "averageViewPercentage": 44.4,
+      "stayed_pct": 43.1,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.10529999999999999,
+      "kept_at_end": 0.0849,
       "biggest_drop": {
         "at": 0.11,
-        "lost": 0.316,
+        "lost": 0.321,
         "line": "Scientists filmed three kinds of woodpecker with high-speed cameras, and tracked the beak and the head on every hit."
       },
       "misses": [
@@ -433,14 +451,20 @@
       "video": "NT5rjhKuTGI",
       "title": "How Geckos Walk Up Glass (No Suction, No Glue) 🦎",
       "hook": "A gecko can run straight up glass. No suction cups. No glue.",
-      "age_days": 2.8,
+      "age_days": 3.3,
       "published": "2026-12-05",
-      "views": 541,
+      "views": 777,
       "shares": 1,
       "subs": 0,
-      "averageViewPercentage": 34.0,
-      "stayed_pct": 34.2,
-      "shares_per_1k": 1.85,
+      "averageViewPercentage": 38.5,
+      "stayed_pct": 36.7,
+      "shares_per_1k": 1.29,
+      "kept_at_end": 0.18,
+      "biggest_drop": {
+        "at": 0.13,
+        "lost": 0.24,
+        "line": "Zoom into its toes, and they're covered in millions of tiny hairs."
+      },
       "misses": [
         "stayed_pct",
         "averageViewPercentage",
@@ -451,7 +475,7 @@
       "video": "ZBu29NHzbYo",
       "title": "Why Scientists Missed an Outer Kuiper Belt 🤯",
       "hook": "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-      "age_days": 17.1,
+      "age_days": 17.6,
       "published": "2026-11-21",
       "views": 520,
       "shares": 0,
@@ -474,7 +498,7 @@
       "video": "omCteTHNw_Q",
       "title": "What Actually Happens When Your Leg Falls Asleep",
       "hook": "Your leg doesn't actually fall asleep because of blood loss. It's not blood.",
-      "age_days": 17.8,
+      "age_days": 18.3,
       "published": "2026-11-20",
       "views": 474,
       "shares": 0,
@@ -498,7 +522,7 @@
       "video": "7CxPpDW31G0",
       "title": "Why Ponds Don't Freeze Solid 🤔",
       "hook": "Your frozen pond is secretly keeping fish alive.",
-      "age_days": 21.1,
+      "age_days": 21.6,
       "published": "2026-11-17",
       "views": 455,
       "shares": 0,
@@ -522,7 +546,7 @@
       "video": "3HaBsuVSlmA",
       "title": "Why Highway Guardrails Have Heavy End Boxes 🤯",
       "hook": "Your car swerves off the highway right toward a steel guardrail.",
-      "age_days": 22.8,
+      "age_days": 23.3,
       "published": "2026-11-15",
       "views": 297,
       "shares": 0,
@@ -546,7 +570,7 @@
       "video": "I9iv5BWMDLA",
       "title": "How James Webb Spots Hidden Planets In Plain Sight",
       "hook": "Most James Webb images hold secrets.",
-      "age_days": 18.1,
+      "age_days": 18.6,
       "published": "2026-11-20",
       "views": 202,
       "shares": 0,
@@ -569,7 +593,7 @@
       "video": "G3nRCuOkhG8",
       "title": "Did Scientists Find Real Dinosaur Blood? 🩸",
       "hook": "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-      "age_days": 18.8,
+      "age_days": 19.3,
       "published": "2026-11-19",
       "views": 107,
       "shares": 0,
@@ -587,7 +611,7 @@
       "video": "U4jbYRwloHM",
       "title": "Why Farmed Salmon Meat Is Gray 🐟",
       "hook": "That fresh farm salmon you bought is actually completely gray under its skin.",
-      "age_days": 16.1,
+      "age_days": 16.6,
       "published": "2026-11-22",
       "views": 47,
       "shares": 0,
@@ -604,13 +628,13 @@
       "video": "DbUczLIw61c",
       "title": "Was The Real T. rex As Terrifying As The Movies?",
       "hook": "If you raced a Tyrannosaurus rex, you wouldn't need a sports car to escape. A good bicycle might do it.",
-      "age_days": 6.8,
+      "age_days": 7.3,
       "published": "2026-12-01",
-      "views": 5,
+      "views": 6,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 8.2,
-      "stayed_pct": 40.0,
+      "averageViewPercentage": 6.5,
+      "stayed_pct": 50.0,
       "shares_per_1k": 0.0,
       "misses": [
         "stayed_pct",
@@ -622,7 +646,7 @@
       "video": "TQ2oyk_3U2o",
       "title": "Why Guardrail Ends Aren't Welded to the Rail 😮",
       "hook": "That steel box on the guardrail isn't welded on.",
-      "age_days": 19.1,
+      "age_days": 19.6,
       "published": "2026-11-19",
       "views": 1,
       "shares": 0,
@@ -714,6 +738,15 @@
       "views_28d": 36008,
       "stayed_med": 45.9,
       "watched_med": 52.0,
+      "shares_per_1k_med": 0.0,
+      "shares": 5
+    },
+    {
+      "date": "2026-12-09",
+      "videos": 26,
+      "views_28d": 37412,
+      "stayed_med": 47.4,
+      "watched_med": 51.4,
       "shares_per_1k_med": 0.0,
       "shares": 5
     }

@@ -1,25 +1,22 @@
 {
   "lessons": [
-    "Never repeat the video title or hook question verbatim as the next sentence; titles like 'Why Do Potatoes Sprout...' lost 31.9% when repeating the question.",
-    "Eliminate filler buffer phrases like 'They are not just there to look cool' or 'They look like similar fruits', which trigger drops up to 31.5% immediately after the hook.",
-    "Cut scientific meta-talk (e.g., 'Scientists have argued for 60 years...' or 'Scientists filmed three kinds of woodpecker...') and go straight to the core mechanism.",
-    "Avoid interactive delays like 'Pause and guess... 3, 2, 1', which lost 15.2% of viewers during the prompt.",
-    "Hook viewers by reframing common experiences ('You don't suck a drink up a straw') or making extreme concrete comparisons ('Older than the United States'), which yielded 1.3x–1.8x retention at 10%."
+    "State a bold, counter-intuitive fact or mind-bending comparison immediately in the hook—videos starting with shocking historical/scientific comparisons (e.g., 'older than the United States' or 'you don't suck a drink up a straw') kept over 130%-185% retention at 10%.",
+    "Avoid repeating the hook question or using generic filler lines in seconds 5–10; videos that repeated the hook or added low-information setup (like 'They look like similar fruits' or repeating the title verbatim) suffered immediate drops of 30%+ at 10% elapsed time.",
+    "Never insert interactive pauses or countdowns ('Pause and guess... 3, 2, 1'); these generated sudden major drop-offs of up to 15% retention mid-video.",
+    "Maintain visual/narrative momentum through mid-video technical explanations; dropping into dry anatomy or cellular definitions (like enzyme naming or cell structure setup) routinely caused 10-15% viewer loss around the 25-50% mark.",
+    "Focus on high-stakes, dramatic science concepts (dinos, space, extreme survival) which consistently outperformed everyday household item physics at the end of the video (vs_similar_end > 0.80)."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the title question right after the start",
-    "Generic fluff statements that add no new information",
-    "Slow methodology setups or history of scientific debate before explaining the concept",
-    "Rhetorical restatements of the premise instead of delivering the mechanism",
-    "Explicit calls to pause, guess, or wait through a countdown"
+    "Interactive prompts and countdown pauses (e.g., 'Pause and guess... 3, 2, 1')",
+    "Verbatim repetition of the hook question or video title right after the opening",
+    "Low-information visual filler lines right after the hook (e.g., 'They look like similar fruits', 'They are not just there to look cool')",
+    "Abrupt shifts into dense terminology or cellular/anatomical mechanics without immediate narrative payoff"
   ],
   "best_hook_types": [
-    "Direct reframing of everyday common sense ('You don't suck a drink up a straw')",
-    "Extreme historical or scale comparisons ('This shark is older than the United States')",
-    "Popular pop-culture myth busting ('Standing still probably wouldn't hide you from a T. rex')",
-    "Stark visual contrast pairs ('Slice a tuna steak and it looks like deep red beef, while a cod fillet is bright white')",
-    "Challenging established solar system or scientific boundary assumptions ('Kuiper Belt extends much further than we thought')"
+    "Shocking scale comparisons or historical anchor facts (e.g., 'This shark is older than the United States')",
+    "Direct myth-busting or counter-intuitive physical statements (e.g., 'You don't suck a drink up a straw', 'Standing still wouldn't hide you from a T. rex')",
+    "Stark visual contrast pairing two unexpected subjects (e.g., 'Why tuna meat is red meat while cod is pure white')"
   ],
-  "studied": "2026-12-08",
-  "videos": 35
+  "studied": "2026-12-09",
+  "videos": 36
 }
