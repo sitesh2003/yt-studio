@@ -1,17 +1,16 @@
 {
-  "summary": "1. High-stayed videos (53-60%+ stayed_pct) center on Dinosaurs (T. rex/Apatosaurus) and Everyday Car Physics (braking distance, crumple zones), while niche biology/space topics (pond ice, Kuiper belt, gecko feet) swipe away early (24-36%).\n2. First sentences of winning Shorts state an immediate, concrete visual comparison or vivid counter-intuitive fact within 10 words (e.g., comparing weight/force to family cars, dogs, or 4x braking distance).\n3. Losing hooks rely on weak multi-clause setups, background context, or vague teasers like 'Most images hold secrets' or 'Pluto seemed like our solar system's edge'.\n4. High-performing titles are short, question-or-statement frames pairing concrete objects with an emoji at the end (e.g., 'Why Cars Are Built To Crumple 🚗', 'Could A T. rex Outrun Your Car? 🦖').\n5. Shorter video lengths (15–21 seconds average view duration) consistently achieve better reach and stayed percentages compared to 30–36 second scripts.",
+  "summary": "1. High-stayed videos (>53% stayed) state a concrete, paradoxical fact or direct physical scale comparison in the very first sentence (under 12 words), whereas low-stayed videos (<44%) use slow setup phrases, historical context, or vague teasers.\n2. Combining pop-culture/dinosaur topics with everyday physical anchors (e.g., T. rex vs car, Apatosaurus vs family cars, crumple zones) drives top views and high stayed rates compared to generic space/astronomy topics.\n3. Titles structured as simple, direct questions matching the script's core question with a relevant emoji out-perform descriptive/academic titles.\n4. Videos under 21 seconds consistently maintain higher stayed rates than longer standard-length scripts (32–36 seconds), which fail to retain feed viewers.\n5. Opening with dramatic scene-setting ('Your car swerves off the highway...') causes immediate swipe-away compared to launching directly into the surprising scientific premise.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
     "How many family cars would it take to balance one Apatosaurus?",
-    "Popcorn doesn't just explode. It jumps, on a leg."
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "The real T. rex probably couldn't run. Not even a jog."
   ],
   "avoid": [
-    "Abstract background context before the main point (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
-    "Vague mystery teasers (e.g., 'Most James Webb images hold secrets.')",
-    "Academic/news-style titles without emojis or immediate visual payoff (e.g., 'Why Scientists Missed an Outer Kuiper Belt')",
-    "30+ second scripts that drag out simple physics facts instead of delivering the visual takeaway under 20 seconds"
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
+    "Most James Webb images hold secrets.",
+    "Your car swerves off the highway right toward a steel guardrail."
   ],
-  "next_experiment": "A/B test the same topic (e.g., T. rex bite force) with a direct visual-comparison hook ('A T. rex bite equals 3 cars on your head') vs a standard mystery question hook ('How strong was a T. rex bite?'), keeping video length capped under 18 seconds."
+  "next_experiment": "A/B test a 15-second dinosaur comparison video using an Instant Fact Hook ('A T. rex bite pressed down like three small cars stacked on its teeth') against a Narrative Setup Hook ('Imagine standing next to a T. rex as it opens its massive jaws') to measure stayed_pct impact."
 }

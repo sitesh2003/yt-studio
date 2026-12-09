@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "State a bold, counter-intuitive fact or mind-bending comparison immediately in the hook—videos starting with shocking historical/scientific comparisons (e.g., 'older than the United States' or 'you don't suck a drink up a straw') kept over 130%-185% retention at 10%.",
-    "Avoid repeating the hook question or using generic filler lines in seconds 5–10; videos that repeated the hook or added low-information setup (like 'They look like similar fruits' or repeating the title verbatim) suffered immediate drops of 30%+ at 10% elapsed time.",
-    "Never insert interactive pauses or countdowns ('Pause and guess... 3, 2, 1'); these generated sudden major drop-offs of up to 15% retention mid-video.",
-    "Maintain visual/narrative momentum through mid-video technical explanations; dropping into dry anatomy or cellular definitions (like enzyme naming or cell structure setup) routinely caused 10-15% viewer loss around the 25-50% mark.",
-    "Focus on high-stakes, dramatic science concepts (dinos, space, extreme survival) which consistently outperformed everyday household item physics at the end of the video (vs_similar_end > 0.80)."
+    "Never repeat the video title in the opening hook: verbatim title repeats caused immediate viewer drops of up to 34% within the first 10% of the video (e.g., Potato Sprouts, Garlic).",
+    "Hook with bold, counter-intuitive claims or extreme scale contrasts: top-performing videos (e.g., Greenland Shark, Kuiper Belt, T. rex vision) started with astonishing facts or myth-busting statements, maintaining over 1.25x retention at 10%.",
+    "Skip interactive pause prompts and countdowns: mid-video friction like 'pause and guess' or 'three, two, one' consistently caused viewer drop-offs (e.g., 15.2% drop on the Aluminum Foil video).",
+    "Avoid immediate shifts into methodology or background setup: moving straight from the hook into slow backstory or scientific procedure (e.g., 'When maple trees wake up...', 'Scientists filmed three kinds...') lost 20-33% of viewers instantly.",
+    "Cut filler transition lines that state the obvious: low-value filler sentences like 'They look like similar fruits' caused steep drops around the 10-15% mark."
   ],
   "worst_moment_types": [
-    "Interactive prompts and countdown pauses (e.g., 'Pause and guess... 3, 2, 1')",
-    "Verbatim repetition of the hook question or video title right after the opening",
-    "Low-information visual filler lines right after the hook (e.g., 'They look like similar fruits', 'They are not just there to look cool')",
-    "Abrupt shifts into dense terminology or cellular/anatomical mechanics without immediate narrative payoff"
+    "Redundant hooks that repeat the video title or thumbnail premise",
+    "Abrupt shifts into slow methodology or backstory right after the hook",
+    "Interactive friction such as 'pause and guess' prompts or countdowns",
+    "Generic filler sentences that state obvious observations without adding new information"
   ],
   "best_hook_types": [
-    "Shocking scale comparisons or historical anchor facts (e.g., 'This shark is older than the United States')",
-    "Direct myth-busting or counter-intuitive physical statements (e.g., 'You don't suck a drink up a straw', 'Standing still wouldn't hide you from a T. rex')",
-    "Stark visual contrast pairing two unexpected subjects (e.g., 'Why tuna meat is red meat while cod is pure white')"
+    "Debunking a widely believed pop-culture myth or common intuition",
+    "Extreme visual or scale contrasts (e.g., contrasting two unexpected objects)",
+    "Mind-bending facts introducing extreme age, size, or distance parameters"
   ],
   "studied": "2026-12-09",
   "videos": 36
