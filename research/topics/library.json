@@ -102,11 +102,12 @@
         "claude": 1
       },
       "score": 3,
-      "status": "picked",
+      "status": "uploaded",
       "added": "2026-11-22",
       "from": "council 22 Nov",
       "hero": "mantis_punch",
-      "council": "2026-12-08"
+      "council": "2026-12-08",
+      "slot_main": "2026-12-17T19:00:00-05:00"
     },
     {
       "id": "elephant_run",
@@ -135,11 +136,12 @@
         "claude": 1
       },
       "score": 3,
-      "status": "picked",
+      "status": "uploaded",
       "added": "2026-11-22",
       "from": "council 22 Nov",
       "hero": "elephant_run",
-      "council": "2026-12-08"
+      "council": "2026-12-08",
+      "slot_main": "2026-12-18T19:00:00-05:00"
     },
     {
       "id": "woodpecker",
@@ -228,11 +230,12 @@
         "claude": 1
       },
       "score": 3,
-      "status": "picked",
+      "status": "uploaded",
       "added": "2026-11-22",
       "from": "council 22 Nov",
       "hero": "dog_lap",
-      "council": "2026-12-08"
+      "council": "2026-12-08",
+      "slot_main": "2026-12-19T19:00:00-05:00"
     },
     {
       "id": "petrichor",
@@ -495,11 +498,12 @@
         "claude": 1
       },
       "score": 3,
-      "status": "picked",
+      "status": "uploaded",
       "added": "2026-11-22",
       "from": "council 22 Nov",
       "hero": "magnet_pipe",
-      "council": "2026-12-08"
+      "council": "2026-12-08",
+      "slot_main": "2026-12-20T19:00:00-05:00"
     },
     {
       "id": "water_strider",

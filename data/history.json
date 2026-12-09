@@ -7267,5 +7267,103 @@
     "video_id": "2Iwt49SK4sQ",
     "publish_at": "2026-12-13T11:00:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_mantis_punch",
+    "topic": "This Shrimp Hits Twice With One Punch 🦐",
+    "title": "This Shrimp Hits Twice With One Punch 🦐",
+    "description": "One strike, two hits: up to fifteen hundred newtons, then a collapsing bubble hits again. #shorts #science\n\nSources: Patek & Caldwell 2005, J Exp Biol 208:3655; Patek, Korff & Caldwell 2004, Nature 428:819\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "mantis shrimp",
+      "cavitation",
+      "animal biomechanics",
+      "ocean",
+      "science",
+      "shorts"
+    ],
+    "hook": "One punch from this shrimp hits its prey twice.",
+    "status": "scheduled",
+    "narration": "One punch from this shrimp hits its prey twice. Its club is spring-loaded. It snaps out so fast the water tears open into a bubble. Hit one: the club smashes the shell with up to fifteen hundred newtons. The weight of two grown men. Hit two: the bubble collapses and slams the shell again. Both hits land less than half a thousandth of a second apart. One strike, two hits: up to fifteen hundred newtons, then a collapsing bubble hits again.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "One strike, two hits: up to fifteen hundred newtons, then a collapsing bubble hits again.",
+    "video_id": "tChEo59594M",
+    "publish_at": "2026-12-17T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_elephant_run",
+    "topic": "Elephants Run Without Ever Leaving The Ground 🐘",
+    "title": "Elephants Run Without Ever Leaving The Ground 🐘",
+    "description": "Twenty-five kilometres an hour, and never all four feet in the air. Elephants run their own way. #shorts #science\n\nSources: Hutchinson et al. 2003, Nature 422:493\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "elephant",
+      "animal biomechanics",
+      "running",
+      "animals",
+      "science",
+      "shorts"
+    ],
+    "hook": "An elephant hits twenty-five kilometres an hour without ever leaving the ground.",
+    "status": "scheduled",
+    "narration": "An elephant hits twenty-five kilometres an hour without ever leaving the ground. When you run, there's a moment with both feet in the air. Horses too. Filmed at full speed, an elephant always keeps at least one foot down. But its body bounces up and down like a runner's. So by the physics, it is running. Just without the flying part. Twenty-five kilometres an hour, and never all four feet in the air. Elephants run their own way.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Twenty-five kilometres an hour, and never all four feet in the air. Elephants run their own way.",
+    "video_id": "GzzVoQuk52w",
+    "publish_at": "2026-12-18T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_dog_lap",
+    "topic": "Your Dog Doesn't Scoop Water 🐶",
+    "title": "Your Dog Doesn't Scoop Water 🐶",
+    "description": "Nineteen dogs filmed, one trick: yank the water up, then bite it. #shorts #science\n\nSources: Gart et al. 2015, PNAS 112:15798\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "dog",
+      "dogs",
+      "fluid dynamics",
+      "animal biomechanics",
+      "pets",
+      "science",
+      "shorts"
+    ],
+    "hook": "Your dog doesn't scoop water. It yanks a column up and bites it.",
+    "status": "scheduled",
+    "narration": "Your dog doesn't scoop water. It yanks a column up and bites it. The tongue curls back and slaps into the water. Then it whips up so fast, a column of water follows it. The jaws snap shut just before the column falls back. Scientists filmed nineteen dogs, from small terriers to Great Danes. All did it. Nineteen dogs filmed, one trick: yank the water up, then bite it.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Nineteen dogs filmed, one trick: yank the water up, then bite it.",
+    "video_id": "S28JenRBDow",
+    "publish_at": "2026-12-19T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_magnet_pipe",
+    "topic": "A Magnet Takes 23 Seconds To Fall Through Copper 🧲",
+    "title": "A Magnet Takes 23 Seconds To Fall Through Copper 🧲",
+    "description": "Six grams, one point seven metres of copper, almost twenty-three seconds to fall. #shorts #science\n\nSources: Levin, da Silveira & Rizzato 2006, Am J Phys 74:815\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.",
+    "tags": [
+      "magnet",
+      "eddy currents",
+      "Lenz's law",
+      "electromagnetism",
+      "physics",
+      "science",
+      "shorts"
+    ],
+    "hook": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds.",
+    "status": "scheduled",
+    "narration": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds. Copper isn't magnetic. In a plastic pipe, the magnet drops in under a second. But the moving magnet makes electric currents swirl round the copper. Those currents make their own magnetic field, and it pushes back. The faster it falls, the harder they brake. So it drifts down at one steady speed. Six grams, one point seven metres of copper, almost twenty-three seconds to fall.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Six grams, one point seven metres of copper, almost twenty-three seconds to fall.",
+    "video_id": "t5RLjoRwOIE",
+    "publish_at": "2026-12-20T19:00:00-05:00",
+    "thumbnail_set": true
   }
 ]

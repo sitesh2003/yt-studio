@@ -14,10 +14,10 @@
         "~23 SECONDS",
         "to fall 1.7 m"
       ],
-      "source": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815",
-      "seconds": 3.297,
+      "source": "Levin et al. 2006, Am J Phys 74:815",
+      "seconds": 3.747,
       "render_seconds": 3.957,
-      "event_seconds": 3.297
+      "event_seconds": 3.747
     },
     {
       "kind": "an_magnet",
@@ -30,9 +30,9 @@
         "COPPER",
         "isn't magnetic"
       ],
-      "seconds": 4.255,
+      "seconds": 4.835,
       "render_seconds": 5.864,
-      "event_seconds": 4.255
+      "event_seconds": 4.835
     },
     {
       "kind": "an_magnet",
@@ -44,10 +44,10 @@
         "EDDY CURRENTS",
         "swirl in the pipe"
       ],
-      "source": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815",
-      "seconds": 2.995,
+      "source": "Levin et al. 2006, Am J Phys 74:815",
+      "seconds": 3.404,
       "render_seconds": 3.793,
-      "event_seconds": 2.995
+      "event_seconds": 3.404
     },
     {
       "kind": "an_magnet",
@@ -60,9 +60,9 @@
         "IT PUSHES BACK",
         "Lenz's law"
       ],
-      "seconds": 3.099,
+      "seconds": 3.522,
       "render_seconds": 4.356,
-      "event_seconds": 3.099
+      "event_seconds": 3.522
     },
     {
       "kind": "an_magnet",
@@ -76,10 +76,10 @@
         "STEADY SPEED",
         "the brake matches gravity"
       ],
-      "source": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815",
-      "seconds": 4.212,
+      "source": "Levin et al. 2006, Am J Phys 74:815",
+      "seconds": 4.787,
       "render_seconds": 5.567,
-      "event_seconds": 4.212
+      "event_seconds": 4.787
     },
     {
       "kind": "an_magnet",
@@ -88,9 +88,9 @@
       "look": "v2",
       "mode": "race",
       "frame": "top",
-      "seconds": 5.09,
+      "seconds": 5.702,
       "render_seconds": 6.236,
-      "event_seconds": 5.09
+      "event_seconds": 5.702
     }
   ]
 }

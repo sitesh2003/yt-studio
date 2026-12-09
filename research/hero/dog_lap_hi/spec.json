@@ -15,7 +15,7 @@
       ],
       "seconds": 5.094,
       "render_seconds": 5.194,
-      "event_seconds": 3.408
+      "event_seconds": 3.963
     },
     {
       "kind": "an_dog",
@@ -30,7 +30,7 @@
       "source": "Gart et al. 2015, PNAS 112:15798",
       "seconds": 3.228,
       "render_seconds": 3.328,
-      "event_seconds": 2.117
+      "event_seconds": 2.462
     },
     {
       "kind": "an_dog",
@@ -45,7 +45,7 @@
       "source": "Gart et al. 2015, PNAS 112:15798",
       "seconds": 4.763,
       "render_seconds": 4.863,
-      "event_seconds": 2.996
+      "event_seconds": 3.483
     },
     {
       "kind": "an_dog",
@@ -59,8 +59,8 @@
       ],
       "source": "Gart et al. 2015, PNAS 112:15798",
       "seconds": 3.14,
-      "render_seconds": 3.24,
-      "event_seconds": 2.706
+      "render_seconds": 3.247,
+      "event_seconds": 3.14
     },
     {
       "kind": "an_dog",
@@ -74,8 +74,8 @@
       ],
       "source": "Gart et al. 2015, PNAS 112:15798",
       "seconds": 4.95,
-      "render_seconds": 5.05,
-      "event_seconds": 4.642
+      "render_seconds": 5.498,
+      "event_seconds": 4.95
     },
     {
       "kind": "an_dog",
@@ -85,7 +85,7 @@
       "mode": "lap",
       "seconds": 5.694,
       "render_seconds": 5.794,
-      "event_seconds": 4.56
+      "event_seconds": 5.205
     }
   ],
   "hi_labels": {

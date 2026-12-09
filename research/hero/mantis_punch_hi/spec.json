@@ -18,7 +18,7 @@
       ],
       "seconds": 3.39,
       "render_seconds": 3.49,
-      "event_seconds": 2.41
+      "event_seconds": 2.903
     },
     {
       "kind": "an_shrimp",
@@ -36,8 +36,8 @@
       ],
       "source": "Patek, Korff & Caldwell 2004, Nature 428:819",
       "seconds": 5.528,
-      "render_seconds": 5.628,
-      "event_seconds": 4.716
+      "render_seconds": 5.783,
+      "event_seconds": 5.528
     },
     {
       "kind": "an_shrimp",
@@ -54,8 +54,8 @@
       ],
       "source": "Patek & Caldwell 2005, J Exp Biol 208:3655",
       "seconds": 4.959,
-      "render_seconds": 5.059,
-      "event_seconds": 4.799
+      "render_seconds": 5.882,
+      "event_seconds": 4.959
     },
     {
       "kind": "an_shrimp",
@@ -74,7 +74,7 @@
       "source": "Patek & Caldwell 2005, J Exp Biol 208:3655",
       "seconds": 4.289,
       "render_seconds": 4.389,
-      "event_seconds": 2.943
+      "event_seconds": 3.546
     },
     {
       "kind": "an_shrimp",
@@ -94,7 +94,7 @@
       "source": "Patek & Caldwell 2005, J Exp Biol 208:3655",
       "seconds": 3.579,
       "render_seconds": 3.679,
-      "event_seconds": 2.782
+      "event_seconds": 3.351
     },
     {
       "kind": "an_shrimp",
@@ -106,8 +106,8 @@
         0.3
       ],
       "seconds": 6.061,
-      "render_seconds": 6.161,
-      "event_seconds": 5.46
+      "render_seconds": 6.556,
+      "event_seconds": 6.061
     }
   ],
   "hi_labels": {

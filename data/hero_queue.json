@@ -665,26 +665,74 @@
     {
       "name": "mantis_punch",
       "channel": "main",
-      "status": "idea",
-      "council": "2026-12-08"
+      "status": "uploaded",
+      "council": "2026-12-08",
+      "video_id": "tChEo59594M",
+      "public_at": "2026-12-17T19:00:00-05:00"
     },
     {
       "name": "elephant_run",
       "channel": "main",
-      "status": "idea",
-      "council": "2026-12-08"
+      "status": "uploaded",
+      "council": "2026-12-08",
+      "video_id": "GzzVoQuk52w",
+      "public_at": "2026-12-18T19:00:00-05:00"
     },
     {
       "name": "dog_lap",
       "channel": "main",
-      "status": "idea",
-      "council": "2026-12-08"
+      "status": "uploaded",
+      "council": "2026-12-08",
+      "video_id": "S28JenRBDow",
+      "public_at": "2026-12-19T19:00:00-05:00"
     },
     {
       "name": "magnet_pipe",
       "channel": "main",
-      "status": "idea",
-      "council": "2026-12-08"
+      "status": "uploaded",
+      "council": "2026-12-08",
+      "video_id": "t5RLjoRwOIE",
+      "public_at": "2026-12-20T19:00:00-05:00"
+    },
+    {
+      "name": "mantis_punch_hi",
+      "channel": "hi",
+      "title": "ये झींगा एक मुक्के में दो बार मारता है 🦐",
+      "status": "uploaded",
+      "video_id": "OuoFZx5mpbY",
+      "public_at": "2026-12-15T02:30:00-05:00"
+    },
+    {
+      "name": "elephant_run_hi",
+      "channel": "hi",
+      "title": "हाथी दौड़ता है, पर कभी हवा में नहीं उठता 🐘",
+      "status": "uploaded",
+      "video_id": "RHqSAh3-6t4",
+      "public_at": "2026-12-16T02:30:00-05:00"
+    },
+    {
+      "name": "dog_lap_hi",
+      "channel": "hi",
+      "title": "आपका कुत्ता पानी चम्मच की तरह नहीं पीता 🐶",
+      "status": "uploaded",
+      "video_id": "LHt5ZJmIK2Q",
+      "public_at": "2026-12-17T02:30:00-05:00"
+    },
+    {
+      "name": "magnet_pipe_hi",
+      "channel": "hi",
+      "title": "ताँबे की नली में चुंबक 23 सेकंड में गिरता है 🧲",
+      "status": "uploaded",
+      "video_id": "owNFUNMvjYk",
+      "public_at": "2026-12-18T02:30:00-05:00"
+    },
+    {
+      "name": "magnet_pipe_wiw",
+      "channel": "wiw",
+      "title": "Why Does A Magnet Fall So Slowly Through Copper? 🧲",
+      "status": "uploaded",
+      "video_id": "DH4VyLqw14k",
+      "public_at": "2026-12-10T07:30:00-05:00"
     }
   ]
 }

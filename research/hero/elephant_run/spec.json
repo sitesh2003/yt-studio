@@ -14,9 +14,9 @@
         "never airborne"
       ],
       "source": "Hutchinson et al. 2003, Nature 422:493",
-      "seconds": 3.211,
+      "seconds": 3.964,
       "render_seconds": 4.642,
-      "event_seconds": 3.211
+      "event_seconds": 3.964
     },
     {
       "kind": "an_elephant",
@@ -28,9 +28,9 @@
         "RUNNING",
         "usually means flying"
       ],
-      "seconds": 3.146,
+      "seconds": 3.884,
       "render_seconds": 4.532,
-      "event_seconds": 3.146
+      "event_seconds": 3.884
     },
     {
       "kind": "an_elephant",
@@ -43,9 +43,9 @@
         "even at top speed"
       ],
       "source": "Hutchinson et al. 2003, Nature 422:493",
-      "seconds": 3.66,
-      "render_seconds": 4.222,
-      "event_seconds": 3.66
+      "seconds": 4.519,
+      "render_seconds": 4.619,
+      "event_seconds": 4.122
     },
     {
       "kind": "an_elephant",
@@ -58,9 +58,9 @@
         "like a runner"
       ],
       "source": "Hutchinson et al. 2003, Nature 422:493",
-      "seconds": 2.254,
+      "seconds": 2.783,
       "render_seconds": 3.678,
-      "event_seconds": 2.254
+      "event_seconds": 2.783
     },
     {
       "kind": "an_elephant",
@@ -72,9 +72,9 @@
         "IT IS RUNNING",
         "just never airborne"
       ],
-      "seconds": 3.925,
-      "render_seconds": 4.497,
-      "event_seconds": 3.925
+      "seconds": 4.846,
+      "render_seconds": 4.946,
+      "event_seconds": 4.397
     },
     {
       "kind": "an_elephant",
@@ -82,9 +82,9 @@
       "lens": 30,
       "look": "v2",
       "mode": "run",
-      "seconds": 5.55,
+      "seconds": 6.71,
       "render_seconds": 7.146,
-      "event_seconds": 5.55
+      "event_seconds": 6.71
     }
   ]
 }

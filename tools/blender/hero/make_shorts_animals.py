@@ -23,7 +23,7 @@ PC05 = "Patek & Caldwell 2005, J Exp Biol 208:3655"
 PK04 = "Patek, Korff & Caldwell 2004, Nature 428:819"
 HUT = "Hutchinson et al. 2003, Nature 422:493"
 GART = "Gart et al. 2015, PNAS 112:15798"
-LEV = "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815"
+LEV = "Levin et al. 2006, Am J Phys 74:815"  # short: the full line ran off a 1080 px frame
 
 
 def S(kind, en, hi, **k):

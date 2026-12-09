@@ -16,7 +16,7 @@
       "source": "Hutchinson et al. 2003, Nature 422:493",
       "seconds": 4.542,
       "render_seconds": 4.642,
-      "event_seconds": 3.211
+      "event_seconds": 3.964
     },
     {
       "kind": "an_elephant",
@@ -30,7 +30,7 @@
       ],
       "seconds": 4.432,
       "render_seconds": 4.532,
-      "event_seconds": 3.146
+      "event_seconds": 3.884
     },
     {
       "kind": "an_elephant",
@@ -44,8 +44,8 @@
       ],
       "source": "Hutchinson et al. 2003, Nature 422:493",
       "seconds": 4.122,
-      "render_seconds": 4.222,
-      "event_seconds": 3.66
+      "render_seconds": 4.619,
+      "event_seconds": 4.122
     },
     {
       "kind": "an_elephant",
@@ -60,7 +60,7 @@
       "source": "Hutchinson et al. 2003, Nature 422:493",
       "seconds": 3.578,
       "render_seconds": 3.678,
-      "event_seconds": 2.254
+      "event_seconds": 2.783
     },
     {
       "kind": "an_elephant",
@@ -73,8 +73,8 @@
         "just never airborne"
       ],
       "seconds": 4.397,
-      "render_seconds": 4.497,
-      "event_seconds": 3.925
+      "render_seconds": 4.946,
+      "event_seconds": 4.397
     },
     {
       "kind": "an_elephant",
@@ -84,7 +84,7 @@
       "mode": "run",
       "seconds": 7.046,
       "render_seconds": 7.146,
-      "event_seconds": 5.55
+      "event_seconds": 6.71
     }
   ],
   "hi_labels": {
