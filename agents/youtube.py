@@ -102,7 +102,7 @@ def upload(job_dir, meta, when=None):
                     "defaultAudioLanguage": config()["channel"].get("language") or "en-US"},
         "status": {"privacyStatus": "private", "publishAt": when.astimezone(dt.timezone.utc).isoformat(),
                    "selfDeclaredMadeForKids": p["made_for_kids"],
-                   "containsSyntheticMedia": p["contains_synthetic_media"]},
+                   "containsSyntheticMedia": bool(meta.get("contains_synthetic_media", p["contains_synthetic_media"]))},
     }
     part = "snippet,status"
     try:

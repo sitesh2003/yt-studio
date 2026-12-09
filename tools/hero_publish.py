@@ -105,8 +105,16 @@ desc = (script.get("description", "") + chapters + "\n\nSources: " + script.get(
         credits + "\n\n"
         "How this was made: the script is researched and fact-checked against published research (sources above), "
         "narrated by an AI voice, and animated and edited with open-source software.")
+# Hybrid rule (owner, 09 Dec 2026): Veo only for real-world shots; science stays Blender. Any AI shot labels the
+# upload as altered/synthetic (YouTube policy) and says which shots in the description.
+ai_shots = [i + 1 for i, sh in enumerate(spec["shots"]) if sh.get("source") == "veo"]
+if ai_shots:
+    desc += ("\n\nAI footage: the realistic live-action shots (scene " + ", ".join(map(str, ai_shots)) +
+             ") were generated with Google Veo and checked against the sources; every science diagram is 3D "
+             "built in Blender.")
 meta = {"title": script["title_options"][0], "description": desc, "tags": script.get("tags", []),
-        "thumbnail": "thumbnail.jpg", "scene_lines": lines}   # captions are burned in: no second track
+        "thumbnail": "thumbnail.jpg", "scene_lines": lines,   # captions are burned in: no second track
+        "contains_synthetic_media": bool(ai_shots)}
 write_json(job / "meta.json", meta)
 vid, when = youtube.upload(job, meta, slot)
 print(f"UPLOADED {CHANNEL} {vid} private, goes public {when}; thumbnail: {meta.get('thumbnail_set')}")
