@@ -107,7 +107,7 @@ desc = (script.get("description", "") + chapters + "\n\nSources: " + script.get(
         "narrated by an AI voice, and animated and edited with open-source software.")
 # Hybrid rule (owner, 09 Dec 2026): Veo only for real-world shots; science stays Blender. Any AI shot labels the
 # upload as altered/synthetic (YouTube policy) and says which shots in the description.
-ai_shots = [i + 1 for i, sh in enumerate(spec["shots"]) if sh.get("source") == "veo"]
+ai_shots = [i + 1 for i, sh in enumerate(spec["shots"]) if sh.get("footage") == "veo"]
 if ai_shots:
     desc += ("\n\nAI footage: the realistic live-action shots (scene " + ", ".join(map(str, ai_shots)) +
              ") were generated with Google Veo and checked against the sources; every science diagram is 3D "

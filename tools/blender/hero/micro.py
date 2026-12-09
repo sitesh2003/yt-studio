@@ -815,7 +815,7 @@ def build():
         return shot_chilli_macro(cam, tgt)
     if KIND == "nerve_pulse":
         return shot_nerve_pulse(cam, tgt)
-    for prefix, mod in (("mosq_", "micro_bugs"), ("wp_", "micro_birds"), ("gk_", "micro_gecko"), ("pc_", "micro_pop"), ("lf_", "micro_leid"), ("atp_", "micro_atp"), ("body_", "micro_body"), ("rain_", "micro_rain"), ("dy_", "micro_daily"), ("an_", "micro_animals")):   # topic modules, same helpers
+    for prefix, mod in (("mosq_", "micro_bugs"), ("wp_", "micro_birds"), ("gk_", "micro_gecko"), ("pc_", "micro_pop"), ("lf_", "micro_leid"), ("atp_", "micro_atp"), ("body_", "micro_body"), ("rain_", "micro_rain"), ("dy_", "micro_daily"), ("an_", "micro_animals"), ("sk_", "micro_skin")):   # topic modules, same helpers
         if KIND.startswith(prefix):
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             m_ = __import__(mod)
@@ -849,6 +849,28 @@ build()
 if LOOK == "v2":
     import look
     look.apply(SC, args.preview, SHOT)
+# 09 Dec 2026: look "cycles" - the hybrid rule's top-notch science shots (owner: "raise the blender to top notch").
+# Path-traced on the GPU: subsurface skin, true glass/water refraction. The topic module builds its own lights.
+if LOOK == "cycles":
+    SC.render.engine = "CYCLES"
+    SC.cycles.device = "GPU"
+    _pr = bpy.context.preferences.addons["cycles"].preferences
+    for _t in ("OPTIX", "CUDA"):
+        try:
+            _pr.compute_device_type = _t
+            _pr.get_devices()
+            for _d in _pr.devices:
+                _d.use = True
+            break
+        except Exception:
+            pass
+    SC.cycles.samples = 16 if args.preview else int(SHOT.get("samples", 64))
+    SC.cycles.use_denoising = True
+    SC.cycles.max_bounces = 12
+    SC.cycles.transmission_bounces = 12
+    SC.view_settings.view_transform = "AgX"
+    if "AgX - Medium High Contrast" in _looks:
+        SC.view_settings.look = "AgX - Medium High Contrast"
 # 27 Nov 2026: a scene composed for a vertical Short, rendered landscape for a book, keeps its VERTICAL field of view
 # (Blender's auto fit would keep the width and crop the top and bottom off the subject).
 if SPEC.get("keep_vertical_fov") and SPEC.get("aspect") == "landscape":

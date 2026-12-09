@@ -1,0 +1,83 @@
+{
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/finger_prune/veo_dip_wrinkle.mp4",
+      "clip_in": 2.6,
+      "label": [
+        "NOT SOAKED",
+        "your nerves did it"
+      ],
+      "footage": "veo"
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "relax",
+      "label": [
+        "FULL VESSELS",
+        "a plump fingertip pad"
+      ],
+      "look": "cycles"
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "squeeze",
+      "label": [
+        "VESSELS TIGHTEN",
+        "the skin folds"
+      ],
+      "source": "Wilder-Smith & Chow 2003, Microvasc Res 66:68",
+      "look": "cycles"
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "compare",
+      "label": [
+        "NERVE CUT",
+        "no wrinkles"
+      ],
+      "source": "O'Riain 1973, BMJ 3:615",
+      "look": "cycles"
+    },
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/finger_prune/veo_marbles.mp4",
+      "clip_in": 0.0,
+      "label": [
+        "12% FASTER?",
+        "a bigger study: no"
+      ],
+      "source": "Kareklas et al. 2013, Biol Lett 9:20120999; Haseleu et al. 2014, PLoS One 9:e84949",
+      "footage": "veo"
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "final",
+      "look": "cycles"
+    }
+  ],
+  "hi_labels": {
+    "12% FASTER?": "12% तेज़?",
+    "FULL VESSELS": "भरी नलियाँ",
+    "NERVE CUT": "नस कटी",
+    "NOT SOAKED": "पानी नहीं सोखा",
+    "VESSELS TIGHTEN": "नलियाँ सिकुड़ती हैं",
+    "a bigger study: no": "बड़ी रिसर्च: नहीं",
+    "a plump fingertip pad": "भरी-भरी गद्दी",
+    "no wrinkles": "सिलवट नहीं",
+    "the skin folds": "त्वचा में सिलवटें",
+    "your nerves did it": "ये नसों का काम है"
+  }
+}

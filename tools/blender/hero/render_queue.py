@@ -30,6 +30,23 @@ def render(name):
         d = out / f"s{i}"
         if d.exists() and len(list(d.glob("*.png"))) >= n:
             continue
+        sh = spec["shots"][i]
+        if sh.get("footage") == "veo":   # hybrid rule 09 Dec 2026: a Veo clip becomes this shot's frames
+            clip = ROOT.parent / "yt-studio-assets" / sh["clip"]
+            d.mkdir(parents=True, exist_ok=True)
+            vf = (f"fps={FPS},scale=1080:1920:flags=lanczos,setsar=1"
+                  + (f",setpts=PTS/{sh['clip_speed']}" if sh.get("clip_speed") else ""))
+            r = subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(sh.get("clip_in", 0)), "-i", str(clip),
+                                "-vf", vf, "-frames:v", str(n), "-start_number", "1", str(d / "%05d.png")],
+                               capture_output=True, text=True)
+            got = len(list(d.glob("*.png")))
+            if 0 < got < n:   # clip shorter than the shot: hold the last frame (a freeze, never a black gap)
+                last = sorted(d.glob("*.png"))[-1].read_bytes()
+                for k in range(got + 1, n + 1):
+                    (d / f"{k:05d}.png").write_bytes(last)
+            print(f"{name} s{i}: veo {sh['clip']} -> {len(list(d.glob('*.png')))}/{n} frames"
+                  + (f" | {r.stderr.strip()[:120]}" if r.returncode else ""), flush=True)
+            continue
         r = subprocess.run([BLENDER, "-b", "--disable-autoexec", "--python", str(ROOT / "tools/blender/hero/micro.py"),
                             "--", "--spec", str(spec_p), "--shot", str(i), "--out", str(d)],
                            capture_output=True, text=True, encoding="utf-8", errors="replace")

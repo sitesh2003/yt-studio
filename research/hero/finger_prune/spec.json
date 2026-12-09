@@ -1,0 +1,92 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/finger_prune/veo_dip_wrinkle.mp4",
+      "clip_in": 2.6,
+      "label": [
+        "NOT SOAKED",
+        "your nerves did it"
+      ],
+      "footage": "veo",
+      "seconds": 3.457,
+      "render_seconds": 4.513,
+      "event_seconds": 3.457
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "relax",
+      "label": [
+        "FULL VESSELS",
+        "a plump fingertip pad"
+      ],
+      "look": "cycles",
+      "seconds": 2.479,
+      "render_seconds": 3.754,
+      "event_seconds": 2.479
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "squeeze",
+      "label": [
+        "VESSELS TIGHTEN",
+        "the skin folds"
+      ],
+      "source": "Wilder-Smith & Chow 2003, Microvasc Res 66:68",
+      "look": "cycles",
+      "seconds": 4.582,
+      "render_seconds": 5.539,
+      "event_seconds": 4.582
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "compare",
+      "label": [
+        "NERVE CUT",
+        "no wrinkles"
+      ],
+      "source": "O'Riain 1973, BMJ 3:615",
+      "look": "cycles",
+      "seconds": 4.545,
+      "render_seconds": 5.089,
+      "event_seconds": 4.545
+    },
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/finger_prune/veo_marbles.mp4",
+      "clip_in": 0.0,
+      "label": [
+        "12% FASTER?",
+        "a bigger study: no"
+      ],
+      "source": "Kareklas et al. 2013, Biol Lett 9:20120999; Haseleu et al. 2014, PLoS One 9:e84949",
+      "footage": "veo",
+      "seconds": 5.624,
+      "render_seconds": 6.444,
+      "event_seconds": 5.624
+    },
+    {
+      "kind": "sk_block",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "final",
+      "look": "cycles",
+      "seconds": 5.826,
+      "render_seconds": 5.926,
+      "event_seconds": 5.098
+    }
+  ]
+}
