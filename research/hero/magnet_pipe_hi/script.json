@@ -1,0 +1,46 @@
+{
+  "title_options": [
+    "ताँबे की नली में चुंबक 23 सेकंड में गिरता है 🧲"
+  ],
+  "share": {
+    "myth": "A magnet falls slowly through a copper pipe because copper is magnetic.",
+    "truth": "Copper is not magnetic. The falling magnet induces eddy currents in the pipe whose magnetic field opposes the change and brakes it; a 6 g magnet took 22.9 s to pass through a 1.7 m copper pipe (Levin, da Silveira & Rizzato 2006, Am J Phys).",
+    "line": "छह ग्राम का चुंबक, एक दशमलव सात मीटर ताँबा, गिरने में लगभग तेईस सेकंड।"
+  },
+  "facts": [
+    "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815: copper pipe 1.7 m long; 6 g neodymium magnet; time of passage 22.9 s (two magnets stuck together: 26.7 s).",
+    "Same paper: the magnet quickly reaches a constant terminal velocity, its lost potential energy dissipated as heat by eddy currents in the pipe."
+  ],
+  "sources": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815",
+  "description": "छह ग्राम का चुंबक, एक दशमलव सात मीटर ताँबा, गिरने में लगभग तेईस सेकंड। #shorts #hindi #science",
+  "tags": [
+    "magnet",
+    "eddy currents",
+    "Lenz's law",
+    "electromagnetism",
+    "physics",
+    "science",
+    "shorts",
+    "hindi"
+  ],
+  "scenes": [
+    {
+      "narration": "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।"
+    },
+    {
+      "narration": "ताँबा चुंबकीय नहीं है। प्लास्टिक की नली में यही चुंबक एक सेकंड से पहले गिर जाता है।"
+    },
+    {
+      "narration": "पर गिरता चुंबक ताँबे में बिजली की धाराएँ घुमा देता है।"
+    },
+    {
+      "narration": "ये धाराएँ अपना चुंबकीय क्षेत्र बनाती हैं, जो उल्टा धकेलता है।"
+    },
+    {
+      "narration": "जितना तेज़ गिरे, उतना ज़ोर का ब्रेक। इसलिए ये एक ही धीमी रफ़्तार से उतरता है।"
+    },
+    {
+      "narration": "छह ग्राम का चुंबक, एक दशमलव सात मीटर ताँबा, गिरने में लगभग तेईस सेकंड।"
+    }
+  ]
+}

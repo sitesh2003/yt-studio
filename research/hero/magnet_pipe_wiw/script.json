@@ -1,0 +1,45 @@
+{
+  "title_options": [
+    "Why Does A Magnet Fall So Slowly Through Copper? 🧲"
+  ],
+  "share": {
+    "myth": "A magnet falls slowly through a copper pipe because copper is magnetic.",
+    "truth": "Copper is not magnetic. The falling magnet induces eddy currents in the pipe whose magnetic field opposes the change and brakes it; a 6 g magnet took 22.9 s to pass through a 1.7 m copper pipe (Levin, da Silveira & Rizzato 2006, Am J Phys).",
+    "line": "Six grams, one point seven metres of copper, almost twenty-three seconds to fall."
+  },
+  "facts": [
+    "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815: copper pipe 1.7 m long; 6 g neodymium magnet; time of passage 22.9 s (two magnets stuck together: 26.7 s).",
+    "Same paper: the magnet quickly reaches a constant terminal velocity, its lost potential energy dissipated as heat by eddy currents in the pipe."
+  ],
+  "sources": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815",
+  "description": "Six grams, one point seven metres of copper, almost twenty-three seconds to fall. #shorts #physics #science",
+  "tags": [
+    "magnet",
+    "eddy currents",
+    "Lenz's law",
+    "electromagnetism",
+    "physics",
+    "science",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds."
+    },
+    {
+      "narration": "Copper isn't magnetic. In a plastic pipe, the magnet drops in under a second."
+    },
+    {
+      "narration": "But the moving magnet makes electric currents swirl round the copper."
+    },
+    {
+      "narration": "Those currents make their own magnetic field, and it pushes back."
+    },
+    {
+      "narration": "The faster it falls, the harder they brake. So it drifts down at one steady speed."
+    },
+    {
+      "narration": "Six grams, one point seven metres of copper, almost twenty-three seconds to fall."
+    }
+  ]
+}

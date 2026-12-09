@@ -1,0 +1,125 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "strike",
+      "strikes": [
+        0.04
+      ],
+      "label": [
+        "TWO HITS",
+        "from one punch"
+      ],
+      "seconds": 3.39,
+      "render_seconds": 3.49,
+      "event_seconds": 2.41
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "spring",
+      "strikes": [
+        0.6
+      ],
+      "burst": false,
+      "label": [
+        "SPRING-LOADED",
+        "the club snaps out"
+      ],
+      "source": "Patek, Korff & Caldwell 2004, Nature 428:819",
+      "seconds": 5.528,
+      "render_seconds": 5.628,
+      "event_seconds": 4.716
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "strike",
+      "strikes": [
+        0.15
+      ],
+      "label": [
+        "HIT ONE",
+        "up to 1,501 N"
+      ],
+      "source": "Patek & Caldwell 2005, J Exp Biol 208:3655",
+      "seconds": 4.959,
+      "render_seconds": 5.059,
+      "event_seconds": 4.799
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "bubble",
+      "strikes": [
+        0.2
+      ],
+      "burst": false,
+      "label": [
+        "HIT TWO",
+        "the bubble collapses"
+      ],
+      "source": "Patek & Caldwell 2005, J Exp Biol 208:3655",
+      "seconds": 4.289,
+      "render_seconds": 4.389,
+      "event_seconds": 2.943
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "bubble",
+      "strikes": [
+        0.1,
+        0.6
+      ],
+      "burst": false,
+      "label": [
+        "UNDER 0.5 ms",
+        "between the two hits"
+      ],
+      "source": "Patek & Caldwell 2005, J Exp Biol 208:3655",
+      "seconds": 3.579,
+      "render_seconds": 3.679,
+      "event_seconds": 2.782
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "strike",
+      "strikes": [
+        0.3
+      ],
+      "seconds": 6.061,
+      "render_seconds": 6.161,
+      "event_seconds": 5.46
+    }
+  ],
+  "hi_labels": {
+    "HIT ONE": "पहली चोट",
+    "HIT TWO": "दूसरी चोट",
+    "SPRING-LOADED": "स्प्रिंग जैसा कसा",
+    "TWO HITS": "दो चोट",
+    "UNDER 0.5 ms": "0.5 ms से कम",
+    "between the two hits": "दोनों चोटों के बीच",
+    "from one punch": "एक मुक्के से",
+    "the bubble collapses": "बुलबुला फूटता है",
+    "the club snaps out": "हथौड़ा झटके से छूटता है",
+    "up to 1,501 N": "1,501 N तक"
+  }
+}

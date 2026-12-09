@@ -1,0 +1,87 @@
+{
+  "shots": [
+    {
+      "kind": "an_magnet",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "race",
+      "frame": "top",
+      "label": [
+        "~23 SECONDS",
+        "to fall 1.7 m"
+      ],
+      "source": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815"
+    },
+    {
+      "kind": "an_magnet",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "race",
+      "frame": "whole",
+      "label": [
+        "COPPER",
+        "isn't magnetic"
+      ]
+    },
+    {
+      "kind": "an_magnet",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "eddy",
+      "label": [
+        "EDDY CURRENTS",
+        "swirl in the pipe"
+      ],
+      "source": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815"
+    },
+    {
+      "kind": "an_magnet",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "eddy",
+      "t_offset": 3.0,
+      "label": [
+        "IT PUSHES BACK",
+        "Lenz's law"
+      ]
+    },
+    {
+      "kind": "an_magnet",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "race",
+      "frame": "bottom",
+      "t_offset": 4.0,
+      "label": [
+        "STEADY SPEED",
+        "the brake matches gravity"
+      ],
+      "source": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815"
+    },
+    {
+      "kind": "an_magnet",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "race",
+      "frame": "top"
+    }
+  ],
+  "hi_labels": {
+    "COPPER": "ताँबा",
+    "EDDY CURRENTS": "भँवर धाराएँ",
+    "IT PUSHES BACK": "उल्टा धक्का",
+    "Lenz's law": "लेंज़ का नियम",
+    "STEADY SPEED": "एक-सी रफ़्तार",
+    "isn't magnetic": "चुंबकीय नहीं",
+    "swirl in the pipe": "नली में घूमती हैं",
+    "the brake matches gravity": "ब्रेक = गुरुत्व",
+    "to fall 1.7 m": "1.7 m गिरने में",
+    "~23 SECONDS": "~23 सेकंड"
+  }
+}

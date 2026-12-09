@@ -73,7 +73,7 @@
     },
     {
       "id": "mantis_shrimp",
-      "title": "The mantis shrimp punch that boils water",
+      "title": "One shrimp punch, two hits",
       "format": "short",
       "channels": [
         "main",
@@ -81,26 +81,36 @@
       ],
       "series": "Nature's Engineering",
       "look": "big",
-      "myth": "",
-      "truth": "",
-      "line": "",
-      "human_scale": "",
+      "myth": "A mantis shrimp's punch is one very hard hit.",
+      "truth": "Club impact 400-1,501 N, then cavitation bubble collapse up to 504 N, 390-480 us apart.",
+      "line": "One strike, two hits: up to fifteen hundred newtons, then a collapsing bubble hits again.",
+      "human_scale": "1,501 N is about the weight of two grown men",
       "sources": [
         {
-          "cite": "Patek, Korff & Caldwell 2004, Nature (cavitation)",
-          "checked": false
+          "cite": "Patek & Caldwell 2005, J Exp Biol 208:3655",
+          "checked": true,
+          "doi": "10.1242/jeb.01831"
+        },
+        {
+          "cite": "Patek, Korff & Caldwell 2004, Nature 428:819",
+          "checked": true
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "postponed",
+      "votes": {
+        "chatgpt": 1,
+        "gemini": 1,
+        "claude": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
       "from": "council 22 Nov",
-      "why": "overdone on YouTube, low share value (Gemini, agreed)"
+      "hero": "mantis_punch",
+      "council": "2026-12-08"
     },
     {
       "id": "elephant_run",
-      "title": "Can an elephant actually run?",
+      "title": "Elephants run without ever leaving the ground",
       "format": "short",
       "channels": [
         "main",
@@ -108,22 +118,28 @@
       ],
       "series": "Could It Actually Happen?",
       "look": "big",
-      "myth": "",
-      "truth": "",
-      "line": "",
-      "human_scale": "",
+      "myth": "Elephants are too heavy to run.",
+      "truth": "Asian elephants reach 6.8 m/s with no aerial phase, yet their gait meets definitions of running.",
+      "line": "Twenty-five kilometres an hour, and never all four feet in the air.",
+      "human_scale": "25 km/h",
       "sources": [
         {
-          "cite": "Hutchinson et al. 2003, Nature (elephants never get all feet off the ground)",
-          "checked": false
+          "cite": "Hutchinson, Famini, Lair & Kram 2003, Nature 422:493",
+          "checked": true,
+          "url": "https://spot.colorado.edu/~kram/elephants.pdf"
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "postponed",
+      "votes": {
+        "chatgpt": 1,
+        "gemini": 1,
+        "claude": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
       "from": "council 22 Nov",
-      "why": "pedantic share line, heavy rig (Gemini)"
+      "hero": "elephant_run",
+      "council": "2026-12-08"
     },
     {
       "id": "woodpecker",
@@ -180,13 +196,14 @@
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "rejected",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "why": "weak visual payoff (ChatGPT + Gemini, 08 Dec)"
     },
     {
       "id": "dog_drink",
-      "title": "How a dog really drinks water",
+      "title": "Your dog doesn't scoop water",
       "format": "short",
       "channels": [
         "main",
@@ -194,22 +211,28 @@
       ],
       "series": "Nature's Engineering",
       "look": "big",
-      "myth": "",
-      "truth": "",
-      "line": "",
+      "myth": "Dogs scoop water with a spoon-shaped tongue.",
+      "truth": "The tongue accelerates up pulling a water column; the jaws close on it (19 dogs filmed).",
+      "line": "Nineteen dogs filmed, one trick: yank the water up, then bite it.",
       "human_scale": "",
       "sources": [
         {
-          "cite": "Gart et al. 2015, PNAS (ladle-shaped tongue, water column)",
-          "checked": false
+          "cite": "Gart, Socha, Vlachos & Jung 2015, PNAS 112:15798",
+          "checked": true,
+          "doi": "10.1073/pnas.1514842112"
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "postponed",
+      "votes": {
+        "chatgpt": 1,
+        "gemini": 1,
+        "claude": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
       "from": "council 22 Nov",
-      "why": "production: needs a dog rig and fluid sim (postponed, science fine: Gart 2015 PNAS)"
+      "hero": "dog_lap",
+      "council": "2026-12-08"
     },
     {
       "id": "petrichor",
@@ -308,9 +331,10 @@
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "rejected",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "why": "reads as a chemistry trick, low share value (Gemini, 08 Dec)"
     },
     {
       "id": "popcorn",
@@ -445,29 +469,37 @@
     },
     {
       "id": "magnet_copper",
-      "title": "Why a magnet falls slowly through a copper pipe",
+      "title": "A magnet takes 23 seconds to fall through copper",
       "format": "short",
       "channels": [
-        "wiw",
-        "main"
+        "main",
+        "hi",
+        "wiw"
       ],
       "series": "The Invisible Machine",
       "look": "big",
-      "myth": "",
-      "truth": "",
-      "line": "",
-      "human_scale": "",
+      "myth": "Copper is magnetic, so it slows the magnet.",
+      "truth": "Eddy currents brake it; 6 g magnet, 1.7 m copper pipe, 22.9 s.",
+      "line": "Six grams, one point seven metres of copper, almost twenty-three seconds to fall.",
+      "human_scale": "a plastic pipe: under a second",
       "sources": [
         {
-          "cite": "Lenz's law, eddy currents (OpenStax University Physics 2, Ch. 13); never say 'repelled'",
-          "checked": false
+          "cite": "Levin, da Silveira & Rizzato 2006, Am J Phys 74:815",
+          "checked": true,
+          "url": "https://arxiv.org/abs/physics/0603270"
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "idea",
+      "votes": {
+        "chatgpt": 1,
+        "gemini": 1,
+        "claude": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "hero": "magnet_pipe",
+      "council": "2026-12-08"
     },
     {
       "id": "water_strider",
@@ -517,9 +549,10 @@
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "rejected",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "why": "overdone on Shorts, little share value (ChatGPT + Gemini, 08 Dec)"
     },
     {
       "id": "atp_synthase",
@@ -596,9 +629,10 @@
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "postponed",
       "added": "2026-11-22",
-      "from": "PLAN_3D micro series"
+      "from": "PLAN_3D micro series",
+      "why": "too close to the body run to 16 Dec (both, 08 Dec)"
     },
     {
       "id": "wbc_chase",
@@ -622,9 +656,10 @@
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "postponed",
       "added": "2026-11-22",
-      "from": "PLAN_3D micro series"
+      "from": "PLAN_3D micro series",
+      "why": "too close to the cells long film (ChatGPT, 08 Dec)"
     },
     {
       "id": "dna_packing",

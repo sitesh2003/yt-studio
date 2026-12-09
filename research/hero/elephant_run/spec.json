@@ -1,0 +1,90 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "an_elephant",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "run",
+      "label": [
+        "25 km/h",
+        "never airborne"
+      ],
+      "source": "Hutchinson et al. 2003, Nature 422:493",
+      "seconds": 3.211,
+      "render_seconds": 4.642,
+      "event_seconds": 3.211
+    },
+    {
+      "kind": "an_elephant",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "feet",
+      "label": [
+        "RUNNING",
+        "usually means flying"
+      ],
+      "seconds": 3.146,
+      "render_seconds": 4.532,
+      "event_seconds": 3.146
+    },
+    {
+      "kind": "an_elephant",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "feet",
+      "label": [
+        "ALWAYS ONE FOOT DOWN",
+        "even at top speed"
+      ],
+      "source": "Hutchinson et al. 2003, Nature 422:493",
+      "seconds": 3.66,
+      "render_seconds": 4.222,
+      "event_seconds": 3.66
+    },
+    {
+      "kind": "an_elephant",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "bounce",
+      "label": [
+        "IT BOUNCES",
+        "like a runner"
+      ],
+      "source": "Hutchinson et al. 2003, Nature 422:493",
+      "seconds": 2.254,
+      "render_seconds": 3.678,
+      "event_seconds": 2.254
+    },
+    {
+      "kind": "an_elephant",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "run",
+      "label": [
+        "IT IS RUNNING",
+        "just never airborne"
+      ],
+      "seconds": 3.925,
+      "render_seconds": 4.497,
+      "event_seconds": 3.925
+    },
+    {
+      "kind": "an_elephant",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "run",
+      "seconds": 5.55,
+      "render_seconds": 7.146,
+      "event_seconds": 5.55
+    }
+  ]
+}

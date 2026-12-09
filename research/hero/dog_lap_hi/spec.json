@@ -1,0 +1,103 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "an_dog",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "lap",
+      "label": [
+        "NOT A SCOOP",
+        "a column, then a bite"
+      ],
+      "seconds": 5.094,
+      "render_seconds": 5.194,
+      "event_seconds": 3.408
+    },
+    {
+      "kind": "an_dog",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "slow",
+      "label": [
+        "TONGUE IN",
+        "curled back"
+      ],
+      "source": "Gart et al. 2015, PNAS 112:15798",
+      "seconds": 3.228,
+      "render_seconds": 3.328,
+      "event_seconds": 2.117
+    },
+    {
+      "kind": "an_dog",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "slow",
+      "label": [
+        "WATER COLUMN",
+        "pulled up behind it"
+      ],
+      "source": "Gart et al. 2015, PNAS 112:15798",
+      "seconds": 4.763,
+      "render_seconds": 4.863,
+      "event_seconds": 2.996
+    },
+    {
+      "kind": "an_dog",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "slow",
+      "label": [
+        "SNAP",
+        "before it falls"
+      ],
+      "source": "Gart et al. 2015, PNAS 112:15798",
+      "seconds": 3.14,
+      "render_seconds": 3.24,
+      "event_seconds": 2.706
+    },
+    {
+      "kind": "an_dog",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "lap",
+      "label": [
+        "19 DOGS",
+        "all lap this way"
+      ],
+      "source": "Gart et al. 2015, PNAS 112:15798",
+      "seconds": 4.95,
+      "render_seconds": 5.05,
+      "event_seconds": 4.642
+    },
+    {
+      "kind": "an_dog",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "lap",
+      "seconds": 5.694,
+      "render_seconds": 5.794,
+      "event_seconds": 4.56
+    }
+  ],
+  "hi_labels": {
+    "19 DOGS": "19 कुत्ते",
+    "NOT A SCOOP": "चम्मच नहीं",
+    "SNAP": "झपाक",
+    "TONGUE IN": "जीभ अंदर",
+    "WATER COLUMN": "पानी की धार",
+    "a column, then a bite": "पहले धार, फिर काट",
+    "all lap this way": "सब ऐसे ही पीते हैं",
+    "before it falls": "गिरने से पहले",
+    "curled back": "पीछे मुड़ी",
+    "pulled up behind it": "पीछे-पीछे ऊपर"
+  }
+}

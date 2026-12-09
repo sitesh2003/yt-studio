@@ -1,0 +1,104 @@
+{
+  "shots": [
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "strike",
+      "strikes": [
+        0.04
+      ],
+      "label": [
+        "TWO HITS",
+        "from one punch"
+      ]
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "spring",
+      "strikes": [
+        0.6
+      ],
+      "burst": false,
+      "label": [
+        "SPRING-LOADED",
+        "the club snaps out"
+      ],
+      "source": "Patek, Korff & Caldwell 2004, Nature 428:819"
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "strike",
+      "strikes": [
+        0.15
+      ],
+      "label": [
+        "HIT ONE",
+        "up to 1,501 N"
+      ],
+      "source": "Patek & Caldwell 2005, J Exp Biol 208:3655"
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "bubble",
+      "strikes": [
+        0.2
+      ],
+      "burst": false,
+      "label": [
+        "HIT TWO",
+        "the bubble collapses"
+      ],
+      "source": "Patek & Caldwell 2005, J Exp Biol 208:3655"
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "label",
+      "lens": 30,
+      "look": "v2",
+      "mode": "bubble",
+      "strikes": [
+        0.1,
+        0.6
+      ],
+      "burst": false,
+      "label": [
+        "UNDER 0.5 ms",
+        "between the two hits"
+      ],
+      "source": "Patek & Caldwell 2005, J Exp Biol 208:3655"
+    },
+    {
+      "kind": "an_shrimp",
+      "overlay": "none",
+      "lens": 30,
+      "look": "v2",
+      "mode": "strike",
+      "strikes": [
+        0.3
+      ]
+    }
+  ],
+  "hi_labels": {
+    "HIT ONE": "पहली चोट",
+    "HIT TWO": "दूसरी चोट",
+    "SPRING-LOADED": "स्प्रिंग जैसा कसा",
+    "TWO HITS": "दो चोट",
+    "UNDER 0.5 ms": "0.5 ms से कम",
+    "between the two hits": "दोनों चोटों के बीच",
+    "from one punch": "एक मुक्के से",
+    "the bubble collapses": "बुलबुला फूटता है",
+    "the club snaps out": "हथौड़ा झटके से छूटता है",
+    "up to 1,501 N": "1,501 N तक"
+  }
+}

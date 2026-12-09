@@ -661,6 +661,30 @@
       "status": "uploaded",
       "video_id": "2Iwt49SK4sQ",
       "public_at": "2026-12-13T11:00:00-05:00"
+    },
+    {
+      "name": "mantis_punch",
+      "channel": "main",
+      "status": "idea",
+      "council": "2026-12-08"
+    },
+    {
+      "name": "elephant_run",
+      "channel": "main",
+      "status": "idea",
+      "council": "2026-12-08"
+    },
+    {
+      "name": "dog_lap",
+      "channel": "main",
+      "status": "idea",
+      "council": "2026-12-08"
+    },
+    {
+      "name": "magnet_pipe",
+      "channel": "main",
+      "status": "idea",
+      "council": "2026-12-08"
     }
   ]
 }
