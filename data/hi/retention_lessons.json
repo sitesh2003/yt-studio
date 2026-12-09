@@ -1,20 +1,21 @@
 {
   "lessons": [
-    "Ground hooks in imaginative second-person scenarios ('सोचो, तुम...') or direct challenges rather than blunt factual statements; videos opening with 'सोचो' averaged >1.04 retention at 10% and scored highest vs similar videos (0.26-0.40).",
-    "Avoid dry methodology and study setups immediately after the hook (e.g., citing '1997 computer models' or wearing 'nylon sleeves for 6 hours'), which caused immediate drop-offs between 30% and 40% of the audience by 10-12% progress.",
-    "Dinosaur and creature biomechanics topics drastically outperformed everyday physics/kitchen science, sustaining 40-49% retention at 50% and up to 21% at the end (vs 3-5% for physics/household topics).",
-    "Do not open with flat myth-busting or explanatory assertions ('Popcorn बस फटता नहीं है', 'कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है'); these triggered the single worst retention drops in the entire dataset (losing 33% to 40% at 8-10%).",
-    "Retention drops consistently peak between 8% and 15% across all videos, showing viewers decide to leave before the first payoff if the premise doesn't establish personal stakes immediately.",
-    "Countdown impact cannot be determined (not enough data, as countdown was false for 100% of samples)."
+    "Start with second-person speculative framing ('सोचो, तुम...' / 'सोचो...'): Hooks using 'सोचो' consistently achieve >1.04 retention at 10% (e.g., T. rex arms hit 1.113, freeze vs T. rex hit 1.053).",
+    "Avoid immediate factual declarations or myth-busting hooks: Stating the core takeaway in sentence one caused severe immediate drop-offs under 10% (e.g., Woodpecker lost 40.3% at 9%, Popcorn lost 35.3% at 10%, Gecko lost 32.9% at 8%).",
+    "Keep dinosaur and hypothetical scenarios over domestic physics: T. rex topics maintained 40-50% retention at the halfway mark and 15-21% at completion, whereas everyday phenomena (mosquitoes, straws, pan drops) plunged below 25% by 50% and under 6% at the end.",
+    "Do not quote academic dates, historical timelines, or abstract physics laws: Sharp secondary drops (at 25%-53%) coincide with shifts to methodology details (e.g., '1997 computer model', 'Newton's second law', 'Leidenfrost effect').",
+    "Not enough data to evaluate countdown effects, as every video in this dataset had countdown set to False."
   ],
   "worst_moment_types": [
-    "Immediate post-hook study citations and research methodology descriptions (e.g., lab test setups, years like 1997/2022).",
-    "Blunt contradictory myth assertions at 0-10% without an imaginative lead-in.",
-    "Abstract physics and measurement explanations midway through the clip (e.g., tire friction formulas, microscopic hair contact mechanics)."
+    "Direct declarative answer reveals in the first 8-12% that eliminate curiosity immediately",
+    "Transitioning from visual concepts to methodology history (e.g., citing years like 1997/2022 or study setups)",
+    "Naming formal scientific laws or terminology mid-video (e.g., Newton's second law, Leidenfrost effect, amorphous solid)",
+    "Prolonged technical breakdowns between 25% and 55% without narrative stakes"
   ],
   "best_hook_types": [
-    "Second-person roleplay and visualization hooks starting with 'सोचो, तुम...' (e.g., 'सोचो, तुम एक baby tyrannosaur हो', 'सोचो, T. rex के सामने बिल्कुल खड़े रह जाओ').",
-    "Extreme comparative scale questions involving familiar objects (e.g., comparing dinosaur bites or running speeds to cars)."
+    "Direct viewer role-play / imaginative prompts starting with 'सोचो' ('Imagine you are...')",
+    "Counterintuitive visual comparisons tied to popular beasts (e.g., T. rex arms lifting 200 kg / 3 cars on teeth)",
+    "High-stakes survival questions pitting the viewer against an apex predator ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?')"
   ],
   "studied": "2026-12-09",
   "videos": 16
