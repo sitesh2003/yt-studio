@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Keep hooks extremely direct and punchy: questions and immediate factual challenges (e.g. Tuna, Greenland Shark, James Webb) heavily outperform vague statements or weak fragments.",
-    "Eliminate mid-video pauses, slow reveals, or repetitive phrasing; drops consistently spike whenever scripts introduce lagging pacing or redundant explanations.",
-    "Avoid meta-commentary or filler text around the 10% to 30% marks, as this is where the highest absolute viewer attrition occurs across almost all scripts.",
-    "Deliver primary answers or core scientific mechanisms quickly after the hook rather than delaying them past the 0.20-0.30 timestamp, which triggers sharp audience drop-off."
+    "Open with direct, counterintuitive physical facts rather than vague setups; hooks with specific chemical or mechanical assertions (like tuna meat, shark age, or garlic defense) achieve high 10% retention above 1.15.",
+    "Eliminate empty or redundant lines immediately after the hook; identical or repeating explanations (such as duplicated statements about air pressure or surface area) consistently trigger the biggest viewer drops between 10% and 30%.",
+    "Avoid meta-commentary, slow transitions, or interactive countdowns ('three, two, one') early in the video, as these elements correlate with steep audience loss before the midpoint.",
+    "Keep mid-video pacing dense and fast-moving; videos that maintain high end-retention avoid drawn-out pauses and instead deliver continuous mechanical or biological mechanisms."
   ],
   "worst_moment_types": [
-    "Repetitive or redundant phrasing that repeats information just stated",
-    "Pacing drops or pauses built into the narrative structure",
-    "Slow, incremental explanations that delay the core scientific reveal",
-    "Abrupt transitions into secondary supporting details right after the hook"
+    "Redundant restatements of the premise right after the hook",
+    "Interactive pauses and countdown prompts ('Pause and guess...')",
+    "Vague filler lines or transitions that fail to introduce new data ('They look like similar fruits')",
+    "Slow narrative setups explaining basic context before revealing the core science"
   ],
   "best_hook_types": [
-    "Startling comparative statements between completely distinct entities (e.g., tuna vs. cod)",
-    "Direct counter-intuitive statements challenging everyday assumptions",
-    "Extreme superlative claims backed by immediate concrete context",
-    "Concise, high-stakes biological or physical mysteries framed as direct questions"
+    "Direct biological paradoxes ('Fresh pineapple is literally eating you back')",
+    "Extreme comparative scale ('This shark is older than the United States')",
+    "Instant debunking of common physical assumptions ('You don't suck a drink up a straw')",
+    "Startling mechanical contrasts ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
   ],
   "studied": "2026-12-10",
   "videos": 38

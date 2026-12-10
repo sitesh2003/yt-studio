@@ -1,18 +1,16 @@
 {
-  "summary": "High-stayed hooks (>54% stayed) state a concrete, counter-intuitive fact immediately using familiar everyday objects as scale (e.g., cars, dogs) rather than background setup. Low-stayed hooks (<40% stayed) fail due to multi-clause introductory preamble, hypothetical storytelling setups, or vague claims without an immediate fact. Titles that frame an extraordinary concept as a direct question against a familiar object ('Could A T. rex Outrun Your Car?') outperform academic explanations in both views and retention. Script length under 20 words for the initial concept delivery retains audience focus better than long-winded setup sentences. Automotive physics and dinosaur mechanics are the strongest performing topic categories on this channel.",
+  "summary": "1. High stayed_pct (>53%) hooks immediately deliver a concrete, visual comparison using everyday objects (e.g., family cars, small dogs) within the first 7 words. 2. Low stayed_pct (<44%) videos stall because the first sentence uses passive context-setting clauses ('Fossilized bones can last...', 'Pluto seemed like...') instead of dropping the viewer directly into the payoff. 3. Top-performing titles frame topics as direct physical questions or striking numerical rules (e.g., 'Could A T. rex Outrun Your Car? 🦖', 'Why Double Speed Means 4x Braking Distance 🚗'). 4. Everyday physics (car dynamics, stopping distance) and dinosaur scale comparisons consistently outperform abstract space or biology topics in retention feed tests. 5. Tighter scripts under 22 seconds paired with punchy 1-sentence hooks systematically reduce initial swipe-away rates compared to 30+ second explanatory setups.",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "On a wet road, your car can need at least twice as far to stop.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "You're a baby tyrannosaur, no bigger than a small dog."
+    "Immediate visual scale comparisons: 'One T. rex bite pressed down like three small cars stacked on its teeth.'",
+    "Direct concrete physical rules stated under 10 words: 'Drive twice as fast, and your car needs four times as far to stop.'",
+    "Second-person immersive scaling: 'You're a baby tyrannosaur, no bigger than a small dog.'",
+    "Clear physical debunking statements: 'Chilli never actually heats your mouth. Your tongue just thinks it's on fire.'"
   ],
   "avoid": [
-    "Multi-sentence backstory setups (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Vague mystery teasers (e.g., 'Most James Webb images hold secrets.')",
-    "Hypothetical scenario storytelling before stating the point (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
-    "Slow preamble facts (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
-    "Titles styled like dense academic abstracts rather than punchy direct questions."
+    "Multi-sentence introductory setups: 'Fossilized bones can last millions of years, but sometimes they hide more than just minerals.'",
+    "Abstract science narrative intros: 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
+    "Vague mystery statements lacking immediate visualization: 'Most James Webb images hold secrets.'",
+    "Passive scenario setups: 'Your car swerves off the highway right toward a steel guardrail.'"
   ],
-  "next_experiment": "Test Hook Frame: Compare a direct, everyday scale metric hook vs. a traditional setup hook on the exact same topic (e.g., 'A T. rex bite pressed down with the force of 3 stacked cars' vs. 'Scientists calculated how powerful a T. rex bite really was')."
+  "next_experiment": "A/B test the opening line format on a single car-physics script under 20 seconds: Version A uses a direct numerical rule hook ('Braking from 60 mph takes 4 times longer than from 30 mph'), while Version B uses a direct comparison question ('Could your car stop before hitting a wall at double speed?')."
 }
