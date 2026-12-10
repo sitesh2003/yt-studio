@@ -1,17 +1,16 @@
 {
-  "summary": "1. Top stayed_pct videos (65-68%+) hook the viewer with visceral physical mechanics and direct stakes ('Crash में Car', 'T. rex Bite', 'बारिश में Car') rather than abstract textbook trivia. 2. Winning titles use short, punchy questions in conversational Hindi/Hinglish paired with relatable everyday anchors like 'Car' or visceral comparisons. 3. High-performing hooks immediately plunge into an extreme sensory scenario or direct counter-intuitive claim ('जो car crash में पिचक जाती है...', 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...') rather than passive setup. 4. Bottom performers rely on academic science phrasing, English script hooks, Romanized Hindi ('Tumhare ghar ke...'), or dry debunking statements that lack immediate tension. 5. Shorter, punchier durations that keep average duration under 16-17 seconds deliver higher view counts and avoid catastrophic swiping compared to long 40-50s structured videos.",
+  "summary": "1. Write titles in concise Devanagari Hindi with a single ending emoji, focusing on direct questions or bold comparative facts. 2. Begin sentence 1 immediately with the primary visual subject (e.g., Car, T. rex, Apatosaurus) without filler phrases or secondary introductions. 3. Use concrete, familiar units of measurement in the hook (e.g., '3 small cars', 'double distance', 'speed of sound') to ground abstract science. 4. Completely drop English/Hinglish title mixes and long academic titles, which suffer from <38% retention and fail the feed threshold. 5. Keep script duration punchy (15-20s target) while reinforcing the title's central question in the opening 2 seconds to exceed the 65% stayed threshold.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
+    "Direct counter-intuitive statement matching title: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
+    "Vivid everyday scale comparison: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।'",
+    "Direct question echoing title subject instantly: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?'",
+    "Immediate situational rule assertion: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।'"
   ],
   "avoid": [
-    "Hinglish/Roman script hooks (e.g. 'Tumhare ghar ke smoke detector ke andar...') which scored bottom 30-37% stayed.",
-    "Passive declarative myth-busting with no personal tension (e.g. 'कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है' or 'पुराना शीशा धीरे-धीरे बह नहीं रहा').",
-    "Long video runtimes (>40 seconds) which crater retention down to 25-37% stayed.",
-    "Abstract biochemical or academic topics (e.g. 'ATP अणु', 'जीवाश्मों में मिली रहस्यमयी आकृतियां', 'Hydroplaning')."
+    "English / Hinglish text-heavy scripts and titles (e.g., 'Kuch everyday objects mein secretly...', 'Why Your Smoke Detector Is...').",
+    "Bloated multi-clause titles with academic phrasing (e.g., 'डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां...').",
+    "Weak passive hooks that defer the point (e.g., 'राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?').",
+    "Abstract science talk without physical visual anchors (e.g., ATP molecule spend without instant visual framing)."
   ],
-  "next_experiment": "A/B test a 'Sensory Threat/Survival' opening vs a 'Declarative Fact' opening on the same topic: Script A begins with 'सोचो, अगर...' placing the viewer in immediate physical danger/comparison, vs Script B starting with an objective factual claim, holding duration strictly under 25 seconds."
+  "next_experiment": "A/B test identical dinosaur physics topics using Devanagari Title + Direct Scale Hook (e.g., '3 cars weight') vs. Abstract Question Title + Slow Explanation Hook to measure stayed_pct lift past the 65% baseline."
 }

@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Use imaginative POV hooks ('सोचो, तुम...'): Videos starting with 'सोचो' had the highest initial retention (10% retention reached 1.05 to 1.11, vs. 0.86 to 1.00 for statement hooks).",
-    "Do not reveal the entire conclusion in the first sentence: Direct myth-busting statements caused catastrophic drops between 8%-12% (Woodpecker lost 40.3% at 9%, Popcorn lost 35.3% at 10%, Mosquito lost 31% at 10%).",
-    "T. rex and dinosaur scenarios retain 2x to 4x better throughout the video: 4 of the 5 dinosaur videos held >40% at the halfway mark and >10% at the end, while physics/everyday science videos collapsed to 18%-25% by halfway and 3%-6% at the end.",
-    "Streamline the transition immediately following the hook (10%-15% mark): Across all 16 videos, the largest drop consistently happens between 8% and 16% as the script transitions into dense scientific context or setup.",
-    "Countdown effect cannot be evaluated: 'countdown' is false across the entire dataset (not enough data)."
+    "Use immersive 'Socho, tum...' (Imagine you are...) hooks: Videos using second-person roleplay scenarios reached the highest 10% retention (up to 1.113) and end retention (up to 21.4%).",
+    "Avoid starting scripts with dates, history, or study citations: Referencing historical paper dates (e.g., '1997 में एक computer model...') caused severe mid-intro drops of 36.1%.",
+    "Avoid cold technical debunking in the opening line: Flatly stating a myth is wrong without an engaging premise (e.g., Woodpecker skull video) lost over 40% of viewers in the first 9 seconds.",
+    "Frame complex physical concepts with familiar real-world comparisons: Videos contrasting scientific scale with everyday objects (like comparing T. rex weight to cars) maintained the highest 50% retention rates (~40-49%).",
+    "Keep dinosaur/animal content focused on direct survival/power questions: Dinosaur trivia framed around actionable survival or physical feats consistently outperformed general physics facts against similar YouTube Shorts (vs_similar_end up to 0.68)."
   ],
   "worst_moment_types": [
-    "Immediate post-hook transition (8%-16%): Delivering early technical setup or giving away the core answer triggers 17% to 40% drop-offs.",
-    "Mid-script experimental methodology (25%-35%): Shifting into study years, lab setups, or technical modeling details causes the second-biggest retention drop.",
-    "Direct blunt factual statements as openers ('X is not Y' or 'People really attract mosquitoes'): Fails to grip compared to roleplay/comparative questions, causing sub-1.0 initial retention."
+    "Citing specific historical dates, study years, or academic models early in the script",
+    "Abrupt technical explanations delivered immediately after a statement without scenario setup",
+    "Overly wordy upfront hooks that state dry facts rather than posing a direct challenge or scene"
   ],
   "best_hook_types": [
-    "Second-person imaginative scenarios ('सोचो, तुम...' / 'सोचो, तुम्हारे...'): Achieved 104% to 111% retention at 10%.",
-    "High-stakes physical comparisons with everyday objects ('Car से तेज़', '3 छोटी cars', '200 किलो उठाना'): Drove the channel's highest end retention (up to 21.4% and 0.68 vs. similar videos).",
-    "Surprising hypotheticals framed as open questions ('क्या खड़े रहने से T. rex तुम्हें नहीं देख पाता?'): Maintained >41% retention at the 50% mark."
+    "Second-person roleplay hooks starting with 'Socho, tum...' ('Imagine you are...')",
+    "Surprising physical power or speed comparisons involving familiar objects (e.g., cars, dogs)",
+    "Direct mystery/question hooks about iconic creatures (e.g., T. rex arms, T. rex vision limits)"
   ],
   "studied": "2026-12-10",
   "videos": 16
