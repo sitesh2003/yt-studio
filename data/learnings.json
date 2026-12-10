@@ -1,22 +1,18 @@
 {
-  "summary": [
-    "Prioritize high-interest, mainstream curiosity topics like prehistoric animals and everyday physics rather than niche scientific discoveries.",
-    "Formulate titles as direct questions or declarative statements that challenge conventional assumptions using specific nouns and emojis.",
-    "Deliver a first sentence that immediately contradicts a common belief or starts with a surprising physical absolute.",
-    "Keep hook sentences under 15 words to prevent early drop-off and maximize the stayed_pct metric.",
-    "Maintain high pacing across all segments to push average view percentages well above 60%."
-  ],
+  "summary": "High-stayed hooks (>54% stayed) state a concrete, counter-intuitive fact immediately using familiar everyday objects as scale (e.g., cars, dogs) rather than background setup. Low-stayed hooks (<40% stayed) fail due to multi-clause introductory preamble, hypothetical storytelling setups, or vague claims without an immediate fact. Titles that frame an extraordinary concept as a direct question against a familiar object ('Could A T. rex Outrun Your Car?') outperform academic explanations in both views and retention. Script length under 20 words for the initial concept delivery retains audience focus better than long-winded setup sentences. Automotive physics and dinosaur mechanics are the strongest performing topic categories on this channel.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "Drive twice as fast, and your car needs four times as far to stop."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "On a wet road, your car can need at least twice as far to stop.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "You're a baby tyrannosaur, no bigger than a small dog."
   ],
   "avoid": [
-    "Vague framing like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
-    "Opening hooks longer than 20 words that delay the core premise.",
-    "Complex academic titles that lack immediate consumer relevance or emotional triggers.",
-    "Topics focused on obscure space observations or minor biological trivia."
+    "Multi-sentence backstory setups (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Vague mystery teasers (e.g., 'Most James Webb images hold secrets.')",
+    "Hypothetical scenario storytelling before stating the point (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
+    "Slow preamble facts (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
+    "Titles styled like dense academic abstracts rather than punchy direct questions."
   ],
-  "next_experiment": "Test two contrasting hooks for a new video about lightning: Hook A asks a direct question ('Can lightning strike the same place twice?'), while Hook B states a direct contradiction ('Lightning doesn't actually want to strike the tallest object.'). Measure which one achieves a higher stayed_pct in the first 3 seconds."
+  "next_experiment": "Test Hook Frame: Compare a direct, everyday scale metric hook vs. a traditional setup hook on the exact same topic (e.g., 'A T. rex bite pressed down with the force of 3 stacked cars' vs. 'Scientists calculated how powerful a T. rex bite really was')."
 }

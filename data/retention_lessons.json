@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Keep hooks direct and punchy: questions and concise statements (like in the shark and tuna videos) secure high retention above 1.1 at 10%, whereas multi-clause setups or delayed context cause immediate drops exceeding 30%.",
-    "Avoid meta-announcements, filler transitions, or 'pause and guess' commands near the end of videos, as these trigger clear audience exits (e.g., dropping over 11% in the final percentages).",
-    "Strip out repetitive phrasing and redundant clauses in early lines; duplicate statements or overly drawn-out explanations cause immediate viewer attrition between 10% and 30% into the Short.",
-    "Do not rely on countdown timers for retention; the numbers show no positive correlation between countdowns and keeping viewers compared to strong narrative pacing."
+    "Keep hooks extremely direct and punchy: questions and immediate factual challenges (e.g. Tuna, Greenland Shark, James Webb) heavily outperform vague statements or weak fragments.",
+    "Eliminate mid-video pauses, slow reveals, or repetitive phrasing; drops consistently spike whenever scripts introduce lagging pacing or redundant explanations.",
+    "Avoid meta-commentary or filler text around the 10% to 30% marks, as this is where the highest absolute viewer attrition occurs across almost all scripts.",
+    "Deliver primary answers or core scientific mechanisms quickly after the hook rather than delaying them past the 0.20-0.30 timestamp, which triggers sharp audience drop-off."
   ],
   "worst_moment_types": [
-    "Filler phrases and repeated information within the first 15% of the video",
-    "Forced interaction prompts and slow pauses (e.g., 'pause and guess')",
-    "Dense technical jargon delivered too early without practical context"
+    "Repetitive or redundant phrasing that repeats information just stated",
+    "Pacing drops or pauses built into the narrative structure",
+    "Slow, incremental explanations that delay the core scientific reveal",
+    "Abrupt transitions into secondary supporting details right after the hook"
   ],
   "best_hook_types": [
-    "Direct counter-intuitive claims that challenge common assumptions immediately",
-    "Short, high-impact curiosity statements about unusual physical phenomena or animal biology"
+    "Startling comparative statements between completely distinct entities (e.g., tuna vs. cod)",
+    "Direct counter-intuitive statements challenging everyday assumptions",
+    "Extreme superlative claims backed by immediate concrete context",
+    "Concise, high-stakes biological or physical mysteries framed as direct questions"
   ],
-  "studied": "2026-12-09",
+  "studied": "2026-12-10",
   "videos": 38
 }
