@@ -4142,7 +4142,7 @@
       "3D animation"
     ],
     "hook": "A hotter pan can make water last longer.",
-    "status": "scheduled",
+    "status": "public",
     "narration": "A hotter pan can make water last longer. That sounds backwards. More heat should mean faster boiling. But above about one hundred eighty degrees Celsius, the bottom of the drop vaporises instantly. That vapour forms a film about fifty micrometres thick, roughly the width of a hair. With a gas film underneath, there's almost no contact, so almost no friction. And gases are poor conductors of heat, so the film insulates the drop from the pan. Heat has to cross that insulating layer, so the drop evaporates more slowly. That's the Leidenfrost effect. Past about one hundred eighty degrees, steam becomes an insulator under the drop, so a hotter pan makes water last longer. So why does a drop touching a cooler pan get heat so much faster?",
     "voice_engine": "chatterbox",
     "countdown": false,
