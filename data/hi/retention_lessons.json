@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Focus on dinosaur and prehistoric creature topics: T. rex videos consistently outperform other topics, achieving the highest end-retention (up to 21.4%) and top performance against similar videos (vs_similar_end up to 0.68).",
-    "Use direct second-person roleplay hooks: Starting with 'Socho, tum...' ('Imagine you are...') yields the highest early retention (1.048-1.053 at 10%), outperforming dry factual statements.",
-    "Avoid dumping heavy history or technical methodology: Citing specific research years (e.g., 1997 vs 2022 computer models in Apatosaurus tail) caused the single largest drop of 36.1% at 12%.",
-    "Keep hooks concise and punchy: Dense, long text blocks at the beginning (like Woodpecker skull or Gecko feet) resulted in immediate drop-offs of 32.9% to 40.3% within the first 10%.",
-    "Translate abstract scientific metrics into visual human scales: Expressing force as '3 small cars' or '3 people per arm' keeps retention significantly higher than raw numbers like 34,500 Newtons."
+    "Use imaginative POV hooks ('सोचो, तुम...'): Videos starting with 'सोचो' had the highest initial retention (10% retention reached 1.05 to 1.11, vs. 0.86 to 1.00 for statement hooks).",
+    "Do not reveal the entire conclusion in the first sentence: Direct myth-busting statements caused catastrophic drops between 8%-12% (Woodpecker lost 40.3% at 9%, Popcorn lost 35.3% at 10%, Mosquito lost 31% at 10%).",
+    "T. rex and dinosaur scenarios retain 2x to 4x better throughout the video: 4 of the 5 dinosaur videos held >40% at the halfway mark and >10% at the end, while physics/everyday science videos collapsed to 18%-25% by halfway and 3%-6% at the end.",
+    "Streamline the transition immediately following the hook (10%-15% mark): Across all 16 videos, the largest drop consistently happens between 8% and 16% as the script transitions into dense scientific context or setup.",
+    "Countdown effect cannot be evaluated: 'countdown' is false across the entire dataset (not enough data)."
   ],
   "worst_moment_types": [
-    "Dense upfront background setup before delivering the core mystery or action (e.g., 32-40% drop in first 10 seconds)",
-    "Citing specific historical study years, dates, or complex technical experiment details",
-    "Transitioning into abstract physics laws or numeric equations without immediate visual context"
+    "Immediate post-hook transition (8%-16%): Delivering early technical setup or giving away the core answer triggers 17% to 40% drop-offs.",
+    "Mid-script experimental methodology (25%-35%): Shifting into study years, lab setups, or technical modeling details causes the second-biggest retention drop.",
+    "Direct blunt factual statements as openers ('X is not Y' or 'People really attract mosquitoes'): Fails to grip compared to roleplay/comparative questions, causing sub-1.0 initial retention."
   ],
   "best_hook_types": [
-    "Second-person hypothetical scenarios ('Socho, tum... / Imagine you are...')",
-    "Surprising physical comparisons anchored in everyday objects (e.g., lifting 3 cars or 3 people)",
-    "High-stakes survival questions involving dangerous prehistoric animals"
+    "Second-person imaginative scenarios ('सोचो, तुम...' / 'सोचो, तुम्हारे...'): Achieved 104% to 111% retention at 10%.",
+    "High-stakes physical comparisons with everyday objects ('Car से तेज़', '3 छोटी cars', '200 किलो उठाना'): Drove the channel's highest end retention (up to 21.4% and 0.68 vs. similar videos).",
+    "Surprising hypotheticals framed as open questions ('क्या खड़े रहने से T. rex तुम्हें नहीं देख पाता?'): Maintained >41% retention at the 50% mark."
   ],
   "studied": "2026-12-10",
   "videos": 16

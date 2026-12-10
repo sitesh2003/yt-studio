@@ -1,14 +1,17 @@
 {
-  "summary": "High-stayed videos (>65% stayed) consistently use pure Devanagari Hindi script with simple, vivid Hindi phrasing rather than English/Hinglish text. Titles framed as direct provocative questions paired with emojis (🦖, 🚗, 🦕) grab initial feed attention far better than English titles. Winning hooks immediately present a concrete physical visualization or startling stat in sentence one (e.g., comparing jaw strength to '3 small cars stacked'). Low-performing videos suffer from slow academic setups, overly complex Hinglish terminology, or English titles that fail to stop native Hindi scrollers. Physics-based topics rooted in everyday driving/cars or dinosaur physical capabilities represent the channel's strongest retainers.",
+  "summary": "1. Top stayed_pct videos (65-68%+) hook the viewer with visceral physical mechanics and direct stakes ('Crash में Car', 'T. rex Bite', 'बारिश में Car') rather than abstract textbook trivia. 2. Winning titles use short, punchy questions in conversational Hindi/Hinglish paired with relatable everyday anchors like 'Car' or visceral comparisons. 3. High-performing hooks immediately plunge into an extreme sensory scenario or direct counter-intuitive claim ('जो car crash में पिचक जाती है...', 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...') rather than passive setup. 4. Bottom performers rely on academic science phrasing, English script hooks, Romanized Hindi ('Tumhare ghar ke...'), or dry debunking statements that lack immediate tension. 5. Shorter, punchier durations that keep average duration under 16-17 seconds deliver higher view counts and avoid catastrophic swiping compared to long 40-50s structured videos.",
   "winning_hooks": [
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
   ],
   "avoid": [
-    "Hinglish or full English titles (e.g., 'Why Your Smoke Detector Is Radioactive') which stall stayed_pct below 40%.",
-    "Passive setup intros that start with generic filler like 'Kuch everyday objects mein secretly...' instead of direct claims.",
-    "Long scientific jargon without instant visual scale or physical everyday context."
+    "Hinglish/Roman script hooks (e.g. 'Tumhare ghar ke smoke detector ke andar...') which scored bottom 30-37% stayed.",
+    "Passive declarative myth-busting with no personal tension (e.g. 'कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है' or 'पुराना शीशा धीरे-धीरे बह नहीं रहा').",
+    "Long video runtimes (>40 seconds) which crater retention down to 25-37% stayed.",
+    "Abstract biochemical or academic topics (e.g. 'ATP अणु', 'जीवाश्मों में मिली रहस्यमयी आकृतियां', 'Hydroplaning')."
   ],
-  "next_experiment": "A/B test the first 3 seconds: Test opening with a direct direct-address prompt using 'सोचो...' paired with a concrete visual object vs. starting immediately with a counter-intuitive fact statement on the exact same topic."
+  "next_experiment": "A/B test a 'Sensory Threat/Survival' opening vs a 'Declarative Fact' opening on the same topic: Script A begins with 'सोचो, अगर...' placing the viewer in immediate physical danger/comparison, vs Script B starting with an objective factual claim, holding duration strictly under 25 seconds."
 }
