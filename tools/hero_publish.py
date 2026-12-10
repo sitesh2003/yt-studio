@@ -118,6 +118,16 @@ meta = {"title": script["title_options"][0], "description": desc, "tags": script
 write_json(job / "meta.json", meta)
 vid, when = youtube.upload(job, meta, slot)
 print(f"UPLOADED {CHANNEL} {vid} private, goes public {when}; thumbnail: {meta.get('thumbnail_set')}")
+if ai_shots:
+    # 10 Dec 2026: videos.insert did NOT keep containsSyntheticMedia (read back empty on finger_prune); set it with an
+    # update, and trust the UPDATE's response (videos.list never returns this field, even when it is set).
+    y_ = youtube.yt()
+    st = y_.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+    keep = {k: st[k] for k in ("privacyStatus", "publishAt", "selfDeclaredMadeForKids", "embeddable", "license",
+                               "publicStatsViewable") if k in st}
+    got = y_.videos().update(part="status", body={"id": vid, "status": {**keep, "containsSyntheticMedia": True}}
+                             ).execute()["status"].get("containsSyntheticMedia")
+    print(f"AI LABEL {'SET' if got else 'NOT SET - label it in YouTube Studio before it goes public'} on {vid}")
 hist = read_json(DATA / "history.json", []) or []
 hist.append({"job": f"hero_{name}", "topic": script["title_options"][0], "title": meta["title"], "description": desc,
              "tags": meta["tags"], "hook": lines[0], "status": "scheduled", "narration": " ".join(lines),

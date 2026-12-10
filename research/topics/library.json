@@ -800,6 +800,38 @@
         "hi": "hCeIgu7sH5I"
       },
       "note": "27 Nov: extended to 13 chapters (~8-9.5 min), public 3 Dec"
+    },
+    {
+      "id": "finger_prune",
+      "title": "Wrinkly Fingers Aren't Waterlogged. Your Nerves Did It",
+      "format": "short",
+      "channels": [
+        "main",
+        "hi"
+      ],
+      "look": "hybrid (Veo hook + Blender Cycles)",
+      "status": "uploaded",
+      "from": "owner",
+      "score": 3,
+      "myth": "Fingers wrinkle in the bath because skin soaks up water.",
+      "truth": "Nerve-driven vasoconstriction shrinks the fingertip pad; a finger with a cut nerve stays smooth.",
+      "line": "No nerve, no wrinkles.",
+      "sources": [
+        {
+          "cite": "Kareklas et al. 2013, Biol Lett 9:20120999",
+          "checked": true,
+          "url": "https://doi.org/10.1098/rsbl.2012.0999"
+        },
+        {
+          "cite": "Haseleu et al. 2014, PLoS One 9:e84949",
+          "checked": true,
+          "url": "https://doi.org/10.1371/journal.pone.0084949"
+        }
+      ],
+      "video_ids": {
+        "main": "bJ8B8S02rWA",
+        "hi": "vFnaWBFrIjA"
+      }
     }
   ]
 }

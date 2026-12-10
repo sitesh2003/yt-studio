@@ -7365,5 +7365,30 @@
     "video_id": "t5RLjoRwOIE",
     "publish_at": "2026-12-20T19:00:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_finger_prune",
+    "topic": "Wrinkly Fingers Aren't Waterlogged. Your Nerves Did It 🖐️",
+    "title": "Wrinkly Fingers Aren't Waterlogged. Your Nerves Did It 🖐️",
+    "description": "No nerve, no wrinkles. Twelve percent faster, or no help at all? Still argued. #shorts #science\n\nSources: Haseleu et al. 2014, PLoS One 9:e84949; Kareklas et al. 2013, Biol Lett 9:20120999; O'Riain 1973, BMJ 3:615; Wilder-Smith & Chow 2003, Microvasc Res 66:68\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.\n\nAI footage: the realistic live-action shots (scene 1, 5) were generated with Google Veo and checked against the sources; every science diagram is 3D built in Blender.",
+    "tags": [
+      "wrinkly fingers",
+      "pruney fingers",
+      "nervous system",
+      "human body",
+      "biology",
+      "science",
+      "shorts"
+    ],
+    "hook": "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
+    "status": "scheduled",
+    "narration": "Wrinkly bath fingers aren't waterlogged. Your nerves did that. Tiny blood vessels keep your fingertip pads plump. In warm water, nerves tell them to tighten. The pad shrinks, and the skin folds. Cut the nerve to a finger, and it stays smooth. Doctors use this as a nerve test. Better grip? One study: wet marbles moved twelve percent faster. A bigger study: no difference. No nerve, no wrinkles. Twelve percent faster, or no help at all? Still argued.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "No nerve, no wrinkles. Twelve percent faster, or no help at all? Still argued.",
+    "video_id": "bJ8B8S02rWA",
+    "publish_at": "2026-12-21T19:00:00-05:00",
+    "thumbnail_set": true
   }
 ]
