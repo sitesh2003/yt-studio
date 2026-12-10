@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Start with second-person speculative framing ('सोचो, तुम...' / 'सोचो...'): Hooks using 'सोचो' consistently achieve >1.04 retention at 10% (e.g., T. rex arms hit 1.113, freeze vs T. rex hit 1.053).",
-    "Avoid immediate factual declarations or myth-busting hooks: Stating the core takeaway in sentence one caused severe immediate drop-offs under 10% (e.g., Woodpecker lost 40.3% at 9%, Popcorn lost 35.3% at 10%, Gecko lost 32.9% at 8%).",
-    "Keep dinosaur and hypothetical scenarios over domestic physics: T. rex topics maintained 40-50% retention at the halfway mark and 15-21% at completion, whereas everyday phenomena (mosquitoes, straws, pan drops) plunged below 25% by 50% and under 6% at the end.",
-    "Do not quote academic dates, historical timelines, or abstract physics laws: Sharp secondary drops (at 25%-53%) coincide with shifts to methodology details (e.g., '1997 computer model', 'Newton's second law', 'Leidenfrost effect').",
-    "Not enough data to evaluate countdown effects, as every video in this dataset had countdown set to False."
+    "Focus on dinosaur and prehistoric creature topics: T. rex videos consistently outperform other topics, achieving the highest end-retention (up to 21.4%) and top performance against similar videos (vs_similar_end up to 0.68).",
+    "Use direct second-person roleplay hooks: Starting with 'Socho, tum...' ('Imagine you are...') yields the highest early retention (1.048-1.053 at 10%), outperforming dry factual statements.",
+    "Avoid dumping heavy history or technical methodology: Citing specific research years (e.g., 1997 vs 2022 computer models in Apatosaurus tail) caused the single largest drop of 36.1% at 12%.",
+    "Keep hooks concise and punchy: Dense, long text blocks at the beginning (like Woodpecker skull or Gecko feet) resulted in immediate drop-offs of 32.9% to 40.3% within the first 10%.",
+    "Translate abstract scientific metrics into visual human scales: Expressing force as '3 small cars' or '3 people per arm' keeps retention significantly higher than raw numbers like 34,500 Newtons."
   ],
   "worst_moment_types": [
-    "Direct declarative answer reveals in the first 8-12% that eliminate curiosity immediately",
-    "Transitioning from visual concepts to methodology history (e.g., citing years like 1997/2022 or study setups)",
-    "Naming formal scientific laws or terminology mid-video (e.g., Newton's second law, Leidenfrost effect, amorphous solid)",
-    "Prolonged technical breakdowns between 25% and 55% without narrative stakes"
+    "Dense upfront background setup before delivering the core mystery or action (e.g., 32-40% drop in first 10 seconds)",
+    "Citing specific historical study years, dates, or complex technical experiment details",
+    "Transitioning into abstract physics laws or numeric equations without immediate visual context"
   ],
   "best_hook_types": [
-    "Direct viewer role-play / imaginative prompts starting with 'सोचो' ('Imagine you are...')",
-    "Counterintuitive visual comparisons tied to popular beasts (e.g., T. rex arms lifting 200 kg / 3 cars on teeth)",
-    "High-stakes survival questions pitting the viewer against an apex predator ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?')"
+    "Second-person hypothetical scenarios ('Socho, tum... / Imagine you are...')",
+    "Surprising physical comparisons anchored in everyday objects (e.g., lifting 3 cars or 3 people)",
+    "High-stakes survival questions involving dangerous prehistoric animals"
   ],
-  "studied": "2026-12-09",
+  "studied": "2026-12-10",
   "videos": 16
 }

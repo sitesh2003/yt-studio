@@ -1,15 +1,14 @@
 {
-  "summary": "1. Prioritize punchy Hindi scripts using relatable everyday objects like cars, rain, or food to establish immediate contextual relevance.\n2. Keep hooks under 10 words, directly challenging a common misconception or posing an intriguing counterintuitive statement.\n3. Avoid lengthy, complex scientific exposition or mixed-language Hinglish in the opening sentence, which causes immediate drop-offs.\n4. Design titles with high curiosity gaps and matching emojis that mirror the exact sentiment of the first spoken sentence.\n5. Maintain short, concise formatting to secure a stayed percentage well above 65%, driving the algorithm to push past the standard 1,200-view ceiling.",
+  "summary": "High-stayed videos (>65% stayed) consistently use pure Devanagari Hindi script with simple, vivid Hindi phrasing rather than English/Hinglish text. Titles framed as direct provocative questions paired with emojis (🦖, 🚗, 🦕) grab initial feed attention far better than English titles. Winning hooks immediately present a concrete physical visualization or startling stat in sentence one (e.g., comparing jaw strength to '3 small cars stacked'). Low-performing videos suffer from slow academic setups, overly complex Hinglish terminology, or English titles that fail to stop native Hindi scrollers. Physics-based topics rooted in everyday driving/cars or dinosaur physical capabilities represent the channel's strongest retainers.",
   "winning_hooks": [
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Tumhare ghar ke smoke detector ke andar ek radioactive element چھپا hota hai 😱",
-    "Kuch everyday objects mein secretly *radioactive* materials hote hain, jaise ki ek purani glow-in-the-dark watch aur smoke detector.",
-    "डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं जो खून की कोशिकाओं जैसी दिखती हैं?"
+    "Hinglish or full English titles (e.g., 'Why Your Smoke Detector Is Radioactive') which stall stayed_pct below 40%.",
+    "Passive setup intros that start with generic filler like 'Kuch everyday objects mein secretly...' instead of direct claims.",
+    "Long scientific jargon without instant visual scale or physical everyday context."
   ],
-  "next_experiment": "A/B test two distinct hooks on a new dinosaur physics topic: Version A uses a direct counterintuitive statement ('T. rex दौड़ नहीं सकता था'), while Version B uses a sensory comparison ('T. rex के पैर हर कदम पर उतना वज़न डालते थे जितनी...'). Compare the stayed_pct after reaching 1,000 impressions to determine which opening style hooks the Shorts feed audience better."
+  "next_experiment": "A/B test the first 3 seconds: Test opening with a direct direct-address prompt using 'सोचो...' paired with a concrete visual object vs. starting immediately with a counter-intuitive fact statement on the exact same topic."
 }
