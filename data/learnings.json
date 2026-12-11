@@ -1,16 +1,24 @@
 {
-  "summary": "1. High stayed_pct (>53%) hooks immediately deliver a concrete, visual comparison using everyday objects (e.g., family cars, small dogs) within the first 7 words. 2. Low stayed_pct (<44%) videos stall because the first sentence uses passive context-setting clauses ('Fossilized bones can last...', 'Pluto seemed like...') instead of dropping the viewer directly into the payoff. 3. Top-performing titles frame topics as direct physical questions or striking numerical rules (e.g., 'Could A T. rex Outrun Your Car? 🦖', 'Why Double Speed Means 4x Braking Distance 🚗'). 4. Everyday physics (car dynamics, stopping distance) and dinosaur scale comparisons consistently outperform abstract space or biology topics in retention feed tests. 5. Tighter scripts under 22 seconds paired with punchy 1-sentence hooks systematically reduce initial swipe-away rates compared to 30+ second explanatory setups.",
+  "summary": [
+    "Focus topics exclusively on kinetic physics (braking distance, car crumpling) and dinosaur scale comparisons, which hold 52-60% stayed rates compared to passive astronomy and biology which drop below 44%.",
+    "Format titles with concrete numerical multipliers ('4x Braking Distance', '40 kg Of This Molecule', 'Doubles Your Braking') paired with a single relevant object emoji (🚗, 🦖, 🦕), cutting generic reaction emojis like 🤯 and 🤔 entirely.",
+    "Open the first sentence with an immediate quantifiable paradox or rule under 15 words rather than narrative setup or second-person scene-setting.",
+    "Use a two-beat hook cadence: state a sharp counterintuitive claim in clause one, then snap it shut with an ultra-short second sentence ('The real T. rex probably couldn't run. Not even a jog.').",
+    "Cap script pacing to land between 14 and 20 seconds total run time; every scripted video extending beyond 30 seconds suffered swipe-away rates above 55%."
+  ],
   "winning_hooks": [
-    "Immediate visual scale comparisons: 'One T. rex bite pressed down like three small cars stacked on its teeth.'",
-    "Direct concrete physical rules stated under 10 words: 'Drive twice as fast, and your car needs four times as far to stop.'",
-    "Second-person immersive scaling: 'You're a baby tyrannosaur, no bigger than a small dog.'",
-    "Clear physical debunking statements: 'Chilli never actually heats your mouth. Your tongue just thinks it's on fire.'"
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Even resting, you use about forty kilograms of a molecule called ATP every day."
   ],
   "avoid": [
-    "Multi-sentence introductory setups: 'Fossilized bones can last millions of years, but sometimes they hide more than just minerals.'",
-    "Abstract science narrative intros: 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
-    "Vague mystery statements lacking immediate visualization: 'Most James Webb images hold secrets.'",
-    "Passive scenario setups: 'Your car swerves off the highway right toward a steel guardrail.'"
+    "Vague filler openings that delay the fact (e.g., 'Most James Webb images hold secrets.')",
+    "Hypothetical narrative scene-setting (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
+    "Academic preambles with coordinating conjunctions (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Vague clickbait title phrasing without physical stakes ('Why Ponds Don't Freeze Solid 🤔', 'Did Scientists Find Real Dinosaur Blood? 🩸')",
+    "30+ second runtime scripts that dilute retention before the mechanical payoff is delivered."
   ],
-  "next_experiment": "A/B test the opening line format on a single car-physics script under 20 seconds: Version A uses a direct numerical rule hook ('Braking from 60 mph takes 4 times longer than from 30 mph'), while Version B uses a direct comparison question ('Could your car stop before hitting a wall at double speed?')."
+  "next_experiment": "A/B test a physics-scale topic using identical visuals: Hook A uses the quantitative paradox ('Double your car's speed and you need 4 times the stopping distance') vs. Hook B using scene-setting ('Imagine slamming your brakes at sixty miles an hour')."
 }
