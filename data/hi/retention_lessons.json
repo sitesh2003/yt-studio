@@ -1,21 +1,19 @@
 {
   "lessons": [
-    "Start scripts with immersive second-person scenarios ('Socho...') or surprising personal metaphors to push 10-second retention over 100%.",
-    "Never start with research methodology, experiment mechanics, or study setups (e.g., '1997 computer model', '6-hour nylon sleeve test'), which consistently triggers 30-40% immediate drop-offs.",
-    "Use relatable units of measurement (e.g., 'weight of 6 cars', 'lifting 3 humans') to prevent mid-video drop-off during data heavy segments.",
-    "Avoid dense, uninterrupted physics/biology explanations; multi-sentence technical dumps cause heavy audience exit between 10% and 30%.",
-    "End with an open hypothetical question to encourage rewatches and maintain strong end retention relative to similar videos."
+    "Hook with direct viewer imagination or high-contrast facts (e.g., 'Socho, tum...', inner turbines, T. rex arms lifting 3 people) to achieve over 1.0 retention at 10% and strong relative performance.",
+    "Avoid dumping heavy methodology or dense computer model history early in the script (e.g., 1997 computer model details caused up to a 36-40% retention drop in the first 12%).",
+    "Keep technical explanations anchored to concrete visual metaphors (e.g., 'turbines inside cells' held 0.76 vs. similar at the end, while abstract physics like air pressure in straws dropped to 0.19).",
+    "Deliver the core answer early rather than building prolonged setups; videos with slow-building explanations lose 20-35% of viewers between 8% and 15%.",
+    "End videos with open curiosity questions or striking takeaways to maintain higher end retention (e.g., T. rex arms and inner turbine videos both held top relative end performance above 0.65)."
   ],
   "worst_moment_types": [
-    "Detailed scientific experiment protocols and study methodology descriptions.",
-    "Chronological breakdowns of papers and historical computer modeling dates.",
-    "Dense technical jargon dumps (e.g., van der Waals forces, amorphous solids) without immediate visual framing.",
-    "Repetitive physics calculations presented as blocks of uninterrupted text."
+    "Dense technical methodology or historical computer modeling details presented in the first 15 seconds",
+    "Abstract science terms introduced without immediate relatable visual analogies",
+    "Slow preamble or delayed payoff before answering the title premise"
   ],
   "best_hook_types": [
-    "Second-person roleplay hooks that place the viewer directly into the scenario ('Socho, tum...').",
-    "Mind-bending biological/mechanical paradoxes ('Your cells contain 100 RPS turbines').",
-    "Debunking movie myths or common beliefs using simple relatable physical objects."
+    "Second-person hypothetical roleplay ('Socho, tum...')",
+    "Surprising physical facts paired with extreme scale comparisons (e.g., small arms lifting 200kg, inner microscopic turbines)"
   ],
   "studied": "2026-12-11",
   "videos": 17

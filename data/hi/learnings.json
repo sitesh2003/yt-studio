@@ -1,15 +1,16 @@
 {
-  "summary": "1. Anchor abstract science to relatable heavy objects: Top stayed videos (65-68% stayed) anchor dinosaur biology or physics directly to cars and collisions (e.g. comparing bite force to stacking 3 cars, or Apatosaurus weight to cars). 2. Strip English and Hinglish title text: Pure Devanagari Hindi titles with 1-2 transliterated English keywords and a single thematic emoji beat English titles by over 10x in view volume and 30%+ in swipe retention. 3. Hook with an instant counter-intuitive paradox in under 12 words: Winning hooks state a shocking contradictory fact immediately ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') rather than easing in with background context. 4. Cut total script duration to 15-22 seconds: Videos over 40 seconds suffered catastrophic swipe-away rates (25-37% stayed), whereas 11-16 second average watch times hit 1,300+ views. 5. Drop academic terminology like 'ATP', 'Radioactive', and 'Hydroplaning' unless translated into direct physical danger or visceral mechanical action.",
+  "summary": "1. Keep total script length under 20 seconds (10-16s average view duration); every video longer than 40 seconds collapsed under 38% stayed. 2. Anchor topics in high-stakes kinetic physics and scale comparisons (car crashes, T. rex bite force, supersonic whip) rather than microscopic biology (ATP, cellular turbines, radioactive atoms). 3. Structure titles as concise Devanagari-Hinglish questions featuring high-impact loanwords (Crash, Car, Bite) ending with a single relevant emoji. 4. Hook immediately with a visceral tactile paradox or absurd physical benchmark (e.g., '3 cars stacked on your teeth') within the first 7 words. 5. Eliminate Latin-script Hinglish or Romanized Urdu phrasing, which drove the lowest retention rates (6.7% to 37.5%).",
   "winning_hooks": [
-    "Paradoxical safety hook: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (Instant cognitive dissonance + high-stakes danger).",
-    "Extreme visual comparison hook: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।' (Converts abstract force into an instantly imaginable physical visual).",
-    "Direct personal threat metric: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।' (Immediate practical relevance to daily life)."
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "English titles and Romanized Hinglish script lines (e.g., 'Common Household Items That Contain Radioactive Materials' scored a channel-worst 6.7% stayed).",
-    "Formal documentary syntax and academic framing (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...' scored only 37.0% stayed).",
-    "Microscopic or abstract metabolic concepts ('ATP', 'कोशिकाओं के अंदर turbine') that lack everyday human-scale physical consequences.",
-    "Scripts structured to exceed 40 seconds; long-form Shorts on this channel consistently fail the feed's initial swipe test."
+    "English titles and Roman-script hooks like 'Why Your Smoke Detector Is Radioactive' / 'Kuch everyday objects mein secretly...'",
+    "Abstract microscopic biology concepts like ATP synthesis and cell turbines that lack intuitive physical scales",
+    "Slow academic framing with excessive syllables (e.g., 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
+    "Long video runtimes (>40 seconds) that dilute initial engagement and swipe-away resistance"
   ],
-  "next_experiment": "A/B test a single topic between a 'Personal Danger/Visual Scale' hook ('अगर लिफ्ट की केबल टूट जाए, तो कूदने से जान क्यों नहीं बचेगी?') versus a 'Myth-Busting Negation' hook ('लिफ्ट गिरते वक्त आखिरी सेकंड में कूदना आपको नहीं बचाएगा') kept under 20 seconds with identical Devanagari titling to see which lifts stayed_pct past the 70% distribution threshold."
+  "next_experiment": "Run an A/B test comparing a 'Counter-intuitive Paradox Hook' (e.g., 'जितना हल्का हेलमेट, उतना बड़ा खतरा?') against an 'Extreme Scale Hook' (e.g., 'सोचो, सिर पर 50 किलो का हथौड़ा गिरे...') using identical 15-second Devanagari scripts to see which pushes stayed_pct past the 70% threshold."
 }
