@@ -1,19 +1,21 @@
 {
   "lessons": [
-    "Hook with direct viewer imagination or high-contrast facts (e.g., 'Socho, tum...', inner turbines, T. rex arms lifting 3 people) to achieve over 1.0 retention at 10% and strong relative performance.",
-    "Avoid dumping heavy methodology or dense computer model history early in the script (e.g., 1997 computer model details caused up to a 36-40% retention drop in the first 12%).",
-    "Keep technical explanations anchored to concrete visual metaphors (e.g., 'turbines inside cells' held 0.76 vs. similar at the end, while abstract physics like air pressure in straws dropped to 0.19).",
-    "Deliver the core answer early rather than building prolonged setups; videos with slow-building explanations lose 20-35% of viewers between 8% and 15%.",
-    "End videos with open curiosity questions or striking takeaways to maintain higher end retention (e.g., T. rex arms and inner turbine videos both held top relative end performance above 0.65)."
+    "Start hooks by directly addressing the viewer or posing a 'Socho' (Imagine) scenario—videos using second-person perspective like 'T. rex के छोटे हाथ' (vs_start 0.40) and 'आपकी कोशिकाओं के अंदर turbine' (vs_start 0.37) achieved the highest retention at 10% (>1.08).",
+    "Avoid starting with dry historical dates or complex experimental setups; videos like Apatosaurus tail (-36.1% drop at 12%) lost viewers immediately when introducing years and computer models early on.",
+    "Deliver punchy facts upfront instead of dense technical explanations—videos like the Woodpecker skull (-40.3% drop at 9%) and Gecko (-32.9% drop at 8%) saw heavy initial drop-offs due to overly descriptive physics intros.",
+    "Maintain momentum in the middle by avoiding long walls of continuous text or repetitive data points; drops between 20-50% consistently occurred when listing multiple numbers, measurements, or extended research descriptions.",
+    "High end-retention (vs_similar_end up to 0.76) correlates strongly with strong initial retention (>1.05 at 10%), proving early viewer investment directly drives full video completion."
   ],
   "worst_moment_types": [
-    "Dense technical methodology or historical computer modeling details presented in the first 15 seconds",
-    "Abstract science terms introduced without immediate relatable visual analogies",
-    "Slow preamble or delayed payoff before answering the title premise"
+    "Introducing dates, academic studies, or technical computer modeling steps too early",
+    "Dense physics explanations delivered in a single continuous paragraph without narrative breaks",
+    "Listing multiple unit measurements and numerical estimates sequentially (e.g., tons, kilometers per hour, newtons)",
+    "Explaining abstract concepts without grounding them in a direct personal scenario or visual comparison"
   ],
   "best_hook_types": [
-    "Second-person hypothetical roleplay ('Socho, tum...')",
-    "Surprising physical facts paired with extreme scale comparisons (e.g., small arms lifting 200kg, inner microscopic turbines)"
+    "Second-person roleplay scenarios starting with 'Socho' (Imagine you are...)",
+    "Direct personal hook addressing the viewer's body or surroundings ('आपके अंदर...', 'तुम्हारी Car...')",
+    "Counter-intuitive physical comparisons anchored to familiar objects (e.g., car speeds, 3 small cars on teeth)"
   ],
   "studied": "2026-12-11",
   "videos": 17
