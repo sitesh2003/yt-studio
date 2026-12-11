@@ -554,9 +554,9 @@
   "z0CKlJTp69A": {
     "title": "You're A Baby T. rex. How Do You Survive? 🦖",
     "hook_line": "You're a baby tyrannosaur, no bigger than a small dog.",
-    "kept_at_10pct": 1.1117,
-    "kept_at_50pct": 0.48729999999999996,
-    "kept_at_end": 0.3249,
+    "kept_at_10pct": 1.1111,
+    "kept_at_50pct": 0.4899,
+    "kept_at_end": 0.3283,
     "vs_similar_start": 0.42,
     "vs_similar_end": 0.59,
     "biggest_drops": [
@@ -566,9 +566,9 @@
         "line": "You run."
       },
       {
-        "at": 0.35,
-        "lost": 0.097,
-        "line": "But your bite can't crush bone like an adult's."
+        "at": 0.28,
+        "lost": 0.096,
+        "line": "rex had long, slim legs, built for speed."
       }
     ],
     "countdown": false,
@@ -876,20 +876,20 @@
   "0vj3HkmzJdU": {
     "title": "Why Water Dances On A Very Hot Pan 💧",
     "hook_line": "A hotter pan makes water drops last longer.",
-    "kept_at_10pct": 1.3333000000000002,
-    "kept_at_50pct": 0.6,
-    "kept_at_end": 0.4,
-    "vs_similar_start": 0.52,
-    "vs_similar_end": 0.75,
+    "kept_at_10pct": 1.2083,
+    "kept_at_50pct": 0.5625,
+    "kept_at_end": 0.2917,
+    "vs_similar_start": 0.48,
+    "vs_similar_end": 0.68,
     "biggest_drops": [
       {
-        "at": 0.13,
-        "lost": 0.267,
+        "at": 0.12,
+        "lost": 0.229,
         "line": "You'd think a hotter pan would boil them away faster."
       },
       {
         "at": 0.31,
-        "lost": 0.167,
+        "lost": 0.104,
         "line": "That steam lifts the drop off the metal, on a layer about as thin as a human hair."
       }
     ],
@@ -899,21 +899,44 @@
   "UBtTlrPP4Ik": {
     "title": "Old Window Glass Isn't Slowly Flowing 🪟",
     "hook_line": "Old window glass isn't slowly flowing.",
-    "kept_at_10pct": 1.7486000000000002,
-    "kept_at_50pct": 1.0987,
-    "kept_at_end": 0.8771,
+    "kept_at_10pct": 1.6878,
+    "kept_at_50pct": 1.0417,
+    "kept_at_end": 0.8147,
     "vs_similar_start": 0.55,
     "vs_similar_end": 0.7,
     "biggest_drops": [
       {
         "at": 0.16,
-        "lost": 0.289,
+        "lost": 0.291,
         "line": "The myth says glass is a liquid that sinks over centuries, so old panes get thick at the bottom."
       },
       {
         "at": 0.38,
-        "lost": 0.076,
+        "lost": 0.075,
         "line": "Its atoms are jumbled like a liquid's, but locked in place."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-11"
+  },
+  "8hemTxsO0ug": {
+    "title": "You Use 40 kg Of This Molecule Every Day ⚡",
+    "hook_line": "Even resting, you use about forty kilograms of a molecule called ATP every day.",
+    "kept_at_10pct": 1.4,
+    "kept_at_50pct": 0.6667000000000001,
+    "kept_at_end": 0.6,
+    "vs_similar_start": 0.54,
+    "vs_similar_end": 0.91,
+    "biggest_drops": [
+      {
+        "at": 0.35,
+        "lost": 0.267,
+        "line": "Every muscle pull and every nerve signal is paid in ATP."
+      },
+      {
+        "at": 0.13,
+        "lost": 0.2,
+        "line": "But your whole body holds only about a hundred grams of it at any moment."
       }
     ],
     "countdown": false,

@@ -1,23 +1,24 @@
 {
   "lessons": [
-    "Debunk common myths or present counter-intuitive paradoxes directly in the hook (myth-busting hooks like window glass, straw mechanics, and T. rex vision yielded >1.25 start retention and top end retention).",
-    "Never repeat the hook or setup line verbatim immediately after the start (verbatim repetitions caused immediate 23% to 34% drop-offs in videos like Garlic, Potatoes, Guardrails, and Funny Bone).",
-    "Eliminate 'pause and guess' prompts and countdowns (interactive pauses led to severe drops, such as losing 15.2% of viewers during the 400 Degree Foil countdown).",
-    "Cut low-information filler setup lines and deliver immediate substance (stating obvious filler like 'They look like similar fruits' caused up to a 30% drop at 10% into the video).",
-    "Anchor scientific topics to vivid, extreme scale benchmarks (comparing Greenland shark age to US history achieved channel-leading retention of 1.85 at 10% and >1.0 at the end)."
+    "Open with a concrete, extreme scale or paradox rather than a question; videos using shocking quantitative contrasts ('This shark is older than the United States', 'You use 40 kg of ATP every day') maintained top-tier start retention (vs_similar_start 0.54-0.56) compared to generic questions like 'Why do potatoes sprout shoots...' (vs_similar_start 0.28).",
+    "Never explain scientific methodology or research history before 30%; lines describing the scientific process ('Scientists filmed three kinds of woodpecker', 'Scientists have argued about its weight for over sixty years') trigger immediate mass drop-offs of 31-34%.",
+    "Avoid elementary, obvious filler after the hook; viewers abandon rapidly when presented with basic common sense (e.g., losing 34.4% on 'Heat it, and that water turns to steam' or 30.0% on 'They look like similar fruits').",
+    "Cut interactive pauses and guessing games; explicit prompts to stop watching ('Pause and guess... three, two, one') directly account for major mid-video drop spikes (losing 15.2% in Foil and 8.3% in Maple Syrup).",
+    "Direct myth-busting works best when concise; blunt, contrarian hooks under 8 words ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw') reached 130%-168% retention at 10%, while long-winded, multi-clause myth hooks ('Garlic usually doesn't make you cry...') lost 34% immediately."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the hook or opening line",
-    "Countdowns and 'pause and guess' momentum breaks",
-    "Low-information filler phrases stating obvious observations",
-    "Slow theoretical setups before introducing the core surprise"
+    "Methodology and study setup exposition ('Scientists filmed...', 'Scientists rebuilt its jaw muscles...', 'In one study, volunteers wore...')",
+    "Pacing halts and artificial engagement prompts ('Pause and guess...', 'Pause and guess... three, two, one')",
+    "Restating the title question or repeating the mystery ('At negative fifteen degrees, why doesn't it freeze solid?', 'Why do potatoes sprout shoots from those tiny dents instead of anywhere else?')",
+    "Mundane/obvious stepping-stone facts ('Heat it, and that water turns to steam', 'They look like similar fruits', 'When maple trees wake up in spring, they pump out sap that is about ninety-eight percent water')",
+    "Early technical jargon introduction ('The nerves in your tongue carry a tiny sensor called TRPV1', 'Those little dents are actually called nodes...')"
   ],
   "best_hook_types": [
-    "Direct myth-debunking statements ('Old window glass isn't slowly flowing')",
-    "Counter-intuitive scientific paradoxes ('A hotter pan makes water drops last longer')",
-    "Vivid, high-contrast comparative scale benchmarks ('This shark is older than the United States')",
-    "Challenging widespread pop-culture assumptions ('Standing still probably wouldn't hide you from a T. rex')"
+    "Extreme historical or numerical scale paradoxes ('This shark is older than the United States', 'You use 40 kg of this molecule every day')",
+    "Short, punchy misconception denials ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Direct visual or anatomical contradictions ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "Pop-culture/trope challenges ('Standing still probably wouldn't hide you from a T. rex')"
   ],
   "studied": "2026-12-11",
-  "videos": 40
+  "videos": 41
 }
