@@ -1,42 +1,41 @@
 {
   "rules": [
-    "Ground every script in a tangible physical mechanism (e.g., pressure differentials, kinetic dissipation) rather than sensory trivia.",
-    "Limit the opening script hook to 12 words or fewer so the explainer handoff occurs before second 4.",
-    "Script the explainer section using a direct comparative scale (e.g., comparing structural force to stacked cars or jet velocity).",
-    "Ensure the mid-video prediction question contains exactly two distinct, mutually exclusive choices for the viewer to mentally test.",
-    "Keep total spoken word count between 95 and 110 words to guarantee a clean 42-second pacing without rushing handoffs.",
-    "End the script on an open physical mystery starting with 'Ever thought why...' that seamlessly connects back to the opening visual."
+    "Write the opening hook under 14 words that directly contradicts an intuitive belief or sets a lethal physical stakes baseline.",
+    "Structure the explainer around an engineered failure threshold or exact physical mechanism (e.g., vapor barriers, shear stress, pressure gradients).",
+    "Anchor scales to massive tangible units (e.g., tons of thrust, atmospheric bar, stacked locomotives) rather than abstract micro-measurements.",
+    "Present the mid-video prediction as a high-stakes binary dilemma with two distinct physical outcomes.",
+    "Keep total spoken word count strictly between 105 and 120 words to hit a crisp 45-second duration.",
+    "Ensure every script is written in English for the primary US viewer base, replacing all Hinglish/Hindi phrasing."
   ],
   "formats_now": [
-    "Everyday Mechanical Transformations: Breaking down how consumer devices rely on jet engine or industrial physics.",
-    "Structural Failure & Crash Safety: Explaining how controlled deformation or engineering grooves prevent catastrophic accidents.",
-    "Extreme Physical Survival Mechanics: Detailing the exact biological or mechanical steps that occur during extreme physical events.",
-    "Hidden Materials in Everyday Life: Uncovering invisible physical forces or trace isotopes in standard household items."
+    "Catastrophic Engineering Threshold: Dissects the exact physical breaking point that prevents vehicles or structures from failing under extreme pressure.",
+    "Sensory Illusion vs. Physics: Replaces everyday physical assumptions (e.g., suction, perceived coldness) with kinetic or thermodynamic realities.",
+    "Extreme Biomechanics: Explains how an organism withstands forces that would shatter human anatomy or standard machinery."
   ],
   "hook_shapes": [
-    "You think X keeps you safe, but it actually works by doing Y.",
-    "What happens when X moves faster than Y can react?",
-    "If you put X under Y amount of pressure, it does something counterintuitive."
+    "You don't [action X] by [perceived force Y]. [Counter-intuitive physical force] is doing the work.",
+    "At [extreme speed or pressure X], [object Y] should tear apart. Here is why it doesn't.",
+    "Think standing completely still will save you from [massive predator or hazard]? [Physical sensor X] says otherwise."
   ],
   "title_shapes": [
-    "Why [Everyday Object/System] Is Designed to [Surprising Action] 🤯",
-    "How [Vehicle/Structure] Survives [Extreme Force or Condition]",
-    "The Hidden Physics Behind [Common Failure or Phenomenon]"
+    "Why [Massive Machine/Animal] Doesn't [Catastrophic Failure] ✈️",
+    "The Hidden Engineering Behind [Common Structure or Hazard] 🤯",
+    "How [Extreme Force or Pressure] Actually Works ⚙️"
   ],
   "topic_areas": [
-    "Aviation & Airport Infrastructure Engineering",
-    "Automotive Kinetic Energy Dissipation & Braking Physics",
-    "Industrial Manufacturing & Heavy Machinery Mechanics",
-    "Structural Engineering & Extreme Load Distribution",
-    "Applied Physics of Everyday Household Electronics"
+    "Aviation aerodynamics and rapid cabin decompression physics",
+    "Fluid dynamics and hydroplaning on high-speed transit runways",
+    "Deep-earth pressure engineering and subterranean boreholes",
+    "Extreme thermal insulation and vapor barriers in everyday phenomena",
+    "Prehistoric kinetic force and biomechanical load limits"
   ],
   "stop_doing": [
-    "Framing dinosaur mechanics purely around hypothetical race scenarios instead of concrete physical force comparisons.",
-    "Using abstract biological questions without a clear visual mechanical anchor.",
-    "Writing opening hooks longer than 15 words that delay the first handoff past 5 seconds."
+    "Publishing titles and scripts in Hindi or Hinglish, which disconnects from the core US curiosity market.",
+    "Micro-biochemistry topics (e.g., ATP synthesis, intracellular motors) that suffer steep retention drops.",
+    "Vague sensory trivia that lacks physical jeopardy or engineering mechanisms."
   ],
-  "target_seconds": 44,
-  "experiment": "Test framing the mid-video question around a quantitative threshold (e.g., 'Will it withstand 100 psi or 1,000 psi?') versus a binary physical outcome, measuring if stayed_pct increases by at least 5 percentage points.",
+  "target_seconds": 45,
+  "experiment": "Produce half the week's scripts centered on catastrophic mechanical limits (e.g., jet engine stalls, explosive decompression) versus natural physics puzzles, measuring success by whether mechanical limits achieve >50% average view percentage and >55% stayed-to-watch rate.",
   "facts": {
     "median_seconds_top20": 74.0,
     "median_seconds_rest": 57.0,
@@ -44,8 +43,20 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 67.0
   },
-  "studied": "2026-12-04T17:59:19",
+  "studied": "2026-12-11T02:36:44",
   "history": [
+    {
+      "studied": "2026-12-04T17:59:19",
+      "rules": [
+        "Ground every script in a tangible physical mechanism (e.g., pressure differentials, kinetic dissipation) rather than sensory trivia.",
+        "Limit the opening script hook to 12 words or fewer so the explainer handoff occurs before second 4.",
+        "Script the explainer section using a direct comparative scale (e.g., comparing structural force to stacked cars or jet velocity).",
+        "Ensure the mid-video prediction question contains exactly two distinct, mutually exclusive choices for the viewer to mentally test.",
+        "Keep total spoken word count between 95 and 110 words to guarantee a clean 42-second pacing without rushing handoffs.",
+        "End the script on an open physical mystery starting with 'Ever thought why...' that seamlessly connects back to the opening visual."
+      ],
+      "target_seconds": 44
+    },
     {
       "studied": "2026-11-28T17:33:30",
       "rules": [

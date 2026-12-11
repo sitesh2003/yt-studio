@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Use immersive 'Socho, tum...' (Imagine you are...) hooks: Videos using second-person roleplay scenarios reached the highest 10% retention (up to 1.113) and end retention (up to 21.4%).",
-    "Avoid starting scripts with dates, history, or study citations: Referencing historical paper dates (e.g., '1997 में एक computer model...') caused severe mid-intro drops of 36.1%.",
-    "Avoid cold technical debunking in the opening line: Flatly stating a myth is wrong without an engaging premise (e.g., Woodpecker skull video) lost over 40% of viewers in the first 9 seconds.",
-    "Frame complex physical concepts with familiar real-world comparisons: Videos contrasting scientific scale with everyday objects (like comparing T. rex weight to cars) maintained the highest 50% retention rates (~40-49%).",
-    "Keep dinosaur/animal content focused on direct survival/power questions: Dinosaur trivia framed around actionable survival or physical feats consistently outperformed general physics facts against similar YouTube Shorts (vs_similar_end up to 0.68)."
+    "Start scripts with immersive second-person scenarios ('Socho...') or surprising personal metaphors to push 10-second retention over 100%.",
+    "Never start with research methodology, experiment mechanics, or study setups (e.g., '1997 computer model', '6-hour nylon sleeve test'), which consistently triggers 30-40% immediate drop-offs.",
+    "Use relatable units of measurement (e.g., 'weight of 6 cars', 'lifting 3 humans') to prevent mid-video drop-off during data heavy segments.",
+    "Avoid dense, uninterrupted physics/biology explanations; multi-sentence technical dumps cause heavy audience exit between 10% and 30%.",
+    "End with an open hypothetical question to encourage rewatches and maintain strong end retention relative to similar videos."
   ],
   "worst_moment_types": [
-    "Citing specific historical dates, study years, or academic models early in the script",
-    "Abrupt technical explanations delivered immediately after a statement without scenario setup",
-    "Overly wordy upfront hooks that state dry facts rather than posing a direct challenge or scene"
+    "Detailed scientific experiment protocols and study methodology descriptions.",
+    "Chronological breakdowns of papers and historical computer modeling dates.",
+    "Dense technical jargon dumps (e.g., van der Waals forces, amorphous solids) without immediate visual framing.",
+    "Repetitive physics calculations presented as blocks of uninterrupted text."
   ],
   "best_hook_types": [
-    "Second-person roleplay hooks starting with 'Socho, tum...' ('Imagine you are...')",
-    "Surprising physical power or speed comparisons involving familiar objects (e.g., cars, dogs)",
-    "Direct mystery/question hooks about iconic creatures (e.g., T. rex arms, T. rex vision limits)"
+    "Second-person roleplay hooks that place the viewer directly into the scenario ('Socho, tum...').",
+    "Mind-bending biological/mechanical paradoxes ('Your cells contain 100 RPS turbines').",
+    "Debunking movie myths or common beliefs using simple relatable physical objects."
   ],
-  "studied": "2026-12-10",
-  "videos": 16
+  "studied": "2026-12-11",
+  "videos": 17
 }
