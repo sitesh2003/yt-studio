@@ -1,24 +1,18 @@
 {
-  "summary": [
-    "Focus topics exclusively on kinetic physics (braking distance, car crumpling) and dinosaur scale comparisons, which hold 52-60% stayed rates compared to passive astronomy and biology which drop below 44%.",
-    "Format titles with concrete numerical multipliers ('4x Braking Distance', '40 kg Of This Molecule', 'Doubles Your Braking') paired with a single relevant object emoji (🚗, 🦖, 🦕), cutting generic reaction emojis like 🤯 and 🤔 entirely.",
-    "Open the first sentence with an immediate quantifiable paradox or rule under 15 words rather than narrative setup or second-person scene-setting.",
-    "Use a two-beat hook cadence: state a sharp counterintuitive claim in clause one, then snap it shut with an ultra-short second sentence ('The real T. rex probably couldn't run. Not even a jog.').",
-    "Cap script pacing to land between 14 and 20 seconds total run time; every scripted video extending beyond 30 seconds suffered swipe-away rates above 55%."
-  ],
+  "summary": "1. Frame the first sentence around a concrete visual comparison or specific shock stat (e.g., 'three small cars stacked on teeth', 'forty kilograms of ATP') rather than vague narrative setups. 2. Ensure title and hook share identical keywords so the viewer instantly gets what was promised without context switching. 3. Focus topic strategy heavily on Dinosaur performance science and Everyday Driver Physics, which consistently break 53-60% stayed rates. 4. Eliminate academic background chatter ('Pluto seemed like...') and deliver the main counter-intuitive assertion in the first 8 words. 5. Use direct second-person immersion ('You are a baby tyrannosaur') to reduce initial swipe-away rates compared to passive third-person reporting.",
   "winning_hooks": [
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "The real T. rex probably couldn't run. Not even a jog.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
     "How many family cars would it take to balance one Apatosaurus?",
-    "Even resting, you use about forty kilograms of a molecule called ATP every day."
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Vague filler openings that delay the fact (e.g., 'Most James Webb images hold secrets.')",
-    "Hypothetical narrative scene-setting (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
-    "Academic preambles with coordinating conjunctions (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Vague clickbait title phrasing without physical stakes ('Why Ponds Don't Freeze Solid 🤔', 'Did Scientists Find Real Dinosaur Blood? 🩸')",
-    "30+ second runtime scripts that dilute retention before the mechanical payoff is delivered."
+    "Vague mystery setup sentences like 'Most James Webb images hold secrets' or 'hide more than just minerals'.",
+    "Academic background preambles ('Pluto seemed like our solar system's edge, yet astronomers...').",
+    "Hypothetical scenario intros before state-facts ('Your car swerves off the highway right toward a steel guardrail').",
+    "Niche astronomy news topics which average under 35% stayed_pct on this channel.",
+    "Titles that do not match the immediate first line of the transcript."
   ],
-  "next_experiment": "A/B test a physics-scale topic using identical visuals: Hook A uses the quantitative paradox ('Double your car's speed and you need 4 times the stopping distance') vs. Hook B using scene-setting ('Imagine slamming your brakes at sixty miles an hour')."
+  "next_experiment": "A/B test Direct Comparative Punchline Hook vs Narrative Scenario Hook on identical Everyday Physics topics (e.g., Test 'A frozen lake insulates water below like a thick blanket' vs 'Imagine walking onto a frozen backyard pond at -15 degrees')."
 }

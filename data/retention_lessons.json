@@ -1,23 +1,22 @@
 {
   "lessons": [
-    "Open with a bold, provocative fact or paradox rather than an everyday scenario or rhetorical question (Shark, Glass, and Pan achieved 10% retention > 1.30 and vs_start > 0.50, whereas mundane setups like Crumple Zones and Wet Roads scored vs_start <= 0.21).",
-    "Never use interactive pauses, countdowns, or 'pause and guess' prompts (Maple Syrup lost 8.3% and 400 Degree Foil lost 15.2% precisely on the pause/guess lines).",
-    "Do not follow the hook with restatements, filler, or historical buildup (Garlic lost 34.0%, Apatosaurus lost 34.0%, and Fruit Float lost 30.0% immediately after the hook on filler or background debate).",
-    "Avoid dense technical jargon early in the explanation (viewers dropped heavily on lines introducing terms like 'bromelain' at -13.6%, 'TRPV1' at -29.7%, and 'intracellular gas spaces' at -6.7%).",
-    "Early hook performance dictates end retention; weak starts do not recover (every video with vs_similar_start < 0.30 ended with <= 0.12 retention, while start > 0.50 consistently held > 0.27)."
+    "Debunk common myths or present counter-intuitive paradoxes directly in the hook (myth-busting hooks like window glass, straw mechanics, and T. rex vision yielded >1.25 start retention and top end retention).",
+    "Never repeat the hook or setup line verbatim immediately after the start (verbatim repetitions caused immediate 23% to 34% drop-offs in videos like Garlic, Potatoes, Guardrails, and Funny Bone).",
+    "Eliminate 'pause and guess' prompts and countdowns (interactive pauses led to severe drops, such as losing 15.2% of viewers during the 400 Degree Foil countdown).",
+    "Cut low-information filler setup lines and deliver immediate substance (stating obvious filler like 'They look like similar fruits' caused up to a 30% drop at 10% into the video).",
+    "Anchor scientific topics to vivid, extreme scale benchmarks (comparing Greenland shark age to US history achieved channel-leading retention of 1.85 at 10% and >1.0 at the end)."
   ],
   "worst_moment_types": [
-    "Interactive prompts and countdowns (e.g., 'Pause and guess... three, two, one')",
-    "Restating the title as a rhetorical question right after the start",
-    "Slow historical or scientific meta-context (e.g., 'Scientists have argued about this for sixty years')",
-    "Dense textbook terminology and dry microscopic jargon delivered too quickly",
-    "Empty transition sentences that state the obvious (e.g., 'They look like similar fruits')"
+    "Verbatim repetition of the hook or opening line",
+    "Countdowns and 'pause and guess' momentum breaks",
+    "Low-information filler phrases stating obvious observations",
+    "Slow theoretical setups before introducing the core surprise"
   ],
   "best_hook_types": [
-    "Direct counter-intuitive statements that challenge baseline assumptions (e.g., 'A hotter pan makes water drops last longer', 'You don't suck a drink up a straw')",
-    "Absurd, vivid historical or scale comparisons (e.g., 'This shark is older than the United States')",
-    "Stark visual contrasts between familiar objects (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "Flat, confident debunking of universal assumptions (e.g., 'Old window glass isn't slowly flowing')"
+    "Direct myth-debunking statements ('Old window glass isn't slowly flowing')",
+    "Counter-intuitive scientific paradoxes ('A hotter pan makes water drops last longer')",
+    "Vivid, high-contrast comparative scale benchmarks ('This shark is older than the United States')",
+    "Challenging widespread pop-culture assumptions ('Standing still probably wouldn't hide you from a T. rex')"
   ],
   "studied": "2026-12-11",
   "videos": 40
