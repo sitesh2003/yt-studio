@@ -1,18 +1,17 @@
 {
-  "summary": "1. Replace abstract preambles with immediate quantitative comparisons or direct physical paradoxes in under 14 words (e.g., car weights, multipliers, exact speeds). 2. Anchor topics strictly to high-leverage visceral domains—prehistoric megafauna (T. rex, Apatosaurus) and real-world vehicle physics (crumple zones, braking distance)—while dropping niche space and microscopic topics. 3. Format titles as direct, testable challenge questions ('Could X beat Y?') or explicit cause-and-effect paradoxes ('Why Double Speed Means 4x Braking Distance') rather than passive news announcements. 4. Match the first sentence verbatim to the core premise of the title without introductory throat-clearing like 'Pluto seemed like...' or 'Most images hold secrets...'. 5. Keep target video length strictly under 25 seconds; all videos with stayed_pct > 54% maintain average view durations between 14 and 21 seconds.",
+  "summary": "1. Replace passive scene-setting hooks with instantaneous physical comparisons or visceral counter-intuitions within the first 8 words. 2. Anchor abstract numbers to everyday objects (e.g., 'three small cars stacked', 'needs four times as far to stop') rather than vague statements like 'hold secrets' or 'investigating evidence'. 3. Target dinosaur biomechanics and tangible car physics, completely eliminating space news and static infrastructure topics which consistently sit under 35% stayed. 4. Frame titles as direct limit-testing questions ('Could A...?', 'How Many...?') instead of sensationalized curiosity-gap headlines with '🤯' emojis. 5. Keep script pacing tight to deliver the payoff within 15–20 seconds; longer 30+ second scripts suffered massive swiping drops.",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "Even resting, you use about forty kilograms of a molecule called ATP every day.",
-    "The real T. rex probably couldn't run. Not even a jog."
+    "Comparative scale hooks: 'One T. rex bite pressed down like three small cars stacked on its teeth.'",
+    "Direct physical rule hooks: 'Drive twice as fast, and your car needs four times as far to stop.'",
+    "Challenging question hooks: 'How many family cars would it take to balance one Apatosaurus?'",
+    "Bold paradox hooks: 'A car that folds up in a crash keeps you safer than one that doesn't.'"
   ],
   "avoid": [
-    "Vague mystery lead-ins with zero immediate metric (e.g., 'Most James Webb images hold secrets.')",
-    "Slow narrative runway or historical scene-setting (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Hypothetical sensory immersion scripts that don't reveal a paradox (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
-    "Academic news headlines with exploding head emojis (e.g., 'Why Scientists Missed an Outer Kuiper Belt 🤯')",
-    "Videos with scripts requiring >32 seconds runtime; these consistently drop stayed_pct to the 24–44% floor."
+    "Slow narrative wind-ups: 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that...'",
+    "Vague mystery claims: 'Most James Webb images hold secrets.'",
+    "Hypothetical narrative roleplay: 'Your car swerves off the highway right toward a steel guardrail.'",
+    "Topics centered on astronomy/space and highway hardware, which drop stayed rates to 24–30%",
+    "Titles relying on shock emojis ('🤯') instead of clear subject matter and dinosaur/car emojis"
   ],
-  "next_experiment": "A/B test a physics-counterintuitive topic by running identical visuals with two audio hooks: Version A (Quantified Direct Paradox: 'A 60 mph crash hits with four times the energy of a 30 mph crash.') vs Version B (Situational Question: 'Ever wonder what actually happens when your car crashes at highway speeds?'). Measure stayed_pct at the 1,000-view evaluation mark."
+  "next_experiment": "A/B test the opening hook on a single 18-second car physics script: Arm A uses an immediate quantitative metric ('At 60 mph, your car takes 180 feet to stop—here is why doubling your speed multiplies that by four'), Arm B uses an open mystery question ('Why does hitting the brakes twice as fast not stop your car in double the distance?')."
 }
