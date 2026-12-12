@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Start hooks by directly addressing the viewer or posing a 'Socho' (Imagine) scenario—videos using second-person perspective like 'T. rex के छोटे हाथ' (vs_start 0.40) and 'आपकी कोशिकाओं के अंदर turbine' (vs_start 0.37) achieved the highest retention at 10% (>1.08).",
-    "Avoid starting with dry historical dates or complex experimental setups; videos like Apatosaurus tail (-36.1% drop at 12%) lost viewers immediately when introducing years and computer models early on.",
-    "Deliver punchy facts upfront instead of dense technical explanations—videos like the Woodpecker skull (-40.3% drop at 9%) and Gecko (-32.9% drop at 8%) saw heavy initial drop-offs due to overly descriptive physics intros.",
-    "Maintain momentum in the middle by avoiding long walls of continuous text or repetitive data points; drops between 20-50% consistently occurred when listing multiple numbers, measurements, or extended research descriptions.",
-    "High end-retention (vs_similar_end up to 0.76) correlates strongly with strong initial retention (>1.05 at 10%), proving early viewer investment directly drives full video completion."
+    "Use second-person immersive framing ('सोचो, तुम...') over direct statements; videos starting with 'सोचो...' consistently scored the highest retention at 10% (up to 1.11) and beat similar videos at the start (0.26–0.40 vs similar start).",
+    "Never open with flat debunking statements or dry facts without personal framing; the only two videos to fall below 1.0 at 10% were flat statements (Woodpecker at 0.8986, Gecko at 0.8658).",
+    "Delay or eliminate methodology and study citations at the 8–15% mark; introducing experimental setups (e.g., '1997 computer model', 'high-speed camera film', 'nylon sleeves experiment') triggered massive drops of 31% to 40% immediately.",
+    "Frame comparisons around tangible, large-scale benchmarks (cars, body sizes); videos using car/dinosaur comparisons maintained 35%–49% retention at 50%, whereas abstract physics/chemistry topics dropped to ~18%–25%.",
+    "Countdown impact cannot be evaluated: not enough data (countdown was False for all 17 videos)."
   ],
   "worst_moment_types": [
-    "Introducing dates, academic studies, or technical computer modeling steps too early",
-    "Dense physics explanations delivered in a single continuous paragraph without narrative breaks",
-    "Listing multiple unit measurements and numerical estimates sequentially (e.g., tons, kilometers per hour, newtons)",
-    "Explaining abstract concepts without grounding them in a direct personal scenario or visual comparison"
+    "Immediate citation of scientific experiments, years, or methodologies right after the hook (e.g., '1997 में computer model', 'scientists ने high-speed camera से film किया' caused 31%–40% drops around 9–14%)",
+    "Dense numerical units and technical jargon mid-script (e.g., introducing '34,500 newton' or atmospheric pressure units caused drops of 22%–23%)",
+    "Microscopic or molecular-level breakdowns introduced too early before establishing stakes (e.g., van der Waals forces, starch foam mechanics)"
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios starting with 'Socho' (Imagine you are...)",
-    "Direct personal hook addressing the viewer's body or surroundings ('आपके अंदर...', 'तुम्हारी Car...')",
-    "Counter-intuitive physical comparisons anchored to familiar objects (e.g., car speeds, 3 small cars on teeth)"
+    "Second-person roleplay scenarios ('सोचो, तुम एक baby tyrannosaur हो...', 'सोचो, T. rex के सामने...') driving 1.05–1.11 kept-at-10% and top vs-similar-start ranks",
+    "Visceral internal-body mechanical analogies ('आपकी कोशिकाओं के अंदर एक turbine हर सेकंड सौ बार घूम रहा है' yielding 1.08 kept-at-10% and 0.37 vs-similar-start)",
+    "Extreme relatable contrast questions involving everyday scale ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?', yielding 49% retention at 50%)"
   ],
-  "studied": "2026-12-11",
+  "studied": "2026-12-12",
   "videos": 17
 }

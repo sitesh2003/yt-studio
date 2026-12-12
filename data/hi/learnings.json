@@ -1,15 +1,16 @@
 {
-  "summary": "1. High-stayed Shorts (>65%) use visceral physical stakes with everyday anchors (cars, crashes, teeth) rather than abstract micro-science (ATP, molecules, cells). 2. Top-performing hooks immediately front-load a counter-intuitive paradox in pure conversational Hindi, avoiding slow world-building setup lines like 'Movies में...' or Romanized Hinglish. 3. English titles and academic jargon ('Hydroplaning', 'Radioactive') cratered swipe retention below 38%, while clear Devanagari question/paradox titles crossed 65% retention. 4. Videos longer than 40 seconds uniformly crashed in the feed (<38% stayed, <75 views); sweet-spot videos are paced tightly around 15 to 25 seconds with AVDs of 14-16s. 5. Concrete physical scaling (e.g., '3 cars stacked on your teeth', 'double the braking distance') anchors viewer curiosity within the first 1.5 seconds far better than open narrative roleplay ('Imagine you are a baby dinosaur').",
+  "summary": "1. Replace micro/abstract science (ATP, cellular turbines, radiation) with high-stakes, visceral physics and mechanical topics (car crashes, braking, dinosaur bite force). 2. Eliminate Romanized Hinglish/English titles entirely; top performers strictly use Devanagari script mixed with familiar English loanwords (Car, Crash, Bite, T. rex). 3. Ground opening hooks in tangible, extreme scale comparisons (e.g., '3 cars stacked on your teeth') within the first 5 words rather than slow scene setups ('सोचो, तुम...'). 4. Structure titles as direct, practical curiosity questions ending in an emoji ('...क्यों ज़रूरी है? 🚗', '...दोगुनी दूरी क्यों लगती है? 🌧️') rather than flat trivia statements. 5. Keep duration tightly constrained to 15–25 seconds of visual explanation, abandoning standard 40s+ formats which suffered swipe-away rates above 60%.",
   "winning_hooks": [
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
   ],
   "avoid": [
-    "English titles and Romanized Hinglish script hooks (e.g., 'Tumhare ghar ke smoke detector ke andar...') which plummeted retention down to 6.7%-37.5%.",
-    "Molecular biology and invisible microscopic mechanisms (ATP synthesis, cellular turbines) that lack immediate physical relevance.",
-    "Script durations exceeding 40 seconds; these consistently stalled under 100 total views regardless of topic.",
-    "Academic or documentary framing ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां मिली हैं') instead of direct consumer-facing statements."
+    "Romanized English/Hinglish copy ('Tumhare ghar ke smoke detector...', 'Why Your Smoke Detector Is Radioactive')",
+    "Abstract cellular biology or microscopic concepts ('ATP', 'कोशिकाओं के अंदर turbine')",
+    "Slow, academic introductory questions ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
+    "40+ second video runtimes before reaching the core answer (which caused stayed_pct to crater to 25-37%)"
   ],
-  "next_experiment": "Run an A/B Hook Test on a high-performing physics topic: Version A uses the proven counter-intuitive paradox hook ('हवाई जहाज़ के टायर लैंडिंग पर फटते क्यों नहीं हैं?'), while Version B uses the visceral physical scale hook ('सोचो, 300 km/h पर ज़मीन छूते ही पूरा प्लेन सिर्फ 2 रबर के टायरों पर टिकता है'), keeping both videos strictly under 25 seconds with Devanagari titles."
+  "next_experiment": "A/B test the first 3 seconds of a single topic (e.g., Braking physics) comparing an 'Extreme Visceral Metaphor' hook ('अगर आपकी कार 100 पर है, तो ब्रेक दबाने पर भी...') against a 'Question-Only' hook ('गीली सड़क पर कार फिसलती क्यों है?'), measuring whether stayed_pct crosses the 70% algorithmic unlock threshold."
 }
