@@ -1,23 +1,21 @@
 {
   "lessons": [
-    "Open with a shocking juxtaposition or high-stakes historical/scale comparison (e.g., Greenland shark older than the US, 40 kg ATP daily) rather than common scenarios or rhetorical questions.",
-    "Eliminate 'pause and guess' prompts and countdowns; prompts like 'Pause and guess... three, two, one' consistently cause sharp retention drops (e.g., losing 8-15% mid-video).",
-    "Avoid academic and study-setup exposition right after the hook (e.g., 'volunteers wore nylon sleeves', 'scientists filmed three kinds'); jumping directly into methodology triggers 27-34% drops between 10% and 15% duration.",
-    "Do not open with self-evident driving/safety advice or mundane observations (e.g., wet roads doubling braking, folding cars keep you safe); these score lowest against similar Shorts (0.18-0.21 vs_similar_start).",
-    "Cut conversational filler and redundant restatements immediately following the hook (e.g., 'They look like similar fruits' caused a 30% drop; 'Both cars hit the wall' caused a 21% drop)."
+    "Open with a high-contrast paradox or bold quantitative counter-claim; videos with immediate counter-intuitive hooks averaged over 1.2x retention at 10% and scored highest vs_similar_start (e.g., 'This shark is older than the United States' at 1.85, 'Even resting, you use about forty kilograms...' at 1.40).",
+    "Eliminate immediate methodology setup and backstory in lines 2-3; 75%+ of largest audience drops occur between 8% and 16% progress when transitioning from hook to slow scientific background (e.g., drops of 0.30 to 0.34 in 'Why Fruits Float In Water' and 'Why Garlic Doesn't Make You Cry').",
+    "Avoid interactive delays like 'Pause and guess' or countdowns; 'Why Maple Syrup Takes 40 Gallons' suffered a secondary drop at 52% directly on 'Pause and guess...', and countdown videos showed below-average baseline retention.",
+    "Do not repeat phrasing or state the obvious setup line right after the hook; 'You Don't Suck Drinks Up A Straw' logged its secondary drop on an exact phrase repetition, and weak descriptive second lines (e.g., 'They look like similar fruits' losing 30%) trigger immediate abandonment.",
+    "Maintain high pacing into technical reveals; top-end performers (T. rex vision, Kuiper Belt, Greenland Shark, ATP) maintain above 0.50 end retention and >0.80 vs_similar_end by immediately layering rapid facts without pausing to explain basic mechanics."
   ],
   "worst_moment_types": [
-    "Interactive pauses and countdowns (e.g., 'Pause and guess...', 'three, two, one')",
-    "Early methodology and experiment setup descriptions (e.g., mentioning volunteers, cameras, or historical debates)",
-    "Immediate technical jargon dumps without narrative buildup (e.g., naming receptors like TRPV1 or enzymes)",
-    "Redundant filler statements immediately following the hook line",
-    "Rhetorical closing questions and sign-off lines before the loop resets"
+    "Immediate pivot to slow procedural or historical context between 10% and 15% (e.g., mentioning volunteers wearing sleeves, 60 years of debate, or lab testing setups)",
+    "Engagement friction prompts like countdowns or 'pause and guess' lines",
+    "Repeated text or filler clarification lines following a strong premise (e.g., 'They look like similar fruits')",
+    "Complex technical jargon introduced before tension is established (e.g., intracellular gas spaces, TPRV1 sensors)"
   ],
   "best_hook_types": [
-    "Absurd physical scales or surprising concrete numbers (e.g., 40 kg of ATP used daily, shark older than the USA)",
-    "Counter-intuitive visual paradoxes (e.g., bluefin tuna meat looking like red beef while cod is white)",
-    "Direct subversion of common physical assumptions (e.g., 'You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
-    "Dinosaur capability hypotheticals and pop-culture myth tests (e.g., standing still against a T. rex, T. rex outrunning a car)"
+    "Extreme, quantifiable perspective shifts (e.g., 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
+    "Direct subversion of common physical experience (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "High visual contrast comparisons (e.g., tuna meat looking like red beef while cod is pure white)"
   ],
   "studied": "2026-12-12",
   "videos": 41
