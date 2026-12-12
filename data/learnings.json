@@ -1,18 +1,16 @@
 {
-  "summary": "1. Cap video duration strictly between 15 and 22 seconds; every video over 30 seconds fell into the bottom third with stayed rates under 45%. 2. Prioritize visceral dinosaur mechanics and everyday kinetic physics over space, astronomy, and cellular biology. 3. Hook the viewer in under 14 words using an immediate physical metric or counter-intuitive comparison (e.g., cars stacked, running speed) rather than scene-setting. 4. Structure titles as concise direct-challenge questions or punchy cause-and-effect rules under 8 words ending with a single emoji. 5. Never open with background context or passive discovery phrasing ('scientists found', 'astronomers are investigating'); state the claim as an indisputable, active shock.",
+  "summary": "1. Keep total video duration strictly between 15 and 22 seconds; every video exceeding 30 seconds tanked below 500 views and sub-45% stayed rate. 2. Drop all throat-clearing exposition and start the first sentence with an immediate, high-contrast metric or direct contradiction within the first six words. 3. Anchor scientific scale to concrete, everyday physical objects (e.g., family cars, bicycles, small dogs) rather than abstract cosmic or geological concepts. 4. Format titles as direct, testable comparative questions ('Could X do Y?', 'Why X Means Y') and ditch vague documentary teasers ending in '🤯'. 5. Double down on the proven high-reach topic pillar: prehistoric fauna benchmarked against modern mechanical physics (T. rex/sauropods vs. cars and braking).",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth."
+    "One T. rex bite pressed down like three small cars stacked on its teeth. (Concrete physical weight comparison)",
+    "Drive twice as fast, and your car needs four times as far to stop. (Instant numerical paradox)",
+    "The real T. rex probably couldn't run. Not even a jog. (Immediate myth teardown in under 10 words)",
+    "A car that folds up in a crash keeps you safer than one that doesn't. (Direct counterintuitive safety mechanism)"
   ],
   "avoid": [
-    "Multi-clause preambles longer than 15 words before the core conflict (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Abstract, non-tactile astronomy and space topics (James Webb, Kuiper Belt) which stalled below 550 views and <45% stayed",
-    "Scripts extending past 30 seconds (standard length_arm), which correlate with immediate viewer drop-off",
-    "Vague, low-stakes tease hooks like 'Most James Webb images hold secrets' or 'Fossilized bones can last millions of years, but...'",
-    "Titles that bury the subject under explanatory phrasing instead of direct, high-contrast claims"
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence... (Multi-clause academic windup)",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals. (Slow documentary-style stage setting)",
+    "Your car swerves off the highway right toward a steel guardrail. (Hypothetical roleplay scenario that delays the educational payoff)",
+    "Most James Webb images hold secrets. (Vague, low-stakes clickbait assertion)"
   ],
-  "next_experiment": "Produce two versions of the same dinosaur physics script with identical audio: Version A cut to 16 seconds (fast pacing, visual cuts every 1.5s) vs Version B at 32 seconds (slower pacing with additional explanation) to test if pacing/length alone shifts stayed_pct past the 60% algorithmic breakout threshold."
+  "next_experiment": "A/B test an identical 18-second car physics script using Hook A (Immediate Contradiction: 'Hitting a wall at 60 mph hits your body with the force of dropping off a ten-story roof.') versus Hook B (Scenario Setup: 'Imagine what happens to your organs when your car hits a solid wall at 60 mph.') to isolate whether direct quantitative shock outperforms hypothetical narrative hooks in the first 2 seconds."
 }

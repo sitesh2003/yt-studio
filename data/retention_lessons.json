@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Open with a high-contrast paradox or bold quantitative counter-claim; videos with immediate counter-intuitive hooks averaged over 1.2x retention at 10% and scored highest vs_similar_start (e.g., 'This shark is older than the United States' at 1.85, 'Even resting, you use about forty kilograms...' at 1.40).",
-    "Eliminate immediate methodology setup and backstory in lines 2-3; 75%+ of largest audience drops occur between 8% and 16% progress when transitioning from hook to slow scientific background (e.g., drops of 0.30 to 0.34 in 'Why Fruits Float In Water' and 'Why Garlic Doesn't Make You Cry').",
-    "Avoid interactive delays like 'Pause and guess' or countdowns; 'Why Maple Syrup Takes 40 Gallons' suffered a secondary drop at 52% directly on 'Pause and guess...', and countdown videos showed below-average baseline retention.",
-    "Do not repeat phrasing or state the obvious setup line right after the hook; 'You Don't Suck Drinks Up A Straw' logged its secondary drop on an exact phrase repetition, and weak descriptive second lines (e.g., 'They look like similar fruits' losing 30%) trigger immediate abandonment.",
-    "Maintain high pacing into technical reveals; top-end performers (T. rex vision, Kuiper Belt, Greenland Shark, ATP) maintain above 0.50 end retention and >0.80 vs_similar_end by immediately layering rapid facts without pausing to explain basic mechanics."
+    "Lead with a bold counter-intuitive fact or direct myth debunk rather than an open question; videos stating a surprising claim (e.g., 'This shark is older than the United States', 'Old window glass isn't slowly flowing') achieved the highest starts (vs_similar_start 0.53-0.57) and retention above 1.4 at 10%.",
+    "Never use 'pause and guess' or countdown stalls; scripts featuring 'Pause and guess' (Maple Syrup, 400 Degree Foil) triggered sharp mid-video drops of up to 15.2% of viewers.",
+    "Do not pivot to study setups, historical debate, or scientific methodology in the first 15%; lines mentioning 'Scientists filmed...', 'In one study, volunteers wore...', or 'Scientists have argued...' caused immediate 27% to 34% drop-offs.",
+    "Avoid common driving safety and everyday physical sensation topics; videos on car crumple zones, rain braking, funny bone shocks, and legs falling asleep consistently underperformed (vs_similar_start 0.18-0.24, final retention < 0.09).",
+    "Deliver immediate payoffs instead of generic bridge lines; generic filler following the hook (e.g., 'They look like similar fruits', 'They are not just there to look cool') lost 30%+ of the audience by 13% duration."
   ],
   "worst_moment_types": [
-    "Immediate pivot to slow procedural or historical context between 10% and 15% (e.g., mentioning volunteers wearing sleeves, 60 years of debate, or lab testing setups)",
-    "Engagement friction prompts like countdowns or 'pause and guess' lines",
-    "Repeated text or filler clarification lines following a strong premise (e.g., 'They look like similar fruits')",
-    "Complex technical jargon introduced before tension is established (e.g., intracellular gas spaces, TPRV1 sensors)"
+    "Study and methodology disclosures in the opening 10-20% (e.g., 'In one study, volunteers wore...', 'Scientists filmed three kinds of woodpecker')",
+    "Interactive prompts and pauses (e.g., 'Pause and guess... three, two, one')",
+    "Rhetorical restatements and questions immediately following the hook (e.g., 'Why do potatoes sprout shoots...', 'At negative fifteen degrees, why doesn't it freeze solid?')",
+    "Repeated or redundant phrasing (e.g., repeated lines about air pressure in the straw video causing consecutive drops)"
   ],
   "best_hook_types": [
-    "Extreme, quantifiable perspective shifts (e.g., 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
-    "Direct subversion of common physical experience (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "High visual contrast comparisons (e.g., tuna meat looking like red beef while cod is pure white)"
+    "Extreme comparative scale or temporal claims (e.g., 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
+    "Direct, definitive myth contradictions (e.g., 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Direct subversion of common knowledge or sensory expectations (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
   ],
   "studied": "2026-12-12",
   "videos": 41
