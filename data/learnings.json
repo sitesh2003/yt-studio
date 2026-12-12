@@ -1,16 +1,16 @@
 {
-  "summary": "1. Keep total video duration strictly between 15 and 22 seconds; every video exceeding 30 seconds tanked below 500 views and sub-45% stayed rate. 2. Drop all throat-clearing exposition and start the first sentence with an immediate, high-contrast metric or direct contradiction within the first six words. 3. Anchor scientific scale to concrete, everyday physical objects (e.g., family cars, bicycles, small dogs) rather than abstract cosmic or geological concepts. 4. Format titles as direct, testable comparative questions ('Could X do Y?', 'Why X Means Y') and ditch vague documentary teasers ending in '🤯'. 5. Double down on the proven high-reach topic pillar: prehistoric fauna benchmarked against modern mechanical physics (T. rex/sauropods vs. cars and braking).",
+  "summary": "1. Ground abstract science in visceral physical anchors—the highest-performing videos pair dinosaurs with modern cars, stopping distances, or stackable weights rather than abstract concepts. 2. State the metric or paradox in the first 7 words of the hook (e.g., 'Drive twice as fast...', 'One T. rex bite pressed down like three small cars...') rather than setting a scene. 3. Strip introductory throat-clearing and dependent clauses; hooks beginning with vague narrative scene-setting ('Most James Webb images hold secrets', 'Pluto seemed like...') consistently hit bottom-tier retention (<44% stayed). 4. Use counter-intuitive mechanical claims or direct comparison titles with everyday units over passive science news headlines. 5. Keep runtime under 25 seconds; bottom-third retention clustered heavily on videos extending beyond 30 seconds with 14–19s average view durations.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth. (Concrete physical weight comparison)",
-    "Drive twice as fast, and your car needs four times as far to stop. (Instant numerical paradox)",
-    "The real T. rex probably couldn't run. Not even a jog. (Immediate myth teardown in under 10 words)",
-    "A car that folds up in a crash keeps you safer than one that doesn't. (Direct counterintuitive safety mechanism)"
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth."
   ],
   "avoid": [
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence... (Multi-clause academic windup)",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals. (Slow documentary-style stage setting)",
-    "Your car swerves off the highway right toward a steel guardrail. (Hypothetical roleplay scenario that delays the educational payoff)",
-    "Most James Webb images hold secrets. (Vague, low-stakes clickbait assertion)"
+    "Narrative background preamble before the premise (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...')",
+    "Empty teaser claims lacking numbers or contrast (e.g., 'Most James Webb images hold secrets.')",
+    "Slow sensory scene-setting (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
+    "Academic or news-style passive titles (e.g., 'Why Scientists Missed an Outer Kuiper Belt', 'Did Scientists Find Real Dinosaur Blood?')"
   ],
-  "next_experiment": "A/B test an identical 18-second car physics script using Hook A (Immediate Contradiction: 'Hitting a wall at 60 mph hits your body with the force of dropping off a ten-story roof.') versus Hook B (Scenario Setup: 'Imagine what happens to your organs when your car hits a solid wall at 60 mph.') to isolate whether direct quantitative shock outperforms hypothetical narrative hooks in the first 2 seconds."
+  "next_experiment": "A/B test a single dinosaur topic (e.g., Quetzalcoatlus wingspan) with two hook types at identical 20-second lengths: Arm A uses an everyday physical scale hook ('A flying reptile as tall as a giraffe used to launch itself into the sky'), while Arm B uses a question/curiosity hook ('Could a creature the size of a giraffe actually fly?')."
 }

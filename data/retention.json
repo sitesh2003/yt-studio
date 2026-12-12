@@ -485,15 +485,15 @@
   "fRhw3NBA-FY": {
     "title": "Could A T. rex Outrun Your Car? 🦖",
     "hook_line": "The real T.",
-    "kept_at_10pct": 1.1838,
-    "kept_at_50pct": 0.6765000000000001,
-    "kept_at_end": 0.5018,
+    "kept_at_10pct": 1.1835,
+    "kept_at_50pct": 0.6770999999999999,
+    "kept_at_end": 0.5028,
     "vs_similar_start": 0.53,
     "vs_similar_end": 0.87,
     "biggest_drops": [
       {
         "at": 0.11,
-        "lost": 0.197,
+        "lost": 0.196,
         "line": "It weighed about eight tonnes."
       },
       {
@@ -623,21 +623,21 @@
   "tzljUTBCOUw": {
     "title": "Why Rain Doubles Your Braking Distance 🌧️",
     "hook_line": "On a wet road, your car can need at least twice as far to stop.",
-    "kept_at_10pct": 1.0338,
-    "kept_at_50pct": 0.3237,
-    "kept_at_end": 0.0676,
+    "kept_at_10pct": 1.0337,
+    "kept_at_50pct": 0.32689999999999997,
+    "kept_at_end": 0.0721,
     "vs_similar_start": 0.21,
-    "vs_similar_end": 0.32,
+    "vs_similar_end": 0.33,
     "biggest_drops": [
       {
-        "at": 0.12,
-        "lost": 0.155,
+        "at": 0.14,
+        "lost": 0.154,
         "line": "Both of these cars brake at fifty kilometres an hour."
       },
       {
-        "at": 0.25,
-        "lost": 0.131,
-        "line": "One on a dry road, one on a wet road."
+        "at": 0.53,
+        "lost": 0.096,
+        "line": "Braking works by grip between the tyre and the road, and water gets in between and cuts that grip."
       }
     ],
     "countdown": false,
@@ -830,21 +830,21 @@
   "P8LJAJk5v2w": {
     "title": "Popcorn Jumps On A Leg (Slow Motion Science) 🍿",
     "hook_line": "Popcorn doesn't just explode.",
-    "kept_at_10pct": 1.0937999999999999,
-    "kept_at_50pct": 0.4375,
-    "kept_at_end": 0.1875,
-    "vs_similar_start": 0.39,
-    "vs_similar_end": 0.64,
+    "kept_at_10pct": 1.1429,
+    "kept_at_50pct": 0.4857,
+    "kept_at_end": 0.2286,
+    "vs_similar_start": 0.45,
+    "vs_similar_end": 0.68,
     "biggest_drops": [
       {
         "at": 0.15,
-        "lost": 0.344,
+        "lost": 0.343,
         "line": "Heat it, and that water turns to steam."
       },
       {
-        "at": 0.74,
-        "lost": 0.063,
-        "line": "Filming and recording it together suggests it's the steam escaping, not the shell cracking."
+        "at": 0.29,
+        "lost": 0.086,
+        "line": "Once it reaches one hundred eighty degrees Celsius, three hundred fifty-six Fahrenheit, almost every kernel bursts."
       }
     ],
     "countdown": false,
@@ -899,15 +899,15 @@
   "UBtTlrPP4Ik": {
     "title": "Old Window Glass Isn't Slowly Flowing 🪟",
     "hook_line": "Old window glass isn't slowly flowing.",
-    "kept_at_10pct": 1.6872999999999998,
-    "kept_at_50pct": 1.0418,
-    "kept_at_end": 0.8161,
+    "kept_at_10pct": 1.6839,
+    "kept_at_50pct": 1.0383,
+    "kept_at_end": 0.812,
     "vs_similar_start": 0.55,
-    "vs_similar_end": 0.7,
+    "vs_similar_end": 0.69,
     "biggest_drops": [
       {
         "at": 0.16,
-        "lost": 0.291,
+        "lost": 0.293,
         "line": "The myth says glass is a liquid that sinks over centuries, so old panes get thick at the bottom."
       },
       {
@@ -922,21 +922,44 @@
   "8hemTxsO0ug": {
     "title": "You Use 40 kg Of This Molecule Every Day ⚡",
     "hook_line": "Even resting, you use about forty kilograms of a molecule called ATP every day.",
-    "kept_at_10pct": 1.4,
-    "kept_at_50pct": 0.6667000000000001,
+    "kept_at_10pct": 1.45,
+    "kept_at_50pct": 0.75,
     "kept_at_end": 0.6,
     "vs_similar_start": 0.54,
-    "vs_similar_end": 0.91,
+    "vs_similar_end": 0.89,
     "biggest_drops": [
       {
-        "at": 0.35,
-        "lost": 0.267,
-        "line": "Every muscle pull and every nerve signal is paid in ATP."
+        "at": 0.13,
+        "lost": 0.25,
+        "line": "But your whole body holds only about a hundred grams of it at any moment."
       },
       {
-        "at": 0.13,
+        "at": 0.35,
         "lost": 0.2,
-        "line": "But your whole body holds only about a hundred grams of it at any moment."
+        "line": "Every muscle pull and every nerve signal is paid in ATP."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-12"
+  },
+  "NtCQ3PpWvv8": {
+    "title": "There Are Real Turbines Spinning Inside You 🌀",
+    "hook_line": "Inside your cells, a turbine is spinning about a hundred times a second.",
+    "kept_at_10pct": 1.0571,
+    "kept_at_50pct": 0.3429,
+    "kept_at_end": 0.2286,
+    "vs_similar_start": 0.36,
+    "vs_similar_end": 0.74,
+    "biggest_drops": [
+      {
+        "at": 0.14,
+        "lost": 0.343,
+        "line": "It's called ATP synthase, and it sits in the folded inner membrane of your mitochondria."
+      },
+      {
+        "at": 0.34,
+        "lost": 0.086,
+        "line": "Tiny pumps in that membrane push protons to one side, like water piling up behind a dam."
       }
     ],
     "countdown": false,
