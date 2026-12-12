@@ -1,16 +1,14 @@
 {
-  "summary": "1. Keep total video duration under 20 seconds (11-16s sweet spot), as longer 40-50s formats collapse stayed percentage below 38%. 2. Frame every title as an immediate Hindi question pairing an extreme subject with a tangible scale benchmark (e.g., 'Car', '3 Cars', 'दोगुनी दूरी') followed by a relevant emoji. 3. Open the hook in under 3 seconds with a visceral, counter-intuitive fact or vivid physical imagery ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...') rather than passive setups. 4. Stick strictly to physical mechanics and dinosaur/vehicle comparisons, abandoning invisible biochemical or molecular topics ('ATP', 'turbine', 'radioactive') which fail to hold the feed. 5. Write pure Devanagari Hindi hooks with familiar conversational phrasing, avoiding English titles or Hinglish transliterations.",
+  "summary": "1. High-stayed videos (>65% stayed_pct) pair Devanagari titles featuring simple visual questions with Roman key nouns ('Car', 'T. rex', 'Bite') and target dynamic, tangible physics or dinosaur trivia. 2. Low-stayed videos (<40% stayed_pct) suffer from abstract biochemistry topics ('ATP', 'turbines inside cells'), English titles, or overly long academic titles. 3. Top hooks immediately drop the viewer into a visceral, concrete visual scale (e.g., '3 small cars stacked on your teeth') or state a direct counter-intuitive safety fact within the first 6 words. 4. Videos under 15 seconds with punchy Devanagari hooks retain significantly higher viewer stayed rates compared to 40+ second English/Hinglish explanatory shorts. 5. Purely conceptual or cellular science fails to cross the 1,200-view threshold unless tied to high-stakes, relatable macro objects like cars, teeth, or rain.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.7% stayed - visceral physical scale)",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed - direct counter-intuitive paradox)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed - immediate relatable real-world risk)",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए? (65.2% stayed - visual comparison challenge)"
+    "Direct personal visual scale comparisons (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं')",
+    "Counter-intuitive safety paradoxes introduced immediately (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है')",
+    "Short question titles combining Hindi script with English key terms and relevant emojis (e.g., 'Crash में Car का पिचकना क्यों ज़रूरी है? 🚗')"
   ],
   "avoid": [
-    "Abstract cellular or chemical mechanisms without visible drama ('इस नन्हे turbine का हर चक्कर, ATP के तीन अणु बनाता है' - 32.8% stayed)",
-    "Hinglish or English phrasing in titles/hooks ('Tumhare ghar ke smoke detector ke andar ek radioactive element...' - 37.5% stayed)",
-    "Long, passive journalistic inquiry hooks ('डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...' - 37.0% stayed)",
-    "Script lengths pushing 40-55 seconds, which consistently yield bottom-tier views (<75 views) and swiped-away rates >60%"
+    "Abstract cellular biology terms in titles and hooks (e.g., 'ATP', 'koshikayein', 'turbine')",
+    "English titles and Hinglish voiceovers on this channel (e.g., 'Why Your Smoke Detector Is Radioactive')",
+    "Long, multi-clause academic title structures exceeding 10 words"
   ],
-  "next_experiment": "A/B test a single topic ('Electric car battery safety') across two hook styles at 15s length: Arm A opens with an abstract fact ('Electric car ki battery mein fire safety systems kaise kaam karte hain?'), Arm B opens with a visceral scale benchmark ('Crash ke waqt ek electric car 1 second mein apni puri power kaise cut karti hai?'). Measure difference in 24h stayed_pct against the 65% channel benchmark."
+  "next_experiment": "Test a 2-arm A/B split on the same physical science concept: Arm A uses a cellular/abstract title ('आपके अंदर की ऊर्जा ⚡'), while Arm B uses a macro-scale car/dinosaur comparative title and hook ('क्या आपकी बॉडी 100 Cars जितनी गर्मी बनाती है? 🚗'). Measure stayed_pct baseline against the 65% threshold."
 }

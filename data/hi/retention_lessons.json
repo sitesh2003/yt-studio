@@ -1,20 +1,18 @@
 {
   "lessons": [
-    "Hook with second-person immersive hypotheticals ('सोचो, तुम...'): scenarios casting the viewer into the scene reached the highest retention at 10% (1.048 to 1.113) and best vs_similar_start (0.26 to 0.40).",
-    "Avoid dry declarative myth-busting hooks: videos opening with blunt factual statements ('कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है', 'Gecko सीधे शीशे पर दौड़ सकती है') were the only ones that dropped below 1.0 at 10% (0.865 and 0.898).",
-    "Delay methodology and historical context: jumping straight into experiments, dates, or equipment ('1997 में computer model...', 'research में 6 घंटे तक...', 'high-speed camera से film किया...') consistently triggered the largest drops (17% to 40% loss between 8% and 16% duration).",
-    "Prioritize dynamic/creature matchups over domestic physics: T. rex topics consistently retained 15-21% at the end and ~40-49% at midpoint, whereas everyday household physics (straw, hot pan, glass) plummeted to 3-6% end retention.",
-    "Countdown pacing impact: not enough data to determine impact, as countdown was False for 100% of tested videos."
+    "Place the viewer directly in the story using second-person framing ('आपकी', 'तुम', 'सोचो') to maximize early retention (e.g. 'T. rex के छोटे हाथ' reached 1.1133 kept_at_10pct and 0.68 vs similar end).",
+    "Avoid starting the main body with historical dates, year references, or study citations (e.g. '1997 में computer model' caused a 36.1% drop at 0.12s in the Apatosaurus video).",
+    "Do not open videos with flat counter-statements or direct debunking statements without setup (e.g. 'कठफोड़वा की खोपड़ी Shock Absorber नहीं है' started at only 0.8986 retention with a 40.3% drop at 0.09s).",
+    "Ensure technical explanations are preceded by immediate high-stakes visuals or personal comparisons rather than dense text descriptions, which cause heavy drop-offs around 10-15% into the video."
   ],
   "worst_moment_types": [
-    "Early transition into research methodology, dates, or lab setups between 8% and 16% mark (e.g., citing study years, high-speed camera measurements, or nylon sleeve experiments)",
-    "Abstract physics/technical explanations mid-video without narrative stakes (e.g., Leidenfrost vapor layer mechanics, van der Waals forces, atmospheric pressure on straws)",
-    "Negative-definition openers that tell the viewer what something is not before establishing curiosity"
+    "Citing specific dates or historical study years right after the hook (e.g., 'उन्नीस सौ सत्तानवे में...').",
+    "Direct declarative debunking statements at the very opening without engaging hypothetical framing.",
+    "Transitioning into lengthy technical details about microscopic or biological mechanics early in the script."
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios ('सोचो, तुम एक baby tyrannosaur हो...', 'सोचो, तुम T. rex के सामने खड़े हो...')",
-    "Viewer-centric internal body machinery hooks ('आपकी कोशिकाओं के अंदर एक turbine हर सेकंड लगभग सौ बार घूम रहा है')",
-    "Extreme physical capability comparisons against familiar objects ('क्या T. rex आपकी Car से तेज़ दौड़ सकता था?', 'छोटे हाथ... 200 किलो उठा सकता था')"
+    "Second-person roleplay/hypothetical scenario hooks starting with 'सोचो, तुम...' or direct body facts like 'आपकी कोशिकाओं के अंदर...'",
+    "Surprising counter-intuitive questions about iconic animals (e.g., strength of T. rex arms, visual depth of T. rex)."
   ],
   "studied": "2026-12-12",
   "videos": 17
