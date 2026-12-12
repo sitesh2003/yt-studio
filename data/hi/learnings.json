@@ -1,16 +1,16 @@
 {
-  "summary": "1. Replace micro/abstract science (ATP, cellular turbines, radiation) with high-stakes, visceral physics and mechanical topics (car crashes, braking, dinosaur bite force). 2. Eliminate Romanized Hinglish/English titles entirely; top performers strictly use Devanagari script mixed with familiar English loanwords (Car, Crash, Bite, T. rex). 3. Ground opening hooks in tangible, extreme scale comparisons (e.g., '3 cars stacked on your teeth') within the first 5 words rather than slow scene setups ('सोचो, तुम...'). 4. Structure titles as direct, practical curiosity questions ending in an emoji ('...क्यों ज़रूरी है? 🚗', '...दोगुनी दूरी क्यों लगती है? 🌧️') rather than flat trivia statements. 5. Keep duration tightly constrained to 15–25 seconds of visual explanation, abandoning standard 40s+ formats which suffered swipe-away rates above 60%.",
+  "summary": "1. Keep total video duration under 20 seconds (11-16s sweet spot), as longer 40-50s formats collapse stayed percentage below 38%. 2. Frame every title as an immediate Hindi question pairing an extreme subject with a tangible scale benchmark (e.g., 'Car', '3 Cars', 'दोगुनी दूरी') followed by a relevant emoji. 3. Open the hook in under 3 seconds with a visceral, counter-intuitive fact or vivid physical imagery ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...') rather than passive setups. 4. Stick strictly to physical mechanics and dinosaur/vehicle comparisons, abandoning invisible biochemical or molecular topics ('ATP', 'turbine', 'radioactive') which fail to hold the feed. 5. Write pure Devanagari Hindi hooks with familiar conversational phrasing, avoiding English titles or Hinglish transliterations.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.7% stayed - visceral physical scale)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed - direct counter-intuitive paradox)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed - immediate relatable real-world risk)",
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए? (65.2% stayed - visual comparison challenge)"
   ],
   "avoid": [
-    "Romanized English/Hinglish copy ('Tumhare ghar ke smoke detector...', 'Why Your Smoke Detector Is Radioactive')",
-    "Abstract cellular biology or microscopic concepts ('ATP', 'कोशिकाओं के अंदर turbine')",
-    "Slow, academic introductory questions ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
-    "40+ second video runtimes before reaching the core answer (which caused stayed_pct to crater to 25-37%)"
+    "Abstract cellular or chemical mechanisms without visible drama ('इस नन्हे turbine का हर चक्कर, ATP के तीन अणु बनाता है' - 32.8% stayed)",
+    "Hinglish or English phrasing in titles/hooks ('Tumhare ghar ke smoke detector ke andar ek radioactive element...' - 37.5% stayed)",
+    "Long, passive journalistic inquiry hooks ('डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...' - 37.0% stayed)",
+    "Script lengths pushing 40-55 seconds, which consistently yield bottom-tier views (<75 views) and swiped-away rates >60%"
   ],
-  "next_experiment": "A/B test the first 3 seconds of a single topic (e.g., Braking physics) comparing an 'Extreme Visceral Metaphor' hook ('अगर आपकी कार 100 पर है, तो ब्रेक दबाने पर भी...') against a 'Question-Only' hook ('गीली सड़क पर कार फिसलती क्यों है?'), measuring whether stayed_pct crosses the 70% algorithmic unlock threshold."
+  "next_experiment": "A/B test a single topic ('Electric car battery safety') across two hook styles at 15s length: Arm A opens with an abstract fact ('Electric car ki battery mein fire safety systems kaise kaam karte hain?'), Arm B opens with a visceral scale benchmark ('Crash ke waqt ek electric car 1 second mein apni puri power kaise cut karti hai?'). Measure difference in 24h stayed_pct against the 65% channel benchmark."
 }

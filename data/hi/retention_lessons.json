@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Use second-person immersive framing ('सोचो, तुम...') over direct statements; videos starting with 'सोचो...' consistently scored the highest retention at 10% (up to 1.11) and beat similar videos at the start (0.26–0.40 vs similar start).",
-    "Never open with flat debunking statements or dry facts without personal framing; the only two videos to fall below 1.0 at 10% were flat statements (Woodpecker at 0.8986, Gecko at 0.8658).",
-    "Delay or eliminate methodology and study citations at the 8–15% mark; introducing experimental setups (e.g., '1997 computer model', 'high-speed camera film', 'nylon sleeves experiment') triggered massive drops of 31% to 40% immediately.",
-    "Frame comparisons around tangible, large-scale benchmarks (cars, body sizes); videos using car/dinosaur comparisons maintained 35%–49% retention at 50%, whereas abstract physics/chemistry topics dropped to ~18%–25%.",
-    "Countdown impact cannot be evaluated: not enough data (countdown was False for all 17 videos)."
+    "Hook with second-person immersive hypotheticals ('सोचो, तुम...'): scenarios casting the viewer into the scene reached the highest retention at 10% (1.048 to 1.113) and best vs_similar_start (0.26 to 0.40).",
+    "Avoid dry declarative myth-busting hooks: videos opening with blunt factual statements ('कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है', 'Gecko सीधे शीशे पर दौड़ सकती है') were the only ones that dropped below 1.0 at 10% (0.865 and 0.898).",
+    "Delay methodology and historical context: jumping straight into experiments, dates, or equipment ('1997 में computer model...', 'research में 6 घंटे तक...', 'high-speed camera से film किया...') consistently triggered the largest drops (17% to 40% loss between 8% and 16% duration).",
+    "Prioritize dynamic/creature matchups over domestic physics: T. rex topics consistently retained 15-21% at the end and ~40-49% at midpoint, whereas everyday household physics (straw, hot pan, glass) plummeted to 3-6% end retention.",
+    "Countdown pacing impact: not enough data to determine impact, as countdown was False for 100% of tested videos."
   ],
   "worst_moment_types": [
-    "Immediate citation of scientific experiments, years, or methodologies right after the hook (e.g., '1997 में computer model', 'scientists ने high-speed camera से film किया' caused 31%–40% drops around 9–14%)",
-    "Dense numerical units and technical jargon mid-script (e.g., introducing '34,500 newton' or atmospheric pressure units caused drops of 22%–23%)",
-    "Microscopic or molecular-level breakdowns introduced too early before establishing stakes (e.g., van der Waals forces, starch foam mechanics)"
+    "Early transition into research methodology, dates, or lab setups between 8% and 16% mark (e.g., citing study years, high-speed camera measurements, or nylon sleeve experiments)",
+    "Abstract physics/technical explanations mid-video without narrative stakes (e.g., Leidenfrost vapor layer mechanics, van der Waals forces, atmospheric pressure on straws)",
+    "Negative-definition openers that tell the viewer what something is not before establishing curiosity"
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios ('सोचो, तुम एक baby tyrannosaur हो...', 'सोचो, T. rex के सामने...') driving 1.05–1.11 kept-at-10% and top vs-similar-start ranks",
-    "Visceral internal-body mechanical analogies ('आपकी कोशिकाओं के अंदर एक turbine हर सेकंड सौ बार घूम रहा है' yielding 1.08 kept-at-10% and 0.37 vs-similar-start)",
-    "Extreme relatable contrast questions involving everyday scale ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?', yielding 49% retention at 50%)"
+    "Second-person roleplay scenarios ('सोचो, तुम एक baby tyrannosaur हो...', 'सोचो, तुम T. rex के सामने खड़े हो...')",
+    "Viewer-centric internal body machinery hooks ('आपकी कोशिकाओं के अंदर एक turbine हर सेकंड लगभग सौ बार घूम रहा है')",
+    "Extreme physical capability comparisons against familiar objects ('क्या T. rex आपकी Car से तेज़ दौड़ सकता था?', 'छोटे हाथ... 200 किलो उठा सकता था')"
   ],
   "studied": "2026-12-12",
   "videos": 17
