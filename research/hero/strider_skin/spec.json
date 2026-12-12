@@ -1,0 +1,92 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/strider_wiw/veo_strider.mp4",
+      "clip_in": 0.0,
+      "label": [
+        "NOT FLOATING",
+        "standing on water's skin"
+      ],
+      "footage": "veo",
+      "seconds": 3.41,
+      "render_seconds": 4.894,
+      "event_seconds": 3.41,
+      "clip_speed": 0.78
+    },
+    {
+      "kind": "ws_pond",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "dimple",
+      "label": [
+        "A DENT, NOT A HOLE",
+        "the surface pulls back"
+      ],
+      "look": "cycles",
+      "seconds": 4.268,
+      "render_seconds": 5.035,
+      "event_seconds": 4.268
+    },
+    {
+      "kind": "ws_leg",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "hairs",
+      "label": [
+        "TRAPPED AIR",
+        "the legs stay dry"
+      ],
+      "source": "Gao & Jiang 2004, Nature 432:36",
+      "look": "cycles",
+      "seconds": 3.875,
+      "render_seconds": 5.15,
+      "event_seconds": 3.875
+    },
+    {
+      "kind": "ws_load",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "load",
+      "label": [
+        "15× ITS WEIGHT",
+        "on one leg"
+      ],
+      "source": "Feng et al. 2007, Langmuir 23:4892",
+      "look": "cycles",
+      "seconds": 3.019,
+      "render_seconds": 3.592,
+      "event_seconds": 3.019
+    },
+    {
+      "kind": "ws_pond",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "row",
+      "label": [
+        "HIDDEN WHIRLPOOLS",
+        "they push it forward"
+      ],
+      "source": "Hu, Chan & Bush 2003, Nature 424:663",
+      "look": "cycles",
+      "seconds": 3.542,
+      "render_seconds": 4.436,
+      "event_seconds": 3.542
+    },
+    {
+      "kind": "ws_pond",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "final",
+      "look": "cycles",
+      "seconds": 4.935,
+      "render_seconds": 5.273,
+      "event_seconds": 4.935
+    }
+  ]
+}

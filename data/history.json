@@ -7390,5 +7390,30 @@
     "video_id": "bJ8B8S02rWA",
     "publish_at": "2026-12-21T19:00:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_strider_skin",
+    "topic": "This Bug Isn't Floating. It's Standing On Water's Skin 💧",
+    "title": "This Bug Isn't Floating. It's Standing On Water's Skin 💧",
+    "description": "Not floating. One leg, fifteen times its weight, on water's skin. #shorts #science\n\nSources: Feng et al. 2007, Langmuir 23:4892; Gao & Jiang 2004, Nature 432:36; Hu, Chan & Bush 2003, Nature 424:663\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.\n\nAI footage: the realistic live-action shots (scene 1) were generated with Google Veo and checked against the sources; every science diagram is 3D built in Blender.",
+    "tags": [
+      "water strider",
+      "surface tension",
+      "insects",
+      "physics",
+      "biology",
+      "science",
+      "shorts"
+    ],
+    "hook": "It isn't floating. It's standing on water's stretched skin.",
+    "status": "scheduled",
+    "narration": "It isn't floating. It's standing on water's stretched skin. Each foot presses a dent. The surface pulls back up, like a trampoline. Thousands of tiny grooved hairs trap air, so the water can't wet its legs. One leg can hold about fifteen times the bug's weight. To move, it rows, spinning little whirlpools under the surface. Not floating. One leg, fifteen times its weight, on water's skin.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Not floating. One leg, fifteen times its weight, on water's skin.",
+    "video_id": "FGvcEnn7pm8",
+    "publish_at": "2026-12-22T19:00:00-05:00",
+    "thumbnail_set": true
   }
 ]

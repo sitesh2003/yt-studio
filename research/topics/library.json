@@ -510,26 +510,44 @@
       "title": "How a water strider walks on water",
       "format": "short",
       "channels": [
-        "wiw",
-        "main"
+        "main",
+        "hi",
+        "wiw"
       ],
       "series": "Nature's Engineering",
-      "look": "big",
+      "look": "hybrid (Veo hook + Blender Cycles)",
       "myth": "",
       "truth": "",
-      "line": "",
+      "line": "Not floating. One leg, fifteen times its weight, on water's skin.",
       "human_scale": "",
       "sources": [
         {
-          "cite": "Hu, Chan & Bush 2003, Nature (hydrodynamics of water-strider locomotion)",
-          "checked": false
+          "cite": "Feng et al. 2007, Langmuir 23:4892",
+          "checked": true,
+          "url": "https://doi.org/10.1021/la063039b"
+        },
+        {
+          "cite": "Gao & Jiang 2004, Nature 432:36",
+          "checked": true,
+          "url": "https://doi.org/10.1038/432036a"
+        },
+        {
+          "cite": "Hu, Chan & Bush 2003, Nature 424:663",
+          "checked": true,
+          "url": "https://doi.org/10.1038/nature01793"
         }
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "uploaded",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "hero": "strider_skin",
+      "video_ids": {
+        "main": "FGvcEnn7pm8",
+        "hi": "ht2iyW9_dkA",
+        "wiw": "HI2TTNf8Bsg"
+      }
     },
     {
       "id": "oobleck",

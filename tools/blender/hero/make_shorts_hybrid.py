@@ -21,6 +21,13 @@ OR73 = "O'Riain 1973, BMJ 3:615"
 WS03 = "Wilder-Smith & Chow 2003, Microvasc Res 66:68"
 KA13 = "Kareklas et al. 2013, Biol Lett 9:20120999"
 HA14 = "Haseleu et al. 2014, PLoS One 9:e84949"
+# strider_skin (12 Dec 2026, checked at the source): Feng et al. 2007 abstract: one leg's supporting force reaches
+# 152 dynes, about 15 times the total body weight; oriented needle-shaped microsetae with nanogrooves.
+# Gao & Jiang 2004 abstract: oriented microsetae with fine nanogrooves (no number). Hu, Chan & Bush 2003 abstract:
+# momentum goes into hemispherical vortices shed by the driving legs, not mainly capillary waves; ~1 cm, 10 dynes.
+FE07 = "Feng et al. 2007, Langmuir 23:4892"
+GJ04 = "Gao & Jiang 2004, Nature 432:36"
+HU03 = "Hu, Chan & Bush 2003, Nature 424:663"
 
 
 def S(kind, en, hi, **k):
@@ -66,6 +73,38 @@ SHORTS = {
             S("sk_block", "No nerve, no wrinkles. Twelve percent faster, or no help at all? Still argued.",
               "नस नहीं, तो सिलवट नहीं। पकड़ पर बहस आज भी जारी है।", mode="final"),
         ]),
+    "strider_skin": dict(
+        title="This Bug Isn't Floating. It's Standing On Water's Skin 💧",
+        title_hi="ये कीड़ा पानी पर कैसे खड़ा रहता है? 💧",
+        title_wiw="How Does A Water Strider Stand On Water? (Surface Tension) 💧",
+        myth="Water striders float because they are so light.",
+        truth="They stand on the water's surface: each foot presses a dent and surface tension pushes back. Thousands of grooved hairs trap air so the legs stay dry (Gao & Jiang 2004, Nature); one leg can support about 15 times the body weight (Feng et al. 2007, Langmuir). They row by shedding hemispherical vortices under the surface (Hu, Chan & Bush 2003, Nature).",
+        facts=["Feng, Gao, Wu, Jiang & Zheng 2007, Langmuir 23:4892: the maximal supporting force of a single leg reaches 152 dynes, about 15 times the total body weight; legs carry oriented needle-shaped microsetae with nanogrooves.",
+               "Gao & Jiang 2004, Nature 432:36: the legs' oriented microsetae with fine nanogrooves make them strongly water-repellent.",
+               "Hu, Chan & Bush 2003, Nature 424:663: the strider (about 1 cm, 10 dynes) transfers momentum to the water mainly through hemispherical vortices shed by its driving legs, not capillary waves."],
+        line="Not floating. One leg, fifteen times its weight, on water's skin.",
+        line_hi="तैरता नहीं। एक पैर, पंद्रह गुना वज़न, पानी की खाल पर।",
+        tags=["water strider", "surface tension", "insects", "physics", "biology", "science", "shorts"],
+        scenes=[
+            S("veo", "It isn't floating. It's standing on water's stretched skin.",
+              "क्या ये कीड़ा तैर रहा है? नहीं, ये पानी की तनी हुई खाल पर खड़ा है।",
+              clip="veo/strider_wiw/veo_strider.mp4", clip_in=0.0, clip_speed=0.78,   # the clip warps after 3.8 s
+              label=["NOT FLOATING", "standing on water's skin"]),
+            S("ws_pond", "Each foot presses a dent. The surface pulls back up, like a trampoline.",
+              "हर पैर पानी में गड्ढा दबाता है। सतह ट्रैम्पोलिन की तरह वापस खींचती है।",
+              mode="dimple", label=["A DENT, NOT A HOLE", "the surface pulls back"]),
+            S("ws_leg", "Thousands of tiny grooved hairs trap air, so the water can't wet its legs.",
+              "हज़ारों नन्हे खाँचेदार बाल हवा पकड़ते हैं, इसलिए पानी पैर भिगो नहीं पाता।",
+              mode="hairs", label=["TRAPPED AIR", "the legs stay dry"], source=GJ04),
+            S("ws_load", "One leg can hold about fifteen times the bug's weight.",
+              "एक पैर कीड़े के वज़न का करीब पंद्रह गुना थाम सकता है।",
+              mode="load", label=["15× ITS WEIGHT", "on one leg"], source=FE07),
+            S("ws_pond", "To move, it rows, spinning little whirlpools under the surface.",
+              "चलने के लिए ये चप्पू चलाता है, सतह के नीचे छोटे भँवर बनाकर।",
+              mode="row", label=["HIDDEN WHIRLPOOLS", "they push it forward"], source=HU03),
+            S("ws_pond", "Not floating. One leg, fifteen times its weight, on water's skin.",
+              "तैरता नहीं। एक पैर, पंद्रह गुना वज़न, पानी की खाल पर।", mode="final"),
+        ]),
 }
 
 HI = {
@@ -74,6 +113,11 @@ HI = {
     "VESSELS TIGHTEN": "नलियाँ सिकुड़ती हैं", "the skin folds": "त्वचा में सिलवटें",
     "NERVE CUT": "नस कटी", "no wrinkles": "सिलवट नहीं",
     "12% FASTER?": "12% तेज़?", "a bigger study: no": "बड़ी रिसर्च: नहीं",
+    "NOT FLOATING": "तैर नहीं रहा", "standing on water's skin": "पानी की खाल पर खड़ा",
+    "A DENT, NOT A HOLE": "गड्ढा, छेद नहीं", "the surface pulls back": "सतह वापस खींचती है",
+    "TRAPPED AIR": "फँसी हुई हवा", "the legs stay dry": "पैर सूखे रहते हैं",
+    "15× ITS WEIGHT": "वज़न का 15 गुना", "on one leg": "एक पैर पर",
+    "HIDDEN WHIRLPOOLS": "छिपे भँवर", "they push it forward": "ये आगे धकेलते हैं",
 }
 
 
@@ -82,19 +126,24 @@ def w(p, obj):
     p.write_text(json.dumps(obj, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
+import sys
+ONLY = sys.argv[1:]
 for name, d in SHORTS.items():
+    if ONLY and name not in ONLY:
+        continue
     labels = {t for sh, _, _ in d["scenes"] for t in sh.get("label", [])}
     missing = labels - set(HI)
     assert not missing, (name, missing)
     srcs = sorted({s.strip() for sh, _, _ in d["scenes"] for s in (sh.get("source") or "").split(";") if s.strip()})
     w(H / name / "shots.json", {"shots": [sh for sh, _, _ in d["scenes"]], "hi_labels": {k: HI[k] for k in sorted(labels)}})
-    for lang in ("", "_hi"):
+    for lang in ("", "_hi") + (("_wiw",) if d.get("title_wiw") else ()):
         hi = lang == "_hi"
+        wiw = lang == "_wiw"
         w(H / f"{name}{lang}" / "script.json", {
-            "title_options": [d["title_hi"] if hi else d["title"]],
+            "title_options": [d["title_hi"] if hi else d["title_wiw"] if wiw else d["title"]],
             "share": {"myth": d["myth"], "truth": d["truth"], "line": d["line_hi"] if hi else d["line"]},
             "facts": d["facts"], "sources": "; ".join(srcs),
-            "description": (d["line_hi"] if hi else d["line"]) + (" #shorts #hindi #science" if hi else " #shorts #science"),
+            "description": (d["line_hi"] if hi else d["line"]) + (" #shorts #hindi #science" if hi else " #shorts #physics #science" if wiw else " #shorts #science"),
             "tags": d["tags"] + (["hindi"] if hi else []),
             "scenes": [{"narration": h if hi else e} for _, e, h in d["scenes"]]})
     print(name, len(d["scenes"]), "scenes,", sum(len(e.split()) for _, e, _ in d["scenes"]), "EN words,",

@@ -1,0 +1,83 @@
+{
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/strider_wiw/veo_strider.mp4",
+      "clip_in": 0.0,
+      "clip_speed": 0.78,
+      "label": [
+        "NOT FLOATING",
+        "standing on water's skin"
+      ],
+      "footage": "veo"
+    },
+    {
+      "kind": "ws_pond",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "dimple",
+      "label": [
+        "A DENT, NOT A HOLE",
+        "the surface pulls back"
+      ],
+      "look": "cycles"
+    },
+    {
+      "kind": "ws_leg",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "hairs",
+      "label": [
+        "TRAPPED AIR",
+        "the legs stay dry"
+      ],
+      "source": "Gao & Jiang 2004, Nature 432:36",
+      "look": "cycles"
+    },
+    {
+      "kind": "ws_load",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "load",
+      "label": [
+        "15× ITS WEIGHT",
+        "on one leg"
+      ],
+      "source": "Feng et al. 2007, Langmuir 23:4892",
+      "look": "cycles"
+    },
+    {
+      "kind": "ws_pond",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "row",
+      "label": [
+        "HIDDEN WHIRLPOOLS",
+        "they push it forward"
+      ],
+      "source": "Hu, Chan & Bush 2003, Nature 424:663",
+      "look": "cycles"
+    },
+    {
+      "kind": "ws_pond",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "final",
+      "look": "cycles"
+    }
+  ],
+  "hi_labels": {
+    "15× ITS WEIGHT": "वज़न का 15 गुना",
+    "A DENT, NOT A HOLE": "गड्ढा, छेद नहीं",
+    "HIDDEN WHIRLPOOLS": "छिपे भँवर",
+    "NOT FLOATING": "तैर नहीं रहा",
+    "TRAPPED AIR": "फँसी हुई हवा",
+    "on one leg": "एक पैर पर",
+    "standing on water's skin": "पानी की खाल पर खड़ा",
+    "the legs stay dry": "पैर सूखे रहते हैं",
+    "the surface pulls back": "सतह वापस खींचती है",
+    "they push it forward": "ये आगे धकेलते हैं"
+  }
+}

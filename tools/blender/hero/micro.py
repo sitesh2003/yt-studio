@@ -815,7 +815,7 @@ def build():
         return shot_chilli_macro(cam, tgt)
     if KIND == "nerve_pulse":
         return shot_nerve_pulse(cam, tgt)
-    for prefix, mod in (("mosq_", "micro_bugs"), ("wp_", "micro_birds"), ("gk_", "micro_gecko"), ("pc_", "micro_pop"), ("lf_", "micro_leid"), ("atp_", "micro_atp"), ("body_", "micro_body"), ("rain_", "micro_rain"), ("dy_", "micro_daily"), ("an_", "micro_animals"), ("sk_", "micro_skin")):   # topic modules, same helpers
+    for prefix, mod in (("mosq_", "micro_bugs"), ("wp_", "micro_birds"), ("gk_", "micro_gecko"), ("pc_", "micro_pop"), ("lf_", "micro_leid"), ("atp_", "micro_atp"), ("body_", "micro_body"), ("rain_", "micro_rain"), ("dy_", "micro_daily"), ("an_", "micro_animals"), ("sk_", "micro_skin"), ("ws_", "micro_strider")):   # topic modules, same helpers
         if KIND.startswith(prefix):
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             m_ = __import__(mod)
