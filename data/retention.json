@@ -669,20 +669,20 @@
   "mh20wPX9tck": {
     "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
     "hook_line": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "kept_at_10pct": 1.0488,
-    "kept_at_50pct": 0.5122,
-    "kept_at_end": 0.2195,
+    "kept_at_10pct": 1.0361,
+    "kept_at_50pct": 0.506,
+    "kept_at_end": 0.2169,
     "vs_similar_start": 0.32,
     "vs_similar_end": 0.4,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.183,
+        "lost": 0.181,
         "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
       },
       {
         "at": 0.94,
-        "lost": 0.11,
+        "lost": 0.108,
         "line": "Would you stand behind it?"
       }
     ],
@@ -761,20 +761,20 @@
   "9KtJpLjn02A": {
     "title": "A Woodpecker's Skull Is NOT a Shock Absorber 🪶",
     "hook_line": "A woodpecker's skull isn't a crash helmet.",
-    "kept_at_10pct": 1.0454999999999999,
-    "kept_at_50pct": 0.33640000000000003,
-    "kept_at_end": 0.14550000000000002,
+    "kept_at_10pct": 1.045,
+    "kept_at_50pct": 0.3333,
+    "kept_at_end": 0.1441,
     "vs_similar_start": 0.26,
     "vs_similar_end": 0.63,
     "biggest_drops": [
       {
         "at": 0.11,
-        "lost": 0.318,
+        "lost": 0.315,
         "line": "Scientists filmed three kinds of woodpecker with high-speed cameras, and tracked the beak and the head on every hit."
       },
       {
-        "at": 0.4,
-        "lost": 0.127,
+        "at": 0.41,
+        "lost": 0.126,
         "line": "A cushion would soak up the energy and make every peck weaker."
       }
     ],
@@ -899,20 +899,20 @@
   "UBtTlrPP4Ik": {
     "title": "Old Window Glass Isn't Slowly Flowing 🪟",
     "hook_line": "Old window glass isn't slowly flowing.",
-    "kept_at_10pct": 1.6839,
-    "kept_at_50pct": 1.0383,
-    "kept_at_end": 0.812,
+    "kept_at_10pct": 1.6816,
+    "kept_at_50pct": 1.0348,
+    "kept_at_end": 0.8093,
     "vs_similar_start": 0.55,
     "vs_similar_end": 0.69,
     "biggest_drops": [
       {
         "at": 0.16,
-        "lost": 0.293,
+        "lost": 0.292,
         "line": "The myth says glass is a liquid that sinks over centuries, so old panes get thick at the bottom."
       },
       {
-        "at": 0.38,
-        "lost": 0.075,
+        "at": 0.35,
+        "lost": 0.076,
         "line": "Its atoms are jumbled like a liquid's, but locked in place."
       }
     ],
@@ -922,20 +922,20 @@
   "8hemTxsO0ug": {
     "title": "You Use 40 kg Of This Molecule Every Day ⚡",
     "hook_line": "Even resting, you use about forty kilograms of a molecule called ATP every day.",
-    "kept_at_10pct": 1.45,
-    "kept_at_50pct": 0.75,
-    "kept_at_end": 0.6,
+    "kept_at_10pct": 1.4545,
+    "kept_at_50pct": 0.8181999999999999,
+    "kept_at_end": 0.6364,
     "vs_similar_start": 0.54,
-    "vs_similar_end": 0.89,
+    "vs_similar_end": 0.92,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.25,
+        "lost": 0.227,
         "line": "But your whole body holds only about a hundred grams of it at any moment."
       },
       {
         "at": 0.35,
-        "lost": 0.2,
+        "lost": 0.182,
         "line": "Every muscle pull and every nerve signal is paid in ATP."
       }
     ],
@@ -945,21 +945,44 @@
   "NtCQ3PpWvv8": {
     "title": "There Are Real Turbines Spinning Inside You 🌀",
     "hook_line": "Inside your cells, a turbine is spinning about a hundred times a second.",
-    "kept_at_10pct": 1.0571,
-    "kept_at_50pct": 0.3429,
-    "kept_at_end": 0.2286,
-    "vs_similar_start": 0.36,
-    "vs_similar_end": 0.74,
+    "kept_at_10pct": 1.0454999999999999,
+    "kept_at_50pct": 0.34090000000000004,
+    "kept_at_end": 0.1818,
+    "vs_similar_start": 0.32,
+    "vs_similar_end": 0.62,
     "biggest_drops": [
       {
         "at": 0.14,
-        "lost": 0.343,
+        "lost": 0.364,
         "line": "It's called ATP synthase, and it sits in the folded inner membrane of your mitochondria."
       },
       {
         "at": 0.34,
-        "lost": 0.086,
+        "lost": 0.068,
         "line": "Tiny pumps in that membrane push protons to one side, like water piling up behind a dam."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-13"
+  },
+  "qclvW6roFGw": {
+    "title": "How A Spinning Motor In You Makes Energy ⚙️",
+    "hook_line": "Every turn of this tiny turbine makes three molecules of ATP.",
+    "kept_at_10pct": 1.1184,
+    "kept_at_50pct": 0.3553,
+    "kept_at_end": 0.21050000000000002,
+    "vs_similar_start": 0.41,
+    "vs_similar_end": 0.77,
+    "biggest_drops": [
+      {
+        "at": 0.14,
+        "lost": 0.289,
+        "line": "The spinning ring turns a crooked shaft, inside a head of three working parts."
+      },
+      {
+        "at": 0.34,
+        "lost": 0.079,
+        "line": "As the shaft turns, it squeezes each part into a new shape, one after another."
       }
     ],
     "countdown": false,

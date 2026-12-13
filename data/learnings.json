@@ -1,16 +1,17 @@
 {
-  "summary": "Anchor the opening line to a visceral everyday comparison (especially cars, body mass, or speed) rather than abstract scientific trivia. Deliver a concrete metric or direct counter-statement in under 12 words; eliminate multi-clause background preamble. Match the title and the first sentence almost verbatim so viewers instantly confirm they are getting what they clicked on. Target tight, high-density scripts with total watch times between 14 and 18 seconds to maximize completion and prevent mid-video retention drops. Focus topic selection strictly on scale/physics comparisons (dinosaurs vs. cars, stopping distances) over space discoveries or generic biology facts.",
+  "summary": "1. Filter out sample-size anomalies (<10 views) and anchor your target stayed_pct above 56% to crack the 1,200-view ceiling. 2. Write titles that present an urgent hypothetical dilemma, scale comparison, or counter-intuitive mechanism rather than abstract research news. 3. First sentences of winning hooks deliver an immediate, punchy claim with concrete everyday nouns (cars, teeth, speed, eyes) within the first 10 words, completely avoiding vague setup preambles. 4. Dinosaur comparisons (T. rex, Apatosaurus) paired with automotive or human physical scale reliably form both the highest-viewed and highest-stayed cohorts, while space, news discoveries, and food-chemistry trivia underperform. 5. Keep the total video duration under 25 seconds (average view duration 15-21s); longer 30+ second formats suffer up to a 50% drop in initial stayed retention.",
   "winning_hooks": [
-    "Direct quantitative contrast: 'Drive twice as fast, and your car needs four times as far to stop.'",
-    "Extreme physical scale comparison: 'One T. rex bite pressed down like three small cars stacked on its teeth.'",
-    "Direct debunk with immediate physical mechanism: 'A steel spoon isn't colder than a wooden one. It steals your heat faster.'",
-    "Single-question challenge matching title: 'How many family cars would it take to balance one Apatosaurus?'"
+    "Could an Apatosaurus crack its tail faster than the speed of sound? [56.3% stayed, 1,419 views]",
+    "How many family cars would it take to balance one Apatosaurus? [60.5% stayed, 1,303 views]",
+    "A car that folds up in a crash keeps you safer than one that doesn't. [59.5% stayed, 1,248 views]",
+    "Drive twice as fast, and your car needs four times as far to stop. [54.7% stayed, 1,510 views]",
+    "Your eyes are leaking right now, and your brain is hiding it. [51.9% stayed, 1,343 views]"
   ],
   "avoid": [
-    "Multi-clause academic setups: 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...'",
-    "Vague mystery statements with no stakes: 'Most James Webb images hold secrets.'",
-    "Slow narrative scenework instead of instant claims: 'Your car swerves off the highway right toward a steel guardrail.'",
-    "Passive history-style preambles: 'Fossilized bones can last millions of years, but sometimes they hide more than just minerals.'"
+    "Vague filler introductions like 'Most James Webb images hold secrets' or 'Fossilized bones can last millions of years...' (stayed dropped to 30-43%).",
+    "News-style or passive educational topics such as 'Scientists Just Found...' or 'Why highway guardrail ends feature...'",
+    "Lengthy durations over 32 seconds that drag down swipe-away retention before the viewer reaches the core payoff.",
+    "Narrative scene setting like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...' which lacks an immediate personal hook."
   ],
-  "next_experiment": "A/B test an immediate numerical comparison hook ('A charging T. rex hit the ground with the force of two falling pickup trucks') against a narrative scenario hook ('Imagine being chased across an open field by a hungry T. rex') on the same dinosaur topic, keeping video duration strictly locked at 16 seconds."
+  "next_experiment": "Run a direct A/B topic test on the same physics concept using two title/hook pairs: Arm A (Scale / Physical Clash: 'Could A T. rex Bite Crush A Cybertruck? 🦖' with hook 'One T. rex bite hits harder than dropping a pickup truck on your chest.') vs. Arm B (Abstract Science Fact: 'Why T. rex Teeth Were Built For Bone Crushing' with hook 'Scientists studied the structure of T. rex jaws to see how they cracked bone.'), both capped at 18 seconds."
 }
