@@ -1,14 +1,15 @@
 {
-  "summary": "1. High-stayed videos (>65% stayed_pct) pair Devanagari titles featuring simple visual questions with Roman key nouns ('Car', 'T. rex', 'Bite') and target dynamic, tangible physics or dinosaur trivia. 2. Low-stayed videos (<40% stayed_pct) suffer from abstract biochemistry topics ('ATP', 'turbines inside cells'), English titles, or overly long academic titles. 3. Top hooks immediately drop the viewer into a visceral, concrete visual scale (e.g., '3 small cars stacked on your teeth') or state a direct counter-intuitive safety fact within the first 6 words. 4. Videos under 15 seconds with punchy Devanagari hooks retain significantly higher viewer stayed rates compared to 40+ second English/Hinglish explanatory shorts. 5. Purely conceptual or cellular science fails to cross the 1,200-view threshold unless tied to high-stakes, relatable macro objects like cars, teeth, or rain.",
+  "summary": "1. Keep videos tightly edited to 12-16 seconds; longer scripts (40-54s) consistently stalled under 38% stayed_pct and failed to cross 100 views.\n2. Open hooks with extreme, tactile physical comparisons (e.g., '3 cars on your teeth', 'car crushing saves your life') rather than abstract facts.\n3. Frame titles as punchy Hindi questions centered on survival, destruction, or scale with an emoji, avoiding technical jargon like 'Hydroplaning' or 'Radioactive'.\n4. Target high-contrast real-world mechanics (Cars, Dinosaurs, Crushes) instead of cellular or chemical micro-processes (ATP, enzymes, leftover food chemistry).\n5. Hook viewers in second-person narrative immediately ('सोचो, तुम्हारे...', 'वो तुम्हें बचाती है') within the first 4 words without introductory throat-clearing.",
   "winning_hooks": [
-    "Direct personal visual scale comparisons (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं')",
-    "Counter-intuitive safety paradoxes introduced immediately (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है')",
-    "Short question titles combining Hindi script with English key terms and relevant emojis (e.g., 'Crash में Car का पिचकना क्यों ज़रूरी है? 🚗')"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.7% stayed - visceral physical scale)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed - instant counter-intuitive survival paradox)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed - everyday high-stakes physical rule)"
   ],
   "avoid": [
-    "Abstract cellular biology terms in titles and hooks (e.g., 'ATP', 'koshikayein', 'turbine')",
-    "English titles and Hinglish voiceovers on this channel (e.g., 'Why Your Smoke Detector Is Radioactive')",
-    "Long, multi-clause academic title structures exceeding 10 words"
+    "Documentary-style narration and passive academic setups (e.g., 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
+    "English technical terms and invisible micro-biology topics ('Hydroplaning', 'Radioactive materials', 'ATP अणु')",
+    "Low-stakes domestic trivia questions ('राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?')",
+    "Scripts extending past 20 seconds before establishing algorithmic momentum"
   ],
-  "next_experiment": "Test a 2-arm A/B split on the same physical science concept: Arm A uses a cellular/abstract title ('आपके अंदर की ऊर्जा ⚡'), while Arm B uses a macro-scale car/dinosaur comparative title and hook ('क्या आपकी बॉडी 100 Cars जितनी गर्मी बनाती है? 🚗'). Measure stayed_pct baseline against the 65% threshold."
+  "next_experiment": "A/B test the first 3 seconds on an identical 14-second cut of a car-physics topic: Arm A uses an extreme sensory anchor ('सोचो, 100 की speed में seatbelt तुम्हारी जान कैसे बचाती है?'), Arm B uses an abstract fact hook ('Seatbelt अचानक खिंचने पर लॉक क्यों हो जाती है?') to test if sensory second-person phrasing breaks the 70% stayed_pct barrier."
 }
