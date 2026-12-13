@@ -1,16 +1,18 @@
 {
-  "summary": "1. Ground abstract science in visceral physical anchors—the highest-performing videos pair dinosaurs with modern cars, stopping distances, or stackable weights rather than abstract concepts. 2. State the metric or paradox in the first 7 words of the hook (e.g., 'Drive twice as fast...', 'One T. rex bite pressed down like three small cars...') rather than setting a scene. 3. Strip introductory throat-clearing and dependent clauses; hooks beginning with vague narrative scene-setting ('Most James Webb images hold secrets', 'Pluto seemed like...') consistently hit bottom-tier retention (<44% stayed). 4. Use counter-intuitive mechanical claims or direct comparison titles with everyday units over passive science news headlines. 5. Keep runtime under 25 seconds; bottom-third retention clustered heavily on videos extending beyond 30 seconds with 14–19s average view durations.",
+  "summary": "1. Open with an immediate, counter-intuitive statement or concrete physical metric under 12 words—never set the scene with background context. 2. Anchor abstract concepts to familiar physical scales (cars, running/jogging speed, body weight) rather than astronomical or microscopic generalities. 3. Frame titles as comparative questions or stark mathematical paradoxes (e.g., 'Double Speed Means 4x Braking') rather than documentary-style explanations ('How/Why Scientists...'). 4. Target a script length of 14–20 seconds (35–50 words) to maximize completion and prevent mid-video drop-off. 5. Focus topics on visceral physics, vehicle mechanics, and high-stakes paleontology, avoiding passive natural science or distant space phenomena.",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
+    "The real T. rex probably couldn't run. Not even a jog.",
     "Drive twice as fast, and your car needs four times as far to stop.",
     "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Even resting, you use about forty kilograms of a molecule called ATP every day."
   ],
   "avoid": [
-    "Narrative background preamble before the premise (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...')",
-    "Empty teaser claims lacking numbers or contrast (e.g., 'Most James Webb images hold secrets.')",
-    "Slow sensory scene-setting (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
-    "Academic or news-style passive titles (e.g., 'Why Scientists Missed an Outer Kuiper Belt', 'Did Scientists Find Real Dinosaur Blood?')"
+    "Academic preamble or slow contextual windups (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Vague, cliché teasers with zero tension (e.g., 'Most James Webb images hold secrets')",
+    "Expository documentary titles (e.g., 'How James Webb Spots Hidden Planets In Plain Sight')",
+    "Second-person hypotheticals without an immediate punchline (e.g., 'Your car swerves off the highway right toward a steel guardrail')",
+    "Passive nature/space topics lacking visceral collision, speed, or predatory stakes"
   ],
-  "next_experiment": "A/B test a single dinosaur topic (e.g., Quetzalcoatlus wingspan) with two hook types at identical 20-second lengths: Arm A uses an everyday physical scale hook ('A flying reptile as tall as a giraffe used to launch itself into the sky'), while Arm B uses a question/curiosity hook ('Could a creature the size of a giraffe actually fly?')."
+  "next_experiment": "A/B test a physics/biology topic comparing a Question Title + Paradox Hook ('Could a Human Jump Off the Moon? / You can jump three times higher, but one misstep launches you into orbit') against an Explanatory Title + Narrative Hook ('Why Moon Gravity Is Deceptive / The moon has one-sixth of Earth gravity, which changes everything')."
 }

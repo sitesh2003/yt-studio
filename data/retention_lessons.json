@@ -1,24 +1,22 @@
 {
   "lessons": [
-    "Ground hooks in extreme, tangible paradoxes or pop-culture myths (e.g., 'older than the United States' or debunking Jurassic Park's T. rex vision) rather than textbook facts, driving vs_similar_start above 0.55.",
-    "Do not jump immediately from the hook into technical jargon, anatomical terms, or chemical names (e.g., introducing 'TRPV1' or 'ATP synthase' right after the hook caused immediate 25-34% drop-offs).",
-    "Avoid meta-stalling, filler transitions, or 'pause and guess' prompts; explicit pause lines lost 8-15% of remaining viewers mid-video.",
-    "Banish vague filler statements following the hook (e.g., 'They look like similar fruits' lost 30%, 'They are not just there to look cool' lost 31.5%).",
-    "Preach the twist early rather than narrating research methodology (e.g., 'Scientists filmed three kinds of woodpecker...' lost 31.8%; 'Scientists have argued for sixty years...' lost 34%)."
+    "Lead with direct, counterintuitive factual claims or myth-busts rather than vague setups or rhetorical questions; top-tier retainers (e.g., Greenland shark at 1.85 10% / 1.09 end, Glass flowing myth at 1.68 10% / 0.81 end, ATP at 1.45 10% / 0.60 end) state surprising assertions immediately.",
+    "Eliminate immediate technical jargon, Latin terminology, or cellular-level mechanics in the first 10-15%; lines introducing terms like 'intracellular gas spaces' (lost 0.067), 'TRPV1' (lost 0.297), or 'ATP synthase inner membrane' (lost 0.343) trigger the steepest early drop-offs.",
+    "Avoid meta-prompts like 'pause and guess' or countdown timers; the 'Pause and guess...' line in the Maple Syrup video caused an 8.3% drop at 52%, and countdown videos consistently failed to reach top benchmark percentiles at the start (vs_similar_start 0.25 to 0.50).",
+    "Keep narrative momentum in line 2 instead of elaborating background study procedures or scientific debate; lines describing study setups (e.g., mosquito nylon sleeves lost 0.279, 60 years of weight debate lost 0.340) shed up to a third of viewers instantly.",
+    "Deliver payoff loops that justify rewatching; videos that held over 0.50 at the end (T. rex vision at 0.58, Greenland shark at 1.09, Kuiper Belt at 0.89) maintained strong visual/conceptual comparisons right through the final third without mid-video stalling."
   ],
   "worst_moment_types": [
-    "Immediate technical jargon/mechanism dump right after hook (e.g., introducing enzymes, organelles, or receptor codes like ATP synthase, bromelain, TRPV1).",
-    "Vague transition filler that delays the core answer (e.g., 'They are not just there to look cool', 'They look like similar fruits').",
-    "Interactive stalling and guess prompts (e.g., 'Pause and guess... three, two, one').",
-    "Methodology preambles describing what scientists did before revealing the payoff (e.g., 'In one study, volunteers wore...', 'Scientists filmed three kinds...').",
-    "Weak wrap-up rhetorical questions near the end (e.g., 'Would you stand behind it?')."
+    "Immediate introduction of heavy biological or technical terminology (e.g., 'TRPV1', 'intracellular gas spaces', 'ATP synthase folded inner membrane').",
+    "Methodology and study setup explanations right after the hook (e.g., volunteers wearing nylon sleeves, high-speed camera tracking, scientists arguing for 60 years).",
+    "Audience interaction interruptions and pauses (e.g., 'Pause and guess... three, two, one').",
+    "Generic rhetorical questions right after the hook line (e.g., 'At negative fifteen degrees, why doesn't it freeze solid?')."
   ],
   "best_hook_types": [
-    "Vivid, extreme numerical or scale paradoxes (e.g., 'This shark is older than the United States', 'You use 40 kg of this molecule every day').",
-    "Direct challenges to famous cinematic or cultural beliefs (e.g., 'Standing still probably wouldn't hide you from a T. rex').",
-    "Firm, counter-intuitive negative statements dismantling common intuition (e.g., 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw').",
-    "Direct visual contrasts between familiar items (e.g., tuna meat resembling beef while cod is pure white)."
+    "High-contrast counterintuitive facts and paradoxes (e.g., 'This shark is older than the United States', 'Even resting, you use about forty kilograms of a molecule called ATP every day').",
+    "Direct myth-busting statements challenging common assumptions (e.g., 'Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you from a T. rex', 'You don't suck a drink up a straw').",
+    "Sensory and visual contrast comparisons (e.g., bluefin tuna red meat vs. cod bright white fillet)."
   ],
-  "studied": "2026-12-12",
+  "studied": "2026-12-13",
   "videos": 42
 }
