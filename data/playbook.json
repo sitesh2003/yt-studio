@@ -1,43 +1,43 @@
 {
   "rules": [
-    "Keep total script length strictly between 65 and 75 words to achieve the target 35-40 second playback runtime.",
-    "The host hook must be a single statement under 12 words declaring a direct counter-intuitive fact about an everyday object or body function.",
-    "Place the mid-video prediction question precisely between second 18 and second 22 of the timeline.",
-    "Explainer delivery must convert all metric measurements into concrete visual scale comparisons, such as family cars or bowling balls.",
-    "Limit titles to under 50 characters, ending with a single relevant emoji.",
-    "Include explicit visual direction for 2D cutaway diagrams whenever explaining internal mechanical or biological forces."
+    "Keep total script length between 72 and 82 words to hit the 35–37 second target runtime while cleanly accommodating the enquiry pause.",
+    "The host hook must be under 14 words and state a direct debunk or paradoxical physical metric; ban vague scene-setting or rhetorical questions.",
+    "Position the mid-video prediction question precisely between seconds 17 and 20, framing it as a concrete two-option mechanical dilemma.",
+    "Anchor all scientific units to common tactile comparisons (e.g., luggage weight, car lengths, or penny thickness) instead of raw metrics.",
+    "Every line of the explainer script must include a parenthetical visual cue specifying the physical motion (e.g., shearing, vaporizing, micro-flexing) for real footage or diagramming.",
+    "Keep titles under 55 characters with title casing, leading with 'Why' or 'The Hidden Engineering Of', and ending with a single relevant emoji."
   ],
   "formats_now": [
-    "Hidden Structural Safety Engineering: Explains why everyday infrastructure is designed to fail intentionally during impacts.",
-    "Body Glitches & Biological Secrets: Uncovers counter-intuitive bodily functions that happen automatically without conscious awareness.",
-    "Extreme Biomechanics & Animal Limits: Analyzes physical force limits and structural features of prehistoric or living animals.",
-    "Everyday Manufacturing Chemical Inversions: Reveals surprising raw material transformations behind common household goods."
+    "Everyday Sensory & Body Debunks: Revealing that a familiar physical sensation is actually a neurological trick rather than direct physical damage.",
+    "Hidden Infrastructure & Vehicle Physics: Unpacking why ubiquitous roadside or transport designs feature counter-intuitive geometric safety mechanisms.",
+    "Micro-Mechanical Animal Feats: Demonstrating how small animals use specific structural physics rather than muscles or adhesives to achieve extreme capabilities.",
+    "Kitchen & Domestic Phase Transitions: Explaining sudden microscopic reactions occurring in everyday cooking or home tasks."
   ],
   "hook_shapes": [
-    "Your [body part] is [surprising action] right now, and [reason] is hiding it.",
-    "[Object] is designed to [counter-intuitive action] so that [disaster] doesn't happen.",
-    "A [animal] doesn't use its [body part] to [action]—it's actually a [thing].",
-    "That [everyday item] you use every day is completely [unexpected property] under the surface."
+    "[Sensation/phenomenon] doesn't actually [expected physical action]—your [organ] is just [biological trick].",
+    "That [feature] on [common object] isn't there to [common assumption]; it's designed to [unintuitive function].",
+    "Right now, your [body part/object] is [shocking concrete action or number] every single [unit of time].",
+    "On a [everyday condition], your [common object] actually needs [shocking multiplier] to [routine action]."
   ],
   "title_shapes": [
-    "Why [Everyday Object] Is Built To [Action] 😳",
-    "How [Animal/Body Part] Actually [Action] 🦴",
-    "The Secret Engineering Behind [Item/Structure] 🚗"
+    "Why [Everyday Sensation/Object] Doesn't [Expected Outcome] [Emoji]",
+    "The Hidden Engineering Behind [Everyday Structure] [Emoji]",
+    "Why [Object/Body Part] Is Secretly [Surprising Trait] [Emoji]"
   ],
   "topic_areas": [
-    "Vehicle crash safety mechanisms and deformation zones",
-    "Human sensory optical illusions and subtle biological leaks",
-    "Prehistoric biomechanics and bite force physics",
-    "Everyday product manufacturing material transformations",
-    "Structural engineering tricks in extreme architecture and facilities"
+    "Everyday human sensory paradoxes and reflexes (e.g., brain freeze, cold shivers, phantom phone vibrations)",
+    "Automotive and road infrastructure engineering (e.g., tire tread sipes, crumple zone corrugation, asphalt grooving)",
+    "Domestic phase changes and kitchen thermodynamics (e.g., microwave hot-spots, pressure-cooker whistling, ice cube cloudiness)",
+    "Subtle architectural and transit failsafes (e.g., airplane window tiny bleed holes, escalator step brushes, revolving door drag)",
+    "Micro-scale animal biomechanics (e.g., cat tongue hook papillae, fly wing snap reflexes, ant lifting geometry)"
   ],
   "stop_doing": [
-    "Stop writing multi-sentence hook scripts over 15 words that delay the central claim.",
-    "Stop using abstract metric units like kilograms or kilometers per hour without concrete physical equivalents.",
-    "Stop covering deep-space astronomy topics that lack direct everyday physical interaction."
+    "Stop producing deep-space and distant astronomy topics (e.g., Kuiper belt, exoplanet discoveries), which show significantly lower retention and engagement compared to everyday tactile physics.",
+    "Stop writing hypothetical cinematic scenarios (e.g., racing extinct dinosaurs) that lack tangible real-world verification.",
+    "Stop using slow, mysterious opening hooks (e.g., 'Most images hold secrets') that fail to deliver the core paradox within the first 3 seconds."
   ],
-  "target_seconds": 38,
-  "experiment": "Test starting half of this week's scripts with a direct physical mechanism hook against a body function hook to see if body topics maintain stayed_pct above 55%.",
+  "target_seconds": 36,
+  "experiment": "Write the mid-video prediction question as an explicit two-choice dilemma ('Is it A or B?') instead of an open-ended question ('How does it do this?') across half of this week's scripts; compare comment count and retention dip at seconds 17-22 between the two styles.",
   "facts": {
     "median_seconds_top20": 58.0,
     "median_seconds_rest": 62,
@@ -45,8 +45,20 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 56.0
   },
-  "studied": "2026-12-07T14:19:28",
+  "studied": "2026-12-13T18:35:50",
   "history": [
+    {
+      "studied": "2026-12-07T14:19:28",
+      "rules": [
+        "Keep total script length strictly between 65 and 75 words to achieve the target 35-40 second playback runtime.",
+        "The host hook must be a single statement under 12 words declaring a direct counter-intuitive fact about an everyday object or body function.",
+        "Place the mid-video prediction question precisely between second 18 and second 22 of the timeline.",
+        "Explainer delivery must convert all metric measurements into concrete visual scale comparisons, such as family cars or bowling balls.",
+        "Limit titles to under 50 characters, ending with a single relevant emoji.",
+        "Include explicit visual direction for 2D cutaway diagrams whenever explaining internal mechanical or biological forces."
+      ],
+      "target_seconds": 38
+    },
     {
       "studied": "2026-12-01T10:16:00",
       "rules": [

@@ -1,18 +1,16 @@
 {
-  "summary": "1. Open with an immediate, counter-intuitive statement or concrete physical metric under 12 words—never set the scene with background context. 2. Anchor abstract concepts to familiar physical scales (cars, running/jogging speed, body weight) rather than astronomical or microscopic generalities. 3. Frame titles as comparative questions or stark mathematical paradoxes (e.g., 'Double Speed Means 4x Braking') rather than documentary-style explanations ('How/Why Scientists...'). 4. Target a script length of 14–20 seconds (35–50 words) to maximize completion and prevent mid-video drop-off. 5. Focus topics on visceral physics, vehicle mechanics, and high-stakes paleontology, avoiding passive natural science or distant space phenomena.",
+  "summary": "Anchor the opening line to a visceral everyday comparison (especially cars, body mass, or speed) rather than abstract scientific trivia. Deliver a concrete metric or direct counter-statement in under 12 words; eliminate multi-clause background preamble. Match the title and the first sentence almost verbatim so viewers instantly confirm they are getting what they clicked on. Target tight, high-density scripts with total watch times between 14 and 18 seconds to maximize completion and prevent mid-video retention drops. Focus topic selection strictly on scale/physics comparisons (dinosaurs vs. cars, stopping distances) over space discoveries or generic biology facts.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Even resting, you use about forty kilograms of a molecule called ATP every day."
+    "Direct quantitative contrast: 'Drive twice as fast, and your car needs four times as far to stop.'",
+    "Extreme physical scale comparison: 'One T. rex bite pressed down like three small cars stacked on its teeth.'",
+    "Direct debunk with immediate physical mechanism: 'A steel spoon isn't colder than a wooden one. It steals your heat faster.'",
+    "Single-question challenge matching title: 'How many family cars would it take to balance one Apatosaurus?'"
   ],
   "avoid": [
-    "Academic preamble or slow contextual windups (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Vague, cliché teasers with zero tension (e.g., 'Most James Webb images hold secrets')",
-    "Expository documentary titles (e.g., 'How James Webb Spots Hidden Planets In Plain Sight')",
-    "Second-person hypotheticals without an immediate punchline (e.g., 'Your car swerves off the highway right toward a steel guardrail')",
-    "Passive nature/space topics lacking visceral collision, speed, or predatory stakes"
+    "Multi-clause academic setups: 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...'",
+    "Vague mystery statements with no stakes: 'Most James Webb images hold secrets.'",
+    "Slow narrative scenework instead of instant claims: 'Your car swerves off the highway right toward a steel guardrail.'",
+    "Passive history-style preambles: 'Fossilized bones can last millions of years, but sometimes they hide more than just minerals.'"
   ],
-  "next_experiment": "A/B test a physics/biology topic comparing a Question Title + Paradox Hook ('Could a Human Jump Off the Moon? / You can jump three times higher, but one misstep launches you into orbit') against an Explanatory Title + Narrative Hook ('Why Moon Gravity Is Deceptive / The moon has one-sixth of Earth gravity, which changes everything')."
+  "next_experiment": "A/B test an immediate numerical comparison hook ('A charging T. rex hit the ground with the force of two falling pickup trucks') against a narrative scenario hook ('Imagine being chased across an open field by a hungry T. rex') on the same dinosaur topic, keeping video duration strictly locked at 16 seconds."
 }
