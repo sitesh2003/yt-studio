@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Open with second-person immersion ('सोचो, तुम...') or a shocking fact about the viewer's own body to maximize early retention (kept_at_10pct reached 1.05-1.11 on these scripts).",
-    "Never pivot to research methodology or dates ('Scientists ने...', '1997 में research...') at the 10-15% mark; this transition triggers the single largest viewer drop in the dataset (losing 30% to 40% of viewers at once).",
-    "Prehistoric and megafauna topics consistently hold audience attention better through the mid-point and end (vs_similar_end up to 0.68, kept_at_50pct up to 49%) than everyday physics/household phenomena (kept_at_end below 6%).",
-    "Keep technical jargon and formal terminology out of the early mid-roll; introducing terms like 'ATP synthase', 'van der Waals force', or 'Leidenfrost effect' coincides with secondary mid-video drop-offs (lost 10-18% at 25-50%).",
-    "Countdown impact: not enough data to evaluate (countdown was false across 100% of the sample)."
+    "Use second-person hypotheticals ('सोचो, तुम...') to open videos; videos with this framing had the highest 10% retention (1.04 to 1.11) and strongest end retention.",
+    "Do not open with flat factual negations ('X is not Y'); both videos using this hook had the channel's only sub-1.0 initial retention (0.86-0.89) and massive 8-9% drops (>32-40%).",
+    "Keep biological/paleontological topics centered on T. rex/dinosaurs and human internal anatomy, which consistently held 15-21% at the end versus physics/everyday household myths which dropped below 7%.",
+    "Condense methodology and scientific setup lines; massive early drops (17-40% lost at 10-15%) consistently occur when explaining experimental setups (e.g., nylon sleeves, 1997 computer models, high-speed camera tests).",
+    "Data on countdowns is not enough data as all videos had countdown=False."
   ],
   "worst_moment_types": [
-    "Early methodology drops (8-15% mark): mentioning lab setups, computer simulations, high-speed cameras, or study dates right after the hook.",
-    "Mid-video mechanical explanations (25-50% mark): detailing technical calculations, formula applications (e.g., Newton's laws, grip ratios), or formal scientific names.",
-    "Dry debunking statements at the start that lack personal stakes or second-person framing."
+    "Immediate scientific methodology setup right after the hook (e.g., citing past research dates, high-speed camera filming, lab nylon tests).",
+    "Academic terminology and technical physics definitions early on (e.g., van der Waals force, amorphous solid atomic structures).",
+    "Dense numerical recalculations and conflicting historical measurements (e.g., bone weight estimates spanning 18 to 34 tonnes)."
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios ('सोचो, तुम...' putting the viewer directly in front of or in place of the subject).",
-    "Surprising, high-speed biological claims directly involving the viewer's body ('आपकी कोशिकाओं के अंदर असली turbine...').",
-    "Extreme strength or speed comparisons tied directly to relatable heavy objects ('तुम्हारे दांतों पर 3 छोटी cars...', 'car से तेज़ दौड़ सकता था')."
+    "Second-person roleplay and direct sensory hypotheticals ('सोचो, तुम...', putting the viewer in the scene).",
+    "Intense physical benchmarks with relatable scale comparisons (e.g., 3 cars on teeth, microscopic turbines spinning 100 times per second).",
+    "Direct challenges to pop culture or movie survival tropes (e.g., standing still vs. T. rex, racing a T. rex in a car)."
   ],
   "studied": "2026-12-13",
   "videos": 17
