@@ -1,15 +1,18 @@
 {
-  "summary": "1. Keep videos tightly edited to 12-16 seconds; longer scripts (40-54s) consistently stalled under 38% stayed_pct and failed to cross 100 views.\n2. Open hooks with extreme, tactile physical comparisons (e.g., '3 cars on your teeth', 'car crushing saves your life') rather than abstract facts.\n3. Frame titles as punchy Hindi questions centered on survival, destruction, or scale with an emoji, avoiding technical jargon like 'Hydroplaning' or 'Radioactive'.\n4. Target high-contrast real-world mechanics (Cars, Dinosaurs, Crushes) instead of cellular or chemical micro-processes (ATP, enzymes, leftover food chemistry).\n5. Hook viewers in second-person narrative immediately ('सोचो, तुम्हारे...', 'वो तुम्हें बचाती है') within the first 4 words without introductory throat-clearing.",
+  "summary": "1. Format hooks as visceral, high-stakes hypothetical scenarios or paradoxes ('जो car crash में पिचक जाती है...', 'सोचो, आपके दांतों पर 3 छोटी cars...') rather than passive textbook facts or long listicle claims. 2. Anchor titles around relatable visceral comparisons (Cars, T. rex, Rain/Crash) phrased as provocative direct questions with emoji instead of academic topic statements. 3. Target video lengths with brisk 11-16 second average view durations; videos over 40 seconds (like airport runways or radioactive objects) crater stayed_pct to 25-37% and fail algorithmic distribution. 4. Cut multi-syllable, textbook jargon (ATP, molecules, hydroplaning, radioactive, turbine) from opening sentences; top-stayed hooks use simple, punchy everyday Hindi vocabulary. 5. Front-load immediate tension within the first 4 words—never waste time with setup phrases like 'scientists discovered' or slow English premises.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.7% stayed - visceral physical scale)",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed - instant counter-intuitive survival paradox)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed - everyday high-stakes physical rule)"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
   ],
   "avoid": [
-    "Documentary-style narration and passive academic setups (e.g., 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...')",
-    "English technical terms and invisible micro-biology topics ('Hydroplaning', 'Radioactive materials', 'ATP अणु')",
-    "Low-stakes domestic trivia questions ('राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?')",
-    "Scripts extending past 20 seconds before establishing algorithmic momentum"
+    "Opening hooks with abstract biochemical/physics concepts like 'ATP के अणु', 'radioactive element', or 'turbine घूम रहा है'.",
+    "Titles written in full English or transliterated Hinglish ('Common Household Items That Contain Radioactive Materials', 'Why Your Smoke Detector Is Radioactive').",
+    "Long video scripts (40-55s total duration) that crush stayed rate below 40% and fail feed validation.",
+    "Passive explanatory openings that give away the curiosity gap upfront without tension (e.g., 'राजमा रात भर फ्रिज में रखने के बाद अक्सर अलग स्वाद क्यों देता है?').",
+    "Listicle and compilation formats ('6 रोज़मर्रा की बातें...') that suffer near-zero repeat retention."
   ],
-  "next_experiment": "A/B test the first 3 seconds on an identical 14-second cut of a car-physics topic: Arm A uses an extreme sensory anchor ('सोचो, 100 की speed में seatbelt तुम्हारी जान कैसे बचाती है?'), Arm B uses an abstract fact hook ('Seatbelt अचानक खिंचने पर लॉक क्यों हो जाती है?') to test if sensory second-person phrasing breaks the 70% stayed_pct barrier."
+  "next_experiment": "A/B test Hook Structure on the same topic: Script A opens with sensory-scale visceral imagery ('सोचो, आपके हाथ पर 5 हाथी खड़े कर दिए जाएं...') vs. Script B opening with a direct counter-intuitive question ('क्या हाथी सच में चींटी से डरते हैं?'), keeping video length strictly under 25 seconds."
 }

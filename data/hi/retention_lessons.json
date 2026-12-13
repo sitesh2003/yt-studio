@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Dinosaur and active biological visualization topics hold retention significantly better at mid and end points (kept_at_50pct 0.30–0.49, end retention up to 0.21, vs_similar_end up to 0.74) compared to everyday physics or household facts, which drop to 0.17–0.26 by 50% and 0.03–0.06 by the end.",
-    "The 10% to 25% duration window is the most critical drop-off zone across all videos (individual drops between 17% and 40%), which consistently aligns with transitioning into methodology, setup descriptions, or experimental backstories.",
-    "Hooks framed around direct personal simulation or counter-intuitive physical limits ('सोचो...' / 'क्या T. rex आपकी car से तेज़...') produce higher rewatches at the 10% mark (kept_at_10pct > 1.05 to 1.11) and better benchmark performance (vs_similar_start 0.30–0.40) than purely declarative myth-busting hooks.",
-    "Declarative myth-busting statements in the hook ('X is not Y') cause sharp immediate early abandonment (e.g., Woodpecker lost 40.3% at 9% mark; Mosquito lost 31.0% at 10% mark) and low initial retention compared to peers (vs_similar_start 0.16–0.17).",
-    "Countdown format effects cannot be evaluated: not enough data (countdown was False across all 17 videos)."
+    "Open with second-person immersion ('सोचो, तुम...') or a shocking fact about the viewer's own body to maximize early retention (kept_at_10pct reached 1.05-1.11 on these scripts).",
+    "Never pivot to research methodology or dates ('Scientists ने...', '1997 में research...') at the 10-15% mark; this transition triggers the single largest viewer drop in the dataset (losing 30% to 40% of viewers at once).",
+    "Prehistoric and megafauna topics consistently hold audience attention better through the mid-point and end (vs_similar_end up to 0.68, kept_at_50pct up to 49%) than everyday physics/household phenomena (kept_at_end below 6%).",
+    "Keep technical jargon and formal terminology out of the early mid-roll; introducing terms like 'ATP synthase', 'van der Waals force', or 'Leidenfrost effect' coincides with secondary mid-video drop-offs (lost 10-18% at 25-50%).",
+    "Countdown impact: not enough data to evaluate (countdown was false across 100% of the sample)."
   ],
   "worst_moment_types": [
-    "Detailed study or methodology setup right after the hook (citing research dates like 'उन्नीस सौ सत्तानवे', computer modeling setups, or lab procedures before revealing payoff)",
-    "Dense technical and scientific terminology early in the explanation (e.g., ATP synthase, amorphous solids, van der Waals forces, newton measurements)",
-    "Mid-script repetition of the opening premise without introducing new visual or escalating stakes"
+    "Early methodology drops (8-15% mark): mentioning lab setups, computer simulations, high-speed cameras, or study dates right after the hook.",
+    "Mid-video mechanical explanations (25-50% mark): detailing technical calculations, formula applications (e.g., Newton's laws, grip ratios), or formal scientific names.",
+    "Dry debunking statements at the start that lack personal stakes or second-person framing."
   ],
   "best_hook_types": [
-    "Personal roleplay and visual simulation prompts starting with 'सोचो' (e.g., T. rex arms with 1.11 kept_at_10pct; Baby T. rex with 1.05; T. rex vision with 1.05)",
-    "Direct relatable capability comparisons involving everyday scales like cars, speeds, or human limits (e.g., 'T. rex car se tez', 'turbine ghoom rahe hain')"
+    "Second-person roleplay scenarios ('सोचो, तुम...' putting the viewer directly in front of or in place of the subject).",
+    "Surprising, high-speed biological claims directly involving the viewer's body ('आपकी कोशिकाओं के अंदर असली turbine...').",
+    "Extreme strength or speed comparisons tied directly to relatable heavy objects ('तुम्हारे दांतों पर 3 छोटी cars...', 'car से तेज़ दौड़ सकता था')."
   ],
   "studied": "2026-12-13",
   "videos": 17
