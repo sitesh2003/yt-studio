@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Ground claims with an astonishing, concrete scale or counter-intuitive comparison in the hook; videos featuring extreme scale (e.g., Greenland shark, Kuiper belt, ATP 40kg, T. rex vision) retained over 1.25x-1.85x at 10% and consistently achieved 0.53-0.57 vs_similar_start.",
-    "Avoid delivering heavy jargon, biochemical labels, or textbook definitions between 10% and 15%; videos introducing dense scientific nomenclature ('ATP synthase... folded inner membrane', 'intracellular gas spaces', 'defense chemicals') immediately triggered the channel's steepest drops, losing 30-36% of viewers.",
-    "Keep setup lines concise and action-oriented; dragging out premise explanations or stating dry context (e.g. 'scientists have argued for over sixty years' lost 34%, 'volunteers wore nylon sleeves' lost 27.9%) drives major attrition before reaching the core revelation.",
-    "Eliminate countdowns and interactive guess pauses ('Pause and guess... three, two, one'); countdowns fail to boost retention, yielding mediocre end retention (0.09-0.27) and triggering significant drops (8-15%) right at the prompt.",
-    "Maintain momentum immediately following the hook; over 90% of all top viewer drops occur between 8% and 19% into the video, making the bridge sentence after the hook the most critical churn point."
+    "Keep hooks punchy and direct: videos with simple, high-impact statements (like 'Fresh pineapple is literally eating you back') achieve strong start retention (kept_at_10pct above 1.0), whereas vague or overly descriptive hooks trigger heavy early drop-offs.",
+    "Eliminate redundancies: identical or repeating concepts (such as repeating 'Air presses on your drink all the time') immediately prompt viewer abandonment, as seen in the drop-offs at the 32% mark.",
+    "Avoid meta-prompts and interactive pauses: phrases like 'Pause and guess...' consistently trigger viewer drop-offs (e.g., Maple Syrup, Hot Foil), showing that interrupting the narrative flow harms retention.",
+    "Anchor explanations to concrete physical visuals rather than abstract theory: top-performing videos (like the Greenland shark and Tuna vs. Cod) maintain high terminal retention by grounding complex biological mechanics into immediate, stark contrasts."
   ],
   "worst_moment_types": [
-    "Early technical jargon and formal definitions (e.g., introducing 'ATP synthase', 'defense chemicals', or cellular structure terms around 10-15%).",
-    "Slow methodology setups and backstory context (e.g., detailing study setup steps or noting scientists debating weight estimates for 60 years).",
-    "Interactive pauses and countdown prompts (e.g., 'Pause and guess... three, two, one' causing mid-video drop-offs).",
-    "Self-evident or low-stakes bridge statements immediately after the hook (e.g., 'They look like similar fruits', 'Heat it, and that water turns to steam')."
+    "Interactive pauses and countdown prompts ('Pause and guess...')",
+    "Redundant phrasing or repeating the exact same core concept within consecutive lines",
+    "Slow, highly technical background context or definitional preamble before the core reveal"
   ],
   "best_hook_types": [
-    "Extreme comparative scale or unexpected quantitative paradoxes (e.g., 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day').",
-    "Direct challenges to iconic pop-culture assumptions or common myths (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing').",
-    "Sensory-contrast statements paired with immediate visual opposition (e.g., bluefin tuna red meat vs. cod bright white)."
+    "Startling, visceral single-sentence claims ('Fresh pineapple is literally eating you back')",
+    "Counterintuitive physical contrasts ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "Direct personal relevance addressing immediate bodily experiences or common physical misconceptions"
   ],
-  "studied": "2026-12-13",
+  "studied": "2026-12-14",
   "videos": 43
 }
