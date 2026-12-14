@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Hook with immersive second-person scenarios ('सोचो, तुम...'): Videos starting with 'सोचो' averaged the highest early retention (>1.05 at 10% and top vs_similar_start up to 0.40).",
-    "Delay citations and scientific study setups: Massive drop-offs (30% to 40% lost) consistently hit between 8% and 15% mark when scripts immediately cite researchers, years, or lab methodology instead of sustaining the core mystery.",
-    "Stick to high-stakes, visceral topics: Dinosaur biomechanics and extreme internal bodily mechanics retained 15-21% at the end (vs_similar_end up to 0.74), whereas domestic physics/everyday items (straws, pan, popcorn, mosquito) bottomed out at 3-6% end retention.",
-    "Cut rapid restatements of the premise: Mid-video retention dips (e.g., at 25-35%) coincide with repeating the hook's premise or explaining physical definitions rather than revealing the outcome.",
-    "Countdown impact cannot be determined: Not enough data (all videos in the dataset have countdown set to False)."
+    "Start with provocative factual claims or counter-intuitive statements to secure over 1.0 retention at the 10% mark, as observed in high-performing hooks like the gecko and turbine videos.",
+    "Avoid dense conceptual jargon or multi-clause setups in early sentences, which heavily correlate with massive drop-offs within the first 10-15% of runtime (e.g., woodpecker and mosquito scripts).",
+    "Eliminate redundant exposition and slow descriptive loops in the mid-section, which consistently trigger secondary viewer bleed at the 30% to 50% intervals.",
+    "Anchor complex scientific metrics or historical model corrections to relatable physical scales (like cars or everyday body parts) to prevent steep retention degradation toward the end.",
+    "Maintain a fast narrative momentum without pauses or countdown structures; data shows zero countdowns utilized across all analyzed scripts, relying purely on fast conceptual pacing."
   ],
   "worst_moment_types": [
-    "Immediate pivot to academic setup or history (e.g., 'Scientists ने computer में...', 'उन्नीस सौ सत्तानवे में...') right after the hook (lost 30-40% around 8-15%).",
-    "Negative myth-busting hooks ('X is not Y' / 'न suction, न गोंद') which saw severe sub-1.0 initial retention at 10% (0.86-0.89).",
-    "Mid-script unit conversions and heavy numeric breakdowns (tons, degrees, newtons) that stall pacing."
+    "Dense multi-step definitions with heavy technical terminology presented too early in the video",
+    "Repetitive restatements of previously introduced physical measurements or comparisons",
+    "Slow narrative pacing during structural explanations in the mid-section (around 30% to 50% marks)"
   ],
   "best_hook_types": [
-    "Imaginative personal prompts placing the viewer in the scene ('सोचो, तुम baby tyrannosaur हो...', 'सोचो, तुम T. rex के सामने...').",
-    "Mind-bending physical comparisons anchored to human scale ('T. rex के छोटे हाथ... हर एक 200 किलो उठा सकता था', 'आपकी कोशिकाओं के अंदर असली turbine...')."
+    "Direct counter-intuitive statements challenging common assumptions (e.g., 'Straws don't pull water, air pushes it')",
+    "Astonishing scale comparisons utilizing vivid everyday objects right in the opening line (e.g., T. rex weight compared to 6 cars)",
+    "Immediate physiological mysteries or microscopic action hooks operating at high frequencies (e.g., turbines spinning in cells)"
   ],
   "studied": "2026-12-14",
   "videos": 18
