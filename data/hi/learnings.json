@@ -1,18 +1,18 @@
 {
-  "summary": "High-stayed Shorts (>65% retention) anchor directly to concrete visceral anchors like cars, crashes, and giant dinosaurs rather than abstract biochemistry (ATP, turbine, cells). Winning titles pose direct 'Why' or comparative magnitude questions with an emoji (e.g., 'Crash में Car का पिचकना क्यों ज़रूरी है? 🚗', '...कितनी Cars के बराबर था? 🦕'). Top hooks bypass throat-clearing and state a counter-intuitive physical law immediately in 1-2 punchy sentences ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'). Bottom third hooks fail when written in English/Hinglish, when overly formal or long (>40 words, e.g., '6 रोज़मर्रा की बातें...'), or when dealing with microscopic cellular concepts. Optimal pacing demands short durations (11-16s average view duration) with instant visual scale comparisons (e.g., '3 cars stacked on teeth') instead of factual declarations.",
+  "summary": "Videos with stayed_pct > 65% and views > 1,200 explicitly pit concrete high-scale objects against everyday items (Car vs. Crash, T. rex vs. Car, Apatosaurus vs. Car) instead of abstract biological concepts. High-performing hooks address the viewer directly using 'तुम / तुम्हें / तुम्हारी' within the first 6 words and anchor the visual immediately to high-stakes survival or physical impact. Top titles are structured as active questions ending in single high-salience emojis (🚗, 🦖, 🦕), whereas bottom titles are dry declarative debunking statements or English/Hinglish text. Bottom-third performers fail due to invisible cellular/molecular topics (ATP, turbines, blood cells) and textbook-style passive phrasing that lacks instant sensory conflict. Optimal video duration for audience retention and algorithm distribution clusters tightly between 14 and 16 seconds (averageViewDuration), whereas lengths over 40 seconds plummet under 38% stayed_pct.",
   "winning_hooks": [
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
     "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
     "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
   ],
   "avoid": [
-    "Abstract microscopic / biochemistry topics without human scale (ATP, turbine, red blood cells, mitochondria)",
-    "English titles and Hinglish scripts on an audience tuned for Hindi/Devanagari scripts",
-    "Multi-item lists packed into the hook (e.g., '6 रोज़मर्रा की बातें...', naming three myths at once)",
-    "Script lengths above 40 seconds; these drop stayed_pct down to 25-37%",
-    "Dry textbook question phrasing (e.g., '...रहस्यमयी आकृतियां: क्या ये वाकई खून की कोशिकाएं हैं?')"
+    "Abstract microscopic biology and biochemical mechanisms (ATP, turbine motors, red blood cells) with no macro real-world scale.",
+    "Passive declarative myth-busting titles (e.g., 'X shock absorber नहीं है', 'आपकी नसों में नीला ख़ून नहीं है').",
+    "English or mixed Roman Hinglish scripts and titles ('Why Your Smoke Detector Is Radioactive', 'hydroplaning').",
+    "Videos with target durations exceeding 30-45 seconds that dilute retention and drop stayed_pct below 40%.",
+    "Generic 'did you know' setups or vague statements like 'kuch everyday objects mein...'"
   ],
-  "next_experiment": "A/B test an everyday physics topic (e.g., why seatbelts lock) using a 15-second script: Arm A opens with a visceral counter-intuitive statement ('कार का सीटबेल्ट आपको बचाने के लिए पहले ढीला क्यों पड़ता है?'), while Arm B opens with an imagination prompt ('सोचो, 60 की स्पीड में अचानक ब्रेक लगे...')."
+  "next_experiment": "Run an A/B test on a single dinosaur topic comparing a Direct Sensory Scale Question ('क्या T. rex एक बस को पलट सकता था? 🦖' with hook: 'सोचो, T. rex तुम्हारी स्कूल बस को...') against a Declarative Myth Debunk ('T. rex भारी चीज़ें नहीं उठा सकता था' with hook: 'T. rex फिल्मों जैसा ताकतवर नहीं था।') keeping duration locked at exactly 15 seconds."
 }
