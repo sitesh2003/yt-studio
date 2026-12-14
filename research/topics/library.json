@@ -242,49 +242,82 @@
       "title": "पहली बारिश की खुशबू कहाँ से आती है?",
       "format": "short",
       "channels": [
-        "hi",
-        "main"
+        "main",
+        "hi"
       ],
       "series": "Ghar Ki Science",
-      "look": "big",
+      "look": "hybrid (Veo hook + Blender Cycles + clay garden)",
       "myth": "",
       "truth": "",
-      "line": "",
+      "line": "Rain has no smell. One drop on dry soil throws out hundreds of tiny droplets that carry it.",
       "human_scale": "",
       "sources": [
         {
-          "cite": "Joung & Buie 2015, Nature Communications (raindrop aerosols); geosmin from Streptomyces",
-          "checked": false
+          "cite": "Joung & Buie 2015, Nat Commun 6:6083",
+          "checked": true,
+          "url": "https://doi.org/10.1038/ncomms7083",
+          "note": "hundreds of droplets in microseconds per MIT News 14 Jan 2015; no speed figure is sourced, do not use 10 m/s"
+        },
+        {
+          "cite": "Joung, Ge & Buie 2017, Nat Commun 8:14668",
+          "checked": true,
+          "url": "https://doi.org/10.1038/ncomms14668"
+        },
+        {
+          "cite": "Gerber & Lechevalier 1965, Appl Microbiol 13:935",
+          "checked": true,
+          "url": "https://doi.org/10.1128/am.13.6.935-938.1965"
+        },
+        {
+          "cite": "Bear & Thomas 1964, Nature 201:993",
+          "checked": true
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "idea",
+      "votes": {
+        "claude": 1,
+        "chatgpt": 1,
+        "gemini": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "hero": "petrichor"
     },
     {
       "id": "pressure_cooker",
       "title": "प्रेशर कुकर में खाना जल्दी क्यों पकता है?",
       "format": "short",
       "channels": [
-        "hi"
+        "main",
+        "hi",
+        "wiw"
       ],
       "series": "Ghar Ki Science",
       "look": "big",
       "myth": "",
       "truth": "",
-      "line": "",
+      "line": "A pressure cooker adds about one atmosphere, so water boils at about 120 °C, not 100.",
       "human_scale": "",
       "sources": [
         {
-          "cite": "Boiling point vs pressure (OpenStax Chemistry 2e, Ch. 10)",
-          "checked": false
+          "cite": "NIST Chemistry WebBook, water saturation properties: 2.0 bar abs = 120.21 °C",
+          "checked": true,
+          "url": "https://webbook.nist.gov/chemistry/fluid/"
+        },
+        {
+          "cite": "HyperPhysics, Pressure Cooker (about 15 psi above atmospheric, about 121 °C)",
+          "checked": true,
+          "url": "https://hyperphysics.gsu.edu/hbase/thermo/precook.html"
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "idea",
+      "votes": {
+        "claude": 1,
+        "chatgpt": 1,
+        "gemini": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
       "from": "council 22 Nov"
     },
@@ -309,9 +342,10 @@
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "rejected",
       "added": "2026-11-22",
-      "from": "main channel's onion Short has the best shares/1k (0.8)"
+      "from": "main channel's onion Short has the best shares/1k (0.8)",
+      "reason": "already published on main (Why Onions Make You Cry); no remakes"
     },
     {
       "id": "blue_tea",
@@ -432,9 +466,10 @@
       ],
       "votes": {},
       "score": 0,
-      "status": "idea",
+      "status": "rejected",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "reason": "already published on Hindi; no remakes"
     },
     {
       "id": "leidenfrost",
@@ -615,19 +650,30 @@
       "look": "micro",
       "myth": "",
       "truth": "",
-      "line": "",
+      "line": "In its roughly 120-day life, one red blood cell travels an estimated 480 km.",
       "human_scale": "",
       "sources": [
         {
-          "cite": "Physiology texts: circulation time ~1 min at rest (OpenStax Anatomy & Physiology, Ch. 20)",
-          "checked": false
+          "cite": "Bray 2001, Cell Movements 2nd ed. p.86 via BioNumbers 101803 (about 300 miles in 120 days, an estimate)",
+          "checked": true,
+          "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101803"
+        },
+        {
+          "cite": "Vander et al. 2001, Human Physiology p.377 via BioNumbers 101706 (about 120 days)",
+          "checked": true,
+          "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=101706"
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "idea",
+      "votes": {
+        "claude": 1,
+        "chatgpt": 1,
+        "gemini": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
-      "from": "PLAN_3D micro series"
+      "from": "PLAN_3D micro series",
+      "note": "ChatGPT's Chatzinikolaou 2024 citation does not state the distance; do not cite it; say 480 km, not 500"
     },
     {
       "id": "nerve_speed",
@@ -641,17 +687,22 @@
       "look": "micro",
       "myth": "",
       "truth": "",
-      "line": "",
+      "line": "Your fastest nerve fibres carry signals at up to about 120 metres a second.",
       "human_scale": "",
       "sources": [
         {
-          "cite": "Conduction velocity up to ~120 m/s in myelinated fibres (OpenStax A&P, Ch. 12)",
-          "checked": false
+          "cite": "Siegel & Sapru 2005, Essential Neuroscience p.257 via BioNumbers 111186 (Ia 80-120 m/s)",
+          "checked": true,
+          "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=111186"
         }
       ],
-      "votes": {},
-      "score": 0,
-      "status": "postponed",
+      "votes": {
+        "claude": 1,
+        "chatgpt": 1,
+        "gemini": 1
+      },
+      "score": 3,
+      "status": "picked",
       "added": "2026-11-22",
       "from": "PLAN_3D micro series",
       "why": "too close to the body run to 16 Dec (both, 08 Dec)"

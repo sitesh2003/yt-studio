@@ -1,0 +1,69 @@
+{
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/petrichor/veo_raindrop.mp4",
+      "clip_in": 3.2,
+      "label": [
+        "HUNDREDS OF DROPLETS",
+        "from one raindrop"
+      ],
+      "footage": "veo"
+    },
+    {
+      "kind": "pe_drop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "bubbles",
+      "label": [
+        "TRAPPED AIR",
+        "bubbles rise"
+      ],
+      "source": "Joung & Buie 2015, Nat Commun 6:6083",
+      "look": "cycles"
+    },
+    {
+      "kind": "pe_drop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "jets",
+      "label": [
+        "A FINE MIST",
+        "in microseconds"
+      ],
+      "source": "Joung & Buie 2015, Nat Commun 6:6083",
+      "look": "cycles"
+    },
+    {
+      "kind": "pe_mol",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "geosmin",
+      "label": [
+        "GEOSMIN",
+        "made by soil bacteria"
+      ],
+      "source": "Gerber & Lechevalier 1965, Appl Microbiol 13:935",
+      "look": "cycles"
+    },
+    {
+      "kind": "pe_garden",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "sniff",
+      "look": "cycles"
+    }
+  ],
+  "hi_labels": {
+    "A FINE MIST": "बारीक धुंध",
+    "GEOSMIN": "जियोस्मिन",
+    "HUNDREDS OF DROPLETS": "सैकड़ों नन्ही बूँदें",
+    "TRAPPED AIR": "फँसी हुई हवा",
+    "bubbles rise": "बुलबुले उठते हैं",
+    "from one raindrop": "एक बूँद से",
+    "in microseconds": "पल के लाखवें हिस्से में",
+    "made by soil bacteria": "मिट्टी के बैक्टीरिया से"
+  }
+}

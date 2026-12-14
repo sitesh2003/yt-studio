@@ -1,0 +1,42 @@
+{
+  "title_options": [
+    "Why Does Water Boil Hotter In A Pressure Cooker? (Physics) 🍲"
+  ],
+  "share": {
+    "myth": "Water always boils at 100 °C, so a pressure cooker just traps steam.",
+    "truth": "The boiling point rises with pressure. A cooker's weight holds about one atmosphere of extra steam pressure (about 2 bar absolute), where water boils at about 120 °C (NIST steam data: 2.0 bar = 120.2 °C; HyperPhysics: about 15 psi above atmospheric, about 121 °C).",
+    "line": "A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100."
+  },
+  "facts": [
+    "NIST Chemistry WebBook, saturation properties of water: 1.0 bar absolute boils at 99.6 °C; 2.0 bar absolute at 120.21 °C.",
+    "HyperPhysics, Pressure Cooker: typical venting at about 15 psi above atmospheric raises the boiling point to about 121 °C."
+  ],
+  "sources": "NIST Chemistry WebBook, water saturation table",
+  "description": "A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100. #shorts #physics #science",
+  "tags": [
+    "pressure cooker",
+    "boiling point",
+    "steam",
+    "kitchen science",
+    "physics",
+    "science",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Inside your pressure cooker, water boils at about 120 degrees."
+    },
+    {
+      "narration": "In an open pot, steam escapes, and the water gets stuck at 100."
+    },
+    {
+      "narration": "Lock the lid, and the trapped steam adds about one more atmosphere of pressure."
+    },
+    {
+      "narration": "That pressure pushes down on the water, so it needs more heat to boil."
+    },
+    {
+      "narration": "A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100."
+    }
+  ]
+}

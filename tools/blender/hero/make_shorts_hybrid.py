@@ -28,6 +28,9 @@ HA14 = "Haseleu et al. 2014, PLoS One 9:e84949"
 FE07 = "Feng et al. 2007, Langmuir 23:4892"
 GJ04 = "Gao & Jiang 2004, Nature 432:36"
 HU03 = "Hu, Chan & Bush 2003, Nature 424:663"
+JB15 = "Joung & Buie 2015, Nat Commun 6:6083"
+GL65 = "Gerber & Lechevalier 1965, Appl Microbiol 13:935"
+NIST = "NIST Chemistry WebBook, water saturation table"
 
 
 def S(kind, en, hi, **k):
@@ -105,6 +108,65 @@ SHORTS = {
             S("ws_pond", "Not floating. One leg, fifteen times its weight, on water's skin.",
               "तैरता नहीं। एक पैर, पंद्रह गुना वज़न, पानी की खाल पर।", mode="final"),
         ]),
+    "petrichor": dict(
+        title="Rain Has No Smell. Dry Soil Does 🌧️",
+        title_hi="पहली बारिश की सोंधी खुशबू कहाँ से आती है? 🌧️",
+        myth="The smell of rain comes from the rain itself.",
+        truth="A drop landing on dry, porous soil traps air; bubbles rise through the drop and burst, flinging out hundreds of tiny droplets within microseconds (Joung & Buie 2015, Nat Commun; MIT, 2015). They can carry soil compounds into the air. The earthy note is geosmin, made by soil bacteria (Gerber & Lechevalier 1965, Appl Microbiol). Bear & Thomas named the smell petrichor (1964, Nature).",
+        facts=["Joung & Buie 2015, Nat Commun 6:6083 (doi:10.1038/ncomms7083): raindrops on porous soil release aerosols; MIT News 14 Jan 2015: hundreds of aerosol droplets in a few microseconds, which may explain the smell of rain.",
+               "Joung, Ge & Buie 2017, Nat Commun 8:14668: a single raindrop can transfer 0.01% of bacteria on the soil surface.",
+               "Gerber & Lechevalier 1965, Appl Microbiol 13:935 (doi:10.1128/am.13.6.935-938.1965): geosmin, an earthy-smelling substance isolated from actinomycetes (soil bacteria).",
+               "Bear & Thomas 1964, Nature 201:993: named petrichor."],
+        line="Rain has no smell. One drop on dry soil throws out hundreds of tiny droplets that carry it.",
+        line_hi="बारिश की कोई खुशबू नहीं। सूखी मिट्टी पर एक बूँद सैकड़ों नन्ही बूँदें उछालती है, खुशबू उन्हीं में है।",
+        tags=["petrichor", "smell of rain", "geosmin", "monsoon", "rain", "science", "shorts"],
+        scenes=[
+            S("veo", "One raindrop on dry soil throws out hundreds of tiny droplets.",
+              "सूखी मिट्टी पर एक बूँद, सैकड़ों नन्ही बूँदें उछालती है।",
+              clip="veo/petrichor/veo_raindrop.mp4", clip_in=3.2,
+              label=["HUNDREDS OF DROPLETS", "from one raindrop"]),
+            S("pe_drop", "It traps air in the gaps of the soil, and bubbles rise through the drop.",
+              "वो मिट्टी के छेदों में हवा फँसा लेती है, और बुलबुले बूँद में ऊपर उठते हैं।",
+              mode="bubbles", label=["TRAPPED AIR", "bubbles rise"], source=JB15),
+            S("pe_drop", "They burst within microseconds, flinging a fine mist into the air.",
+              "सेकंड के लाखवें हिस्से में वो फूटते हैं, और हवा में बारीक धुंध उड़ जाती है।",
+              mode="jets", label=["A FINE MIST", "in microseconds"], source=JB15),
+            S("pe_mol", "That mist carries geosmin, the earthy smell made by soil bacteria.",
+              "ये धुंध जियोस्मिन लाती है, मिट्टी के बैक्टीरिया की बनाई सोंधी खुशबू।",
+              mode="geosmin", label=["GEOSMIN", "made by soil bacteria"], source=GL65),
+            S("pe_garden", "Rain has no smell. One drop on dry soil throws out hundreds of tiny droplets that carry it.",
+              "बारिश की कोई खुशबू नहीं। सूखी मिट्टी पर एक बूँद सैकड़ों नन्ही बूँदें उछालती है, खुशबू उन्हीं में है।",
+              mode="sniff"),
+        ]),
+    "pressure_cooker": dict(
+        title="Your Pressure Cooker Boils Water At 120 °C, Not 100 🍲",
+        title_hi="प्रेशर कुकर में पानी 100 नहीं, 120 डिग्री पर उबलता है 🍲",
+        title_wiw="Why Does Water Boil Hotter In A Pressure Cooker? (Physics) 🍲",
+        myth="Water always boils at 100 °C, so a pressure cooker just traps steam.",
+        truth="The boiling point rises with pressure. A cooker's weight holds about one atmosphere of extra steam pressure (about 2 bar absolute), where water boils at about 120 °C (NIST steam data: 2.0 bar = 120.2 °C; HyperPhysics: about 15 psi above atmospheric, about 121 °C).",
+        facts=["NIST Chemistry WebBook, saturation properties of water: 1.0 bar absolute boils at 99.6 °C; 2.0 bar absolute at 120.21 °C.",
+               "HyperPhysics, Pressure Cooker: typical venting at about 15 psi above atmospheric raises the boiling point to about 121 °C."],
+        line="A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100.",
+        line_hi="प्रेशर कुकर करीब एक वायुमंडल का दबाव जोड़ता है, इसलिए पानी 100 नहीं, करीब 120 डिग्री पर उबलता है।",
+        tags=["pressure cooker", "boiling point", "steam", "kitchen science", "physics", "science", "shorts"],
+        scenes=[
+            S("veo", "Inside your pressure cooker, water boils at about 120 degrees.",
+              "प्रेशर कुकर के अंदर पानी करीब 120 डिग्री पर उबलता है।",
+              clip="veo/pressure_cooker/veo_cooker.mp4", clip_in=0.8,
+              label=["120 °C, NOT 100", "inside the cooker"]),
+            S("pk_cut", "In an open pot, steam escapes, and the water gets stuck at 100.",
+              "खुले बर्तन में भाप निकल जाती है, और पानी 100 पर अटक जाता है।",
+              mode="open", label=["OPEN POT", "stuck at 100 °C"], source=NIST),
+            S("pk_cut", "Lock the lid, and the trapped steam adds about one more atmosphere of pressure.",
+              "ढक्कन बंद करो, तो फँसी भाप करीब एक वायुमंडल का दबाव और जोड़ देती है।",
+              mode="sealed", label=["+1 ATMOSPHERE", "steam trapped"], source=NIST),
+            S("pk_mol", "That pressure pushes down on the water, so it needs more heat to boil.",
+              "ये दबाव पानी को नीचे की ओर धकेलता है, इसलिए उबलने में ज़्यादा गर्मी लगती है।",
+              mode="push", label=["PRESSED DOWN", "harder to boil"]),
+            S("pk_kitchen", "A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100.",
+              "एक वायुमंडल और। पानी 100 नहीं, करीब 120 डिग्री पर उबलता है।",
+              mode="whistle"),
+        ]),
 }
 
 HI = {
@@ -118,6 +180,14 @@ HI = {
     "TRAPPED AIR": "फँसी हुई हवा", "the legs stay dry": "पैर सूखे रहते हैं",
     "15× ITS WEIGHT": "वज़न का 15 गुना", "on one leg": "एक पैर पर",
     "HIDDEN WHIRLPOOLS": "छिपे भँवर", "they push it forward": "ये आगे धकेलते हैं",
+    "HUNDREDS OF DROPLETS": "सैकड़ों नन्ही बूँदें", "from one raindrop": "एक बूँद से",
+    "TRAPPED AIR": "फँसी हुई हवा", "bubbles rise": "बुलबुले उठते हैं",
+    "A FINE MIST": "बारीक धुंध", "in microseconds": "पल के लाखवें हिस्से में",
+    "GEOSMIN": "जियोस्मिन", "made by soil bacteria": "मिट्टी के बैक्टीरिया से",
+    "120 °C, NOT 100": "100 नहीं, 120 °C", "inside the cooker": "कुकर के अंदर",
+    "OPEN POT": "खुला बर्तन", "stuck at 100 °C": "100 °C पर अटका",
+    "+1 ATMOSPHERE": "+1 वायुमंडल", "steam trapped": "भाप फँसी",
+    "PRESSED DOWN": "नीचे दबा", "harder to boil": "उबलना मुश्किल",
 }
 
 

@@ -79,7 +79,7 @@ box("Shelf", (1.4, 0.25, 0.04), (0.3, 1.27, 1.75))
 top = 0.95
 append("wooden_cutting_board", loc=(0.05, 0.12, top))
 onion = append("yellow_onion", loc=(0.05, 0.12, top + 0.015), keep_material=True)        # the subject keeps colour
-append("fish_knife", loc=(0.30, 0.05, top + 0.02), rot_z=0.5)
+append("fish_knife", loc=(-0.10, 0.06, top + 0.02), rot_z=-0.4)
 append("vintage_electric_kettle", loc=(-0.85, 0.35, top))
 append("pot_enamel_01", loc=(0.85, 0.35, top))
 append("metal_jug", loc=(0.55, 1.27, 1.77))
@@ -89,13 +89,59 @@ append("tea_set_01", loc=(-0.55, 0.40, top), scale=0.8)
 # --- the person (MPFB, CC0 base mesh) behind the counter, facing camera -------------------------------
 from bl_ext.user_default.mpfb.services.humanservice import HumanService            # noqa: E402
 
-human = HumanService.create_human()
-human.location = (0.05, 0.85, 0)
-# MPFB faces -y: toward the counter and the camera
-human.data.materials.clear()
-human.data.materials.append(CLAY)
+from bl_ext.user_default.mpfb.services.targetservice import TargetService             # noqa: E402
+
+MPFB_DATA = pathlib.Path(bpy.utils.user_resource("EXTENSIONS")) / ".user" / "user_default" / "mpfb" / "data"
+POSE = {k: tuple(map(float, v.split(","))) for k, v in (a.split("=") for a in argv[2:] if "=" in a)}
+
+macro = TargetService.get_default_macro_info_dict()
+macro["gender"] = 1.0                                     # a man; clay keeps him generic, no real likeness
+human = HumanService.create_human(macro_detail_dict=macro)
+rig = HumanService.add_builtin_rig(human, "default")
+for kind, asset in (("Clothes", "clothes/male_casualsuit04"), ("Clothes", "clothes/shoes02"), ("Hair", "hair/short02")):
+    f = next((MPFB_DATA / asset).glob("*.mhclo"))
+    HumanService.add_mhclo_asset(str(f), human, asset_type=kind, material_type="MAKESKIN")
+arm_obj = rig if rig is not None else human.parent
+arm_obj.location = (0.05, 0.85, 0)                         # MPFB faces -y: toward the counter and the camera
+
+# clay everywhere, with two soft colours so the person reads against the room
+SKIN = clay("ClaySkin", (0.88, 0.72, 0.62), 0.55)
+SHIRT = clay("ClayShirt", (0.30, 0.45, 0.70), 0.7)
+HAIR = clay("ClayHair", (0.18, 0.15, 0.13), 0.6)
+for o in arm_obj.children_recursive if arm_obj else [human]:
+    if o.type != "MESH":
+        continue
+    m = SKIN if o is human else HAIR if any(w in o.name.lower() for w in ("hair", "short0")) else CLAY_DARK if "shoe" in o.name.lower() else SHIRT
+    o.data.materials.clear()
+    o.data.materials.append(m)
+
+# the cutting pose by IK: each hand reaches a target on the board (left steadies the onion, right holds the knife)
+def target(name, loc):
+    e = bpy.data.objects.new(name, None)
+    sc.collection.objects.link(e)
+    e.location = loc
+    return e
+
+
+HAND = {"L": (0.16, 0.13, top + 0.06), "R": (-0.12, 0.10, top + 0.05)}   # person faces -y: their left is +x
+POLE = {"L": (0.9, 1.3, 0.7), "R": (-0.9, 1.3, 0.7)}
+for side in "LR":
+    hx = POSE.get(f"hand{side}")
+    pb = arm_obj.pose.bones[f"lowerarm02.{side}"] if f"lowerarm02.{side}" in arm_obj.pose.bones else arm_obj.pose.bones[f"lowerarm01.{side}"]
+    ik = pb.constraints.new("IK")
+    ik.target = target(f"hand{side}", hx if hx else HAND[side])
+    ik.pole_target = target(f"pole{side}", POLE[side])
+    ik.pole_angle = math.radians(POSE.get("pole", (-90,))[0])
+    ik.chain_count = 4 if pb.name.startswith("lowerarm02") else 2
+for b, deg in (("spine03", (10, 0, 0)), ("neck01", (14, 0, 0))):
+    pb = arm_obj.pose.bones.get(b)
+    if pb:
+        pb.rotation_mode = "XYZ"
+        pb.rotation_euler = tuple(math.radians(v) for v in deg)
 bpy.context.view_layer.update()
-head_z = max((human.matrix_world @ v.co).z for v in human.data.vertices)
+dg = bpy.context.evaluated_depsgraph_get()
+he = human.evaluated_get(dg)
+head_z = max((he.matrix_world @ v.co).z for v in he.data.vertices)
 eye = Vector((0.05, 0.85 - 0.11, head_z - 0.12))
 
 # --- the gas: syn-propanethial-S-oxide drawn as a translucent stream from the cut to the eyes ---------
@@ -105,9 +151,20 @@ nt = gas.node_tree
 nt.nodes.remove(nt.nodes["Principled BSDF"])
 vol = nt.nodes.new("ShaderNodeVolumePrincipled")
 vol.inputs["Color"].default_value = (0.75, 0.95, 0.25, 1)
-vol.inputs["Density"].default_value = 6.0
-vol.inputs["Emission Strength"].default_value = 0.6
+vol.inputs["Density"].default_value = 30.0
+vol.inputs["Emission Strength"].default_value = 3.0
 vol.inputs["Emission Color"].default_value = (0.7, 1.0, 0.2, 1)
+nz = nt.nodes.new("ShaderNodeTexNoise")
+nz.inputs["Scale"].default_value = 28
+nz.inputs["Detail"].default_value = 8
+rp = nt.nodes.new("ShaderNodeValToRGB")
+rp.color_ramp.elements[0].position, rp.color_ramp.elements[1].position = 0.48, 0.72
+mul = nt.nodes.new("ShaderNodeMath")
+mul.operation = "MULTIPLY"
+mul.inputs[1].default_value = 40.0
+nt.links.new(nz.outputs["Fac"], rp.inputs["Fac"])
+nt.links.new(rp.outputs["Color"], mul.inputs[0])
+nt.links.new(mul.outputs[0], vol.inputs["Density"])
 nt.links.new(vol.outputs[0], nt.nodes["Material Output"].inputs["Volume"])
 
 start = Vector((0.05, 0.12, top + 0.08))
@@ -119,7 +176,7 @@ mid = (start + eye) / 2 + Vector((0.12, 0.08, 0.05))
 for p, co in zip(sp.bezier_points, (start, mid, eye)):
     p.co = co
     p.handle_left_type = p.handle_right_type = "AUTO"
-cu.bevel_depth = 0.035
+cu.bevel_depth = 0.07
 cu.bevel_resolution = 6
 sp.bezier_points[0].radius = 1.4
 sp.bezier_points[2].radius = 0.5
@@ -132,9 +189,9 @@ world = bpy.data.worlds.new("W")
 sc.world = world
 world.use_nodes = True
 world.node_tree.nodes["Background"].inputs["Color"].default_value = (0.9, 0.92, 0.95, 1)
-world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.6
-for name, loc, e, size in (("Key", (2.2, -1.6, 3.0), 600, 2.5), ("Rim", (-1.2, 2.2, 2.6), 250, 1.5),
-                           ("Fill", (-2.0, -2.5, 1.4), 150, 3.0)):
+world.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.25
+for name, loc, e, size in (("Key", (2.2, -1.6, 3.0), 220, 2.0), ("Rim", (-1.2, 2.2, 2.6), 160, 1.2),
+                           ("Fill", (-2.0, -2.5, 1.4), 50, 3.0)):
     ld = bpy.data.lights.new(name, "AREA")
     ld.energy, ld.size = e, size
     lo = bpy.data.objects.new(name, ld)
@@ -146,11 +203,11 @@ for name, loc, e, size in (("Key", (2.2, -1.6, 3.0), 600, 2.5), ("Rim", (-1.2, 2
 cam = bpy.data.objects.new("Cam", bpy.data.cameras.new("Cam"))
 sc.collection.objects.link(cam)
 sc.camera = cam
-cam.location = (0.75, -1.5, 1.5)
-cam.data.lens = 30
+cam.location = (0.45, -0.75, 1.45)
+cam.data.lens = 32
 tgt = bpy.data.objects.new("Tgt", None)
 sc.collection.objects.link(tgt)
-tgt.location = (0.05, 0.45, 1.25)
+tgt.location = (0.05, 0.45, 1.30)
 c = cam.constraints.new("TRACK_TO")
 c.target = tgt
 cam.data.dof.use_dof = True
@@ -162,6 +219,7 @@ sc.cycles.device = "GPU"
 sc.cycles.samples = SAMPLES
 sc.cycles.use_denoising = True
 sc.view_settings.view_transform = "AgX"
+sc.view_settings.look = "AgX - Medium High Contrast"
 sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
 sc.render.resolution_percentage = 50
 sc.render.filepath = OUT

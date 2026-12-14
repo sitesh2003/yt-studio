@@ -1,0 +1,43 @@
+{
+  "title_options": [
+    "प्रेशर कुकर में पानी 100 नहीं, 120 डिग्री पर उबलता है 🍲"
+  ],
+  "share": {
+    "myth": "Water always boils at 100 °C, so a pressure cooker just traps steam.",
+    "truth": "The boiling point rises with pressure. A cooker's weight holds about one atmosphere of extra steam pressure (about 2 bar absolute), where water boils at about 120 °C (NIST steam data: 2.0 bar = 120.2 °C; HyperPhysics: about 15 psi above atmospheric, about 121 °C).",
+    "line": "प्रेशर कुकर करीब एक वायुमंडल का दबाव जोड़ता है, इसलिए पानी 100 नहीं, करीब 120 डिग्री पर उबलता है।"
+  },
+  "facts": [
+    "NIST Chemistry WebBook, saturation properties of water: 1.0 bar absolute boils at 99.6 °C; 2.0 bar absolute at 120.21 °C.",
+    "HyperPhysics, Pressure Cooker: typical venting at about 15 psi above atmospheric raises the boiling point to about 121 °C."
+  ],
+  "sources": "NIST Chemistry WebBook, water saturation table",
+  "description": "प्रेशर कुकर करीब एक वायुमंडल का दबाव जोड़ता है, इसलिए पानी 100 नहीं, करीब 120 डिग्री पर उबलता है। #shorts #hindi #science",
+  "tags": [
+    "pressure cooker",
+    "boiling point",
+    "steam",
+    "kitchen science",
+    "physics",
+    "science",
+    "shorts",
+    "hindi"
+  ],
+  "scenes": [
+    {
+      "narration": "प्रेशर कुकर के अंदर पानी करीब 120 डिग्री पर उबलता है।"
+    },
+    {
+      "narration": "खुले बर्तन में भाप निकल जाती है, और पानी 100 पर अटक जाता है।"
+    },
+    {
+      "narration": "ढक्कन बंद करो, तो फँसी भाप करीब एक वायुमंडल का दबाव और जोड़ देती है।"
+    },
+    {
+      "narration": "ये दबाव पानी को नीचे की ओर धकेलता है, इसलिए उबलने में ज़्यादा गर्मी लगती है।"
+    },
+    {
+      "narration": "एक वायुमंडल और। पानी 100 नहीं, करीब 120 डिग्री पर उबलता है।"
+    }
+  ]
+}

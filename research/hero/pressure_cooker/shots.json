@@ -1,0 +1,68 @@
+{
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/pressure_cooker/veo_cooker.mp4",
+      "clip_in": 0.8,
+      "label": [
+        "120 °C, NOT 100",
+        "inside the cooker"
+      ],
+      "footage": "veo"
+    },
+    {
+      "kind": "pk_cut",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "open",
+      "label": [
+        "OPEN POT",
+        "stuck at 100 °C"
+      ],
+      "source": "NIST Chemistry WebBook, water saturation table",
+      "look": "cycles"
+    },
+    {
+      "kind": "pk_cut",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "sealed",
+      "label": [
+        "+1 ATMOSPHERE",
+        "steam trapped"
+      ],
+      "source": "NIST Chemistry WebBook, water saturation table",
+      "look": "cycles"
+    },
+    {
+      "kind": "pk_mol",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "push",
+      "label": [
+        "PRESSED DOWN",
+        "harder to boil"
+      ],
+      "look": "cycles"
+    },
+    {
+      "kind": "pk_kitchen",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "whistle",
+      "look": "cycles"
+    }
+  ],
+  "hi_labels": {
+    "+1 ATMOSPHERE": "+1 वायुमंडल",
+    "120 °C, NOT 100": "100 नहीं, 120 °C",
+    "OPEN POT": "खुला बर्तन",
+    "PRESSED DOWN": "नीचे दबा",
+    "harder to boil": "उबलना मुश्किल",
+    "inside the cooker": "कुकर के अंदर",
+    "steam trapped": "भाप फँसी",
+    "stuck at 100 °C": "100 °C पर अटका"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/pressure_cooker/veo_cooker.mp4",
+      "clip_in": 0.8,
+      "label": [
+        "120 °C, NOT 100",
+        "inside the cooker"
+      ],
+      "footage": "veo",
+      "seconds": 4.15,
+      "render_seconds": 4.25,
+      "event_seconds": 4.019
+    },
+    {
+      "kind": "pk_cut",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "open",
+      "label": [
+        "OPEN POT",
+        "stuck at 100 °C"
+      ],
+      "source": "NIST Chemistry WebBook, water saturation table",
+      "look": "cycles",
+      "seconds": 4.281,
+      "render_seconds": 4.381,
+      "event_seconds": 4.144,
+      "samples": 32
+    },
+    {
+      "kind": "pk_cut",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "sealed",
+      "label": [
+        "+1 ATMOSPHERE",
+        "steam trapped"
+      ],
+      "source": "NIST Chemistry WebBook, water saturation table",
+      "look": "cycles",
+      "seconds": 4.85,
+      "render_seconds": 4.95,
+      "event_seconds": 4.313,
+      "samples": 32
+    },
+    {
+      "kind": "pk_mol",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "push",
+      "label": [
+        "PRESSED DOWN",
+        "harder to boil"
+      ],
+      "look": "cycles",
+      "seconds": 5.16,
+      "render_seconds": 5.26,
+      "event_seconds": 3.463,
+      "samples": 32
+    },
+    {
+      "kind": "pk_kitchen",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "whistle",
+      "look": "cycles",
+      "seconds": 6.234,
+      "render_seconds": 6.605,
+      "event_seconds": 6.234,
+      "samples": 32
+    }
+  ],
+  "hi_labels": {
+    "+1 ATMOSPHERE": "+1 वायुमंडल",
+    "120 °C, NOT 100": "100 नहीं, 120 °C",
+    "OPEN POT": "खुला बर्तन",
+    "PRESSED DOWN": "नीचे दबा",
+    "harder to boil": "उबलना मुश्किल",
+    "inside the cooker": "कुकर के अंदर",
+    "steam trapped": "भाप फँसी",
+    "stuck at 100 °C": "100 °C पर अटका"
+  }
+}

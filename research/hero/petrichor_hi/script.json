@@ -1,0 +1,45 @@
+{
+  "title_options": [
+    "पहली बारिश की सोंधी खुशबू कहाँ से आती है? 🌧️"
+  ],
+  "share": {
+    "myth": "The smell of rain comes from the rain itself.",
+    "truth": "A drop landing on dry, porous soil traps air; bubbles rise through the drop and burst, flinging out hundreds of tiny droplets within microseconds (Joung & Buie 2015, Nat Commun; MIT, 2015). They can carry soil compounds into the air. The earthy note is geosmin, made by soil bacteria (Gerber & Lechevalier 1965, Appl Microbiol). Bear & Thomas named the smell petrichor (1964, Nature).",
+    "line": "बारिश की कोई खुशबू नहीं। सूखी मिट्टी पर एक बूँद सैकड़ों नन्ही बूँदें उछालती है, खुशबू उन्हीं में है।"
+  },
+  "facts": [
+    "Joung & Buie 2015, Nat Commun 6:6083 (doi:10.1038/ncomms7083): raindrops on porous soil release aerosols; MIT News 14 Jan 2015: hundreds of aerosol droplets in a few microseconds, which may explain the smell of rain.",
+    "Joung, Ge & Buie 2017, Nat Commun 8:14668: a single raindrop can transfer 0.01% of bacteria on the soil surface.",
+    "Gerber & Lechevalier 1965, Appl Microbiol 13:935 (doi:10.1128/am.13.6.935-938.1965): geosmin, an earthy-smelling substance isolated from actinomycetes (soil bacteria).",
+    "Bear & Thomas 1964, Nature 201:993: named petrichor."
+  ],
+  "sources": "Gerber & Lechevalier 1965, Appl Microbiol 13:935; Joung & Buie 2015, Nat Commun 6:6083",
+  "description": "बारिश की कोई खुशबू नहीं। सूखी मिट्टी पर एक बूँद सैकड़ों नन्ही बूँदें उछालती है, खुशबू उन्हीं में है। #shorts #hindi #science",
+  "tags": [
+    "petrichor",
+    "smell of rain",
+    "geosmin",
+    "monsoon",
+    "rain",
+    "science",
+    "shorts",
+    "hindi"
+  ],
+  "scenes": [
+    {
+      "narration": "सूखी मिट्टी पर एक बूँद, सैकड़ों नन्ही बूँदें उछालती है।"
+    },
+    {
+      "narration": "वो मिट्टी के छेदों में हवा फँसा लेती है, और बुलबुले बूँद में ऊपर उठते हैं।"
+    },
+    {
+      "narration": "सेकंड के लाखवें हिस्से में वो फूटते हैं, और हवा में बारीक धुंध उड़ जाती है।"
+    },
+    {
+      "narration": "ये धुंध जियोस्मिन लाती है, मिट्टी के बैक्टीरिया की बनाई सोंधी खुशबू।"
+    },
+    {
+      "narration": "बारिश की कोई खुशबू नहीं। सूखी मिट्टी पर एक बूँद सैकड़ों नन्ही बूँदें उछालती है, खुशबू उन्हीं में है।"
+    }
+  ]
+}

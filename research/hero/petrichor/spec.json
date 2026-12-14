@@ -1,0 +1,80 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/petrichor/veo_raindrop.mp4",
+      "clip_in": 3.2,
+      "label": [
+        "HUNDREDS OF DROPLETS",
+        "from one raindrop"
+      ],
+      "footage": "veo",
+      "seconds": 3.66,
+      "render_seconds": 3.974,
+      "event_seconds": 3.66
+    },
+    {
+      "kind": "pe_drop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "bubbles",
+      "label": [
+        "TRAPPED AIR",
+        "bubbles rise"
+      ],
+      "source": "Joung & Buie 2015, Nat Commun 6:6083",
+      "look": "cycles",
+      "seconds": 4.099,
+      "render_seconds": 4.672,
+      "event_seconds": 4.099
+    },
+    {
+      "kind": "pe_drop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "jets",
+      "label": [
+        "A FINE MIST",
+        "in microseconds"
+      ],
+      "source": "Joung & Buie 2015, Nat Commun 6:6083",
+      "look": "cycles",
+      "seconds": 3.819,
+      "render_seconds": 4.832,
+      "event_seconds": 3.819,
+      "samples": 32
+    },
+    {
+      "kind": "pe_mol",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "geosmin",
+      "label": [
+        "GEOSMIN",
+        "made by soil bacteria"
+      ],
+      "source": "Gerber & Lechevalier 1965, Appl Microbiol 13:935",
+      "look": "cycles",
+      "seconds": 4.072,
+      "render_seconds": 4.548,
+      "event_seconds": 4.072,
+      "samples": 32
+    },
+    {
+      "kind": "pe_garden",
+      "overlay": "none",
+      "lens": 60,
+      "mode": "sniff",
+      "look": "cycles",
+      "seconds": 6.683,
+      "render_seconds": 7.738,
+      "event_seconds": 6.683,
+      "samples": 32
+    }
+  ]
+}
