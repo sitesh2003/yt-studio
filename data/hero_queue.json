@@ -796,22 +796,28 @@
       "name": "pressure_cooker",
       "channel": "main",
       "title": "",
-      "status": "idea",
-      "planned_at": "2026-12-24T19:00:00-05:00"
+      "status": "uploaded",
+      "planned_at": "2026-12-24T19:00:00-05:00",
+      "video_id": "-bfrbWnICfA",
+      "public_at": "2026-12-24T19:00:00-05:00"
     },
     {
       "name": "pressure_cooker_hi",
       "channel": "hi",
       "title": "",
-      "status": "idea",
-      "planned_at": "2026-12-22T02:30:00-05:00"
+      "status": "uploaded",
+      "planned_at": "2026-12-22T02:30:00-05:00",
+      "video_id": "lNjwV-3GKCs",
+      "public_at": "2026-12-22T02:30:00-05:00"
     },
     {
       "name": "pressure_cooker_wiw",
       "channel": "wiw",
       "title": "",
-      "status": "idea",
-      "planned_at": "2026-12-27T16:30:00-05:00"
+      "status": "uploaded",
+      "planned_at": "2026-12-27T16:30:00-05:00",
+      "video_id": "uujhLByXBPg",
+      "public_at": "2026-12-27T16:30:00-05:00"
     },
     {
       "name": "rbc_trip",

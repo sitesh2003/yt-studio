@@ -321,9 +321,14 @@
         "gemini": 1
       },
       "score": 3,
-      "status": "picked",
+      "status": "uploaded",
       "added": "2026-11-22",
-      "from": "council 22 Nov"
+      "from": "council 22 Nov",
+      "video_ids": {
+        "main": "-bfrbWnICfA",
+        "hi": "lNjwV-3GKCs",
+        "wiw": "uujhLByXBPg"
+      }
     },
     {
       "id": "onion_tears",
