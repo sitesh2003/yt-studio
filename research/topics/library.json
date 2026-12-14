@@ -279,10 +279,14 @@
         "gemini": 1
       },
       "score": 3,
-      "status": "picked",
+      "status": "uploaded",
       "added": "2026-11-22",
       "from": "council 22 Nov",
-      "hero": "petrichor"
+      "hero": "petrichor",
+      "video_ids": {
+        "main": "8kiyxNQcguk",
+        "hi": "hE7wlTNQ_L0"
+      }
     },
     {
       "id": "pressure_cooker",
