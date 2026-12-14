@@ -1,18 +1,16 @@
 {
-  "summary": "Videos with stayed_pct > 65% and views > 1,200 explicitly pit concrete high-scale objects against everyday items (Car vs. Crash, T. rex vs. Car, Apatosaurus vs. Car) instead of abstract biological concepts. High-performing hooks address the viewer directly using 'तुम / तुम्हें / तुम्हारी' within the first 6 words and anchor the visual immediately to high-stakes survival or physical impact. Top titles are structured as active questions ending in single high-salience emojis (🚗, 🦖, 🦕), whereas bottom titles are dry declarative debunking statements or English/Hinglish text. Bottom-third performers fail due to invisible cellular/molecular topics (ATP, turbines, blood cells) and textbook-style passive phrasing that lacks instant sensory conflict. Optimal video duration for audience retention and algorithm distribution clusters tightly between 14 and 16 seconds (averageViewDuration), whereas lengths over 40 seconds plummet under 38% stayed_pct.",
+  "summary": "1. Top third by views (avg ~1,400) and stayed_pct (65-68%) universally pair visceral everyday physics/vehicles with apex dinosaurs (Cars, T. rex bite force, Apatosaurus speed). 2. High-stayed first sentences immediately inject vivid, physical stakes onto the viewer ('तुम्हें ज़्यादा बचाती है', 'तुम्हारे दांतों पर 3 छोटी cars') rather than abstract textbook definitions. 3. Bottom-third performers fail on dry, academic topics (ATP molecules, turbines inside cells, radioactive smoke detectors) which pull sub-35% stayed_pct and tank distribution. 4. Titles on winners are punchy questions featuring high-contrast comparisons ('Car vs T. rex', 'Crash में Car का पिचकना क्यों ज़रूरी है?'), while losers use textbook declarations or overlong English phrasing. 5. Optimal video pacing demands keeping average view duration around 14-16s with immediate visual payoff, as longer multi-concept videos (40s+) saw retention plunge below 30%.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
+    "Crash/Car safety counter-intuition: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
+    "Extreme visceral scale: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।'",
+    "Direct comparative speed/force question: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?'",
+    "Real-world hazard challenge: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।'"
   ],
   "avoid": [
-    "Abstract microscopic biology and biochemical mechanisms (ATP, turbine motors, red blood cells) with no macro real-world scale.",
-    "Passive declarative myth-busting titles (e.g., 'X shock absorber नहीं है', 'आपकी नसों में नीला ख़ून नहीं है').",
-    "English or mixed Roman Hinglish scripts and titles ('Why Your Smoke Detector Is Radioactive', 'hydroplaning').",
-    "Videos with target durations exceeding 30-45 seconds that dilute retention and drop stayed_pct below 40%.",
-    "Generic 'did you know' setups or vague statements like 'kuch everyday objects mein...'"
+    "Abstract biochemical/cellular mechanics without human jeopardy (e.g., ATP synthesis, turbine in cells, blood cell counts).",
+    "Passive explanatory questions that sound like classroom homework (e.g., 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
+    "English/Romanized script titles and hooks (e.g., 'Tumhare ghar ke smoke detector ke andar...', 'Common Household Items That Contain Radioactive Materials').",
+    "Long intros that delay the core contradiction past the first 2 seconds."
   ],
-  "next_experiment": "Run an A/B test on a single dinosaur topic comparing a Direct Sensory Scale Question ('क्या T. rex एक बस को पलट सकता था? 🦖' with hook: 'सोचो, T. rex तुम्हारी स्कूल बस को...') against a Declarative Myth Debunk ('T. rex भारी चीज़ें नहीं उठा सकता था' with hook: 'T. rex फिल्मों जैसा ताकतवर नहीं था।') keeping duration locked at exactly 15 seconds."
+  "next_experiment": "A/B test a dinosaur force video: Variant A hooks with direct personal visceral impact ('सोचो, T. rex का पैर तुम्हारी कार की छत पर पड़ जाए...'), Variant B hooks with a dry factual question ('क्या T. rex किसी कार को कुचल सकता था?'), holding duration locked at 15 seconds."
 }

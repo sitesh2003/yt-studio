@@ -1,20 +1,19 @@
 {
   "lessons": [
-    "Open with second-person immersive hypotheticals ('सोचो, तुम...'): Videos placing the viewer into a direct scenario achieved the highest initial retention (1.05-1.11 at 10%) and highest start ratings (0.26-0.40 vs similar).",
-    "Never pivot to methodology or study citations at 8-16%: The single largest viewer exodus (30-40% lost) consistently occurs when the script shifts to experimental setups ('Scientists ने computer में...', 'research में लोगों ने...', '1997 में computer model ने...').",
-    "Focus on high-stakes dinosaur survival or mechanical marvels: T. rex topics and biological machinery (ATP synthase, gecko adhesion) sustained top-tier benchmarks (vs_similar_end 0.49-0.74 and up to 21% final retention), whereas everyday physics/kitchen topics collapsed to <6% final retention.",
-    "Deliver dynamic comparisons rather than plain factual refutations: Blunt myth-busting hooks ('कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है') lost over 40% of viewers by 9%, failing compared to relatable physical comparisons (e.g., car speed vs. dinosaur speed).",
-    "Not enough data to evaluate countdown structures or pauses, as 100% of the sample had countdown disabled (False)."
+    "Hook with immersive second-person scenarios ('सोचो, तुम...'): Videos starting with 'सोचो' averaged the highest early retention (>1.05 at 10% and top vs_similar_start up to 0.40).",
+    "Delay citations and scientific study setups: Massive drop-offs (30% to 40% lost) consistently hit between 8% and 15% mark when scripts immediately cite researchers, years, or lab methodology instead of sustaining the core mystery.",
+    "Stick to high-stakes, visceral topics: Dinosaur biomechanics and extreme internal bodily mechanics retained 15-21% at the end (vs_similar_end up to 0.74), whereas domestic physics/everyday items (straws, pan, popcorn, mosquito) bottomed out at 3-6% end retention.",
+    "Cut rapid restatements of the premise: Mid-video retention dips (e.g., at 25-35%) coincide with repeating the hook's premise or explaining physical definitions rather than revealing the outcome.",
+    "Countdown impact cannot be determined: Not enough data (all videos in the dataset have countdown set to False)."
   ],
   "worst_moment_types": [
-    "Immediate transition into experimental history or setup (e.g., mentioning test methods, high-speed cameras, dates, or scientists modeling bones)",
-    "Dense academic or biological jargon introduced right after the hook (e.g., ATP synthase, mitochondrial membranes, van der Waals forces)",
-    "Dry explanatory mechanics lacking direct visual or stakes-driven payoff"
+    "Immediate pivot to academic setup or history (e.g., 'Scientists ने computer में...', 'उन्नीस सौ सत्तानवे में...') right after the hook (lost 30-40% around 8-15%).",
+    "Negative myth-busting hooks ('X is not Y' / 'न suction, न गोंद') which saw severe sub-1.0 initial retention at 10% (0.86-0.89).",
+    "Mid-script unit conversions and heavy numeric breakdowns (tons, degrees, newtons) that stall pacing."
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios putting the viewer in the scene ('सोचो, तुम एक baby tyrannosaur हो', 'सोचो, तुम T. rex के सामने...')",
-    "Bizarre, counterintuitive mechanical claims about the human body ('आपके अंदर असली turbine घूम रहे हैं')",
-    "Extreme high-stakes comparative questions pitting nature against modern machines ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?')"
+    "Imaginative personal prompts placing the viewer in the scene ('सोचो, तुम baby tyrannosaur हो...', 'सोचो, तुम T. rex के सामने...').",
+    "Mind-bending physical comparisons anchored to human scale ('T. rex के छोटे हाथ... हर एक 200 किलो उठा सकता था', 'आपकी कोशिकाओं के अंदर असली turbine...')."
   ],
   "studied": "2026-12-14",
   "videos": 18
