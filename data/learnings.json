@@ -1,16 +1,17 @@
 {
-  "summary": "Focus hooks entirely on debunking a common everyday misconception or direct counter-intuitive fact right in the first sentence without introductory filler. Keep video titles short, highly punchy, and structured as direct assertions or surprising questions ending with a relevant emoji. Structure top-performing topics around recognizable biological, physical, or prehistoric phenomena (like T. rex, cars, or human body mechanics) rather than abstract cosmic or environmental science. Ensure the length stays concise and action-driven so that initial swipe-away resistance (stayed_pct) hits the 50-60% target range quickly. Eliminate weak, passive statements or long setups in the opening line; every first sentence must immediately challenge what the viewer thinks they know.",
+  "summary": "High-stayed videos (>55% stayed_pct) grab attention by stating a concrete, high-stakes visual or numerical comparison in the very first sentence rather than setting context. Titles with top reach use concise, title-cased statements or questions (5–9 words) ending with a single relevant emoji (e.g., 🚗, 🦖, 🦕). Topics grounded in practical everyday physics (car braking distances, crumple zones) and dinosaur scale vs modern objects outperform abstract space/astronomy topics. Longer scripts (>34s duration) suffer lower stayed rates because their initial setup takes too long to deliver a payoff. Short, dense scripts under 25s average duration reliably pass the feed's swipe test into the 1,200+ view tier.",
   "winning_hooks": [
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "Old window glass isn't slowly flowing. It was made uneven.",
-    "You don't suck a drink up a straw. The air pushes it."
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Starting hooks with vague context, historical background, or phrases like 'Scientists recently discovered...'",
-    "Using long introductory clauses before revealing the core counter-intuitive fact",
-    "Abstract cosmic or deep space topics that lack immediate, tangible everyday relevance",
-    "Titles that read like textbook chapters instead of curious viewer questions or surprising statements"
+    "Vague narrative setups in the hook (e.g., 'Pluto seemed like our solar system's edge...', 'Fossilized bones can last millions of years...')",
+    "Wordy, unedited titles over 10 words (e.g., 'Why highway guardrail ends feature a heavy steel box designed to flatten...')",
+    "Abstract micro-biology or deep astronomy topics without an immediate relatable everyday anchor (e.g., Kuiper Belt, turbine spinning inside cells)",
+    "Slow-paced scripts exceeding 30 seconds that delay the core reveal past the 3-second mark"
   ],
-  "next_experiment": "A/B test two hooks for a new physics short: Variant A states the counter-intuitive rule immediately in sentence one ('Water drops last longer on a hotter pan because they float on steam'), while Variant B uses a situational setup first ('Watch what happens when you drop water onto a searing hot pan'). Compare stayed_pct after 1,200 impressions."
+  "next_experiment": "Test an 'Everyday Physics vs. Monster' title/hook format: Compare a 15-second video titling 'How Many Buses Can A Blue Whale Crush? 🐋' starting with 'A single blue whale weighs more than fifteen double-decker buses stacked together.' against a control without the direct physical scale comparison."
 }

@@ -1,20 +1,25 @@
 {
   "lessons": [
-    "Keep hooks punchy and direct: videos with simple, high-impact statements (like 'Fresh pineapple is literally eating you back') achieve strong start retention (kept_at_10pct above 1.0), whereas vague or overly descriptive hooks trigger heavy early drop-offs.",
-    "Eliminate redundancies: identical or repeating concepts (such as repeating 'Air presses on your drink all the time') immediately prompt viewer abandonment, as seen in the drop-offs at the 32% mark.",
-    "Avoid meta-prompts and interactive pauses: phrases like 'Pause and guess...' consistently trigger viewer drop-offs (e.g., Maple Syrup, Hot Foil), showing that interrupting the narrative flow harms retention.",
-    "Anchor explanations to concrete physical visuals rather than abstract theory: top-performing videos (like the Greenland shark and Tuna vs. Cod) maintain high terminal retention by grounding complex biological mechanics into immediate, stark contrasts."
+    "Lead with startling, counter-intuitive scale comparisons or pop-culture myth-busting: videos with hooks like a shark older than the USA (1.85 at 10%, 1.09 at end) and T. rex vision myths (1.26 at 10%, 0.58 at end) massively beat channel averages and similar videos (>0.84 vs_similar_end).",
+    "Never open with textbook safety advice or driving rules: videos about braking distances and crumple zones scored the lowest initial engagement across the entire channel (0.18-0.21 vs_similar_start and ending retention as low as 0.05).",
+    "Do not cite research methodology or scientific history right after the hook: lines describing experiments ('In one study, volunteers wore...', 'Scientists filmed three kinds...', 'Scientists have argued for sixty years...') trigger massive early drop-offs of 27% to 34% between 10% and 15% duration.",
+    "Delay technical naming and biochemical jargon: introducing terms like 'TRPV1' (lost 29.7% at 11%) or 'ATP synthase' (lost 37.5% at 14%) immediately after the hook drives the steepest single drops in the dataset.",
+    "Eliminate 'pause and guess' interactive beats: videos with explicit pause/countdown prompts saw sharp mid-video drops (e.g., foil lost 15.2% at 37%, maple syrup lost 8.3% at 52%).",
+    "Cut empty filler transitions between hook and explanation: low-information bridging lines like 'They look like similar fruits' caused instant 30% audience drops."
   ],
   "worst_moment_types": [
-    "Interactive pauses and countdown prompts ('Pause and guess...')",
-    "Redundant phrasing or repeating the exact same core concept within consecutive lines",
-    "Slow, highly technical background context or definitional preamble before the core reveal"
+    "Describing scientific study setup, equipment, or research methodology instead of delivering facts (e.g., woodpeckers, mosquitoes, Apatosaurus weight).",
+    "Dropping formal scientific names and acronyms in the first 15% of the video (e.g., 'TRPV1', 'ATP synthase', 'nodes').",
+    "Interactive prompts and forced pauses ('Pause and guess... three, two, one').",
+    "Stating the obvious or filler bridging lines (e.g., 'They look like similar fruits').",
+    "Repetitive restatements of previously given information."
   ],
   "best_hook_types": [
-    "Startling, visceral single-sentence claims ('Fresh pineapple is literally eating you back')",
-    "Counterintuitive physical contrasts ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "Direct personal relevance addressing immediate bodily experiences or common physical misconceptions"
+    "Mind-bending physical scale or paradox hooks (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day' - 0.92 vs_similar_end).",
+    "Direct debunking of widely believed pop culture or common-sense myths (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing').",
+    "Stark visual juxtaposition between familiar everyday items (e.g., 'Why Tuna Meat Is Red Meat While Cod Is Pure White' - 0.86 vs_similar_end).",
+    "Deep-time/longevity paradoxes tied to historical scale (e.g., 'This shark is older than the United States' - 1.0896 kept at end)."
   ],
   "studied": "2026-12-14",
-  "videos": 43
+  "videos": 44
 }
