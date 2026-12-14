@@ -31,6 +31,10 @@ HU03 = "Hu, Chan & Bush 2003, Nature 424:663"
 JB15 = "Joung & Buie 2015, Nat Commun 6:6083"
 GL65 = "Gerber & Lechevalier 1965, Appl Microbiol 13:935"
 NIST = "NIST Chemistry WebBook, water saturation table"
+UMN = "Univ. of Minnesota Atlas of Human Cardiac Anatomy: cardiac output 4-6 L/min"
+BN_RBC = "BioNumbers 108239 & 100795; Thiagarajan et al. 2021, Front Physiol"
+KLEI = "Klei et al. 2017, Front Immunol 8:73"
+BRAY = "Bray 2001, Cell Movements, via BioNumbers 101803"
 
 
 def S(kind, en, hi, **k):
@@ -167,6 +171,37 @@ SHORTS = {
               "एक वायुमंडल और। पानी 100 नहीं, करीब 120 डिग्री पर उबलता है।",
               mode="whistle"),
         ]),
+    "rbc_trip": dict(
+        title="One Red Blood Cell Travels 480 km In Its Life 🩸",
+        title_hi="एक लाल रक्त कोशिका अपने जीवन में 480 किलोमीटर चलती है 🩸",
+        myth="Blood just sits in your veins; a red cell barely goes anywhere.",
+        truth="A red cell circulates for about 120 days and covers roughly 300 miles, about 480 km (Bray 2001, Cell Movements, via BioNumbers 101803), more than eleven marathons. At rest the heart pumps roughly the whole blood volume every minute or so (cardiac output 4 to 6 L/min). The cell is about 7.7 µm wide (BioNumbers 108239) yet squeezes through capillaries as narrow as about 3 µm (BioNumbers 100795; Thiagarajan et al. 2021). Worn-out cells are removed by macrophages, mainly in the spleen and also the liver (Klei et al. 2017, Front Immunol).",
+        facts=["Bray 2001, Cell Movements (Garland), p.86, via BioNumbers 101803: a red blood cell travels about 300 miles (~480 km) during its ~120-day life.",
+               "BioNumbers 108239 (Gregory, Cell Size Database): human red cell diameter 7.7 µm. BioNumbers 100795 (Rosen 1967): capillary inner diameter as small as 3 µm.",
+               "Thiagarajan, Parker & Prchal 2021, Front Physiol (doi:10.3389/fphys.2021.655393): red cells deform without rupturing through capillaries ~2-4 µm wide.",
+               "Klei et al. 2017, Front Immunol 8:73 (doi:10.3389/fimmu.2017.00073): after 120 days senescent red cells are removed by splenic and liver macrophages; the spleen is the primary filter.",
+               "University of Minnesota Atlas of Human Cardiac Anatomy: resting cardiac output 4 to 6 L/min."],
+        line="One red blood cell travels about 480 kilometres in its 120-day life.",
+        line_hi="एक लाल रक्त कोशिका अपने 120 दिन के जीवन में करीब 480 किलोमीटर चलती है।",
+        tags=["red blood cell", "blood", "circulation", "human body", "biology", "science", "shorts"],
+        scenes=[
+            S("veo", "Every red cell in this drop will travel about 480 kilometres.",
+              "इस बूँद की हर लाल कोशिका करीब 480 किलोमीटर चलेगी।",
+              clip="veo/rbc_trip/veo_blood.mp4", clip_in=0.5,
+              label=["480 KM", "one red cell's life"]),
+            S("rb_vessel", "At rest, your heart pumps your whole blood round about once a minute.",
+              "आराम में भी दिल पूरा खून करीब हर मिनट घुमा देता है।",
+              mode="flow", label=["ONCE A MINUTE", "round the whole body"], source=UMN),
+            S("rb_vessel", "Each cell is about eight micrometres wide, yet folds through capillaries only three wide.",
+              "कोशिका करीब 8 माइक्रोमीटर चौड़ी है, फिर भी 3 चौड़ी नली से मुड़कर निकलती है।",
+              mode="squeeze", label=["FOLDS TO FIT", "8 µm cell, 3 µm tube"], source=BN_RBC),
+            S("rb_loop", "Lap after lap for about 120 days, until the spleen retires it.",
+              "120 दिन चक्कर पर चक्कर, फिर तिल्ली इसे हटा देती है।",
+              mode="laps", label=["120 DAYS", "then the spleen retires it"], source=KLEI),
+            S("rb_loop", "One red blood cell travels about 480 kilometres in its 120-day life.",
+              "एक लाल रक्त कोशिका अपने 120 दिन के जीवन में करीब 480 किलोमीटर चलती है।",
+              mode="final", label=["480 KM", "more than 11 marathons"], source=BRAY),
+        ]),
 }
 
 HI = {
@@ -188,6 +223,11 @@ HI = {
     "OPEN POT": "खुला बर्तन", "stuck at 100 °C": "100 °C पर अटका",
     "+1 ATMOSPHERE": "+1 वायुमंडल", "steam trapped": "भाप फँसी",
     "PRESSED DOWN": "नीचे दबा", "harder to boil": "उबलना मुश्किल",
+    "480 KM": "480 किलोमीटर", "one red cell's life": "एक लाल कोशिका का जीवन",
+    "ONCE A MINUTE": "हर मिनट एक बार", "round the whole body": "पूरे शरीर का चक्कर",
+    "FOLDS TO FIT": "मुड़कर निकलती है", "8 µm cell, 3 µm tube": "8 µm कोशिका, 3 µm नली",
+    "120 DAYS": "120 दिन", "then the spleen retires it": "फिर तिल्ली हटा देती है",
+    "more than 11 marathons": "11 मैराथन से ज़्यादा",
 }
 
 

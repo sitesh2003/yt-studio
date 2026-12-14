@@ -1,0 +1,82 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/rbc_trip/veo_blood.mp4",
+      "clip_in": 0.5,
+      "label": [
+        "480 KM",
+        "one red cell's life"
+      ],
+      "footage": "veo",
+      "seconds": 3.411,
+      "render_seconds": 4.454,
+      "event_seconds": 3.411
+    },
+    {
+      "kind": "rb_vessel",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "flow",
+      "label": [
+        "ONCE A MINUTE",
+        "round the whole body"
+      ],
+      "source": "Univ. of Minnesota Atlas of Human Cardiac Anatomy: cardiac output 4-6 L/min",
+      "look": "cycles",
+      "seconds": 3.457,
+      "render_seconds": 3.557,
+      "event_seconds": 3.381
+    },
+    {
+      "kind": "rb_vessel",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "squeeze",
+      "label": [
+        "FOLDS TO FIT",
+        "8 µm cell, 3 µm tube"
+      ],
+      "source": "BioNumbers 108239 & 100795; Thiagarajan et al. 2021, Front Physiol",
+      "look": "cycles",
+      "seconds": 4.557,
+      "render_seconds": 5.374,
+      "event_seconds": 4.557
+    },
+    {
+      "kind": "rb_loop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "laps",
+      "label": [
+        "120 DAYS",
+        "then the spleen retires it"
+      ],
+      "source": "Klei et al. 2017, Front Immunol 8:73",
+      "look": "cycles",
+      "seconds": 4.42,
+      "render_seconds": 4.52,
+      "event_seconds": 3.925
+    },
+    {
+      "kind": "rb_loop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "final",
+      "label": [
+        "480 KM",
+        "more than 11 marathons"
+      ],
+      "source": "Bray 2001, Cell Movements, via BioNumbers 101803",
+      "look": "cycles",
+      "seconds": 5.555,
+      "render_seconds": 7.105,
+      "event_seconds": 5.555
+    }
+  ]
+}

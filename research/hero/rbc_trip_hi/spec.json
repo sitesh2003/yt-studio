@@ -1,0 +1,93 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.6,
+  "shots": [
+    {
+      "kind": "veo",
+      "overlay": "label",
+      "lens": 60,
+      "clip": "veo/rbc_trip/veo_blood.mp4",
+      "clip_in": 0.5,
+      "label": [
+        "480 KM",
+        "one red cell's life"
+      ],
+      "footage": "veo",
+      "seconds": 4.354,
+      "render_seconds": 4.454,
+      "event_seconds": 3.411
+    },
+    {
+      "kind": "rb_vessel",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "flow",
+      "label": [
+        "ONCE A MINUTE",
+        "round the whole body"
+      ],
+      "source": "Univ. of Minnesota Atlas of Human Cardiac Anatomy: cardiac output 4-6 L/min",
+      "look": "cycles",
+      "seconds": 3.381,
+      "render_seconds": 3.557,
+      "event_seconds": 3.381
+    },
+    {
+      "kind": "rb_vessel",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "squeeze",
+      "label": [
+        "FOLDS TO FIT",
+        "8 µm cell, 3 µm tube"
+      ],
+      "source": "BioNumbers 108239 & 100795; Thiagarajan et al. 2021, Front Physiol",
+      "look": "cycles",
+      "seconds": 5.274,
+      "render_seconds": 5.374,
+      "event_seconds": 4.557
+    },
+    {
+      "kind": "rb_loop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "laps",
+      "label": [
+        "120 DAYS",
+        "then the spleen retires it"
+      ],
+      "source": "Klei et al. 2017, Front Immunol 8:73",
+      "look": "cycles",
+      "seconds": 3.925,
+      "render_seconds": 4.52,
+      "event_seconds": 3.925
+    },
+    {
+      "kind": "rb_loop",
+      "overlay": "label",
+      "lens": 60,
+      "mode": "final",
+      "label": [
+        "480 KM",
+        "more than 11 marathons"
+      ],
+      "source": "Bray 2001, Cell Movements, via BioNumbers 101803",
+      "look": "cycles",
+      "seconds": 7.005,
+      "render_seconds": 7.105,
+      "event_seconds": 5.555
+    }
+  ],
+  "hi_labels": {
+    "120 DAYS": "120 दिन",
+    "480 KM": "480 किलोमीटर",
+    "8 µm cell, 3 µm tube": "8 µm कोशिका, 3 µm नली",
+    "FOLDS TO FIT": "मुड़कर निकलती है",
+    "ONCE A MINUTE": "हर मिनट एक बार",
+    "more than 11 marathons": "11 मैराथन से ज़्यादा",
+    "one red cell's life": "एक लाल कोशिका का जीवन",
+    "round the whole body": "पूरे शरीर का चक्कर",
+    "then the spleen retires it": "फिर तिल्ली हटा देती है"
+  }
+}
