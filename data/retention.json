@@ -968,15 +968,15 @@
   "qclvW6roFGw": {
     "title": "How A Spinning Motor In You Makes Energy ⚙️",
     "hook_line": "Every turn of this tiny turbine makes three molecules of ATP.",
-    "kept_at_10pct": 1.0971,
-    "kept_at_50pct": 0.3398,
-    "kept_at_end": 0.1942,
+    "kept_at_10pct": 1.0979999999999999,
+    "kept_at_50pct": 0.3333,
+    "kept_at_end": 0.1961,
     "vs_similar_start": 0.39,
-    "vs_similar_end": 0.75,
+    "vs_similar_end": 0.76,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.301,
+        "lost": 0.304,
         "line": "The spinning ring turns a crooked shaft, inside a head of three working parts."
       },
       {

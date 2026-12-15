@@ -1,16 +1,18 @@
 {
-  "summary": "High-stayed videos (>53% stayed) pair relatable daily items (cars, dogs, teeth) with dramatic physical multipliers or direct 2nd-person roleplay ('You're a baby tyrannosaur...'). Top titles use concise, question-based comparative scenarios with high contrast (e.g., 'How Many Cars Does One Apatosaurus Weigh?') rather than passive news headlines. High-performing hooks state a concrete counter-intuitive fact or exact number within the first 6 words ('Drive twice as fast...', 'Forty kilograms of ATP...'). Low-performing videos (<35% stayed) suffer from abstract space news topics, long preamble hooks ('Fossilized bones can last millions of years...'), and passive framing. Shorter, punchy 12–20 second script structures consistently outperform longer 34+ second deep-dives on initial feed retention.",
+  "summary": "Start each hook with a myth‑busting claim or surprising fact in the first 5 seconds; keep that sentence under 15 words. Use concrete, everyday comparisons (cars, dogs, kitchen items) to make the science tangible. Title must be a short question or “Why/How” statement (≤6 words) with a relevant emoji. Keep video length under 30 seconds and focus on a single visual that illustrates the hook. End the hook with a clear payoff that answers the question posed in the title.",
   "winning_hooks": [
-    "Immediate concrete scale comparison: 'One T. rex bite pressed down like three small cars stacked on its teeth.'",
-    "Direct second-person immersion: 'You're a baby tyrannosaur, no bigger than a small dog.'",
-    "Precise physical law/multiplier stating the stat first: 'Drive twice as fast, and your car needs four times as far to stop.'",
-    "Shocking internal body stat: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.'"
+    "Your eyes are leaking right now, and your brain hides it.",
+    "A car that folds up in a crash keeps you safer.",
+    "Chilli never actually heats your mouth – your tongue tricks you.",
+    "A steel spoon steals your heat faster than wood.",
+    "A gecko can run straight up glass without suction."
   ],
   "avoid": [
-    "Abstract space news hooks that setup context before the point ('Pluto seemed like our solar system's edge, yet astronomers...').",
-    "Vague descriptive claims lacking concrete nouns ('Most James Webb images hold secrets.').",
-    "Passive nature narrative intros ('Fossilized bones can last millions of years, but sometimes...').",
-    "Titles styled like news articles or long explanations ('Why highway guardrail ends feature a heavy steel box...')."
+    "Vague statements like \"Your frozen pond is secretly keeping fish alive.\"",
+    "Long, descriptive titles without a question (e.g., \"Why Ponds Don't Freeze Solid 🤔\").",
+    "Hooks that start with \"Did you know\" but lack a punchy fact.",
+    "Videos exceeding 30 seconds with multiple ideas.",
+    "Opening sentences longer than 20 words that delay the surprise."
   ],
-  "next_experiment": "A/B test a dinosaur force video: Script A starts with a 2nd-person concrete scale hook ('A T. rex tooth had to withstand the weight of three family cars dropping on it'), while Script B starts with a news headline hook ('Scientists recently measured the bite force of a T. rex'). Keep visuals, title ('How Hard Could A T. rex Bite? 🦖'), and 18-second length identical."
+  "next_experiment": "A/B test two hook formats on a new video: Version A begins with a myth‑busting statement (e.g., \"Your eyes are leaking right now…\"), Version B starts with a curiosity question (e.g., \"What’s actually happening when your eyes seem to water?\"); measure stayed_pct to see which format retains viewers better."
 }

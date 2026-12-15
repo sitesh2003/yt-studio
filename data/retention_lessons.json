@@ -1,22 +1,23 @@
 {
   "lessons": [
-    "Lead immediately with a high-stakes counter-intuitive fact or myth-busting statement rather than asking a question or setting up background context.",
-    "Do not restate the video title or repeat the opening hook line word-for-word in the first 10-15 seconds, as this causes massive drop-offs (up to 30%+ lost).",
-    "Eliminate 'pause and guess' prompts or artificial countdowns, as viewers abandon the video during dead-air interactive pauses.",
-    "Avoid launching into dry study methodologies or slow step-by-step listings (e.g., 'First, your muscles'); deliver the core scientific mechanism immediately.",
-    "Anchor abstract numbers to vivid comparisons (e.g., 'older than the United States' or '40 kg of ATP') to maintain high rewatch rates past 50% retention."
+    "Prioritize immediate, high-impact claims over setup: Videos with the highest retention (e.g., Greenland Shark, ATP molecules, Old Glass) lead with counter-intuitive, high-stakes facts rather than descriptive introductions.",
+    "Eliminate 'Pause and guess' prompts: These consistently trigger significant drops; viewers do not want to wait for an artificial delay to get the science answer.",
+    "Avoid redundant explanations: The video on straw suction lost 7.7% of viewers at the exact point it repeated the 'ten tonnes on every square metre' claim, indicating that repetition leads to immediate exits.",
+    "Keep hook lines under 15 words: Longer hook lines correlate with higher initial drop-off (e.g., the 30%+ drops in the Potato and Garlic videos) compared to shorter, punchy hooks.",
+    "Focus on physical mechanisms early: Videos that immediately describe a tangible process (e.g., Tuna vs. Cod meat color) perform significantly better than those using metaphorical setups.",
+    "The 'What' is better than the 'Why': Hooks that state a surprising observation perform better than those starting with a 'Why' question, as they invite the viewer to learn the mechanism rather than just being asked to agree with a premise."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the title or hook line right after the video starts",
-    "Artificial pauses, countdowns, or 'pause and guess' calls-to-action",
-    "Generic filler transition lines like 'They are not just there to look cool' or 'They look like similar fruits'",
-    "Academic study setup detail (e.g., describing sleeve tests or camera models) before stating the takeaway",
-    "Sequential list openers (e.g., 'First, your muscles') that signal a slow enumeration"
+    "Artificial pauses for interaction (e.g., 'Pause and guess')",
+    "Repeating a previously stated fact for emphasis",
+    "Slow-paced setup sentences that precede the core scientific question",
+    "Countdown segments (videos with active countdowns often saw lower end-of-video retention)"
   ],
   "best_hook_types": [
-    "Direct myth-busting that contradicts common perception ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "Shocking human-scale metrics or extreme facts ('This shark is older than the United States', 'You use 40 kg of this molecule every day')",
-    "Challenging established science/pop-culture assumptions ('Pluto seemed like our solar system's edge, yet...', 'Standing still probably wouldn't hide you from a T. rex')"
+    "High-stakes counter-intuitive claims (e.g., 'Fresh pineapple is eating you back')",
+    "Direct challenges to common myths (e.g., 'Old window glass isn't slowly flowing')",
+    "Specific quantities or surprising measurements (e.g., '400 degree foil', '40kg of ATP')",
+    "Short, punchy sentences that avoid subordinate clauses"
   ],
   "studied": "2026-12-15",
   "videos": 44
