@@ -1,14 +1,14 @@
 {
-  "summary": "1. Focus exclusively on Dinosaurs and Car physics topics; cellular biology (ATP, mitochondria) and English tech videos fail to break out (<250 views).\n2. Format titles as Devanagari questions incorporating recognizable English keywords ('Car', 'T. rex') and ending with a single relevant emoji.\n3. Open hooks immediately with 'सोचो' (Imagine) paired with extreme, relatable scale comparisons (e.g., comparing T. rex bites to '3 small cars').\n4. State counter-intuitive facts directly in the first 3 seconds (e.g., 'a crumpling car saves your life') to push stayed_pct over 65%.\n5. Keep target video scripts concise with high pacing (aim for 10-16 seconds duration); videos over 40 seconds lose feed distribution.",
+  "summary": "1. High-performing videos (>1,200 views, 65%+ stayed_pct) focus heavily on tangible physical topics like cars, crashes, and dinosaurs rather than abstract cell biology (ATP, DNA, blood cells). 2. Top-performing hooks deliver a single counter-intuitive physical statement or a vivid visual scale comparison (e.g., comparing bite force to stacking 3 cars) in under 15 words. 3. Script and titles written purely in Devanagari Hindi with relevant emojis outperform videos with English titles or Romanized Hinglish script. 4. Videos with concise durations (10–16 seconds) achieve significantly higher view counts and stay-rates than longer 40–50+ second standard Shorts. 5. Overloaded hooks presenting multiple facts at once (e.g., '6 everyday myths') fail immediately on swipe-away compared to laser-focused single-point hooks.",
   "winning_hooks": [
-    "सोचो, तुमच्या... [relatable scale comparison like 3 small cars on teeth]",
-    "जो [item/event] पिचक/खराब हो जाता है, वही तुम्हें बचाता है [direct counter-intuitive truth]",
-    "क्या एक [dinosaur/object] [extreme physical feat, e.g., sound speed] से तेज़ चल सकता था?"
+    "Use direct physical counter-intuition in the first 5 words (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।')",
+    "Anchor abstract scale/force to everyday relatable objects like cars (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...')",
+    "Ask a single direct high-stakes question in pure Devanagari Hindi (e.g., 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?')"
   ],
   "avoid": [
-    "Abstract cellular biology topics like ATP motors, turbines, and red blood cells",
-    "English or Romanized Hinglish titles and hooks",
-    "Long explanatory scripts exceeding 30 seconds duration"
+    "Avoid abstract internal biology/biochemistry topics like ATP motors, DNA length, or cell turbines that consistently stall under 250 views",
+    "Avoid English titles, Romanized Hinglish text, or technical jargon like 'hydroplaning' and 'radioactive'",
+    "Avoid multi-fact listicle hooks that combine several myths into one opening sentence"
   ],
-  "next_experiment": "A/B test a 'सोचो' (Imagine + visual scale comparison) hook against a direct curiosity question hook on identical Dinosaur topics, keeping Devanagari titles and ~15s video length constant."
+  "next_experiment": "Test a 12-second Short comparing a physical dinosaur stat directly to modern heavy vehicles (e.g., T.rex weight vs trucks) using a pure Devanagari visual scale hook."
 }

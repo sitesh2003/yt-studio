@@ -1,19 +1,17 @@
 {
   "lessons": [
-    "Start scripts with personal second-person hypotheticals ('Socho, tum...') to drive initial rewatches and initial retention above 1.04 (e.g., T. rex arms at 1.113, Turbine at 1.083).",
-    "Avoid launching straight into flat, declarative myth-debunking facts without framing, as this causes heavy initial drop-off at 10% (e.g., Woodpecker lost 40.3% at 0.09 with retention 0.899; Gecko lost 32.8% at 0.08 with retention 0.866).",
-    "Maintain high mid-video retention (>40% at 50% mark) by connecting technical scientific explanations directly to visual comparisons (e.g., T. rex speed kept 49.3% at 50% vs Apatosaurus tail dropping to 18.1% during long date/speed statistics).",
-    "End videos with open interactive questions or intriguing mystery resolutions to maintain high end-performance relative to similar YouTube videos (e.g., cell turbine video reached 0.74 vs similar).",
-    "There is not enough data to evaluate the impact of countdowns, as all videos tested had countdown set to False."
+    "Keep hooks extremely direct and claim-driven: hooks that immediately pose a concrete scientific question with numbers or high-stakes comparisons (e.g., T. rex speed, cell turbines) outperform vague setups, as seen in top retention starts like the ATP synthase and Gecko videos.",
+    "Avoid redundant preamble or repetitive explanatory phrasing early on: lines where the narrative loops back to re-explain a concept (like the woodpecker or straw explanations) trigger steep drop-offs before the 20% mark.",
+    "Deliver the core mechanism quickly after the hook: videos that drag out the premise without introducing a tangible physical measurement or scale (like comparing weight to cars) suffer sharper early audience loss.",
+    "Maintain high narrative momentum past the midpoint: the best-holding videos (such as the T. rex arms and ATP synthase shorts) sustain engagement by introducing consecutive, distinct factual milestones rather than lingering on a single derivation."
   ],
   "worst_moment_types": [
-    "Immediate declarative statements stating facts/myths without setup or user engagement",
-    "Dense historical data dumps, dates, and measurement stats early in the video",
-    "Long uninterrupted block explanations of technical mechanisms without interactive questions"
+    "Repetitive restatements of a physical principle immediately after it has been introduced",
+    "Slow mechanical breakdowns of equations or complex historical timelines without immediate visual payoff"
   ],
   "best_hook_types": [
-    "First-person or second-person immersive hypotheticals ('Socho, tum...')",
-    "Surprising, visually relatable physical facts directly addressing the viewer ('आपके अंदर असली turbine घूम रहे हैं')"
+    "Direct counterintuitive physical claims paired with a vivid everyday analogy (e.g., car crashes, animal bites, cellular turbines)",
+    "Immediate numerical scale comparisons that reframe an ordinary object into a surprising context"
   ],
   "studied": "2026-12-15",
   "videos": 18
