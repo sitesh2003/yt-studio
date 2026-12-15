@@ -7085,7 +7085,7 @@
       "shorts"
     ],
     "hook": "Your blood is never blue.",
-    "status": "scheduled",
+    "status": "public",
     "narration": "Your blood is never blue. Blood low in oxygen, heading back to your heart, is a darker red. But it is always red. Packed with oxygen in an artery, the same cells just look brighter. So why do veins look blue? A 1996 study measured how light travels through skin. Skin scatters and absorbs each colour differently, and how deep the vein sits changes what comes back. Then your eyes judge it against the skin around it, and it reads as blue. Your veins look blue, but your blood is always red; it is a trick of skin and light.",
     "voice_engine": "chatterbox",
     "countdown": false,

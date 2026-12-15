@@ -1,25 +1,23 @@
 {
   "lessons": [
-    "Lead with startling, counter-intuitive scale comparisons or pop-culture myth-busting: videos with hooks like a shark older than the USA (1.85 at 10%, 1.09 at end) and T. rex vision myths (1.26 at 10%, 0.58 at end) massively beat channel averages and similar videos (>0.84 vs_similar_end).",
-    "Never open with textbook safety advice or driving rules: videos about braking distances and crumple zones scored the lowest initial engagement across the entire channel (0.18-0.21 vs_similar_start and ending retention as low as 0.05).",
-    "Do not cite research methodology or scientific history right after the hook: lines describing experiments ('In one study, volunteers wore...', 'Scientists filmed three kinds...', 'Scientists have argued for sixty years...') trigger massive early drop-offs of 27% to 34% between 10% and 15% duration.",
-    "Delay technical naming and biochemical jargon: introducing terms like 'TRPV1' (lost 29.7% at 11%) or 'ATP synthase' (lost 37.5% at 14%) immediately after the hook drives the steepest single drops in the dataset.",
-    "Eliminate 'pause and guess' interactive beats: videos with explicit pause/countdown prompts saw sharp mid-video drops (e.g., foil lost 15.2% at 37%, maple syrup lost 8.3% at 52%).",
-    "Cut empty filler transitions between hook and explanation: low-information bridging lines like 'They look like similar fruits' caused instant 30% audience drops."
+    "Lead immediately with a high-stakes counter-intuitive fact or myth-busting statement rather than asking a question or setting up background context.",
+    "Do not restate the video title or repeat the opening hook line word-for-word in the first 10-15 seconds, as this causes massive drop-offs (up to 30%+ lost).",
+    "Eliminate 'pause and guess' prompts or artificial countdowns, as viewers abandon the video during dead-air interactive pauses.",
+    "Avoid launching into dry study methodologies or slow step-by-step listings (e.g., 'First, your muscles'); deliver the core scientific mechanism immediately.",
+    "Anchor abstract numbers to vivid comparisons (e.g., 'older than the United States' or '40 kg of ATP') to maintain high rewatch rates past 50% retention."
   ],
   "worst_moment_types": [
-    "Describing scientific study setup, equipment, or research methodology instead of delivering facts (e.g., woodpeckers, mosquitoes, Apatosaurus weight).",
-    "Dropping formal scientific names and acronyms in the first 15% of the video (e.g., 'TRPV1', 'ATP synthase', 'nodes').",
-    "Interactive prompts and forced pauses ('Pause and guess... three, two, one').",
-    "Stating the obvious or filler bridging lines (e.g., 'They look like similar fruits').",
-    "Repetitive restatements of previously given information."
+    "Verbatim repetition of the title or hook line right after the video starts",
+    "Artificial pauses, countdowns, or 'pause and guess' calls-to-action",
+    "Generic filler transition lines like 'They are not just there to look cool' or 'They look like similar fruits'",
+    "Academic study setup detail (e.g., describing sleeve tests or camera models) before stating the takeaway",
+    "Sequential list openers (e.g., 'First, your muscles') that signal a slow enumeration"
   ],
   "best_hook_types": [
-    "Mind-bending physical scale or paradox hooks (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day' - 0.92 vs_similar_end).",
-    "Direct debunking of widely believed pop culture or common-sense myths (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing').",
-    "Stark visual juxtaposition between familiar everyday items (e.g., 'Why Tuna Meat Is Red Meat While Cod Is Pure White' - 0.86 vs_similar_end).",
-    "Deep-time/longevity paradoxes tied to historical scale (e.g., 'This shark is older than the United States' - 1.0896 kept at end)."
+    "Direct myth-busting that contradicts common perception ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Shocking human-scale metrics or extreme facts ('This shark is older than the United States', 'You use 40 kg of this molecule every day')",
+    "Challenging established science/pop-culture assumptions ('Pluto seemed like our solar system's edge, yet...', 'Standing still probably wouldn't hide you from a T. rex')"
   ],
-  "studied": "2026-12-14",
+  "studied": "2026-12-15",
   "videos": 44
 }

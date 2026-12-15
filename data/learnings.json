@@ -1,17 +1,16 @@
 {
-  "summary": "High-stayed videos (>55% stayed_pct) grab attention by stating a concrete, high-stakes visual or numerical comparison in the very first sentence rather than setting context. Titles with top reach use concise, title-cased statements or questions (5–9 words) ending with a single relevant emoji (e.g., 🚗, 🦖, 🦕). Topics grounded in practical everyday physics (car braking distances, crumple zones) and dinosaur scale vs modern objects outperform abstract space/astronomy topics. Longer scripts (>34s duration) suffer lower stayed rates because their initial setup takes too long to deliver a payoff. Short, dense scripts under 25s average duration reliably pass the feed's swipe test into the 1,200+ view tier.",
+  "summary": "High-stayed videos (>53% stayed) pair relatable daily items (cars, dogs, teeth) with dramatic physical multipliers or direct 2nd-person roleplay ('You're a baby tyrannosaur...'). Top titles use concise, question-based comparative scenarios with high contrast (e.g., 'How Many Cars Does One Apatosaurus Weigh?') rather than passive news headlines. High-performing hooks state a concrete counter-intuitive fact or exact number within the first 6 words ('Drive twice as fast...', 'Forty kilograms of ATP...'). Low-performing videos (<35% stayed) suffer from abstract space news topics, long preamble hooks ('Fossilized bones can last millions of years...'), and passive framing. Shorter, punchy 12–20 second script structures consistently outperform longer 34+ second deep-dives on initial feed retention.",
   "winning_hooks": [
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
-    "How many family cars would it take to balance one Apatosaurus?"
+    "Immediate concrete scale comparison: 'One T. rex bite pressed down like three small cars stacked on its teeth.'",
+    "Direct second-person immersion: 'You're a baby tyrannosaur, no bigger than a small dog.'",
+    "Precise physical law/multiplier stating the stat first: 'Drive twice as fast, and your car needs four times as far to stop.'",
+    "Shocking internal body stat: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.'"
   ],
   "avoid": [
-    "Vague narrative setups in the hook (e.g., 'Pluto seemed like our solar system's edge...', 'Fossilized bones can last millions of years...')",
-    "Wordy, unedited titles over 10 words (e.g., 'Why highway guardrail ends feature a heavy steel box designed to flatten...')",
-    "Abstract micro-biology or deep astronomy topics without an immediate relatable everyday anchor (e.g., Kuiper Belt, turbine spinning inside cells)",
-    "Slow-paced scripts exceeding 30 seconds that delay the core reveal past the 3-second mark"
+    "Abstract space news hooks that setup context before the point ('Pluto seemed like our solar system's edge, yet astronomers...').",
+    "Vague descriptive claims lacking concrete nouns ('Most James Webb images hold secrets.').",
+    "Passive nature narrative intros ('Fossilized bones can last millions of years, but sometimes...').",
+    "Titles styled like news articles or long explanations ('Why highway guardrail ends feature a heavy steel box...')."
   ],
-  "next_experiment": "Test an 'Everyday Physics vs. Monster' title/hook format: Compare a 15-second video titling 'How Many Buses Can A Blue Whale Crush? 🐋' starting with 'A single blue whale weighs more than fifteen double-decker buses stacked together.' against a control without the direct physical scale comparison."
+  "next_experiment": "A/B test a dinosaur force video: Script A starts with a 2nd-person concrete scale hook ('A T. rex tooth had to withstand the weight of three family cars dropping on it'), while Script B starts with a news headline hook ('Scientists recently measured the bite force of a T. rex'). Keep visuals, title ('How Hard Could A T. rex Bite? 🦖'), and 18-second length identical."
 }
