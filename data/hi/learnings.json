@@ -1,22 +1,14 @@
 {
-  "summary": [
-    "Prioritize myth-busting or counter-intuitive physics concepts over general nature facts to trigger curiosity.",
-    "Structure the title as a direct, provocative question using 'Why' or 'How' to challenge common misconceptions.",
-    "Open every video with a high-stakes, specific claim that contradicts the viewer's immediate assumption in the first 3 seconds.",
-    "Keep hooks under 15 words and ensure they immediately present a conflict (e.g., 'X isn't actually Y, it's Z').",
-    "Focus on visual, relatable metaphors (Cars, food, body parts) rather than abstract biological processes to keep stayed_pct above 60%."
-  ],
+  "summary": "1. High stayed_pct (>65%) and high view count videos focus exclusively on tangible, visual topics like cars, crashes, and dinosaurs rather than invisible internal biology (ATP, cell turbines, red blood cells).\n2. Devanagari Hindi titles with 1-2 relevant emojis (🚗, 🦖) consistently beat Roman script/Hinglish titles, which heavily correlate with bottom-tier stayed_pct (<38%).\n3. High-performing first sentences immediately create a vivid mental image or use 'सोचो' (Imagine) combined with extreme human-scale comparisons (e.g., 3 cars stacked on your teeth).\n4. Concise, single-fact scripts with targeted durations (10-16s average view duration) retain audience attention far better than 40+ second detailed explanations.\n5. Multi-item listicles and abstract setup questions trigger immediate swipes, whereas single counter-intuitive physical facts hold the viewer in the first 3 seconds.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए。"
+    "Start with vivid, absurd physical scales in Hindi (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं').",
+    "Use direct counter-intuitive physical statements in Devanagari (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है').",
+    "Open instantly with 'Socho...' plus an immediate transformation (e.g., 'सोचो, तुम एक baby tyrannosaur हो, बस एक छोटे कुत्ते जितने')."
   ],
   "avoid": [
-    "Long, multi-clause titles that act like encyclopedic descriptions.",
-    "Starting with generic statements about anatomy or abstract scientific terms like 'ATP'.",
-    "Using English-Hindi mixed phrasing if the core audience is Hindi-first (as seen in the low performance of the radioactive objects video).",
-    "Video durations that drift beyond the 15-20 second mark without a clear visual payoff."
+    "Avoid abstract, unseen microscopic science subjects like cellular ATP, motors, turbines, or blood cell counts.",
+    "Avoid Roman script / Hinglish titles and English-heavy text hooks.",
+    "Avoid long, academic setup questions or multi-fact listicles ('6 everyday things') that dilute the early curiosity gap."
   ],
-  "next_experiment": "A/B test two videos on a single topic: One using a 'Why you were wrong' hook (e.g., 'Why you've been eating X wrong your whole life') vs. a 'Physics/Mystery' hook (e.g., 'The hidden reason X happens')."
+  "next_experiment": "A/B test a single car-safety physics topic: Script A opens with 'सोचो...' plus a concrete visual scale comparison in Devanagari Hindi, vs Script B opening with a standard direct question in Roman Hinglish, to strictly measure the stayed_pct lift from script language and visual-anchor framing."
 }

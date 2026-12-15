@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Start with provocative factual claims or counter-intuitive statements to secure over 1.0 retention at the 10% mark, as observed in high-performing hooks like the gecko and turbine videos.",
-    "Avoid dense conceptual jargon or multi-clause setups in early sentences, which heavily correlate with massive drop-offs within the first 10-15% of runtime (e.g., woodpecker and mosquito scripts).",
-    "Eliminate redundant exposition and slow descriptive loops in the mid-section, which consistently trigger secondary viewer bleed at the 30% to 50% intervals.",
-    "Anchor complex scientific metrics or historical model corrections to relatable physical scales (like cars or everyday body parts) to prevent steep retention degradation toward the end.",
-    "Maintain a fast narrative momentum without pauses or countdown structures; data shows zero countdowns utilized across all analyzed scripts, relying purely on fast conceptual pacing."
+    "Hook viewers using 'Imagine...' ('Socho...') scenarios or mind-bending physical facts to push initial retention above 100% (e.g., T. rex arms hit 1.11x, Cell turbines hit 1.08x).",
+    "Avoid dry, statement-heavy intro lines in the first 3 seconds; immediate fact dumps cause severe initial drop-offs of 35% to 40% (e.g., Woodpecker lost 40.3% at 0.09, Red Blood Cells lost 37.3% at 0.11).",
+    "Trim research history, dates, and experimental setup descriptions (e.g., citing '1997 computer model' or 'nylon sleeve tests'), as methodology details cause steep mid-video drops up to 36%.",
+    "Frame science concepts as relatable scale comparisons or survival questions to maintain high 50% retention (e.g., T. rex vision at 41.5% and T. rex speed at 49.3%).",
+    "Sustain active narrative momentum to the end; videos relying on simple fact listing drop to under 6% end retention compared to >15-20% for high-narrative Shorts."
   ],
   "worst_moment_types": [
-    "Dense multi-step definitions with heavy technical terminology presented too early in the video",
-    "Repetitive restatements of previously introduced physical measurements or comparisons",
-    "Slow narrative pacing during structural explanations in the mid-section (around 30% to 50% marks)"
+    "Immediate technical fact-dumps at the video opening without narrative buildup.",
+    "Mid-script explanations detailing historical dates, computer modeling years, or lab setup methods.",
+    "Dense numerical listings without quick visual or conversational payoffs."
   ],
   "best_hook_types": [
-    "Direct counter-intuitive statements challenging common assumptions (e.g., 'Straws don't pull water, air pushes it')",
-    "Astonishing scale comparisons utilizing vivid everyday objects right in the opening line (e.g., T. rex weight compared to 6 cars)",
-    "Immediate physiological mysteries or microscopic action hooks operating at high frequencies (e.g., turbines spinning in cells)"
+    "Direct imagination prompts using 'Socho...' ('Imagine...') framing the viewer in a specific scenario.",
+    "Shocking physiological or physical comparisons (e.g., spinning turbines inside cells, 200kg arm strength)."
   ],
-  "studied": "2026-12-14",
+  "studied": "2026-12-15",
   "videos": 18
 }
