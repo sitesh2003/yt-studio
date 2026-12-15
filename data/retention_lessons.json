@@ -1,23 +1,22 @@
 {
   "lessons": [
-    "Prioritize immediate, high-impact claims over setup: Videos with the highest retention (e.g., Greenland Shark, ATP molecules, Old Glass) lead with counter-intuitive, high-stakes facts rather than descriptive introductions.",
-    "Eliminate 'Pause and guess' prompts: These consistently trigger significant drops; viewers do not want to wait for an artificial delay to get the science answer.",
-    "Avoid redundant explanations: The video on straw suction lost 7.7% of viewers at the exact point it repeated the 'ten tonnes on every square metre' claim, indicating that repetition leads to immediate exits.",
-    "Keep hook lines under 15 words: Longer hook lines correlate with higher initial drop-off (e.g., the 30%+ drops in the Potato and Garlic videos) compared to shorter, punchy hooks.",
-    "Focus on physical mechanisms early: Videos that immediately describe a tangible process (e.g., Tuna vs. Cod meat color) perform significantly better than those using metaphorical setups.",
-    "The 'What' is better than the 'Why': Hooks that state a surprising observation perform better than those starting with a 'Why' question, as they invite the viewer to learn the mechanism rather than just being asked to agree with a premise."
+    "Hook with a concrete paradox, myth-bust, or vivid scale comparison instead of everyday common knowledge or scene-setting (hooks like 'older than the United States' and 'meat looks like two completely different animals' scored 0.56-0.57 vs. similar, while common knowledge like 'crumple zones keep you safe' scored a channel-low 0.18).",
+    "Never introduce technical jargon or specific enzyme/sensor names within the first 25% (lines introducing terms like 'ATP synthase' at 14% and 'TRPV1' at 11% triggered channel-peak drop-offs of 37.5% and 29.7%).",
+    "Eliminate 'pause and guess' and countdown pauses; viewers treat them as stopping points rather than engagement prompts ('Pause and guess' caused top drops of 15.2% on Foil at 37% and 8.3% on Maple Syrup at 52%).",
+    "Cut generic filler and narrative setup transitions after the hook (flat lines like 'They look like similar fruits' shed 30.0% of the audience at 13%, and 'First, your muscles' shed 24.0% at 17%).",
+    "Sustain end retention above 0.80 vs. similar by framing mechanisms through dynamic, visual metaphors (e.g., rebuilding bones in computers to sprint, slicing red beef vs. white fillet) rather than clinical research setups like arm sleeves or cell membranes."
   ],
   "worst_moment_types": [
-    "Artificial pauses for interaction (e.g., 'Pause and guess')",
-    "Repeating a previously stated fact for emphasis",
-    "Slow-paced setup sentences that precede the core scientific question",
-    "Countdown segments (videos with active countdowns often saw lower end-of-video retention)"
+    "Early technical jargon and molecular/anatomical naming (e.g., ATP synthase, TRPV1, bromelain, intracellular gas spaces)",
+    "Interactive friction pauses and countdowns (e.g., 'Pause and guess... three, two, one')",
+    "Flat, stating-the-obvious transition sentences (e.g., 'They look like similar fruits', 'First, your muscles')",
+    "Clinical methodology descriptions (e.g., 'In one study, volunteers wore nylon sleeves on their arms for six hours')"
   ],
   "best_hook_types": [
-    "High-stakes counter-intuitive claims (e.g., 'Fresh pineapple is eating you back')",
-    "Direct challenges to common myths (e.g., 'Old window glass isn't slowly flowing')",
-    "Specific quantities or surprising measurements (e.g., '400 degree foil', '40kg of ATP')",
-    "Short, punchy sentences that avoid subordinate clauses"
+    "Extreme historical or physical benchmark comparisons (e.g., 'This shark is older than the United States')",
+    "Direct pop-culture myth dismantlers (e.g., 'Standing still probably wouldn't hide you from a T. rex')",
+    "Direct visual side-by-side paradoxes (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "Staggering quantitative stats about the viewer's body (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day')"
   ],
   "studied": "2026-12-15",
   "videos": 44

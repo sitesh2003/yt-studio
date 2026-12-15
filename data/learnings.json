@@ -1,18 +1,18 @@
 {
-  "summary": "Start each hook with a myth‑busting claim or surprising fact in the first 5 seconds; keep that sentence under 15 words. Use concrete, everyday comparisons (cars, dogs, kitchen items) to make the science tangible. Title must be a short question or “Why/How” statement (≤6 words) with a relevant emoji. Keep video length under 30 seconds and focus on a single visual that illustrates the hook. End the hook with a clear payoff that answers the question posed in the title.",
+  "summary": "1. Pair an iconic giant subject with an everyday human scale in the first 5 words (e.g., T. rex vs. cars, 40 kg ATP while sitting). 2. Eliminate all slow narrative setups and academic preambles—state a counter-intuitive physical fact in under 12 words immediately. 3. Mirror the title's exact core premise in the first sentence so swipe-in expectations are validated within 1 second. 4. Keep total duration under 25 seconds; videos over 30 seconds show massive swipe-away drop-offs and lower stay rates. 5. Structure titles as binary matchups or direct physical paradoxes ('Could X Beat Y?' or 'Why X Multiplies Y') instead of descriptive documentary summaries.",
   "winning_hooks": [
-    "Your eyes are leaking right now, and your brain hides it.",
-    "A car that folds up in a crash keeps you safer.",
-    "Chilli never actually heats your mouth – your tongue tricks you.",
-    "A steel spoon steals your heat faster than wood.",
-    "A gecko can run straight up glass without suction."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
   ],
   "avoid": [
-    "Vague statements like \"Your frozen pond is secretly keeping fish alive.\"",
-    "Long, descriptive titles without a question (e.g., \"Why Ponds Don't Freeze Solid 🤔\").",
-    "Hooks that start with \"Did you know\" but lack a punchy fact.",
-    "Videos exceeding 30 seconds with multiple ideas.",
-    "Opening sentences longer than 20 words that delay the surprise."
+    "Vague mystery teasers with no concrete subject ('Most James Webb images hold secrets.')",
+    "Slow narrative stage-setting or roleplay ('Your car swerves off the highway right toward a steel guardrail.')",
+    "Multi-clause academic windups ('Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...')",
+    "Generic textbook transitions ('Fossilized bones can last millions of years, but sometimes they hide...')",
+    "Durations longer than 30 seconds that dilute Average View Duration below the 50% swipe threshold."
   ],
-  "next_experiment": "A/B test two hook formats on a new video: Version A begins with a myth‑busting statement (e.g., \"Your eyes are leaking right now…\"), Version B starts with a curiosity question (e.g., \"What’s actually happening when your eyes seem to water?\"); measure stayed_pct to see which format retains viewers better."
+  "next_experiment": "Run an A/B hook test on a 18-second video: Test Version A (Direct physical comparison hook: 'A blue whale's heart weighs as much as two golf carts.') versus Version B (Myth-debunk/narrative hook: 'You think a whale's heart beats like yours, but look closer.'). Measure stayed_pct at 24 hours to determine if metric comparison holds the 55%+ threshold."
 }
