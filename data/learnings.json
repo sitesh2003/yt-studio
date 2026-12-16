@@ -1,16 +1,18 @@
 {
-  "summary": "1. High-stayed titles use direct, relatable question/scale comparisons combining everyday objects with massive concepts ('Could A T. rex Outrun Your Car?' or 'How Many Cars Does One Apatosaurus Weigh?'), whereas low performers use passive textbook titles ('Why Ponds Don't Freeze Solid'). 2. High-stayed first sentences deliver an immediate, punchy counter-intuitive claim or physical metric within 8 words ('Drive twice as fast, and your car needs four times as far to stop'), bypassing all backstory. 3. Low-stayed videos fail in the first 3 seconds by using fluff setups ('Fossilized bones can last millions of years...') or vague statements ('Most James Webb images hold secrets'). 4. Topics focusing on T. rex/dinosaur scale, car physics/braking, and body energy burn consistently beat deep space/astronomy and niche biology topics in hook retention. 5. Optimal script length for highest retention centers tightly between 15 and 21 seconds; videos exceeding 32 seconds suffer massive drop-offs unless paired with exceptionally high rewatch loops.",
+  "summary": "1. Ground every topic in visceral mechanics, kinetic physics, or dinosaurs (cars, crashes, bite force, stopping distance) and abandon observational astronomy and passive biology. 2. Hook immediately with a concrete numerical scale or paradox in under 12 words—never open with throat-clearing or stage-setting. 3. Format titles as direct, punchy questions or clear causal equations featuring relatable benchmarks (cars, speed, body weight) rather than vague intrigue. 4. Cut total script duration down to 15–20 seconds; longer 30+ second scripts suffered catastrophic drop-offs below 35% stayed. 5. Align title and hook directly so the viewer gets instantaneous confirmation of what the title promised without a narrative pivot.",
   "winning_hooks": [
-    "Immediate physical counter-fact hook: 'Drive twice as fast, and your car needs four times as far to stop.' (54.7% stayed)",
-    "Everyday scale comparison hook: 'One T. rex bite pressed down like three small cars stacked on its teeth.' (50.6% stayed, top views)",
-    "Direct identity shift hook: 'You're a baby tyrannosaur, no bigger than a small dog.' (53.1% stayed)",
-    "Surprising body quantification hook: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.' (58.9% stayed)"
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "Could an Apatosaurus crack its tail faster than the speed of sound?"
   ],
   "avoid": [
-    "Vague atmospheric intros: 'Most James Webb images hold secrets.' (30.2% stayed)",
-    "Slow narrative setup: 'Fossilized bones can last millions of years, but sometimes...' (43.9% stayed, stalled at 107 views)",
-    "Abstract or passive explanations: 'Your frozen pond is secretly keeping fish alive.' (24.2% stayed)",
-    "Listing topics in weekly roundup titles or multi-bullet titles that destroy feed curiosity."
+    "Vague, slow narrative stage-setting (e.g., 'Fossilized bones can last millions of years, but sometimes they hide...')",
+    "Academic throat-clearing (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that...')",
+    "Abstract or passive curiosity hooks (e.g., 'Most James Webb images hold secrets.')",
+    "Overly niche biology/nature without kinetic stakes (e.g., pond ice, salmon meat color, red blood cell counts)",
+    "Pacing that requires longer than 25 seconds to resolve the core premise"
   ],
-  "next_experiment": "Test Hook Wording Format (Concrete Metric vs. Story Intro): Take the same 18-second script topic ('Why Ice Skates Glide') and A/B test Title/Hook A: 'Why Ice Skates Don't Actually Melt Ice' / 'An ice blade doesn't melt the ice under you. It glides on liquid already there.' vs Title/Hook B: 'How Ice Skating Works' / 'When you step onto frozen water with sharp steel blades, something surprising happens under your feet.'"
+  "next_experiment": "Run a 15-second A/B test on a single kinetic physics topic (e.g., vehicle crash force): Hook A opens with an immediate quantified collision comparison ('Hitting a wall at 60 mph hits your body like falling off a 10-story roof'), vs. Hook B opening with a standard question ('What actually happens to your body in a 60 mph crash?')."
 }

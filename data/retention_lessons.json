@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Lead immediately with an astounding comparison, counter-intuitive metric, or direct myth-debunking in the first line rather than generic setups (e.g., 'older than the United States' reached 1.85x retention at 10%).",
-    "Never restate the video title or ask a rhetorical question right after the hook; line drops of 31-33% occur when restating questions like 'why doesn't it freeze solid?' or 'why do potatoes sprout shoots...'.",
-    "Cut fluff and placeholder transition phrases (e.g., 'They look like similar fruits' lost 30% of viewers instantly at 0.13s; 'They are not just there to look cool' lost 31.5% at 0.11s).",
-    "Eliminate call-to-action pauses, interactive prompts, and countdowns like 'Pause and guess... three, two, one', which trigger noticeable viewer drop-offs during the middle of the video.",
-    "Deliver immediate visual or conceptual contrasts in the second line (e.g., comparing red tuna steak to white cod fillet maintained top-tier 50% retention of 0.6575 vs average)."
+    "Open with a concrete paradox, myth debunk, or extreme contrast rather than an abstract setup: top-performing videos across start retention (vs_similar_start > 0.53) use punchy, counterintuitive hooks like 'This shark is older than the United States' or 'Old window glass isn't slowly flowing', maintaining 10% retention above 1.20 and high rewatch rates.",
+    "Do not bog down the script between 10% and 20% with technical terminology, dense anatomy, or methodology details; early heavy drops consistently strike lines introducing scientific names (e.g. 'ATP synthase', 'TRPV1', 'bromelain') or experimental setups ('filmed three kinds of woodpecker', 'measuring its leg bones'), causing drops between 20% and 37%.",
+    "Eliminate guessing prompts, artificial countdowns, and rhetorical pauses; interactive pauses like 'Pause and guess... three, two, one' triggered steep drops up to 15.2% mid-video in 'How 400 Degree Foil Stays Safe' and 8.3% in 'Why Maple Syrup Takes 40 Gallons'.",
+    "Avoid literal line repetitions or redundant loopbacks; repeated sentences (e.g., verbatim repeating the air pressure explanation at 19% and 32% in 'You Don't Suck Drinks Up A Straw') produce cumulative drop-offs of over 34%.",
+    "Deliver visual, rapid narrative payoffs in dinosaur, biology, and physics comparisons to secure >0.50 end retention; videos focusing on dynamic direct comparisons (e.g. T. rex vision, car stopping physics in rain, Greenland shark longevity) sustain above 50% viewer retention at the 50% mark and dominate 'vs_similar_end' (>0.80)."
   ],
   "worst_moment_types": [
-    "Restating the title question or asking rhetorical setup questions early in the script",
-    "Generic filler lines that add no new information (e.g., 'They look like similar fruits')",
-    "Countdowns and interactive stalls (e.g., 'Pause and guess... three, two, one')",
-    "Slow background science explanations delivered before the core pay-off is established"
+    "Academic jargon and biological/chemical names introduced too early (e.g., 'TRPV1', 'ATP synthase', 'bromelain', 'intracellular gas spaces')",
+    "Interactive guessing interruptions and countdown lines (e.g., 'Pause and guess...', 'three, two, one')",
+    "Methodology and study procedure descriptions (e.g., 'volunteers wore nylon sleeves on their arms for six hours', 'Scientists rebuilt it in a computer, bone by bone')",
+    "Repeated concepts or identical phrasing within consecutive scenes"
   ],
   "best_hook_types": [
-    "Surprising historical/temporal comparisons ('older than the United States')",
-    "Direct myth-debunking statements ('Old window glass isn't slowly flowing')",
-    "Shocking scale/quantity metrics ('40 kg of a molecule called ATP every day')",
-    "Direct visual paradoxes or contrast setups ('red meat while cod is pure white')"
+    "Extreme scale, age, or quantity paradoxes (e.g., 'This shark is older than the United States', 'Even resting, you use about forty kilograms of a molecule called ATP every day')",
+    "Direct myth and common-belief debunking (e.g., 'Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you from a T. rex')",
+    "High-contrast visual comparisons between familiar objects (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals', 'Why Rain Doubles Your Braking Distance')"
   ],
   "studied": "2026-12-16",
   "videos": 44
