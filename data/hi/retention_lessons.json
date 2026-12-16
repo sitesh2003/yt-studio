@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Start with second-person imaginative framing ('सोचो...'): Hooks placing the viewer in the scene achieved the highest start performance (vs_similar_start 0.26–0.40) and lowest early drops compared to flat statements.",
-    "Avoid early citations of studies, dates, or lab setups: Introducing research details immediately after the hook (e.g., '1997 में', 'एक research में') caused catastrophic drops between 8% and 12% (losing 31% to 40% of viewers).",
-    "Anchor topics to high-stakes comparative scale: Dinosaurs and visceral mechanical metaphors (e.g., ATP turbine) held viewers significantly better through the end (vs_similar_end up to 0.74) than everyday domestic physics (e.g., tawa, straw, glass, mosquito, which fell to 0.10–0.19).",
-    "Keep mid-script physics explanations action-focused rather than formulaic: Explaining forces through academic principles (Newton's laws, pressure formulas) produced heavy drops around 30%–50% (losing 10%–19%).",
-    "Countdown impact: Not enough data (all videos in the dataset have 'countdown': False)."
+    "Dinosaur and comparative hypothetical hooks strongly outperform general physics or everyday trivia at keeping viewers to the midpoint and end (e.g., T. rex videos reach 40-49% retention at 50% vs 10-25% for everyday physics like straws, glass, and mosquitoes).",
+    "Short, provocative hooks that place the viewer directly into the scenario ('सोचो, तुम...' / 'क्या T. rex...') secure higher initial vs_similar scores (0.26–0.40) and end-retention (0.10–0.21) than statement-based facts.",
+    "The 8% to 16% mark is universally the deadliest drop-off window across all videos (often shedding 17% to 40% of the audience), meaning transitions out of the hook must deliver immediate visual/narrative payoff rather than dense background data.",
+    "Dense historical or academic setup immediately following the hook triggers severe viewer loss (e.g., citing 'Scientists in 1997...' or 'In a research...' dropped 31% to 36% of viewers right at 10-12%).",
+    "Regarding countdowns or pacing pauses: not enough data (countdown is False across all 18 videos in the dataset)."
   ],
   "worst_moment_types": [
-    "Immediate scientific study/history attribution right after the hook ('उन्नीस सौ सत्तानवे में...', 'एक research में...'), causing massive 30-40% drop-offs at 8-12% video duration.",
-    "Flat declarative myth-busting hooks that lack personal stakes or sensory immersion ('पुराना शीशा बह नहीं रहा', 'कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है'), scoring 0.16-0.18 vs similar start.",
-    "Dense numerical and technical jargon dumps midway through the script (tons, newtons, degrees Celsius, barometric pressure limits)."
+    "Transitioning into dense scientific context, methodology, or study setup right after the hook (0.08–0.16 mark lost up to 40% of viewers).",
+    "Heavy technical descriptions and anatomical/physical breakdowns without active narrative momentum (e.g., Apatosaurus tail modeling at 0.12 lost 36.1%; red blood cell disk counts at 0.11 lost 37.3%).",
+    "Mid-script explanatory drag around the 25%–35% mark where secondary drops of 9%–18% consistently occur."
   ],
   "best_hook_types": [
-    "Second-person roleplay or mental simulation hooks ('सोचो, तुम...', 'सोचो, T. rex के ये छोटे हाथ...'), yielding the highest retention at 10% and start benchmarks up to 0.40.",
-    "Surprising, visually extreme internal bodily claims ('आपके अंदर असली turbine घूम रहे हैं'), reaching 1.08x at 10% and top-tier end retention (0.74 vs similar).",
-    "Direct challenges to pop-culture/movie tropes ('Movies में T. rex शायद दौड़ ही नहीं सकता था?')."
+    "Second-person roleplay or immediate visualization ('सोचो, तुम...' / 'Imagine you are...'), which drove the highest initial retention (kept_at_10pct up to 1.11, vs_similar_start up to 0.40).",
+    "Direct comparative questions challenging common pop-culture beliefs ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?', 'T. rex के छोटे हाथ कितने ताकतवर थे?').",
+    "Startling mechanical analogies applied to biology ('आपके अंदर असली turbine घूम रहे हैं' achieved the highest vs_similar_end at 0.74)."
   ],
   "studied": "2026-12-16",
   "videos": 18
