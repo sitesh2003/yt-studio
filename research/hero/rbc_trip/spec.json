@@ -31,7 +31,8 @@
       "look": "cycles",
       "seconds": 3.457,
       "render_seconds": 3.557,
-      "event_seconds": 3.381
+      "event_seconds": 3.381,
+      "samples": 32
     },
     {
       "kind": "rb_vessel",
@@ -46,7 +47,8 @@
       "look": "cycles",
       "seconds": 4.557,
       "render_seconds": 5.374,
-      "event_seconds": 4.557
+      "event_seconds": 4.557,
+      "samples": 32
     },
     {
       "kind": "rb_loop",
@@ -61,7 +63,8 @@
       "look": "cycles",
       "seconds": 4.42,
       "render_seconds": 4.52,
-      "event_seconds": 3.925
+      "event_seconds": 3.925,
+      "samples": 32
     },
     {
       "kind": "rb_loop",
@@ -76,7 +79,8 @@
       "look": "cycles",
       "seconds": 5.555,
       "render_seconds": 7.105,
-      "event_seconds": 5.555
+      "event_seconds": 5.555,
+      "samples": 32
     }
   ]
 }

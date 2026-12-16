@@ -2,13 +2,15 @@
 First used by rbc_trip (main + Hindi), 14 Dec 2026. Look "cycles" (micro.py).
 
 Shape: the Evans & Fung (1972) biconcave profile, D = 7.82 um,
-  z(r) = +-0.5 D sqrt(1 - x^2) (C0 + C1 x^2 + C2 x^4), x = 2r/D, C0 0.0518, C1 2.0026, C2 -4.491.
+  z(r) = +-D sqrt(1 - 4q) (a0 + a1 q + a2 q^2), q = (r/D)^2, a0 0.0518, a1 2.0026, a2 -4.491.
+  (q is (r/D)^2, NOT (2r/D)^2: the wrong one collapses the rim into a second ring. Centre 0.81 um thick, rim about 2.6 um.)
 Distance: Bray 2001 (Cell Movements, p.86, BioNumbers 101803) estimates about 300 miles (about 480 km) in ~120 days.
 
 Kinds (prefix rb_):
   rb_vessel  mode 'flow'     inside an artery: a stream of red cells tumbling past, the wall glowing pink
-             mode 'squeeze'  a capillary narrower than the cell: one cell folds and slips through
-  rb_loop    mode 'laps'     the clay diorama: a person, a glowing loop round the body, one red bead lapping faster
+             mode 'squeeze'  a capillary narrower than the cell: one cell folds into a hollow bullet and slips through
+  rb_loop    mode 'laps'     a see-through body, vessels along its bones, one bright cell lapping faster
+             mode 'final'    the same, from the heart out to the whole circuit
 Units: micrometres for rb_vessel, metres for rb_loop.
 """
 import math
@@ -59,8 +61,8 @@ def rbc_mesh(name="RBC"):
     for i in range(rings + 1):
         x = math.sin(0.5 * math.pi * i / rings)                       # denser near the rim
         r = 0.5 * D * x
-        h = 0.5 * D * math.sqrt(max(0.0, 1 - x * x)) * (C0 + C1 * x * x + C2 * x ** 4)
-        prof.append((r, max(h, 0.02)))
+        q = (r / D) ** 2
+        prof.append((r, D * math.sqrt(max(0.0, 1 - 4 * q)) * (C0 + C1 * q + C2 * q * q)))
     ring = [(r, h) for r, h in prof] + [(r, -h) for r, h in reversed(prof[:-1])]
     m = len(ring)
     for j in range(seg):
@@ -124,93 +126,191 @@ def follow_light(ld, cam):
     lo.location = (2, 3, 0)
 
 
-def shot_vessel(cam, tgt):
-    mode = SHOT.get("mode", "flow")
-    ld = vessel_world()
-    wall = M("VesselWall", (0.85, 0.35, 0.32), rough=0.5, sss=0.6, sss_r=(1.0, 0.4, 0.3), emit=(0.9, 0.3, 0.28), es=0.0)
+def parachute(o, seg=64, rings=24):
+    """Shape key 'fold': the disc folds into the long hollow bullet a red cell becomes in a 3 um capillary.
+    Same vertex order as rbc_mesh: front face centre to rim, then back face rim to centre. Nose towards local +z."""
+    o.data = o.data.copy()
+    o.shape_key_add(name="Basis")
+    k = o.shape_key_add(name="fold")
+    R, nose, body = 1.3, 7.0, 12.0
+    cap = R * math.pi / 2
+    ring = []
+    for i in range(rings + 1):                                            # front: round nose, then straight sides
+        d = (cap + body) * i / rings
+        if d < cap:
+            ring.append((R * math.sin(d / R), nose - R * (1 - math.cos(d / R))))
+        else:
+            ring.append((R, nose - R - (d - cap)))
+    tail = nose - R - body
+    for i in range(rings - 1, -1, -1):                                    # back: the hollow behind the nose
+        u = i / rings
+        ring.append((R * 0.92 * u, tail + 4.5 * (1 - u * u)))
+    for j in range(seg):
+        a = 2 * math.pi * j / seg
+        for i, (r, z) in enumerate(ring):
+            k.data[j * len(ring) + i].co = (r * math.cos(a), r * math.sin(a), z)
+    return k
+
+
+def vessel_glass(name, tint, edge=0.8, face=0.03):
+    """A thin living wall: clear face-on, solid at the edges, so the cell inside always reads."""
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*tint, 1)
+    b.inputs["Roughness"].default_value = 0.25
+    b.inputs["Coat Weight"].default_value = 0.5
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.35
+    mr = nt.nodes.new("ShaderNodeMapRange")
+    mr.inputs["To Min"].default_value, mr.inputs["To Max"].default_value = face, edge
+    nt.links.new(lw.outputs["Facing"], mr.inputs["Value"])
+    nt.links.new(mr.outputs["Result"], b.inputs["Alpha"])
+    return m
+
+
+def area(name, loc, aim, e, size, col=(1, 1, 1)):
+    ld = bpy.data.lights.new(name, "AREA")
+    ld.energy, ld.size, ld.color = e, size, col
+    lo = bpy.data.objects.new(name, ld)
+    lo.location = loc
+    lo.rotation_euler = (Vector(aim) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    lo.visible_camera = False
+    bpy.context.scene.collection.objects.link(lo)
+    return lo
+
+
+def shot_flow(cam, tgt):
+    """Inside an artery: red cells stream at the lens and slide past it."""
+    ld = vessel_world(9000.0)
+    wall = M("VesselWall", (0.85, 0.35, 0.32), rough=0.5, sss=0.6, sss_r=(1.0, 0.4, 0.3))
+    t = tube("Artery", 22.0, 700.0, wall, wobble=1.5)
+    t.location.y = 0
+    for k, y in enumerate((225, 150, 60)):                                # lamps down the vessel, or the far cells go black
+        l2 = bpy.data.lights.new(f"Deep{k}", "POINT")
+        l2.energy, l2.color, l2.shadow_soft_size = 14000, (1.0, 0.7, 0.6), 5
+        lo = bpy.data.objects.new(f"Deep{k}", l2)
+        lo.location = (0, y, 15)
+        lo.visible_camera = False
+        bpy.context.scene.collection.objects.link(lo)
     random.seed(8)
-    if mode == "flow":
-        L = 700.0
-        t = tube("Artery", 22.0, L, wall, wobble=1.5)
-        t.location.y = 0
-        t.data.materials[0].use_backface_culling = False
-        cells = []
-        for i in range(260):
-            a = random.uniform(0, 2 * math.pi)
-            r = random.uniform(0, 17)
-            y0 = random.uniform(-200, 170)
-            o = cell(f"c{i}", (r * math.cos(a), y0, r * math.sin(a)),
-                     (random.uniform(0, 6), random.uniform(0, 6), random.uniform(0, 6)))
-            sp = random.uniform(0.5, 0.9)                                # micrometres per frame, towards the camera
-            o.keyframe_insert("location", frame=1)
-            o.location.y = y0 + sp * N
-            o.keyframe_insert("location", frame=N)
-            o.rotation_euler.x += random.uniform(-3, 3)
-            o.keyframe_insert("rotation_euler", frame=N)
-            linear(o)
-        key_loc(cam, [(1, (0, 300, 6)), (N, (0, 275, 4))])
-        key_loc(tgt, [(1, (0, 150, 0)), (N, (0, 120, 0))])
-        cam.data.lens = 24
-        cam.data.dof.aperture_fstop = 2.8
-    else:                                                                 # squeeze: a capillary narrower than the cell
-        cap = M("Capillary", (0.95, 0.8, 0.75), rough=0.15, trans=0.92, ior=1.2)
-        L = 70.0
-        t = tube("Capillary", 1.6, L, cap, rings=120)                   # about 3.2 um across (BioNumbers 100795: as small as 3 um); the cell is 7.8 um
-        t.location.y = -10
-        o = cell("Squeezer", (0, 34, 0), (0, math.pi / 2, 0))           # edge-on, facing the opening
-        # approach, fold (squash across, stretch along) inside, then out the far end
-        f1, f2, f3 = int(N * 0.25), int(N * 0.45), int(N * 0.85)
+    made = 0
+    while made < 420:
+        a, r, y0 = random.uniform(0, 2 * math.pi), 17 * math.sqrt(random.random()), random.uniform(-150, 285)
+        sp = random.uniform(0.6, 1.0)                                     # micrometres per frame, towards the camera
+        x, z = r * math.cos(a), r * math.sin(a)
+        if y0 + sp * N > 255 and math.hypot(x, z - 5) < 8.5:              # would hit the lens: leave the lane open
+            continue
+        o = cell(f"c{made}", (x, y0, z), [random.uniform(0, 6.28) for _ in range(3)])
         o.keyframe_insert("location", frame=1)
-        o.scale = (1, 1, 1)
-        o.keyframe_insert("scale", frame=f1)
-        o.location = (0, 24, 0)
-        o.keyframe_insert("location", frame=f1)
-        o.location = (0, 12, 0)
-        o.scale = (0.4, 1.6, 0.4)
-        o.keyframe_insert("location", frame=f2)
-        o.keyframe_insert("scale", frame=f2)
-        o.location = (0, -18, 0)
-        o.keyframe_insert("location", frame=f3)
-        o.keyframe_insert("scale", frame=f3)
-        o.rotation_euler = (0, math.pi / 2, 0)
         o.keyframe_insert("rotation_euler", frame=1)
-        for k in range(3):                                               # a queue of cells waiting their turn
-            cell(f"wait{k}", (random.uniform(-1, 1), 52 + 11 * k, random.uniform(-1, 1)),
-                 (random.uniform(0, 1), math.pi / 2, random.uniform(0, 1)))
-        key_loc(cam, [(1, (34, 30, 8)), (N, (30, 6, 7))])
-        key_loc(tgt, [(1, (0, 30, 0)), (N, (0, 2, 0))])
-        cam.data.lens = 30
-        cam.data.dof.aperture_fstop = 8
-        w = bpy.context.scene.world.node_tree.nodes["Background"]
-        w.inputs["Color"].default_value = (0.12, 0.02, 0.03, 1)
-        w.inputs["Strength"].default_value = 1.0
+        o.location.y = y0 + sp * N
+        o.keyframe_insert("location", frame=N)
+        o.rotation_euler.x += random.uniform(-1.6, 1.6)
+        o.rotation_euler.z += random.uniform(-1.0, 1.0)
+        o.keyframe_insert("rotation_euler", frame=N)
+        linear(o)
+        made += 1
+    key_loc(cam, [(1, (0, 300, 6)), (N, (0, 280, 4))])
+    key_loc(tgt, [(1, (0, 180, 0)), (N, (0, 150, 0))])
+    cam.data.lens = 24
+    cam.data.dof.aperture_fstop = 4
     follow_light(ld, cam)
+
+
+def shot_squeeze(cam, tgt):
+    """A capillary about 3.2 um across (BioNumbers 100795: as small as 3 um) and a 7.8 um cell that folds to get in.
+    The vessel runs DOWN the frame, because the frame is tall."""
+    sc = bpy.context.scene
+    w = bpy.data.worlds.new("W")
+    sc.world = w
+    w.use_nodes = True
+    w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.55, 0.30, 0.30, 1)
+    w.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.35
+
+    def rad(z):                                                           # wide above, 1.6 um radius below
+        u = min(1.0, max(0.0, z / 14.0))
+        return 1.6 + 5.6 * u * u * (3 - 2 * u)
+    seg, zs = 96, [-60 + 0.5 * i for i in range(241)]
+    verts = [(rad(z) * math.cos(2 * math.pi * j / seg), rad(z) * math.sin(2 * math.pi * j / seg), z)
+             for z in zs for j in range(seg)]
+    faces = [(i * seg + j, i * seg + (j + 1) % seg, (i + 1) * seg + (j + 1) % seg, (i + 1) * seg + j)
+             for i in range(len(zs) - 1) for j in range(seg)]
+    me = bpy.data.meshes.new("Capillary")
+    me.from_pydata(verts, [], faces)
+    for p in me.polygons:
+        p.use_smooth = True
+    t = bpy.data.objects.new("Capillary", me)
+    sc.collection.objects.link(t)
+    me.materials.append(vessel_glass("CapWall", (0.95, 0.62, 0.55)))
+    tissue = M("Tissue", (0.50, 0.17, 0.17), rough=0.8)                   # soft out-of-focus tissue behind
+    nt = tissue.node_tree
+    nz, cr = nt.nodes.new("ShaderNodeTexNoise"), nt.nodes.new("ShaderNodeValToRGB")
+    nz.inputs["Scale"].default_value = 5.0
+    cr.color_ramp.elements[0].position, cr.color_ramp.elements[1].position = 0.35, 0.68
+    cr.color_ramp.elements[0].color, cr.color_ramp.elements[1].color = (0.20, 0.05, 0.07, 1), (0.62, 0.26, 0.24, 1)
+    nt.links.new(nz.outputs["Fac"], cr.inputs["Fac"])
+    nt.links.new(cr.outputs["Color"], nt.nodes["Principled BSDF"].inputs["Base Color"])
+    bpy.ops.mesh.primitive_plane_add(size=260, location=(-38, 30, 0))
+    bg = bpy.context.object
+    bg.rotation_euler = (Vector((30, -20, 4)) - Vector((-38, 30, 0))).to_track_quat("Z", "Y").to_euler()
+    bg.data.materials.append(tissue)
+    area("Key", (26, -30, 30), (0, 0, 2), 16000, 18, (1, 0.94, 0.88))
+    area("Rim", (-18, 14, 18), (0, 0, 0), 12000, 10, (1, 0.8, 0.75))
+    area("Fill", (30, 14, -16), (0, 0, 0), 5000, 20)
+
+    def run(name, start, fold_at):                                        # start height; frame the fold begins
+        o = cell(name, (0, 0, start), (math.pi, 0, 0))                    # nose down
+        k = parachute(o)
+        f1, f2 = fold_at, fold_at + int(N * 0.28)
+        for f, z, v in ((1, start, 0.0), (f1, 10.5, 0.0), (f2, 1.5, 1.0), (f2 + int(N * 0.55), -13, 1.0)):
+            if f < 1:
+                continue
+            o.location.z = z
+            o.keyframe_insert("location", frame=f)
+            k.value = v
+            k.keyframe_insert("value", frame=f)
+        smooth(o)
+        for fc in _fcurves(o.data.shape_keys.animation_data.action):
+            for kp in fc.keyframe_points:
+                kp.interpolation = "BEZIER"
+    run("Squeezer", 15.0, int(N * 0.2))
+    run("Next", 33.0, int(N * 0.85))
+    ahead = cell("Ahead", (0, 0, -12), (math.pi, 0, 0))                   # one already through, so the fold is read at once
+    parachute(ahead).value = 1.0
+    ahead.keyframe_insert("location", frame=1)
+    ahead.location.z = -40
+    ahead.keyframe_insert("location", frame=N)
+    linear(ahead)
+    key_loc(cam, [(1, (32, -21, 30)), (N, (30, -20, 4))])
+    key_loc(tgt, [(1, (0, 0, 6)), (N, (0, 0, -5))])
+    cam.data.lens = 50
+    cam.data.dof.aperture_fstop = 5.6
+
+
+def shot_vessel(cam, tgt):
+    (shot_squeeze if SHOT.get("mode") == "squeeze" else shot_flow)(cam, tgt)
     smooth(cam)
     smooth(tgt)
 
 
 def shot_loop(cam, tgt):
-    """The clay person with a glowing circulation loop; one red bead laps it, faster and faster."""
+    """A see-through body in a dark room; its main vessels follow the skeleton, and one bright cell laps the circuit."""
     sc = bpy.context.scene
-    clay = M("Clay", (0.86, 0.84, 0.80), rough=0.62)
     w = bpy.data.worlds.new("W")
     sc.world = w
     w.use_nodes = True
-    w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.5, 0.56, 0.66, 1)
-    w.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.12
-    for name, loc, e, size in (("Key", (2.0, -2.5, 3.0), 260, 2.0), ("Rim", (-1.6, 2.0, 2.6), 180, 1.4)):
-        ld = bpy.data.lights.new(name, "AREA")
-        ld.energy, ld.size = e, size
-        lo = bpy.data.objects.new(name, ld)
-        lo.location = loc
-        sc.collection.objects.link(lo)
-        lo.rotation_euler = (Vector((0, 0, 1)) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
-    bpy.ops.mesh.primitive_plane_add(size=10)
-    bpy.context.object.data.materials.append(clay)
-    bpy.ops.mesh.primitive_cube_add(size=1, location=(0, 1.6, 1.6))
-    o = bpy.context.object
-    o.scale = (10, 0.1, 3.2)
-    o.data.materials.append(M("WallBlue", (0.32, 0.4, 0.55), rough=0.7))
+    w.node_tree.nodes["Background"].inputs["Color"].default_value = (0.10, 0.14, 0.26, 1)
+    w.node_tree.nodes["Background"].inputs["Strength"].default_value = 0.25
+    area("Key", (2.2, -2.2, 2.8), (0, 0.4, 1.1), 90, 1.6, (1, 0.95, 0.9))
+    area("RimL", (-1.8, 1.4, 2.2), (0, 0.4, 1.2), 160, 0.9, (0.55, 0.7, 1.0))
+    area("RimR", (1.7, 1.5, 1.4), (0, 0.4, 0.9), 110, 0.9, (0.6, 0.75, 1.0))
+    room = M("Room", (0.045, 0.06, 0.12), rough=0.55)
+    bpy.ops.mesh.primitive_plane_add(size=30)
+    bpy.context.object.data.materials.append(room)
+    bpy.ops.mesh.primitive_plane_add(size=30, location=(0, 4, 0), rotation=(math.pi / 2, 0, 0))
+    bpy.context.object.data.materials.append(room)
     from bl_ext.user_default.mpfb.services.humanservice import HumanService
     from bl_ext.user_default.mpfb.services.targetservice import TargetService
     data = pathlib.Path(bpy.utils.user_resource("EXTENSIONS")) / ".user" / "user_default" / "mpfb" / "data"
@@ -221,7 +321,7 @@ def shot_loop(cam, tgt):
     for kind, asset in (("Clothes", "clothes/male_casualsuit02"), ("Clothes", "clothes/shoes02"), ("Hair", "hair/short02")):
         HumanService.add_mhclo_asset(str(next((data / asset).glob("*.mhclo"))), hm, asset_type=kind,
                                      material_type="MAKESKIN")
-    ghost = M("ClayGhost", (0.85, 0.74, 0.64), rough=0.6, trans=0.25, ior=1.1)    # see-through so the loop reads
+    ghost = vessel_glass("GlassBody", (0.55, 0.70, 0.95), edge=0.75, face=0.05)
     for o in rig.children_recursive:
         if o.type == "MESH":
             o.data.materials.clear()
@@ -229,52 +329,83 @@ def shot_loop(cam, tgt):
     rig.location = (0, 0.4, 0)
     bpy.context.view_layer.objects.active = rig
     bpy.ops.object.mode_set(mode="POSE")
-    for b, deg in (("upperarm01.L", (0, 0, -35)), ("upperarm01.R", (0, 0, 35))):
-        pb = rig.pose.bones.get(b)
+    for bn, deg in (("upperarm01.L", (0, 0, -35)), ("upperarm01.R", (0, 0, 35))):
+        pb = rig.pose.bones.get(bn)
         if pb:
             pb.rotation_mode = "XYZ"
             pb.rotation_euler = tuple(math.radians(v) for v in deg)
     bpy.ops.object.mode_set(mode="OBJECT")
-    # the loop: heart -> head -> heart -> legs -> heart, a glowing tube a little in front of the body
-    heart = Vector((0.03, 0.34, 1.32))
-    pts = [heart, Vector((0.17, 0.3, 1.36)), Vector((0.12, 0.3, 1.5)), Vector((-0.12, 0.3, 1.5)), Vector((-0.17, 0.3, 1.36)), heart,
-           Vector((0.16, 0.3, 1.0)), Vector((0.16, 0.3, 0.4)), Vector((-0.16, 0.3, 0.4)),
-           Vector((-0.16, 0.3, 1.0)), heart]
-    cu = bpy.data.curves.new("Loop", "CURVE")
-    cu.dimensions = "3D"
-    sp = cu.splines.new("NURBS")
-    sp.points.add(len(pts) - 1)
-    for p, co in zip(sp.points, pts):
-        p.co = (*co, 1)
-    sp.use_endpoint_u = True
-    sp.order_u = 4
-    cu.bevel_depth = 0.009
-    loop = bpy.data.objects.new("Loop", cu)
-    sc.collection.objects.link(loop)
-    loop.data.materials.append(M("LoopGlow", (1.0, 0.25, 0.2), emit=(1.0, 0.2, 0.15), es=6.0))
-    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.03, location=heart)
-    bead = bpy.context.object
-    bead.data.materials.append(M("Bead", (1.0, 0.1, 0.05), emit=(1.0, 0.15, 0.05), es=25.0))
-    fp = bead.constraints.new("FOLLOW_PATH")
-    fp.target = loop
-    fp.use_fixed_location = True
-    bead.location = (0, 0, 0)
-    laps = 0.0
-    for f in range(1, N + 1, 3):                                          # accelerating laps
-        laps = (f / N) ** 2 * 6
-        fp.offset_factor = laps % 1.0
-        fp.keyframe_insert("offset_factor", frame=f)
-    for fc in _fcurves(bead.animation_data.action) if bead.animation_data and bead.animation_data.action else []:
-        for kp in fc.keyframe_points:
-            kp.interpolation = "CONSTANT"
-    if SHOT.get("mode") == "final":                                       # close on the heart, then pull out to the whole loop
-        key_loc(cam, [(1, (0.25, -0.75, 1.35)), (N, (0.7, -3.0, 1.15))])
-        key_loc(tgt, [(1, (0.03, 0.34, 1.3)), (N, (0, 0.4, 1.0))])
+    bpy.context.view_layer.update()
+
+    def J(name, dx=0.0, dz=0.0):                                          # a joint in the world, nudged sideways
+        return rig.matrix_world @ rig.pose.bones[name].head + Vector((dx, 0, dz))
+    sh = (J("upperarm01.L") + J("upperarm01.R")) / 2
+    hip = (J("upperleg01.L") + J("upperleg01.R")) / 2
+    side = 1 if J("upperarm01.L").x > 0 else -1                           # which way the body's left is
+    front = -0.03                                                         # just in front of the spine
+    heart = Vector((0.025 * side, sh.y + front, sh.z - 0.11))
+    head = J("head") + Vector((0, 0, 0.10))
+
+    def vessel(name, pts, r, es, col=(1.0, 0.03, 0.02), cyclic=False):
+        cu = bpy.data.curves.new(name, "CURVE")
+        cu.dimensions = "3D"
+        sp = cu.splines.new("BEZIER")
+        sp.bezier_points.add(len(pts) - 1)
+        for bp, co in zip(sp.bezier_points, pts):
+            bp.co = co
+            bp.handle_left_type = bp.handle_right_type = "AUTO"
+        sp.use_cyclic_u = cyclic
+        sp.resolution_u = 24
+        cu.bevel_depth, cu.bevel_resolution = r, 4
+        o = bpy.data.objects.new(name, cu)
+        sc.collection.objects.link(o)
+        o.data.materials.append(M(f"Glow{es}", (0.6, 0.01, 0.01), emit=col, es=es))
+        return o
+
+    for sd, sx in (("L", side), ("R", -side)):                            # arms and legs, out along the bones
+        vessel(f"arm{sd}", [heart, J(f"upperarm01.{sd}"), J(f"lowerarm01.{sd}"), J(f"wrist.{sd}")], 0.006, 0.9)
+        vessel(f"leg{sd}", [heart, hip + Vector((0.01 * sx, front, 0.12)), J(f"upperleg01.{sd}"), J(f"lowerleg01.{sd}"),
+                            J(f"foot.{sd}")], 0.007, 0.9)
+    # the lap: heart, up to the head, back, down one leg to the foot, back up to the heart
+    d = 0.022 * side
+    lap = vessel("Lap", [heart, Vector((d * 1.3, sh.y + front, sh.z + 0.06)), head, Vector((-d * 1.3, sh.y + front, sh.z + 0.06)),
+                         heart + Vector((-d * 1.4, 0, -0.03)), hip + Vector((0, front, 0.10)), J("upperleg01.L", -d),
+                         J("lowerleg01.L", -d), J("foot.L", -d * 0.7, 0.05), J("foot.L", -d * 0.4), J("foot.L", d * 0.4), J("foot.L", d * 0.7, 0.05), J("lowerleg01.L", d), J("upperleg01.L", d),
+                         hip + Vector((d * 2.2, front, 0.14))], 0.008, 2.2, cyclic=True)
+    bpy.ops.mesh.primitive_uv_sphere_add(radius=0.045, location=heart)     # the heart itself
+    h = bpy.context.object
+    h.scale = (0.9, 0.8, 1.15)
+    h.data.materials.append(M("Heart", (0.7, 0.02, 0.02), rough=0.35, emit=(1.0, 0.03, 0.02), es=0.7, coat=0.4))
+    bpy.ops.object.shade_smooth()
+    beads = []
+    for k in range(5):                                                    # the cell and its fading tail
+        bpy.ops.mesh.primitive_uv_sphere_add(radius=0.024 * (1 - 0.17 * k), location=(0, 0, 0))
+        o = bpy.context.object
+        bpy.ops.object.shade_smooth()
+        o.data.materials.append(M(f"Bead{k}", (1, 0.5, 0.2), emit=(1.0, 0.50 - 0.08 * k, 0.12 - 0.02 * k), es=6.0 * 0.75 ** k))
+        fp = o.constraints.new("FOLLOW_PATH")
+        fp.target, fp.use_fixed_location = lap, True
+        beads.append(fp)
+    final = SHOT.get("mode") == "final"
+    for f in range(1, N + 1):                                             # laps: speeding up, then steady and fast
+        u = f / N
+        laps = 1.0 + (3.0 * u if final else 0.35 * u + 2.4 * u * u)
+        speed = (3.0 if final else 0.35 + 4.8 * u) / N
+        for k, fp in enumerate(beads):
+            fp.offset_factor = (laps - k * max(0.011, speed * 0.45)) % 1.0
+            fp.keyframe_insert("offset_factor", frame=f)
+    for o in [c.id_data for c in beads]:
+        for fc in _fcurves(o.animation_data.action):
+            for kp in fc.keyframe_points:
+                kp.interpolation = "CONSTANT"
+    if final:                                                             # from the heart, out to the whole circuit
+        key_loc(cam, [(1, (0.22, -0.55, heart.z + 0.05)), (int(N * 0.55), (0.5, -1.75, 0.98)), (N, (0.42, -1.65, 0.98))])
+        key_loc(tgt, [(1, tuple(heart)), (int(N * 0.55), (0, 0.4, 0.86)), (N, (0, 0.4, 0.86))])
     else:
-        key_loc(cam, [(1, (0.6, -2.4, 1.2)), (N, (0.4, -1.9, 1.25))])
-        key_loc(tgt, [(1, (0, 0.4, 1.05)), (N, (0, 0.4, 1.1))])
+        key_loc(cam, [(1, (0.65, -1.7, 1.0)), (N, (0.2, -1.35, 1.05))])
+        key_loc(tgt, [(1, (0, 0.4, 0.88)), (N, (0, 0.4, 0.95))])
     cam.data.lens = 32
-    cam.data.dof.aperture_fstop = 5.6
+    cam.data.dof.aperture_fstop = 8
     smooth(cam)
     smooth(tgt)
     sc.view_settings.view_transform = "AgX"
