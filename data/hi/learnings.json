@@ -1,16 +1,21 @@
 {
-  "summary": "1. High-stayed videos (>65% stayed) anchor abstract science to extreme everyday visual objects like cars, bite pressure, or breaking distances. 2. Titles must be written in Devanagari Hindi using a direct curiosity question paired with a single relevant emoji (e.g., 'Crash में Car का पिचकना क्यों ज़रूरी है? 🚗'). 3. High-performing hooks state the shocking counter-intuitive fact in the very first 5 words without filler intros like 'सोचो' or background setup. 4. Topics focusing on Dinosaur power scales vs modern objects out-perform micro-biology topics (ATP, DNA, nucleus), which systematically stall under 300 views. 5. Optimal video length is short and dense, yielding an average view duration of 10–16 seconds to maximize completion rate.",
+  "summary": [
+    "Anchor topics strictly to tangible, macroscopic subjects (cars, road physics, apex dinosaurs) and completely cut microscopic biochemistry (ATP, cells, turbines) which systematically scored <40% stayed.",
+    "Title format must be a Hindi question with English power words and a single emoji (e.g., 'Crash में Car का... क्यों जरूरी है? 🚗'), avoiding flat declarative debunking statements.",
+    "Open the first sentence within 3 words using direct personal stakes ('तुम्हारी गाड़ी', 'तुम्हें') or an immersive visualization prompt ('सोचो...').",
+    "Translate every scale, force, or metric into modern everyday physical objects (e.g., quantify dinosaur bite force and weight strictly in 'cars' rather than tons or numbers).",
+    "Target tight scripts designed for a 12–16 second average watch duration; longer 40–50+ second formats crashed swiped-away rates below 38%."
+  ],
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Sensory 'सोचो' prompt + relatable unit benchmark)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Counter-intuitive personal survival paradox delivered in sentence one)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Immediate practical danger anchored directly to 'तुम्हारी गाड़ी')"
   ],
   "avoid": [
-    "Avoid English/Hinglish titles and hooks, which drop stayed rate below 38%.",
-    "Avoid abstract cellular biology topics like ATP, DNA length, and cellular turbines.",
-    "Avoid multi-topic listicles (e.g., '6 बातें जो सब गलत समझते हैं'), which fail to generate algorithm push.",
-    "Avoid starting hooks with slow setups or weak claims like 'आपका ख़ून कभी नीला नहीं होता'."
+    "Abstract microscopic biology and invisible physics jargon ('ATP', 'turbine', 'DNA', 'radioactive element').",
+    "English titles or academic Hinglish questions ('Why Your Smoke Detector Is Radioactive', 'Plane Hydroplaning से कैसे बचता है?').",
+    "Third-person textbook openings that detach the viewer ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...', 'Tumhare ghar ke...').",
+    "Flat negative myth-busting statements in the hook ('आपका ख़ून कभी नीला नहीं होता', 'एक चोट, दर्द के दो संदेश')."
   ],
-  "next_experiment": "A/B test a Dinosaur Scale topic: Frame Script A using an immediate visual contrast hook ('T. rex की दौड़ तुम्हारी स्कूटी से भी धीमी थी') vs Script B starting with an open question ('क्या T. rex स्कूटी को पकड़ सकता था?'), keeping duration strictly under 15 seconds in pure Devanagari Hindi."
+  "next_experiment": "A/B test two hooks on a single car-safety concept: Hook A (Tactile 'सोचो' comparison: 'सोचो, 60 की speed पर crash होना तीसरी मंज़िल से नीचे गिरने बराबर है') vs Hook B (Direct question mirror: '60 की speed पर seatbelt तुम्हारी जान कैसे बचाती है?'), keeping visuals, topic, and 15-second script identical to isolate the retention trigger."
 }
