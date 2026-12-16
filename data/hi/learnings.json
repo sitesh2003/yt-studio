@@ -1,15 +1,16 @@
 {
-  "summary": "1. Write titles and script hooks exclusively in Devanagari Hindi with key technical terms in English script/Hinglish words (e.g., Car, T. rex), as pure English titles completely failed to reach the feed algorithm (<100 views).\n2. Pair abstract or ancient topics with modern, tangible visual benchmarks like 'Cars' or 'Dogs' to instantly ground scale in the viewer's mind.\n3. Open hooks with counter-intuitive statements ('जो car crash में पिचक जाती है...') or direct mental visualizer prompts ('सोचो...'), avoiding passive or generic questions.\n4. Keep video script lengths under 20 seconds (ideal average view duration around 14-16s), as longer scripts (40s+) drastically tank view-through rates.\n5. Focus topics on high-curiosity comparison physics and popular prehistoric beasts (T. rex/Apatosaurus vs Car/Rain), completely discarding microscopic cell biology topics (ATP, DNA, Blood cells) which consistently stalled under 250 views.",
+  "summary": "1. High-stayed videos (>65% stayed) anchor abstract science to extreme everyday visual objects like cars, bite pressure, or breaking distances. 2. Titles must be written in Devanagari Hindi using a direct curiosity question paired with a single relevant emoji (e.g., 'Crash में Car का पिचकना क्यों ज़रूरी है? 🚗'). 3. High-performing hooks state the shocking counter-intuitive fact in the very first 5 words without filler intros like 'सोचो' or background setup. 4. Topics focusing on Dinosaur power scales vs modern objects out-perform micro-biology topics (ATP, DNA, nucleus), which systematically stall under 300 views. 5. Optimal video length is short and dense, yielding an average view duration of 10–16 seconds to maximize completion rate.",
   "winning_hooks": [
-    "Counter-intuitive statement hook: State a surprising fact inverting common belief immediately (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है')",
-    "Relatable benchmark visualization prompt: Use 'सोचो' paired with concrete everyday objects for scale (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...')",
-    "Direct clear question with extreme physical scenario (e.g., 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?')"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?"
   ],
   "avoid": [
-    "English titles and Roman script hooks (e.g., 'Why Your Smoke Detector Is Radioactive' or 'Tumhare ghar ke...'), which flatlined under 100 views.",
-    "Microscopic cell biology / biochemistry topics (ATP turbine, DNA length, red blood cells) which interest creators but fail mass Shorts audience interest.",
-    "Long video durations (40+ seconds) with low stayed percentage and weak view retention.",
-    "Vague multi-point list compilation hooks (e.g., '6 रोज़मर्रा की बातें...' or listing multiple objects at once)."
+    "Avoid English/Hinglish titles and hooks, which drop stayed rate below 38%.",
+    "Avoid abstract cellular biology topics like ATP, DNA length, and cellular turbines.",
+    "Avoid multi-topic listicles (e.g., '6 बातें जो सब गलत समझते हैं'), which fail to generate algorithm push.",
+    "Avoid starting hooks with slow setups or weak claims like 'आपका ख़ून कभी नीला नहीं होता'."
   ],
-  "next_experiment": "A/B test the Hook opener type on the same topic: Test 'Counter-intuitive Statement' (e.g., 'आपकी Car की Headlight कांच की नहीं, प्लास्टिक की बनी होती है ताकि वह आपको बचा सके') VS 'Visual Benchmark Prompt' (e.g., 'सोचो, अगर 10,000 बल्ब एक साथ जलें, तो क्या कार हेडलाइट जितनी रोशनी होगी?'), keeping duration fixed at 15 seconds with Devanagari script + single emoji title."
+  "next_experiment": "A/B test a Dinosaur Scale topic: Frame Script A using an immediate visual contrast hook ('T. rex की दौड़ तुम्हारी स्कूटी से भी धीमी थी') vs Script B starting with an open question ('क्या T. rex स्कूटी को पकड़ सकता था?'), keeping duration strictly under 15 seconds in pure Devanagari Hindi."
 }
