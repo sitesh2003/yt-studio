@@ -1,23 +1,23 @@
 {
   "lessons": [
-    "Hook with a concrete paradox, myth-bust, or vivid scale comparison instead of everyday common knowledge or scene-setting (hooks like 'older than the United States' and 'meat looks like two completely different animals' scored 0.56-0.57 vs. similar, while common knowledge like 'crumple zones keep you safe' scored a channel-low 0.18).",
-    "Never introduce technical jargon or specific enzyme/sensor names within the first 25% (lines introducing terms like 'ATP synthase' at 14% and 'TRPV1' at 11% triggered channel-peak drop-offs of 37.5% and 29.7%).",
-    "Eliminate 'pause and guess' and countdown pauses; viewers treat them as stopping points rather than engagement prompts ('Pause and guess' caused top drops of 15.2% on Foil at 37% and 8.3% on Maple Syrup at 52%).",
-    "Cut generic filler and narrative setup transitions after the hook (flat lines like 'They look like similar fruits' shed 30.0% of the audience at 13%, and 'First, your muscles' shed 24.0% at 17%).",
-    "Sustain end retention above 0.80 vs. similar by framing mechanisms through dynamic, visual metaphors (e.g., rebuilding bones in computers to sprint, slicing red beef vs. white fillet) rather than clinical research setups like arm sleeves or cell membranes."
+    "Lead immediately with an astounding comparison, counter-intuitive metric, or direct myth-debunking in the first line rather than generic setups (e.g., 'older than the United States' reached 1.85x retention at 10%).",
+    "Never restate the video title or ask a rhetorical question right after the hook; line drops of 31-33% occur when restating questions like 'why doesn't it freeze solid?' or 'why do potatoes sprout shoots...'.",
+    "Cut fluff and placeholder transition phrases (e.g., 'They look like similar fruits' lost 30% of viewers instantly at 0.13s; 'They are not just there to look cool' lost 31.5% at 0.11s).",
+    "Eliminate call-to-action pauses, interactive prompts, and countdowns like 'Pause and guess... three, two, one', which trigger noticeable viewer drop-offs during the middle of the video.",
+    "Deliver immediate visual or conceptual contrasts in the second line (e.g., comparing red tuna steak to white cod fillet maintained top-tier 50% retention of 0.6575 vs average)."
   ],
   "worst_moment_types": [
-    "Early technical jargon and molecular/anatomical naming (e.g., ATP synthase, TRPV1, bromelain, intracellular gas spaces)",
-    "Interactive friction pauses and countdowns (e.g., 'Pause and guess... three, two, one')",
-    "Flat, stating-the-obvious transition sentences (e.g., 'They look like similar fruits', 'First, your muscles')",
-    "Clinical methodology descriptions (e.g., 'In one study, volunteers wore nylon sleeves on their arms for six hours')"
+    "Restating the title question or asking rhetorical setup questions early in the script",
+    "Generic filler lines that add no new information (e.g., 'They look like similar fruits')",
+    "Countdowns and interactive stalls (e.g., 'Pause and guess... three, two, one')",
+    "Slow background science explanations delivered before the core pay-off is established"
   ],
   "best_hook_types": [
-    "Extreme historical or physical benchmark comparisons (e.g., 'This shark is older than the United States')",
-    "Direct pop-culture myth dismantlers (e.g., 'Standing still probably wouldn't hide you from a T. rex')",
-    "Direct visual side-by-side paradoxes (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "Staggering quantitative stats about the viewer's body (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day')"
+    "Surprising historical/temporal comparisons ('older than the United States')",
+    "Direct myth-debunking statements ('Old window glass isn't slowly flowing')",
+    "Shocking scale/quantity metrics ('40 kg of a molecule called ATP every day')",
+    "Direct visual paradoxes or contrast setups ('red meat while cod is pure white')"
   ],
-  "studied": "2026-12-15",
+  "studied": "2026-12-16",
   "videos": 44
 }
