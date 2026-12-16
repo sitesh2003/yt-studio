@@ -1,20 +1,21 @@
 {
   "lessons": [
-    "Dinosaur and comparative hypothetical hooks strongly outperform general physics or everyday trivia at keeping viewers to the midpoint and end (e.g., T. rex videos reach 40-49% retention at 50% vs 10-25% for everyday physics like straws, glass, and mosquitoes).",
-    "Short, provocative hooks that place the viewer directly into the scenario ('सोचो, तुम...' / 'क्या T. rex...') secure higher initial vs_similar scores (0.26–0.40) and end-retention (0.10–0.21) than statement-based facts.",
-    "The 8% to 16% mark is universally the deadliest drop-off window across all videos (often shedding 17% to 40% of the audience), meaning transitions out of the hook must deliver immediate visual/narrative payoff rather than dense background data.",
-    "Dense historical or academic setup immediately following the hook triggers severe viewer loss (e.g., citing 'Scientists in 1997...' or 'In a research...' dropped 31% to 36% of viewers right at 10-12%).",
-    "Regarding countdowns or pacing pauses: not enough data (countdown is False across all 18 videos in the dataset)."
+    "Lead hooks with second-person immersive roleplay ('Socho, tum...'): Prompts placing the viewer directly in the scenario produced the highest initial rewatches (10% retention up to 1.11) and top overall retention.",
+    "Avoid starting scripts with cold declarative facts or experiment setups: Starting with dry statements (e.g., 'Woodpecker skull isn't a shock absorber') caused initial retention to fall below 0.90, losing up to 40.3% of viewers in the first seconds.",
+    "Cut out academic timelines and study dates early on: Citing research history (e.g., 'In 1997 a computer model...') triggered immediate viewer drop-offs of over 36% around the 12% mark.",
+    "Ground complex scientific numbers in immediate visual comparisons: Videos comparing weight and force to relatable objects (e.g., 3 adult humans, cars) sustained 50% retention rates over 0.33 to 0.49.",
+    "Avoid script repetition mid-video: Repeating full text premises or restating the core hook setup around 30-50% into the Short caused secondary drops of 10% to 18%."
   ],
   "worst_moment_types": [
-    "Transitioning into dense scientific context, methodology, or study setup right after the hook (0.08–0.16 mark lost up to 40% of viewers).",
-    "Heavy technical descriptions and anatomical/physical breakdowns without active narrative momentum (e.g., Apatosaurus tail modeling at 0.12 lost 36.1%; red blood cell disk counts at 0.11 lost 37.3%).",
-    "Mid-script explanatory drag around the 25%–35% mark where secondary drops of 9%–18% consistently occur."
+    "Detailed scientific methodology explanations (e.g., nylon sleeve testing, high-speed camera setups)",
+    "Citing paper dates, publication years, or raw abstract numbers",
+    "Cold declarative openers lacking personal perspective or intrigue",
+    "Mid-script repetition of the opening hook or premise"
   ],
   "best_hook_types": [
-    "Second-person roleplay or immediate visualization ('सोचो, तुम...' / 'Imagine you are...'), which drove the highest initial retention (kept_at_10pct up to 1.11, vs_similar_start up to 0.40).",
-    "Direct comparative questions challenging common pop-culture beliefs ('क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था?', 'T. rex के छोटे हाथ कितने ताकतवर थे?').",
-    "Startling mechanical analogies applied to biology ('आपके अंदर असली turbine घूम रहे हैं' achieved the highest vs_similar_end at 0.74)."
+    "Second-person hypothetical roleplay ('Socho, tum...')",
+    "Vivid contrast hooks comparing familiar everyday objects to extreme capabilities",
+    "High-energy internal body analogies framed as surprising mechanics ('Your cells have turbines spinning 100x/sec')"
   ],
   "studied": "2026-12-16",
   "videos": 18

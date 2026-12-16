@@ -1,18 +1,18 @@
 {
-  "summary": "1. Top third videos by stayed_pct (65%-68%) and views (>1,300) anchor abstract concepts to concrete physical benchmarks like cars, teeth, crashing, and dinosaurs rather than invisible cellular biology. 2. Winning hooks open with an active physical paradox or scenario using words like 'जो car crash में पिचक जाती है' or 'सोचो', immediately establishing a tangible mental picture in under 7 words. 3. Titles in the top tier end with an intriguing direct question with 'क्यों' or 'कितना' paired with a single intuitive emoji, rather than passive declarations of scientific facts. 4. Bottom third videos fail when opening with passive abstract declarations ('आपका ख़ून कभी नीला नहीं होता' or 'इस नन्हे turbine का हर चक्कर') which cause immediate swipe-away under 40% stayed_pct. 5. Keep the total video duration around 14-16 seconds: shorter high-density scripts achieve 40%+ retention without triggering swipe fatigue seen in 40+ second standard videos.",
+  "summary": "1. Replace micro-biology topics (ATP, cells, DNA) with tangible macro phenomena (cars, dinosaurs, kinetic impacts) which consistently clear 65%+ stayed rates and 1,300+ views. 2. Frame titles as direct, punchy questions with relevant emojis ('कितना ताकतवर था? 🦖', 'क्यों ज़रूरी है? 🚗') rather than declarative statements or textbook headlines. 3. Open the first sentence with an immediate visceral scale comparison (e.g., '3 छोटी cars दांतों पर', 'दोगुनी दूरी') rather than passive meta-intros like 'वैज्ञानिकों को मिली' or abstract facts. 4. Cut total script length down so average view duration targets 11-16 seconds, eliminating 40+ second standard formats that drive swipe-aways below 35%. 5. Discontinue English/Hinglish titles and Latin script hooks; pure Devanagari Hindi with 1-2 common English keywords ('Car', 'Crash', 'Bite') secures dramatically higher retention.",
   "winning_hooks": [
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
     "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?",
+    "कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है। वह एक सख़्त हथौड़ा है।"
   ],
   "avoid": [
-    "Abstract microscopic/cellular topics without human-scale physical comparisons (e.g., ATP, cell turbines, DNA, nucleus).",
-    "Declarative myth-busting hooks that give away the answer instantly (e.g., 'आपका ख़ून कभी नीला नहीं होता', 'मिर्च आपके मुँह को कभी सच में गर्म नहीं करती').",
-    "English/Hinglish script mixing in hooks (e.g., 'Kuch everyday objects mein secretly radioactive materials hote hain').",
-    "Ultra-short cryptic one-liners lacking stakes or motion (e.g., 'एक चोट, दर्द के दो संदेश।').",
-    "Long educational runtimes exceeding 30 seconds that dilute averageViewPercentage down to the 20-30% range."
+    "Abstract microscopic biology topics (ATP turbine, cell nucleus, red blood cells) which average <35% stayed rate.",
+    "Academic or passive voice openings (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
+    "English and Romanized Hinglish titles (e.g., 'Common Household Items That Contain Radioactive Materials', 'Wet Runway पर Plane...').",
+    "Long video runtimes exceeding 40 seconds (standard length arm) which result in high swipe rates (25-37% stayed).",
+    "Flat, factual statements as opening lines with zero conflict or tactile visualization (e.g., 'एक नन्हे nucleus में दो मीटर DNA है।')."
   ],
-  "next_experiment": "Run an A/B hook test on the same cellular topic: Test 'Fact statement' (Hook: 'आपकी कोशिकाओं में असली मोटर घूम रही है') versus 'Concrete Physical Scale' (Hook: 'सोचो, तुम्हारे दिल के अंदर एक सेकंड में 100 चक्कर काटने वाला पंखा चल रहा है') while measuring stayed_pct lift past the 65% benchmark."
+  "next_experiment": "Run a Dinosaur/Vehicle collision A/B test with identical 15-second visuals: Variant A uses a visceral scale question ('क्या T. rex एक चलती Car को पलट सकता था? 🦖') vs. Variant B uses a debunking paradox ('T. rex के भारी वजन की वजह से वो तेज़ दौड़ ही नहीं सकता था'). Track stayed_pct at 24 hours to verify if question-based scale hooks outperform statement debunks."
 }
