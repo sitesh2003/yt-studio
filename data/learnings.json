@@ -1,18 +1,24 @@
 {
-  "summary": "1. Ground every topic in visceral mechanics, kinetic physics, or dinosaurs (cars, crashes, bite force, stopping distance) and abandon observational astronomy and passive biology. 2. Hook immediately with a concrete numerical scale or paradox in under 12 words—never open with throat-clearing or stage-setting. 3. Format titles as direct, punchy questions or clear causal equations featuring relatable benchmarks (cars, speed, body weight) rather than vague intrigue. 4. Cut total script duration down to 15–20 seconds; longer 30+ second scripts suffered catastrophic drop-offs below 35% stayed. 5. Align title and hook directly so the viewer gets instantaneous confirmation of what the title promised without a narrative pivot.",
+  "summary": [
+    "Prioritize 'counter-intuitive debunking' over general science facts, as direct challenges to common knowledge drive higher retention.",
+    "Place the outcome or the subversion of the premise in the very first sentence to immediately break the viewer's expectation.",
+    "Keep titles short and framed as binary truth-vs-myth statements to increase the 'stayed_pct' by promising a quick resolution.",
+    "Structure scripts around a single, specific mystery rather than general topics, as focused questions like 'how many cars' outperform broad explanations.",
+    "Maintain high-stayed performance by avoiding long descriptive intros; jump directly into the core mechanical explanation within the first 2 seconds."
+  ],
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
-    "Could an Apatosaurus crack its tail faster than the speed of sound?"
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "Old window glass isn't slowly flowing. It was made uneven.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "Popcorn doesn't just explode. It jumps, on a leg.",
+    "A woodpecker's skull isn't a crash helmet. It's a stiff hammer."
   ],
   "avoid": [
-    "Vague, slow narrative stage-setting (e.g., 'Fossilized bones can last millions of years, but sometimes they hide...')",
-    "Academic throat-clearing (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that...')",
-    "Abstract or passive curiosity hooks (e.g., 'Most James Webb images hold secrets.')",
-    "Overly niche biology/nature without kinetic stakes (e.g., pond ice, salmon meat color, red blood cell counts)",
-    "Pacing that requires longer than 25 seconds to resolve the core premise"
+    "Vague, question-based hooks that invite guessing games without providing immediate tension (e.g., 'How many family cars...').",
+    "Long, atmospheric scene-setting sentences that delay the core scientific concept.",
+    "Titles that read like encyclopedic entries rather than direct corrections or myth-busting statements.",
+    "Complex, multi-part topics that require more than 30 seconds to explain the payoff.",
+    "Using technical jargon like 'ATP' or 'Kuiper Belt' in the hook; focus on relatable physical phenomena."
   ],
-  "next_experiment": "Run a 15-second A/B test on a single kinetic physics topic (e.g., vehicle crash force): Hook A opens with an immediate quantified collision comparison ('Hitting a wall at 60 mph hits your body like falling off a 10-story roof'), vs. Hook B opening with a standard question ('What actually happens to your body in a 60 mph crash?')."
+  "next_experiment": "A/B test two titles for the same video: 'Why [Common Belief] is Wrong' vs 'The Truth About [Common Belief]', targeting the 'stayed_pct' specifically to see if negative framing performs better than curiosity framing."
 }

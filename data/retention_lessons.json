@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Open with a concrete paradox, myth debunk, or extreme contrast rather than an abstract setup: top-performing videos across start retention (vs_similar_start > 0.53) use punchy, counterintuitive hooks like 'This shark is older than the United States' or 'Old window glass isn't slowly flowing', maintaining 10% retention above 1.20 and high rewatch rates.",
-    "Do not bog down the script between 10% and 20% with technical terminology, dense anatomy, or methodology details; early heavy drops consistently strike lines introducing scientific names (e.g. 'ATP synthase', 'TRPV1', 'bromelain') or experimental setups ('filmed three kinds of woodpecker', 'measuring its leg bones'), causing drops between 20% and 37%.",
-    "Eliminate guessing prompts, artificial countdowns, and rhetorical pauses; interactive pauses like 'Pause and guess... three, two, one' triggered steep drops up to 15.2% mid-video in 'How 400 Degree Foil Stays Safe' and 8.3% in 'Why Maple Syrup Takes 40 Gallons'.",
-    "Avoid literal line repetitions or redundant loopbacks; repeated sentences (e.g., verbatim repeating the air pressure explanation at 19% and 32% in 'You Don't Suck Drinks Up A Straw') produce cumulative drop-offs of over 34%.",
-    "Deliver visual, rapid narrative payoffs in dinosaur, biology, and physics comparisons to secure >0.50 end retention; videos focusing on dynamic direct comparisons (e.g. T. rex vision, car stopping physics in rain, Greenland shark longevity) sustain above 50% viewer retention at the 50% mark and dominate 'vs_similar_end' (>0.80)."
+    "Prioritize immediate, high-stakes conflict: Videos that pose an urgent, counter-intuitive premise (e.g., 'Greenland Shark', 'Old Window Glass') outperform those that start with a slow setup.",
+    "Eliminate 'Pause and Guess' mechanics: Segments with explicit countdowns or prompts to pause (e.g., 'How 400 Degree Foil Stays Safe', 'Why Maple Syrup') correlate with immediate exit spikes of 8-15%.",
+    "Avoid redundant exposition: Lines that repeat information already delivered in the hook (e.g., 'You Don't Suck Drinks Up A Straw') trigger higher exit rates compared to videos that maintain a constant flow of new evidence.",
+    "Prioritize scientific 'action' over structural explanations: Scripts focusing on active mechanics or 'surprising' physical states (e.g., T. rex sprinting or eating) hold audience interest 20-40% better than videos explaining static structural concepts like 'nodes' or 'dents'.",
+    "Hook with high-contrast comparisons: Direct comparisons (Tuna vs Cod, Steel vs Wood) provide a clear cognitive anchor that keeps retention above 1.0 (rewatch territory) at the 10% mark."
   ],
   "worst_moment_types": [
-    "Academic jargon and biological/chemical names introduced too early (e.g., 'TRPV1', 'ATP synthase', 'bromelain', 'intracellular gas spaces')",
-    "Interactive guessing interruptions and countdown lines (e.g., 'Pause and guess...', 'three, two, one')",
-    "Methodology and study procedure descriptions (e.g., 'volunteers wore nylon sleeves on their arms for six hours', 'Scientists rebuilt it in a computer, bone by bone')",
-    "Repeated concepts or identical phrasing within consecutive scenes"
+    "Explicit calls to pause or guess the answer",
+    "Repetitive restatements of the premise within the first 30% of the video",
+    "Slow-paced setup or observational statements that lack a clear 'what's at stake' element",
+    "Conceptual explanations involving microscopic structure (nodes, pores, cellular chemistry) when not tied to a tangible result"
   ],
   "best_hook_types": [
-    "Extreme scale, age, or quantity paradoxes (e.g., 'This shark is older than the United States', 'Even resting, you use about forty kilograms of a molecule called ATP every day')",
-    "Direct myth and common-belief debunking (e.g., 'Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you from a T. rex')",
-    "High-contrast visual comparisons between familiar objects (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals', 'Why Rain Doubles Your Braking Distance')"
+    "Counter-intuitive safety/threat claims (e.g., 'Fresh pineapple is eating you back')",
+    "High-contrast comparisons (e.g., 'Tuna is red meat, Cod is white')",
+    "Myth-busting statements that directly challenge common knowledge (e.g., 'Old window glass isn't slowly flowing')",
+    "Urgent, tangible physical stakes (e.g., 'This shark is older than the United States')"
   ],
   "studied": "2026-12-16",
   "videos": 44
