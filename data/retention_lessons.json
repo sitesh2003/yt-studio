@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Prioritize immediate, high-stakes conflict: Videos that pose an urgent, counter-intuitive premise (e.g., 'Greenland Shark', 'Old Window Glass') outperform those that start with a slow setup.",
-    "Eliminate 'Pause and Guess' mechanics: Segments with explicit countdowns or prompts to pause (e.g., 'How 400 Degree Foil Stays Safe', 'Why Maple Syrup') correlate with immediate exit spikes of 8-15%.",
-    "Avoid redundant exposition: Lines that repeat information already delivered in the hook (e.g., 'You Don't Suck Drinks Up A Straw') trigger higher exit rates compared to videos that maintain a constant flow of new evidence.",
-    "Prioritize scientific 'action' over structural explanations: Scripts focusing on active mechanics or 'surprising' physical states (e.g., T. rex sprinting or eating) hold audience interest 20-40% better than videos explaining static structural concepts like 'nodes' or 'dents'.",
-    "Hook with high-contrast comparisons: Direct comparisons (Tuna vs Cod, Steel vs Wood) provide a clear cognitive anchor that keeps retention above 1.0 (rewatch territory) at the 10% mark."
+    "State a bold, surprising, or counter-intuitive fact immediately in the hook—top performing hooks ('older than the US', '40 kg of a molecule daily', 'don't suck drinks up a straw') reached 1.30–1.85x retention at 10%.",
+    "Never repeat the video title or restate the question in the first line; verbatim repetitions caused massive drops of over 30% immediately ('Why do potatoes sprout shoots...', 'Garlic usually doesn't make you cry...').",
+    "Avoid starting explanations with background backstory, methodology, or filler setup ('When maple trees wake up...', 'Scientists filmed three kinds of woodpecker...'); viewers leave when information delivery is delayed.",
+    "Do not drop heavy technical jargon or formal names early in the script ('It's called ATP synthase...'), which caused the single largest drop in the dataset (-37.5%).",
+    "Eliminate explicit pauses or interactive prompts ('Pause and guess... three, two, one'), as retention drops sharply during mid-video interruptions."
   ],
   "worst_moment_types": [
-    "Explicit calls to pause or guess the answer",
-    "Repetitive restatements of the premise within the first 30% of the video",
-    "Slow-paced setup or observational statements that lack a clear 'what's at stake' element",
-    "Conceptual explanations involving microscopic structure (nodes, pores, cellular chemistry) when not tied to a tangible result"
+    "Title/hook re-statements and rhetorical restatements of the premise",
+    "Slow background setup and research methodology explanations before giving the answer",
+    "Generic filler or stating the obvious ('They look like similar fruits', 'They are not just there to look cool')",
+    "Early technical jargon/naming drops",
+    "Artificial pauses and 'pause and guess' countdown prompts"
   ],
   "best_hook_types": [
-    "Counter-intuitive safety/threat claims (e.g., 'Fresh pineapple is eating you back')",
-    "High-contrast comparisons (e.g., 'Tuna is red meat, Cod is white')",
-    "Myth-busting statements that directly challenge common knowledge (e.g., 'Old window glass isn't slowly flowing')",
-    "Urgent, tangible physical stakes (e.g., 'This shark is older than the United States')"
+    "Extreme numerical or historical contrast ('older than the United States', '40 kg of this molecule every day')",
+    "Direct myth-busting / counter-intuitive statements ('Old window glass isn't slowly flowing', 'You don't suck drinks up a straw')",
+    "Surprising visual/physical comparisons ('Tuna meat is red meat while cod is pure white')"
   ],
   "studied": "2026-12-16",
   "videos": 44

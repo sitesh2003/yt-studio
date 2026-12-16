@@ -1,24 +1,18 @@
 {
-  "summary": [
-    "Prioritize 'counter-intuitive debunking' over general science facts, as direct challenges to common knowledge drive higher retention.",
-    "Place the outcome or the subversion of the premise in the very first sentence to immediately break the viewer's expectation.",
-    "Keep titles short and framed as binary truth-vs-myth statements to increase the 'stayed_pct' by promising a quick resolution.",
-    "Structure scripts around a single, specific mystery rather than general topics, as focused questions like 'how many cars' outperform broad explanations.",
-    "Maintain high-stayed performance by avoiding long descriptive intros; jump directly into the core mechanical explanation within the first 2 seconds."
-  ],
+  "summary": "1. Open in under 10 words with a concrete physical contradiction or extreme metric rather than background context. 2. Anchor all abstract concepts to everyday visceral reference points like cars, body weight, or speed rather than academic trivia. 3. Frame titles as high-stakes mechanical questions ('Could X do Y?') or direct physical paradoxes rather than observational statements. 4. Cut all narrative scene-setting ('Pluto seemed like...', 'Fossilized bones can last...') that delays the core payoff past the first 2 seconds. 5. Target a runtime between 15 and 20 seconds, as longer explanatory Shorts (30s+) drop stayed rates below 45% regardless of topic.",
   "winning_hooks": [
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "Old window glass isn't slowly flowing. It was made uneven.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "Popcorn doesn't just explode. It jumps, on a leg.",
-    "A woodpecker's skull isn't a crash helmet. It's a stiff hammer."
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "The real T. rex probably couldn't run. Not even a jog."
   ],
   "avoid": [
-    "Vague, question-based hooks that invite guessing games without providing immediate tension (e.g., 'How many family cars...').",
-    "Long, atmospheric scene-setting sentences that delay the core scientific concept.",
-    "Titles that read like encyclopedic entries rather than direct corrections or myth-busting statements.",
-    "Complex, multi-part topics that require more than 30 seconds to explain the payoff.",
-    "Using technical jargon like 'ATP' or 'Kuiper Belt' in the hook; focus on relatable physical phenomena."
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Most James Webb images hold secrets.",
+    "Your car swerves off the highway right toward a steel guardrail.",
+    "Your frozen pond is secretly keeping fish alive."
   ],
-  "next_experiment": "A/B test two titles for the same video: 'Why [Common Belief] is Wrong' vs 'The Truth About [Common Belief]', targeting the 'stayed_pct' specifically to see if negative framing performs better than curiosity framing."
+  "next_experiment": "A/B test the opening second of a crash-physics topic: Version A uses an instant counter-intuitive statement ('A car that crumples in a crash keeps you twice as safe as a rigid steel tank'), while Version B uses a scenario hook ('You are driving 60 miles per hour directly toward a concrete wall'). Measure the difference in 3-second stayed_pct across 1,500 test impressions."
 }
