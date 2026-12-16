@@ -31,10 +31,10 @@ HU03 = "Hu, Chan & Bush 2003, Nature 424:663"
 JB15 = "Joung & Buie 2015, Nat Commun 6:6083"
 GL65 = "Gerber & Lechevalier 1965, Appl Microbiol 13:935"
 NIST = "NIST Chemistry WebBook, water saturation table"
-UMN = "Univ. of Minnesota Atlas of Human Cardiac Anatomy: cardiac output 4-6 L/min"
-BN_RBC = "BioNumbers 108239 & 100795; Thiagarajan et al. 2021, Front Physiol"
+UMN = "Univ. of Minnesota, Atlas of Cardiac Anatomy"
+BN_RBC = "BioNumbers 108239, 100795"
 KLEI = "Klei et al. 2017, Front Immunol 8:73"
-BRAY = "Bray 2001, Cell Movements, via BioNumbers 101803"
+BRAY = "Bray 2001; BioNumbers 101803"
 
 
 def S(kind, en, hi, **k):
@@ -175,7 +175,7 @@ SHORTS = {
         title="One Red Blood Cell Travels 480 km In Its Life 🩸",
         title_hi="एक लाल रक्त कोशिका अपने जीवन में 480 किलोमीटर चलती है 🩸",
         myth="Blood just sits in your veins; a red cell barely goes anywhere.",
-        truth="A red cell circulates for about 120 days and covers roughly 300 miles, about 480 km (Bray 2001, Cell Movements, via BioNumbers 101803), more than eleven marathons. At rest the heart pumps roughly the whole blood volume every minute or so (cardiac output 4 to 6 L/min). The cell is about 7.7 µm wide (BioNumbers 108239) yet squeezes through capillaries as narrow as about 3 µm (BioNumbers 100795; Thiagarajan et al. 2021). Worn-out cells are removed by macrophages, mainly in the spleen and also the liver (Klei et al. 2017, Front Immunol).",
+        truth="A red cell circulates for about 120 days and covers roughly 300 miles, about 480 km (Bray 2001; BioNumbers 101803), more than eleven marathons. At rest the heart pumps roughly the whole blood volume every minute or so (cardiac output 4 to 6 L/min). The cell is about 7.7 µm wide (BioNumbers 108239) yet squeezes through capillaries as narrow as about 3 µm (BioNumbers 100795; Thiagarajan et al. 2021). Worn-out cells are removed by macrophages, mainly in the spleen and also the liver (Klei et al. 2017, Front Immunol).",
         facts=["Bray 2001, Cell Movements (Garland), p.86, via BioNumbers 101803: a red blood cell travels about 300 miles (~480 km) during its ~120-day life.",
                "BioNumbers 108239 (Gregory, Cell Size Database): human red cell diameter 7.7 µm. BioNumbers 100795 (Rosen 1967): capillary inner diameter as small as 3 µm.",
                "Thiagarajan, Parker & Prchal 2021, Front Physiol (doi:10.3389/fphys.2021.655393): red cells deform without rupturing through capillaries ~2-4 µm wide.",

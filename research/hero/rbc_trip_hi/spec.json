@@ -27,7 +27,7 @@
         "ONCE A MINUTE",
         "round the whole body"
       ],
-      "source": "Univ. of Minnesota Atlas of Human Cardiac Anatomy: cardiac output 4-6 L/min",
+      "source": "Univ. of Minnesota, Atlas of Cardiac Anatomy",
       "look": "cycles",
       "seconds": 3.381,
       "render_seconds": 3.557,
@@ -43,7 +43,7 @@
         "FOLDS TO FIT",
         "8 µm cell, 3 µm tube"
       ],
-      "source": "BioNumbers 108239 & 100795; Thiagarajan et al. 2021, Front Physiol",
+      "source": "BioNumbers 108239, 100795",
       "look": "cycles",
       "seconds": 5.274,
       "render_seconds": 5.374,
@@ -75,7 +75,7 @@
         "480 KM",
         "more than 11 marathons"
       ],
-      "source": "Bray 2001, Cell Movements, via BioNumbers 101803",
+      "source": "Bray 2001; BioNumbers 101803",
       "look": "cycles",
       "seconds": 7.005,
       "render_seconds": 7.105,

@@ -679,10 +679,14 @@
         "gemini": 1
       },
       "score": 3,
-      "status": "picked",
+      "status": "uploaded",
       "added": "2026-11-22",
       "from": "PLAN_3D micro series",
-      "note": "ChatGPT's Chatzinikolaou 2024 citation does not state the distance; do not cite it; say 480 km, not 500"
+      "note": "ChatGPT's Chatzinikolaou 2024 citation does not state the distance; do not cite it; say 480 km, not 500",
+      "video_ids": {
+        "main": "B1sQZM7NrGE",
+        "hi": "z9gb0IKbcs0"
+      }
     },
     {
       "id": "nerve_speed",

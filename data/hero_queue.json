@@ -823,15 +823,19 @@
       "name": "rbc_trip",
       "channel": "main",
       "title": "",
-      "status": "idea",
-      "planned_at": "2026-12-25T19:00:00-05:00"
+      "status": "uploaded",
+      "planned_at": "2026-12-25T19:00:00-05:00",
+      "video_id": "B1sQZM7NrGE",
+      "public_at": "2026-12-25T19:00:00-05:00"
     },
     {
       "name": "rbc_trip_hi",
       "channel": "hi",
       "title": "",
-      "status": "idea",
-      "planned_at": "2026-12-23T02:30:00-05:00"
+      "status": "uploaded",
+      "planned_at": "2026-12-23T02:30:00-05:00",
+      "video_id": "z9gb0IKbcs0",
+      "public_at": "2026-12-23T02:30:00-05:00"
     }
   ]
 }
