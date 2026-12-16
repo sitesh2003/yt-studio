@@ -1,18 +1,21 @@
 {
   "lessons": [
-    "Keep hooks extremely direct and claim-driven: hooks that immediately pose a concrete scientific question with numbers or high-stakes comparisons (e.g., T. rex speed, cell turbines) outperform vague setups, as seen in top retention starts like the ATP synthase and Gecko videos.",
-    "Avoid redundant preamble or repetitive explanatory phrasing early on: lines where the narrative loops back to re-explain a concept (like the woodpecker or straw explanations) trigger steep drop-offs before the 20% mark.",
-    "Deliver the core mechanism quickly after the hook: videos that drag out the premise without introducing a tangible physical measurement or scale (like comparing weight to cars) suffer sharper early audience loss.",
-    "Maintain high narrative momentum past the midpoint: the best-holding videos (such as the T. rex arms and ATP synthase shorts) sustain engagement by introducing consecutive, distinct factual milestones rather than lingering on a single derivation."
+    "Start scripts with personal 'POV / Imagine' hooks ('सोचो...'), which consistently yield the highest 10% retention (up to 1.11x) and end retention.",
+    "Avoid starting with academic study procedures or dates (e.g., '1997 में computer model', 'research में 6 घंटे तक...'), which trigger sharp early drops between 8% and 15%.",
+    "Use concrete relatable benchmarks (e.g., comparing strength/weight to cars or familiar animals) rather than abstract scientific units to maintain mid-video retention.",
+    "Eliminate passive technical explanations right after the hook; immediate transitions into heavy mechanical/molecular details cause drops over 30%.",
+    "End videos with open curiosity questions or active scenarios to sustain retention through the final quarter."
   ],
   "worst_moment_types": [
-    "Repetitive restatements of a physical principle immediately after it has been introduced",
-    "Slow mechanical breakdowns of equations or complex historical timelines without immediate visual payoff"
+    "Dense experimental context and historical dates (e.g., research methodology, study years)",
+    "Immediate technical jargon and microscopic/molecular descriptions right after the hook",
+    "Abstract numerical estimates without relatable visual comparisons"
   ],
   "best_hook_types": [
-    "Direct counterintuitive physical claims paired with a vivid everyday analogy (e.g., car crashes, animal bites, cellular turbines)",
-    "Immediate numerical scale comparisons that reframe an ordinary object into a surprising context"
+    "Second-person roleplay/hypothetical scenarios ('सोचो, तुम...')",
+    "Mind-blowing bodily or physical counter-intuitive comparisons ('आपके अंदर असली turbine घूम रहे हैं')",
+    "Myth-busting question hooks challenging popular movie tropes or common beliefs"
   ],
-  "studied": "2026-12-15",
+  "studied": "2026-12-16",
   "videos": 18
 }
