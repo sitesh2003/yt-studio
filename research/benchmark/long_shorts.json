@@ -1,0 +1,559 @@
+{
+ "W5kUj9POqyk": {
+  "language": "Hindi (narration) with English subtitles",
+  "duration_s": 176,
+  "voice": {
+   "kind": "human",
+   "style": "analytical, calm, persuasive storytelling",
+   "words_per_minute": 155
+  },
+  "first_3_seconds": "Visual caricature of young Virat Kohli as Under-19 captain holding a bat with text overlays; narrator states that when Virat played Under-19, his favourite cricketer was Herschelle Gibbs.",
+  "hook_promise": "If Herschelle Gibbs and cricket experts believe Rohit Sharma is technically superior, why does Virat Kohli have 3,000 more ODI runs?",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 20,
+    "what_happens": "Introduces Gibbs' praise of Rohit over Virat; agrees Rohit has unmatched batsmanship; sets up the central paradox of Virat's run dominance linked to two Shaheen Afridi deliveries.",
+    "new_question_or_twist": "How can two deliveries from Shaheen Afridi explain their entire career divergence?",
+    "visual": "2D animated caricature and infographic",
+    "place_and_people": "Studio / stadium backdrop with Virat Kohli, Herschelle Gibbs, Rohit Sharma, and Shaheen Afridi"
+   },
+   {
+    "from_s": 21,
+    "to_s": 38,
+    "what_happens": "Covers Rohit Sharma's heartbreak of being dropped in 2011, MS Dhoni moving him to opener due to pull/cut mastery, leading to his 264 record.",
+    "new_question_or_twist": "How did Rohit's technical freedom become both his strength and limitation?",
+    "visual": "2D caricature scene with batting order graphic and field map",
+    "place_and_people": "Dressing room bench and cricket stadium with Rohit Sharma and MS Dhoni"
+   },
+   {
+    "from_s": 39,
+    "to_s": 104,
+    "what_happens": "Details Virat's 2014 England failure, Sachin Tendulkar's advice to adopt the 'forward press', his 2018 resurgence, and the dual nature of that technique.",
+    "new_question_or_twist": "Why will the very technique that saved Virat also lead to his dismissal?",
+    "visual": "Score bar charts, 2D caricatures, and technical biomechanical stick-figure diagram",
+    "place_and_people": "Cricket ground with Virat Kohli, Sachin Tendulkar, and James Anderson"
+   },
+   {
+    "from_s": 105,
+    "to_s": 132,
+    "what_happens": "Compares shot breadth vs run-running discipline; argues fewer shots gives patience to bat deep, while excessive options increase dismissal angles.",
+    "new_question_or_twist": "Can having fewer shots actually be a batsman's greatest asset?",
+    "visual": "Wagon wheel shot maps, running animation, and comparison stat sliders",
+    "place_and_people": "Top-down pitch perspective and caricature pair of Rohit and Virat"
+   },
+   {
+    "from_s": 133,
+    "to_s": 222,
+    "what_happens": "Deep technical analysis of stance: Rohit's weight back vs Virat's weight forward; breakdowns of Shaheen Afridi bowling Rohit (2021 T20 WC) and Virat (2023 Asia Cup).",
+    "new_question_or_twist": "Why is one man's lethal weakness the exact setup for the other's strength?",
+    "visual": "Side-by-side pitch simulations, biomechanical stance diagrams, and delivery trajectory maps",
+    "place_and_people": "Match simulations with Rohit Sharma, Virat Kohli, and Shaheen Afridi"
+   },
+   {
+    "from_s": 223,
+    "to_s": 238,
+    "what_happens": "Reviews career statistics: Virat's 15,000 ODI runs pace vs Rohit's three double centuries; re-evaluates Gibbs' rating.",
+    "new_question_or_twist": "Does aesthetic mastery trump statistical endurance?",
+    "visual": "Animated progress bar charts and scorecard overlays",
+    "place_and_people": "Caricatures of Virat Kohli, Rohit Sharma, and Herschelle Gibbs"
+   },
+   {
+    "from_s": 239,
+    "to_s": 256,
+    "what_happens": "Metaphorical conclusion comparing Rohit to Irrfan Khan (effortless grace) and Virat to Aamir Khan (methodical perfectionism); asks viewer for their choice.",
+    "new_question_or_twist": "Which philosophy do you value more: pure batting artistry or relentless winning?",
+    "visual": "Caricature split panels and closing call-to-action cards",
+    "place_and_people": "Studio portraits of Irrfan Khan, Aamir Khan, Rohit Sharma, and Virat Kohli"
+   }
+  ],
+  "open_loops": "At 0:16, the narrator introduces two mystery deliveries from Shaheen Afridi as the key to the entire comparison, but delays analyzing them until 1:42 while first establishing Dhoni's intervention (0:28) and Sachin's forward press tip (0:48). At 1:01, he warns that the forward press 'will save Virat, and also get him out', which remains unresolved until the 2023 Asia Cup breakdown at 2:00.",
+  "average_shot_seconds": 5.2,
+  "distinct_scenes": 19,
+  "camera": "Locked vertical 9:16 frame with animated 2D pan-ins, zooms, split-screen wipes, and sliding graphic transitions.",
+  "people_or_characters": "Caricature digital illustrations of Virat Kohli, Herschelle Gibbs, Rohit Sharma, MS Dhoni, Sachin Tendulkar, James Anderson, Shaheen Afridi, Irrfan Khan, and Aamir Khan.",
+  "callouts_and_captions": "Accurate sentence-by-sentence English subtitles at the lower third; top-third headline banners, data counters, wagon-wheel field diagrams, and pitch trajectory lines.",
+  "music_and_sfx": "Upbeat, low-key electronic beat with dramatic string crescendos; sound effects including bat cracks, swooshes, chime pops, ball bounces, and TV off clicks.",
+  "look": "Hand-crafted 2D vector caricature illustrations blended with bold cel-shading and clean sports infographic graphics. Rich stadium lighting and high-contrast blue palettes give it a premium graphic-novel documentary aesthetic.",
+  "how_made": "Custom 2D character illustration and assets created in Photoshop/Illustrator, rigged and composited in Adobe After Effects using shape layers, keyframed motion graphics, and synchronized Hindi voiceover.",
+  "ending": "A concise concluding binary ('To watch batting: Rohit. To watch matches being won: Virat.') followed by an invitation to debate in the comments.",
+  "share_reason": "High-profile comparison of India's two biggest contemporary cricket icons handled with analytical biomechanical insight rather than toxic tribalism, encouraging debates among sports fans.",
+  "hardest_thing_to_match": "The combination of high-tier bespoke caricature artistry with genuine, sophisticated cricket biomechanics knowledge and tight script pacing.",
+  "weaknesses": "Unusually long duration for a YouTube Short (approaching the maximum 3-minute limit), demanding strong audience retention; depends entirely on viewer interest in cricket.",
+  "science_claims": [
+   "Head position and weight distribution behind the front foot leave batsmen prone to late inswinging yorkers/full balls before the bat descends (sound cricket biomechanics).",
+   "Pre-emptive forward press covers late inward movement onto the pads but leaves batsmen committed forward and vulnerable to moving balls off the fifth-stump channel (sound cricket biomechanics)."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "pMDq3HNGr4g": {
+  "language": "English",
+  "duration_s": 151,
+  "voice": {
+   "kind": "human",
+   "style": "Expressive character voiceover",
+   "words_per_minute": 140
+  },
+  "first_3_seconds": "Live-action man eating meal, transitioning to caption introducing calorie concept.",
+  "hook_promise": "Visualizes calorie surplus vs deficit using cash currency and animated organs.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 3,
+    "what_happens": "Man eats meat in restaurant; overlay caption sets topic.",
+    "new_question_or_twist": "How does calorie balance actually work inside?",
+    "visual": "filmed",
+    "place_and_people": "Restaurant setting with adult male eating."
+   },
+   {
+    "from_s": 3,
+    "to_s": 17,
+    "what_happens": "Fast food items carry money representing calorie counts into mouth.",
+    "new_question_or_twist": "Where will the calorie money go?",
+    "visual": "3D scene",
+    "place_and_people": "Animated mouth and fast food characters."
+   },
+   {
+    "from_s": 17,
+    "to_s": 36,
+    "what_happens": "Digestive system organs confront food items and extract money.",
+    "new_question_or_twist": "How much energy gets extracted?",
+    "visual": "3D scene",
+    "place_and_people": "Animated digestive organs."
+   },
+   {
+    "from_s": 36,
+    "to_s": 47,
+    "what_happens": "Small intestine charges digestion fee and gives remaining cash to blood cell.",
+    "new_question_or_twist": "How does blood distribute energy?",
+    "visual": "3D scene",
+    "place_and_people": "Intestine and blood droplet characters."
+   },
+   {
+    "from_s": 47,
+    "to_s": 117,
+    "what_happens": "Blood pays energy salaries to various body organs; sedentary muscle takes small cut.",
+    "new_question_or_twist": "What happens to leftover money?",
+    "visual": "3D scene",
+    "place_and_people": "Heart, lungs, brain, kidneys, and muscle characters."
+   },
+   {
+    "from_s": 117,
+    "to_s": 134,
+    "what_happens": "Unused calories are deposited in Belly Bank, increasing stomach fat.",
+    "new_question_or_twist": "Can this fat storage be reversed?",
+    "visual": "3D scene",
+    "place_and_people": "Belly bank teller and blood droplet."
+   },
+   {
+    "from_s": 135,
+    "to_s": 154,
+    "what_happens": "Healthy foods enter next day; digestion fee is higher due to fiber.",
+    "new_question_or_twist": "How does exercise change demands?",
+    "visual": "3D scene",
+    "place_and_people": "Salmon, quinoa, asparagus characters with organs."
+   },
+   {
+    "from_s": 154,
+    "to_s": 208,
+    "what_happens": "Exercised muscle demands more energy; blood cell lacks cash.",
+    "new_question_or_twist": "Where will extra energy come from?",
+    "visual": "3D scene",
+    "place_and_people": "Active muscle and blood droplet."
+   },
+   {
+    "from_s": 208,
+    "to_s": 231,
+    "what_happens": "Blood withdraws stored calories from Belly Bank to satisfy muscle demand.",
+    "new_question_or_twist": "Does fat decrease as a result?",
+    "visual": "3D scene",
+    "place_and_people": "Belly bank teller, blood, and muscle characters."
+   }
+  ],
+  "open_loops": "Shows cash deposit to fat bank at 1:20, resolved when blood withdraws fat cash for workout recovery at 2:10.",
+  "average_shot_seconds": 2.5,
+  "distinct_scenes": 10,
+  "camera": "Panning 2D animated shots with side-scrolling organ interactions.",
+  "people_or_characters": "Man eating, animated food items, organ characters, blood droplet, fat bank teller.",
+  "callouts_and_captions": "Top caption box, bottom subtitle text, animated dollar/calorie counter icons.",
+  "music_and_sfx": "Upbeat cartoon music, punch SFX, cash register chimes.",
+  "look": "Bright, colorful 2D vector animation with character anthropomorphism.",
+  "how_made": "2D character animation rigged in software like Adobe Animate with custom voiceover sound design.",
+  "ending": "Bank teller summarizes fat market dynamics while muscle powers up.",
+  "share_reason": "Relatable visual metaphor simplifying nutrition science.",
+  "hardest_thing_to_match": "Character voice synching and clear financial metaphor alignment with metabolism.",
+  "weaknesses": "Over-simplifies metabolic pathways into fixed cash amounts.",
+  "science_claims": [
+   "Food calories act as energy units utilized by body organs",
+   "High-fiber foods consume more energy during digestion (Thermic Effect of Food)",
+   "Caloric surplus is stored as body fat in adipose tissue",
+   "Physical exercise increases muscular energy demands, mobilizing stored fat"
+  ],
+  "_model": "gemini-3.5-flash"
+ },
+ "I5te7Q_j5Jg": {
+  "language": "Hindi",
+  "duration_s": 83,
+  "voice": {
+   "kind": "human",
+   "style": "urgent, educational Hindi narration; clear pronunciation, dramatic pacing",
+   "words_per_minute": 178
+  },
+  "first_3_seconds": "Top text 'Deaths by Geysers 😰' over a 3D cutaway bathroom; narrator says in our country, deaths from gas geysers happen like this: you enter, turn it on, close the door...",
+  "hook_promise": "Reveals exactly why and how people die silently from gas geysers inside closed bathrooms, and how to avoid it.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 19,
+    "what_happens": "Man enters bathroom, gas geyser draws oxygen and releases toxic carbon monoxide; man collapses on the floor.",
+    "new_question_or_twist": "Why is a gas geyser specifically so dangerous compared to electric ones?",
+    "visual": "3D scene and cutaway",
+    "place_and_people": "Modern white bathroom model; 3D animated man in underwear"
+   },
+   {
+    "from_s": 19,
+    "to_s": 33,
+    "what_happens": "Comparison of gas vs electric geyser cost and heating speed; shows burner flame inside gas unit requiring oxygen.",
+    "new_question_or_twist": "How does lacking oxygen convert to deadly gas so fast?",
+    "visual": "3D scene, product cutaway with animated fire and water coils",
+    "place_and_people": "Abstract showroom brick wall with both geyser types; 3D man looking on"
+   },
+   {
+    "from_s": 33,
+    "to_s": 36,
+    "what_happens": "Speaker on camera asks rhetorical question: 'What does fire need to burn? Oxygen!'",
+    "new_question_or_twist": "Direct presenter moment breaks animation to anchor the core chemistry lesson.",
+    "visual": "filmed",
+    "place_and_people": "Black studio backdrop; young male host (ProfessorOfHow)"
+   },
+   {
+    "from_s": 36,
+    "to_s": 54,
+    "what_happens": "Unventilated bathroom setup; burner depletes oxygen, fills room with odorless, colorless carbon monoxide as man collapses again.",
+    "new_question_or_twist": "How does carbon monoxide poison the body without the victim even coughing or realizing?",
+    "visual": "3D scene with red gas flow trails and floating label text",
+    "place_and_people": "White bathroom interior; 3D man falling"
+   },
+   {
+    "from_s": 54,
+    "to_s": 107,
+    "what_happens": "Man inhales gas while showering; red smoke enters mouth/lungs; oxygen to brain drops; he feels dizzy and collapses unconscious to fatal effect.",
+    "new_question_or_twist": "What are the rules you must follow if you still insist on using a gas geyser?",
+    "visual": "3D scene and character close-up",
+    "place_and_people": "Shower stall close-up; 3D male avatar washing hair"
+   },
+   {
+    "from_s": 107,
+    "to_s": 118,
+    "what_happens": "Host returns to explain nobody in the house notices in time; urges viewers to share this warning.",
+    "new_question_or_twist": "What practical installation changes fix the danger?",
+    "visual": "filmed",
+    "place_and_people": "Black background studio; male host addressing camera"
+   },
+   {
+    "from_s": 118,
+    "to_s": 123,
+    "what_happens": "Shows safe setup: gas geyser installed outside the bathroom, and exhaust fan installed inside for ventilation.",
+    "new_question_or_twist": "None; resolves problem with actionable safety advice.",
+    "visual": "3D scene",
+    "place_and_people": "3D bathroom model with exterior wall mount and exhaust fan running"
+   }
+  ],
+  "open_loops": "At 0:18, as the man dies, asks why gas is deadlier than electric; at 0:33 cuts to host asking what fire needs; at 0:49 reveals it is odorless/colorless and raises how it enters the body undetected; at 1:07 switches to advice on prevention.",
+  "average_shot_seconds": 6.9,
+  "distinct_scenes": 4,
+  "camera": "Slow orbit around isometric 3D bathroom room, zooms into geyser internal mechanics, smooth transitions to straight-on live host studio shots.",
+  "people_or_characters": "3D animated male avatar in black briefs; live-action Indian male presenter (@ProfessorOfHow).",
+  "callouts_and_captions": "Red banner 'Deaths by Geysers 😰', red text 'CARBON MONOXIDE', 'COLORLESS', 'ODORLESS', red 'X' over missing ventilation, Hindi subtitle text overlays.",
+  "music_and_sfx": "Low suspenseful drone music, swooshes, gas hiss, burner ignite SFX, heart-monitor / warning sound accents.",
+  "look": "Minimalist, clean low-poly/stylized 3D interior with stark white walls and glossy surfaces. Directional soft shadows and vibrant saturated particle flows contrast sharply against the sterile gray/white environment.",
+  "how_made": "Blender or Cinema 4D for 3D modeling, rigging, and particle simulation (gas flows); rendered in Cycles or Octane. Live host shot on DSLR with black seamless backdrop, combined in Premiere Pro / After Effects.",
+  "ending": "Demonstrates the fix: place the gas geyser outside the bathroom and run an exhaust fan, ending on a clear call to proper ventilation.",
+  "share_reason": "High real-world survival utility: many households in South Asia use cheap gas geysers during winter without exhaust fans, causing widely reported accidental suffocations.",
+  "hardest_thing_to_match": "Polished, cohesive medical/technical 3D motion design illustrating fluid smoke flow and internal burner mechanics alongside human character animation.",
+  "weaknesses": "Slightly long for a Short (83 seconds); repeats the collapse sequence twice (at start and middle) to fill narrative runtime.",
+  "science_claims": [
+   "Incomplete combustion of gas in poorly ventilated spaces produces carbon monoxide (accurate).",
+   "Carbon monoxide is odorless and colorless (accurate).",
+   "CO binds with hemoglobin in the blood, starving the brain of oxygen and causing painless unconsciousness without coughing (accurate).",
+   "Gas geysers consume room oxygen rapidly in sealed bathrooms without vents (accurate)."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "6POJ6QVVNLk": {
+  "language": "Hindi",
+  "duration_s": 111,
+  "voice": {
+   "kind": "human",
+   "style": "solemn, educational, empathetic, and clear narrative cadence",
+   "words_per_minute": 155
+  },
+  "first_3_seconds": "Seen: yellow liquid dripping into an IV drip chamber and a patient seated in a clinical infusion chair with text 'CHEMOTHERAPY CANCER'S BIGGEST TREATMENT'. Heard: 'Yeh peeli si dawa cancer ka sabse bada ilaaj hai, chemotherapy.'",
+  "hook_promise": "Reveals what chemotherapy actually does inside your body to explain why it triggers hair loss, vomiting, and mouth sores.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 10,
+    "what_happens": "Shows chemotherapy drip infusion and rapid onset of severe side effects: hair falling onto a pillow, vomiting into a basin, and painful mouth sores.",
+    "new_question_or_twist": "Why does a life-saving medicine cause such immediate and brutal side effects?",
+    "visual": "3D scene",
+    "place_and_people": "Hospital infusion room; 3D animated female cancer patient."
+   },
+   {
+    "from_s": 10,
+    "to_s": 15,
+    "what_happens": "Camera zooms directly into the patient's IV needle and enters the bloodstream alongside red blood cells.",
+    "new_question_or_twist": "What does chemo encounter when traveling through the bloodstream?",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "Inside a human blood vessel."
+   },
+   {
+    "from_s": 15,
+    "to_s": 30,
+    "what_happens": "Explains normal cell division governed by DNA instructions (divide vs stop), contrasting it with cancer cells whose 'stop button' is broken, creating an uncontrolled growing tumor mass.",
+    "new_question_or_twist": "How does chemo distinguish between normal dividing cells and runaway cancer cells?",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "Microscopic cellular tissue and DNA double helix."
+   },
+   {
+    "from_s": 30,
+    "to_s": 46,
+    "what_happens": "Chemo particles travel through the vascular network; when a cell starts splitting, chemo binds and clamps onto its DNA strands, preventing division and triggering programmed cell death.",
+    "new_question_or_twist": "If it halts division so aggressively, how toxic and harsh is this drug?",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "Full-body circulatory network and dividing cell nucleus."
+   },
+   {
+    "from_s": 46,
+    "to_s": 104,
+    "what_happens": "Traces chemo's historical origin to WWI poisonous war gases (mustard gas derivatives) and highlights Cisplatin containing real platinum metal. Shows nurse wearing protective gloves and the risk of severe skin ulceration if chemo leaks out of the vein.",
+    "new_question_or_twist": "If it burns skin and kills cells indiscriminately, why does it hit specific healthy organs?",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "WWI battlefield trenches with soldiers in gas masks; infusion clinic; skin surface."
+   },
+   {
+    "from_s": 104,
+    "to_s": 126,
+    "what_happens": "Explains that chemo is 'blind' and attacks any fast-proliferating cells: hair follicle roots (causing alopecia), mouth and GI tract lining (causing nausea and mucositis), and bone marrow (causing anemia, fatigue, and immune suppression).",
+    "new_question_or_twist": "If normal cells are devastated, how does the patient survive the treatment?",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "Microscopic view of hair follicle, intestinal villi/mouth mucosa, and trabecular bone marrow."
+   },
+   {
+    "from_s": 126,
+    "to_s": 144,
+    "what_happens": "Explains why chemotherapy is administered in cycles (dose followed by recovery breaks). During breaks, healthy stem cells and tissue regenerate while the cancer tumor shrinks progressively. Shows hair follicle roots surviving and hair regrowing.",
+    "new_question_or_twist": "Will the patient fully recover after the treatment concludes?",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "Tumor tissue shrinking, hair follicle sprouting new hair shaft on scalp."
+   },
+   {
+    "from_s": 144,
+    "to_s": 151,
+    "what_happens": "The recovered patient stands peacefully looking out of a sunlit hospital window with short regrown hair, accompanied by an empathetic call to share with affected families.",
+    "new_question_or_twist": "Provides closure and an emotional prompt to support loved ones.",
+    "visual": "3D scene",
+    "place_and_people": "Hospital room window looking onto city; female cancer survivor."
+   }
+  ],
+  "open_loops": "At 0:08 asks what the drug does inside before answering at 0:15; at 0:29 establishes tumor growth before revealing chemo's DNA clamping mechanism at 0:39; at 0:46 asks how harsh it is before revealing war gas origins and tissue burns at 1:02; at 1:05 questions why side effects occur before detailing fast-dividing organs at 1:13; at 1:26 raises survival question before explaining cycles and regrowth at 1:33-1:43.",
+  "average_shot_seconds": 3.4,
+  "distinct_scenes": 16,
+  "camera": "Dynamic CGI camera transitions including zooms into vascular pores, rotating orbital shots around DNA helices and Cisplatin molecules, and tracking shots across tissue cross-sections.",
+  "people_or_characters": "Stylized 3D female patient receiving IV chemo and later looking out a window; WWI soldiers in uniform and gas masks; gloved medical staff.",
+  "callouts_and_captions": "High-contrast bold white text in solid black rounded rectangles with red alert subtitle banners ('CHEMOTHERAPY', 'HAIR FALLS', 'VOMITING', 'MOUTH SORES', 'CELLS DIVIDE EVERY DAY', 'STOP BUTTON BROKEN', 'CHEMO = CHEMICALS', 'CISPLATIN REAL PLATINUM (Pt) INSIDE', 'HAIR ROOTS', 'BONE MARROW', 'DOSE -> BREAK').",
+  "music_and_sfx": "Subtle low-frequency ambient drone building into an uplifting emotional piano/synth chord progression; foley effects for liquid drips, cell division pops, gas hiss, and metallic molecule locks.",
+  "look": "Stylized 3D scientific rendering with warm hospital lighting contrasting with vivid microscopic biological environments. Organelles, blood cells, and DNA structures feature polished subsurface scattering, glowing chemo particles, and clean color-coded textures.",
+  "how_made": "Modeled and rendered using 3D packages such as Blender or Cinema 4D with anatomical asset libraries and molecular rigs, finished with motion typography and color grading in Adobe After Effects.",
+  "ending": "Patient with regrown hair gazes through a sunlit hospital window with a text overlay: 'SEND THIS TO A FRIEND WHOSE FAMILY IS ON CHEMO'.",
+  "share_reason": "Offers an easy-to-understand, reassuring scientific explanation of frightening chemotherapy side effects, providing comfort and hope to patients and their caregivers.",
+  "hardest_thing_to_match": "The smooth, continuous 3D transition pipelines from macro clinical environments to microscopic DNA/cellular interactions while maintaining consistent stylization and pacing.",
+  "weaknesses": "Generalizes all chemotherapy mechanisms to DNA cross-linking/alkylating agents (like Cisplatin/nitrogen mustard derivatives), omitting antimetabolites, mitotic inhibitors, or targeted therapies.",
+  "science_claims": [
+   "Normal cells divide according to DNA programming, whereas cancer cells lose their growth arrest mechanisms.",
+   "Chemotherapy agents bind to DNA strands to block division and induce apoptosis.",
+   "The first chemotherapy was derived from toxic war gas (nitrogen mustard).",
+   "Cisplatin contains elemental platinum in its molecular structure.",
+   "Chemotherapy extravasation can cause severe skin and tissue burns.",
+   "Chemotherapy causes hair loss, gut toxicity, and myelosuppression because it non-selectively targets all rapidly dividing cells.",
+   "Chemo is administered in cyclical intervals to allow healthy somatic and stem cells to regenerate while cumulatively destroying malignant cells."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "5HIOZIAeQmA": {
+  "language": "Hindi",
+  "duration_s": 121,
+  "voice": {
+   "kind": "human",
+   "style": "Energetic, educational narrative with dynamic pacing and emphasis",
+   "words_per_minute": 150
+  },
+  "first_3_seconds": "Extreme close-up of rusty brown water dripping from the bottom of an electric geyser while the narrator asks why a brand-new geyser leaks rust within three years.",
+  "hook_promise": "Revealing the hidden internal reason brand-new water heaters corrode and leak within three years, and how to stop it.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 11,
+    "what_happens": "Shows external rust leakage, cutaway of inner corroded tank.",
+    "new_question_or_twist": "Why does a new geyser rust inside so quickly?",
+    "visual": "3D photorealistic cutaway animation",
+    "place_and_people": "Modern bathroom, no people"
+   },
+   {
+    "from_s": 11,
+    "to_s": 30,
+    "what_happens": "Explains glass-lined tanks develop microscopic thermal cracks exposing the steel.",
+    "new_question_or_twist": "If glass lining cracks, how did it survive the first 2-3 years?",
+    "visual": "3D macro animation of cracked glass lining",
+    "place_and_people": "Internal water heater tank"
+   },
+   {
+    "from_s": 30,
+    "to_s": 40,
+    "what_happens": "Introduces the hidden magnesium anode rod acting as a sacrificial protector.",
+    "new_question_or_twist": "How does a simple metal rod stop rust?",
+    "visual": "3D cutaway showing electron and magnesium ion flow",
+    "place_and_people": "Water heater tank interior"
+   },
+   {
+    "from_s": 40,
+    "to_s": 59,
+    "what_happens": "Demonstrates galvanic protection via a 5-second lab experiment with two nails in salt water.",
+    "new_question_or_twist": "What happens once the anode metal is completely dissolved?",
+    "visual": "3D lab setup / realistic tabletop render",
+    "place_and_people": "Lab bench, hands visible"
+   },
+   {
+    "from_s": 59,
+    "to_s": 84,
+    "what_happens": "Shows hard borewell water dissolving the rod into wire, causing sudden tank failure.",
+    "new_question_or_twist": "How do you prevent this catastrophic failure?",
+    "visual": "3D underground aquifer diagram transitioning to corroded tank rupture",
+    "place_and_people": "Underground well / bathroom"
+   },
+   {
+    "from_s": 84,
+    "to_s": 102,
+    "what_happens": "Solution 1 & 2: Periodic anode replacement or permanent powered titanium anode installation.",
+    "new_question_or_twist": "What about scaling on heating elements?",
+    "visual": "3D animation of technician servicing geyser and installing powered titanium anode",
+    "place_and_people": "Bathroom, technician in uniform"
+   },
+   {
+    "from_s": 102,
+    "to_s": 121,
+    "what_happens": "Solution 3: Siliphos scale filter installed on cold inlet to stop scale buildup, saving electricity.",
+    "new_question_or_twist": "Call to action for more appliance mechanics breakdowns.",
+    "visual": "3D cutaway showing polyphosphate crystal dissolution and comparison of heating elements",
+    "place_and_people": "Bathroom, technician in uniform"
+   }
+  ],
+  "open_loops": "0:10 introduces hidden damage; 0:30 introduces the anode before explaining it; 0:40 transitions to nail experiment; 1:02 raises rod depletion disaster right before offering three actionable solutions at 1:25.",
+  "average_shot_seconds": 3.8,
+  "distinct_scenes": 9,
+  "camera": "Smooth virtual camera moves: push-ins, macro close-ups, 3D cross-section rotations, and tracking orbits.",
+  "people_or_characters": "A recurring 3D animated maintenance technician in blue uniform and safety glasses.",
+  "callouts_and_captions": "Minimal on-screen text labels ('3 YEARS', 'Mg2+', 'e-', 'UNTREATED', 'SCALE-CONTROLLED', checklist graphics).",
+  "music_and_sfx": "Upbeat cinematic underscore with detailed Foley (water drops, sizzling bubbles, metal clicks, ratchets, electrical hum).",
+  "look": "Highly polished 3D CGI blending realistic bathroom textures with architectural render quality. Cutaways use stylized transparency and emissive particle flows for clear technical illustration.",
+  "how_made": "3D animation and rendering in Blender or Cinema 4D, combined with After Effects compositing and specialized fluid/particle simulations.",
+  "ending": "Pulls back to a wide view of a luxury bathroom with the retrofitted geyser while delivering a channel subscription call to action.",
+  "share_reason": "High practical utility and money-saving homeowner advice debunking plumber replacement myths.",
+  "hardest_thing_to_match": "Seamless 3D cutaway modeling, realistic water fluid dynamics, and believable macro surface corrosion.",
+  "weaknesses": "Slightly exceeds standard 60-second YouTube Short format, requiring high pacing to retain mobile viewers.",
+  "science_claims": [
+   "Thermal expansion cracks glass enamel lining inside water heaters over repeated heating cycles.",
+   "Magnesium acts as a sacrificial anode via galvanic cathodic protection, releasing electrons to protect iron steel.",
+   "Hard borewell water accelerates sacrificial anode consumption, exhausting it in 1-2 years.",
+   "Powered titanium anodes provide impressed current cathodic protection without dissolving.",
+   "Siliphos (polyphosphate) sequestering prevents calcium and magnesium scale adhesion on heating coils."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "3KWZcK8dxdA": {
+  "language": "Hindi",
+  "duration_s": 153,
+  "voice": {
+   "kind": "human",
+   "style": "energetic, dramatic, storytelling, motivational",
+   "words_per_minute": 185
+  },
+  "first_3_seconds": "Seen: Split screen with archival photo of a man wearing a garland at a desk showing 1M subscribers at top, and the presenter talking with an Apple Pencil in hand below. Heard: 'Ye jo upar mala pehenke 1 million subscribers ke saath...'",
+  "hook_promise": "Revealing the extreme physical, personal, and mental transformation behind becoming a top 3D animation creator in India, contrasting athletic past photos with exhausted milestone photos.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 15,
+    "what_happens": "Presenter shows past pictures from 2015 basketball days, 2019, and the 1M subscriber garland photo, asking how his condition got so rough.",
+    "new_question_or_twist": "What obsession caused such a dramatic change in appearance and lifestyle?",
+    "visual": "photo montage and filmed talking head",
+    "place_and_people": "Studio talking head, archival sports and friend photos"
+   },
+   {
+    "from_s": 15,
+    "to_s": 31,
+    "what_happens": "Recounts learning Blender/3D animation in Sep 2019, creating a Ram Mandir video that got featured on national TV (India TV / Rajat Sharma).",
+    "new_question_or_twist": "How did early success fuel an unsustainable obsession?",
+    "visual": "3D scene of animator at desk and TV screen clip",
+    "place_and_people": "Animated bedroom/office desk"
+   },
+   {
+    "from_s": 31,
+    "to_s": 58,
+    "what_happens": "Describes working endlessly, isolating from friends, gaining weight, getting slip disc, putting desk on a traditional cot (charpai) to work standing 12-14 hours.",
+    "new_question_or_twist": "How far would he push his body just to keep animating?",
+    "visual": "3D scene of avatar getting back pain, adjusting furniture on charpai, trimming own hair",
+    "place_and_people": "3D avatar room"
+   },
+   {
+    "from_s": 58,
+    "to_s": 85,
+    "what_happens": "Not leaving home for a year, hitting 1 million subscribers exactly 300 days after first video, and his mother putting a garland and tilak in a tiny rented room.",
+    "new_question_or_twist": "Was the extreme physical sacrifice worth the milestone?",
+    "visual": "3D scene, UI graphics, and real archival photos with mother",
+    "place_and_people": "Archive photos of rented workspace with mother"
+   },
+   {
+    "from_s": 85,
+    "to_s": 115,
+    "what_happens": "Shows growth to 22M+ followers and teaching tens of thousands in his 3D course, shifting the Indian 3D creator landscape.",
+    "new_question_or_twist": "What is his real mission beyond just personal subscriber counts?",
+    "visual": "filmed analytics on phone, 3D classroom scene, map graphic of India",
+    "place_and_people": "Office space and stylized 3D classroom"
+   },
+   {
+    "from_s": 115,
+    "to_s": 135,
+    "what_happens": "Addresses skepticism about AI replacing 3D animation, explaining that passion and obsession matter more than just the tool.",
+    "new_question_or_twist": "Can AI take away the value of this craftsmanship?",
+    "visual": "filmed talking head, 3D auditorium scene",
+    "place_and_people": "Studio talking head and 3D arena"
+   },
+   {
+    "from_s": 135,
+    "to_s": 153,
+    "what_happens": "Explains why he shared his worst-looking photo on his birthday: not to promote bad health, but to emphasize unyielding dedication to succeed.",
+    "new_question_or_twist": "What is the ultimate takeaway lesson for the audience?",
+    "visual": "filmed live public event footage with security and cheering crowd",
+    "place_and_people": "Public fan event, stage presentation"
+   }
+  ],
+  "open_loops": "Begins with 'how did this bad physical state happen?' (0:14) -> leads to 'what triggered the craze?' (0:30) -> leads to 'how extreme did it get?' (0:45) -> shifts to 'what was the breakthrough?' (1:05) -> transitions to 'why do this if AI is coming?' (1:46).",
+  "average_shot_seconds": 2.8,
+  "distinct_scenes": 11,
+  "camera": "Fixed talking-head shot at bottom half; dynamic animated panning, orbiting 3D camera; zoom-and-pan on archival still photographs.",
+  "people_or_characters": "Presenter (Professor of How / Jeetendra), stylized 3D avatar representation of himself, his mother, event crowd.",
+  "callouts_and_captions": "Center-aligned word-by-word bold English subtitles in Hindi phonetics, animated stickers, callout arrows, milestone badges.",
+  "music_and_sfx": "Dramatic cinematic background score that builds tension and energy, paper swooshes, mouse clicks, notification dings, celebratory crowd cheers.",
+  "look": "High-contrast studio lighting on the presenter with a soft rim light against a dark backdrop. Custom stylized 3D scenes rendered with warm domestic interior lighting and clean cartoon realism.",
+  "how_made": "Blender or Maya for custom 3D character animation and asset modeling, combined with real photos and camera footage edited in Adobe Premiere Pro and After Effects for kinetic typography.",
+  "ending": "Cut to live-event footage of the creator addressing a huge outdoor crowd with an impassioned declaration that success belongs to those willing to give everything.",
+  "share_reason": "Inspirational hustle story that resonates with aspiring digital artists, creators, and students pursuing ambitious goals.",
+  "hardest_thing_to_match": "The volume of custom, expressive 3D character animations crafted specifically to narrate personal real-life events.",
+  "weaknesses": "Unusually long for a Short format; borders on romanticizing severe health neglect and spinal injury for career milestones.",
+  "science_claims": [
+   "Prolonged sedentary sitting in poor posture contributed to developing a slip disc condition."
+  ],
+  "_model": "gemini-3.8-flash"
+ }
+}
