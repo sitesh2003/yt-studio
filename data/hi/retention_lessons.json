@@ -1,22 +1,18 @@
 {
   "lessons": [
-    "Lead hooks with second-person immersive roleplay ('Socho, tum...'): Prompts placing the viewer directly in the scenario produced the highest initial rewatches (10% retention up to 1.11) and top overall retention.",
-    "Avoid starting scripts with cold declarative facts or experiment setups: Starting with dry statements (e.g., 'Woodpecker skull isn't a shock absorber') caused initial retention to fall below 0.90, losing up to 40.3% of viewers in the first seconds.",
-    "Cut out academic timelines and study dates early on: Citing research history (e.g., 'In 1997 a computer model...') triggered immediate viewer drop-offs of over 36% around the 12% mark.",
-    "Ground complex scientific numbers in immediate visual comparisons: Videos comparing weight and force to relatable objects (e.g., 3 adult humans, cars) sustained 50% retention rates over 0.33 to 0.49.",
-    "Avoid script repetition mid-video: Repeating full text premises or restating the core hook setup around 30-50% into the Short caused secondary drops of 10% to 18%."
+    "Hook lines that drop viewers instantly (e.g., woodpecker and gecko videos with ~0.87-0.90 start retention) should avoid dense scientific lists or meta-explanations right at 0.0s; direct visual scenarios yield better starts.",
+    "Videos with high final retention (e.g., ATP synthase at 0.165 and T. rex hands at 0.214) outperform category benchmarks (0.74 and 0.68 vs 0.5 typical) because they pair micro-scale biological visualization with relatable macroscopic comparisons early on.",
+    "Mid-video drop-offs heavily concentrate around timestamps 0.10 to 0.33 where technical definitions and historical computer models are introduced (e.g., Apatosaurus tail model history), indicating pacing stalls when pivoting from the hook to methodology.",
+    "Not enough data to confirm whether countdown structures influence retention since all analyzed videos have 'countdown': false."
   ],
   "worst_moment_types": [
-    "Detailed scientific methodology explanations (e.g., nylon sleeve testing, high-speed camera setups)",
-    "Citing paper dates, publication years, or raw abstract numbers",
-    "Cold declarative openers lacking personal perspective or intrigue",
-    "Mid-script repetition of the opening hook or premise"
+    "Introducing dry historical citations or outdated scientific computer models mid-script (around 0.12-0.25)",
+    "Dense anatomical lists and nomenclature (e.g., histone proteins, base pairs, bone-by-bone muscle mechanics) introduced too early before the conceptual payoff"
   ],
   "best_hook_types": [
-    "Second-person hypothetical roleplay ('Socho, tum...')",
-    "Vivid contrast hooks comparing familiar everyday objects to extreme capabilities",
-    "High-energy internal body analogies framed as surprising mechanics ('Your cells have turbines spinning 100x/sec')"
+    "Immersive hypothetical scenarios placing the viewer directly in the subject's perspective (e.g., 'सोचो, तुम एक baby tyrannosaur हो...' or 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...')",
+    "Counter-intuitive physical phenomena framed with direct size/weight scaling (e.g., T. rex weight compared to 6 cars)"
   ],
-  "studied": "2026-12-16",
-  "videos": 18
+  "studied": "2026-12-17",
+  "videos": 19
 }

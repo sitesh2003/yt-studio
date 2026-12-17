@@ -1,18 +1,15 @@
 {
-  "summary": "1. Replace micro-biology topics (ATP, cells, DNA) with tangible macro phenomena (cars, dinosaurs, kinetic impacts) which consistently clear 65%+ stayed rates and 1,300+ views. 2. Frame titles as direct, punchy questions with relevant emojis ('कितना ताकतवर था? 🦖', 'क्यों ज़रूरी है? 🚗') rather than declarative statements or textbook headlines. 3. Open the first sentence with an immediate visceral scale comparison (e.g., '3 छोटी cars दांतों पर', 'दोगुनी दूरी') rather than passive meta-intros like 'वैज्ञानिकों को मिली' or abstract facts. 4. Cut total script length down so average view duration targets 11-16 seconds, eliminating 40+ second standard formats that drive swipe-aways below 35%. 5. Discontinue English/Hinglish titles and Latin script hooks; pure Devanagari Hindi with 1-2 common English keywords ('Car', 'Crash', 'Bite') secures dramatically higher retention.",
+  "summary": "1. High-performing Shorts (1,300+ views, >65% stayed_pct) pair extreme concepts (dinosaurs, car crashes) with everyday relatable scale markers like cars and rain. 2. Winning titles use concise Devanagari question/curiosity frames with relevant emojis (🚗, 🦖, 🦕), whereas failing videos used English titles or abstract academic jargon (ATP, DNA, nucleus). 3. Top hooks immediately present a counter-intuitive statement or direct second-person address ('तुम/तुम्हारी') within the first sentence. 4. Micro-cellular biology topics consistently stalled in the bottom third (<300 views, <40% stayed_pct) due to lack of visual framing and human stakes. 5. Optimal video duration for retention and stayed reach on this channel centers tightly around 14 to 17 seconds.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?",
-    "कठफोड़वे की खोपड़ी झटका सोखने वाली गद्दी नहीं है। वह एक सख़्त हथौड़ा है।"
+    "Scale comparisons using everyday objects ('3 छोटी cars', 'आपकी car से तेज़', 'छोटे कुत्ते जितने')",
+    "Immediate counter-intuitive facts in sentence one ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है')",
+    "Direct viewer hypothetical scenarios ('सोचो, तुम T. rex के सामने بالکل खड़े रह जाओ...')"
   ],
   "avoid": [
-    "Abstract microscopic biology topics (ATP turbine, cell nucleus, red blood cells) which average <35% stayed rate.",
-    "Academic or passive voice openings (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
-    "English and Romanized Hinglish titles (e.g., 'Common Household Items That Contain Radioactive Materials', 'Wet Runway पर Plane...').",
-    "Long video runtimes exceeding 40 seconds (standard length arm) which result in high swipe rates (25-37% stayed).",
-    "Flat, factual statements as opening lines with zero conflict or tactile visualization (e.g., 'एक नन्हे nucleus में दो मीटर DNA है।')."
+    "Abstract cellular/biochemical topics without visual anchors (DNA, ATP, Nucleus, Turbine)",
+    "Full or hybrid English titles on a Hindi-speaking audience channel",
+    "Listicle or meta titles like '6 रोज़मर्रा की बातें' or '3D में'",
+    "Vague hooks that fail to establish the core tension in under 3 seconds ('एक चोट, दर्द के दो संदेश')"
   ],
-  "next_experiment": "Run a Dinosaur/Vehicle collision A/B test with identical 15-second visuals: Variant A uses a visceral scale question ('क्या T. rex एक चलती Car को पलट सकता था? 🦖') vs. Variant B uses a debunking paradox ('T. rex के भारी वजन की वजह से वो तेज़ दौड़ ही नहीं सकता था'). Track stayed_pct at 24 hours to verify if question-based scale hooks outperform statement debunks."
+  "next_experiment": "A/B test a dinosaur scale topic: Title A as a curiosity question ('क्या T. rex का दिमाग़ आपकी Car की चाबी जितना छोटा था? 🦖') vs. Title B as a counter-intuitive statement ('T. rex का दिमाग़ आपकी Car की चाबी से भी छोटा था 🦖'), keeping the 15-second visual script identical to evaluate stayed_pct impact."
 }

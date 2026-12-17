@@ -1,41 +1,40 @@
 {
   "rules": [
-    "Write the opening hook under 14 words that directly contradicts an intuitive belief or sets a lethal physical stakes baseline.",
-    "Structure the explainer around an engineered failure threshold or exact physical mechanism (e.g., vapor barriers, shear stress, pressure gradients).",
-    "Anchor scales to massive tangible units (e.g., tons of thrust, atmospheric bar, stacked locomotives) rather than abstract micro-measurements.",
-    "Present the mid-video prediction as a high-stakes binary dilemma with two distinct physical outcomes.",
-    "Keep total spoken word count strictly between 105 and 120 words to hit a crisp 45-second duration.",
-    "Ensure every script is written in English for the primary US viewer base, replacing all Hinglish/Hindi phrasing."
+    "Keep total script length strictly between 110 and 125 words to match the 45-second duration sweet spot.",
+    "Open with an uncompromising physical paradox or counter-intuitive mechanism within the first 10 words.",
+    "Enforce a strict two-narrator division where the host sets up the mystery and prediction while the co-narrator delivers the physical explanation.",
+    "Replace all abstract concepts with extreme comparative scales using everyday massive objects familiar to US viewers.",
+    "Write exclusively in clear, direct English, completely avoiding any Hinglish or bilingual formatting.",
+    "Ensure every explanation anchors on a tangible structural or thermodynamic threshold rather than biological trivia."
   ],
   "formats_now": [
-    "Catastrophic Engineering Threshold: Dissects the exact physical breaking point that prevents vehicles or structures from failing under extreme pressure.",
-    "Sensory Illusion vs. Physics: Replaces everyday physical assumptions (e.g., suction, perceived coldness) with kinetic or thermodynamic realities.",
-    "Extreme Biomechanics: Explains how an organism withstands forces that would shatter human anatomy or standard machinery."
+    "Invisible Engineering: revealing the hidden physical design choices behind massive daily infrastructure because it satisfies high viewer curiosity.",
+    "Lethal Physical Thresholds: explaining what happens when extreme pressures or speeds break human or mechanical limits because high-stakes scenarios drive retention.",
+    "Counter-Intuitive Material Physics: dissecting why mundane objects behave oppositely to expectation because it directly triggers the 'Ever thought why' premise."
   ],
   "hook_shapes": [
-    "You don't [action X] by [perceived force Y]. [Counter-intuitive physical force] is doing the work.",
-    "At [extreme speed or pressure X], [object Y] should tear apart. Here is why it doesn't.",
-    "Think standing completely still will save you from [massive predator or hazard]? [Physical sensor X] says otherwise."
+    "Why X happens even when Y should completely destroy it",
+    "If you do X at Y speed, your body experiences Z times normal gravity",
+    "The reason X fails isn't Y; it's entirely because of Z"
   ],
   "title_shapes": [
-    "Why [Massive Machine/Animal] Doesn't [Catastrophic Failure] ✈️",
-    "The Hidden Engineering Behind [Common Structure or Hazard] 🤯",
-    "How [Extreme Force or Pressure] Actually Works ⚙️"
+    "Why X Happens When You Do Y 😱",
+    "The Hidden Physics Inside Every X ⚙️",
+    "Why You Should Never X Inside a Y 🛑"
   ],
   "topic_areas": [
-    "Aviation aerodynamics and rapid cabin decompression physics",
-    "Fluid dynamics and hydroplaning on high-speed transit runways",
-    "Deep-earth pressure engineering and subterranean boreholes",
-    "Extreme thermal insulation and vapor barriers in everyday phenomena",
-    "Prehistoric kinetic force and biomechanical load limits"
+    "Extreme aviation and high-speed transit failure physics",
+    "Hidden structural engineering in modern mega-infrastructure",
+    "Surprising thermodynamic properties of everyday objects and materials",
+    "Geophysical and atmospheric phenomena affecting daily life",
+    "High-pressure industrial processes and material stress limits"
   ],
   "stop_doing": [
-    "Publishing titles and scripts in Hindi or Hinglish, which disconnects from the core US curiosity market.",
-    "Micro-biochemistry topics (e.g., ATP synthesis, intracellular motors) that suffer steep retention drops.",
-    "Vague sensory trivia that lacks physical jeopardy or engineering mechanisms."
+    "Using micro-biological trivia or abstract cellular counts that fail to connect with macro-level tangible scales.",
+    "Writing ambiguous mid-video dilemmas that lack clear binary physical outcomes."
   ],
   "target_seconds": 45,
-  "experiment": "Produce half the week's scripts centered on catastrophic mechanical limits (e.g., jet engine stalls, explosive decompression) versus natural physics puzzles, measuring success by whether mechanical limits achieve >50% average view percentage and >55% stayed-to-watch rate.",
+  "experiment": "Testing whether starting the script directly with the physical failure consequence before introducing the object improves the 30-second retention percentage by more than 5%.",
   "facts": {
     "median_seconds_top20": 74.0,
     "median_seconds_rest": 57.0,
@@ -43,8 +42,20 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 67.0
   },
-  "studied": "2026-12-11T02:36:44",
+  "studied": "2026-12-17T07:51:18",
   "history": [
+    {
+      "studied": "2026-12-11T02:36:44",
+      "rules": [
+        "Write the opening hook under 14 words that directly contradicts an intuitive belief or sets a lethal physical stakes baseline.",
+        "Structure the explainer around an engineered failure threshold or exact physical mechanism (e.g., vapor barriers, shear stress, pressure gradients).",
+        "Anchor scales to massive tangible units (e.g., tons of thrust, atmospheric bar, stacked locomotives) rather than abstract micro-measurements.",
+        "Present the mid-video prediction as a high-stakes binary dilemma with two distinct physical outcomes.",
+        "Keep total spoken word count strictly between 105 and 120 words to hit a crisp 45-second duration.",
+        "Ensure every script is written in English for the primary US viewer base, replacing all Hinglish/Hindi phrasing."
+      ],
+      "target_seconds": 45
+    },
     {
       "studied": "2026-12-04T17:59:19",
       "rules": [
