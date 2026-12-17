@@ -1,23 +1,18 @@
 {
-  "summary": [
-    "Prioritize dinosaur and everyday physics topics, which dominate high-view and high-retention performance.",
-    "Draft titles that use direct provocative statements, provocative questions, or relatable paradoxes instead of vague teasers.",
-    "Design the first sentence to immediately debunk a widespread myth or present an arresting physical comparison.",
-    "Keep hooks under 15 words to maintain high initial retention (stayed_pct) before algorithm drops.",
-    "Avoid long explanatory preambles in the hook; state the counter-intuitive fact upfront."
-  ],
+  "summary": "1. Keep total video duration strictly between 20 and 26 seconds; longer standard shorts (>30s) collapse stayed rates down into the 20-30% range while sub-26s shorts average over 50%. 2. Direct-question titles paired with everyday physical benchmarks ('Could A T. rex Outrun Your Car?', 'How Many Cars Does One Apatosaurus Weigh?') consistently reach the top third in views (>1,400) and stayed rates (>52%). 3. The first sentence must state a bold, counter-intuitive physical visual ('pressed down like three small cars', 'probably couldn't run. Not even a jog') rather than vague mystery setups or meta-scientific narratives ('evidence that astronomers are investigating'). 4. Frame topics around tangible physical mechanics (speed, impact force, braking, giant dinosaurs) instead of abstract cellular chemistry or space discoveries, which routinely linger in the bottom third (<500 views). 5. Never use passive background exposition or soft openers ('Most James Webb images hold secrets', 'Fossilized bones can last millions of years')—state the disruption in the first 5 words.",
   "winning_hooks": [
     "The real T. rex probably couldn't run. Not even a jog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
     "How many family cars would it take to balance one Apatosaurus?",
-    "Old window glass isn't slowly flowing. It was made uneven."
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
   ],
   "avoid": [
-    "Starting hooks with filler words or vague setup phrases like 'You might not know this but...'",
-    "Using overly complex scientific jargon in the first sentence without an immediate physical anchor.",
-    "Titles that rely purely on generic capitalization or emojis without a compelling premise.",
-    "Topic categories like obscure space discoveries that fail to secure baseline algorithmic reach."
+    "Abstract science meta-commentary: 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...'",
+    "Weak vague hooks that delay the punchline: 'Most James Webb images hold secrets.' or 'Fossilized bones can last millions of years...'",
+    "Cellular/microscopic biochemistry topics without physical scale (e.g., ATP, blood cell counts, tiny turbines which fail to cross 700 views)",
+    "Videos with running times >30 seconds (consistently yield bottom-third swipe rates between 24% and 43%)",
+    "Declarative titles without high stakes or clear comparisons (e.g., 'Did Scientists Find Real Dinosaur Blood? 🩸' vs concrete comparison titles)"
   ],
-  "next_experiment": "Test two variations of a hook for a new physics short: Variation A states the myth directly ('Ice doesn't actually melt from pressure'), while Variation B uses a direct question ('Why does ice melt under your ice skates?'). Measure stayed_pct and averageViewPercentage to see which format holds the feed traffic longer."
+  "next_experiment": "A/B test hook structure on physics/dinosaur mechanics: Test a direct counter-intuitive fact with a tangible physical unit in the first 7 words (e.g., 'A falling bullet hits with the force of...') versus an immediate question hook addressing the viewer ('Could you survive a falling bullet?'), keeping video length capped at 22 seconds."
 }

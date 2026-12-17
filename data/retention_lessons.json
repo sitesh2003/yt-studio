@@ -1,23 +1,24 @@
 {
   "lessons": [
-    "Prioritize immediate, high-stakes curiosity over preamble: Videos with the highest retention (e.g., Greenland Shark, Kuiper Belt, Old Window Glass) use declarative, counter-intuitive statements as hooks rather than setting the scene.",
-    "Eliminate 'Pause and guess' prompts: These consistently correlate with drops in retention (e.g., Maple Syrup, 400 Degree Foil), suggesting viewers perceive them as a disruption to the flow rather than an invitation to engage.",
-    "Prioritize dynamic, high-energy biological or physical phenomena: Videos discussing active processes (e.g., Tuna vs Cod, ATP energy, T. rex movement) hold retention significantly better than those describing static states or passive definitions.",
-    "Avoid redundant explanations: The video 'You Don't Suck Drinks Up A Straw' shows a notable drop at 0.32 immediately following the repetition of a line from 0.19, confirming that repeating information causes viewers to leave.",
-    "Tighten the transition from the hook: The biggest audience loss across the dataset occurs between 0.08 and 0.15. If the hook line doesn't immediately evolve into a concrete, visualizable problem, the viewership baseline crashes.",
-    "Leverage the 'Myth-Busting' framework: Content that starts by identifying a common misconception (e.g., Old Window Glass, Woodpecker skulls, Tuna/Cod) retains viewers significantly better at both the start and end compared to general informational topics."
+    "Prioritize high-stakes or counter-intuitive hooks: Videos that start with an immediate, specific anomaly (like the Greenland Shark's longevity or ATP energy requirements) consistently maintain over 1.4-1.8 retention at the 10% mark.",
+    "Avoid meta-commentary or filler in the first 15%: Lines that define the scope of the video or repeat the premise (e.g., 'They look like similar fruits' or 'That's like lifting three grown adults') result in sharp drops exceeding 25%.",
+    "Keep explanations punchy and avoid multi-step logic early: The data shows that when a script explains a mechanism in long sentences (e.g., the 'pins and needles' or 'potatoes sprouting' explanations), retention drops significantly before the 30% mark.",
+    "Avoid 'Pause and guess' prompts: In the videos that used this technique, retention at the 50% mark was noticeably lower (averaging below 0.38) compared to videos that maintained a steady narrative flow.",
+    "Start with the specific subject rather than a general category: Hooks like 'A bluefin tuna and a cod...' (specific) perform significantly better at the start (vs_similar_start 0.57) than hooks that start with a general question or vague setup (e.g., 'Why do potatoes...').",
+    "Visual/Physical action beats conceptual description: Videos describing movement (turbines, spinning, physical breakage) retain viewers better than those describing abstract biology or chemistry, provided the description remains active."
   ],
   "worst_moment_types": [
-    "Pause-and-guess prompts",
-    "Redundant/Repeated lines",
-    "Slow, abstract explanations that lack visual connection",
-    "Transitions that drag on after the initial hook"
+    "Instructional pauses (e.g., 'Pause and guess... three, two, one')",
+    "Redundant or circular explanations (e.g., repeating that air presses on a drink twice in 15 seconds)",
+    "Slow-paced setup of definitions or background context before the actual scientific 'reveal'",
+    "Self-referential meta-talk about the video content itself",
+    "Long sentences that break down complex mechanisms into secondary clauses rather than simple, cause-and-effect steps"
   ],
   "best_hook_types": [
-    "Direct challenges to common beliefs or myths",
-    "High-contrast comparisons (e.g., 'Tuna vs Cod')",
-    "Astonishing scale or lifespan claims (e.g., 'Older than the US')",
-    "Simple, counter-intuitive physical contradictions"
+    "Immediate revelation of a paradox (e.g., 'This shark is older than the United States')",
+    "Startling quantitative facts (e.g., 'You use 40kg of this molecule every day')",
+    "Direct conflict-based hooks (e.g., 'Fresh pineapple is literally eating you back')",
+    "Challenging a common misconception with a simple, punchy sentence (e.g., 'A woodpecker's skull isn't a crash helmet')"
   ],
   "studied": "2026-12-17",
   "videos": 45
