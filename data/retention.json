@@ -623,21 +623,21 @@
   "tzljUTBCOUw": {
     "title": "Why Rain Doubles Your Braking Distance 🌧️",
     "hook_line": "On a wet road, your car can need at least twice as far to stop.",
-    "kept_at_10pct": 1.4667,
-    "kept_at_50pct": 0.7619,
-    "kept_at_end": 0.5095000000000001,
+    "kept_at_10pct": 1.4713999999999998,
+    "kept_at_50pct": 0.7667,
+    "kept_at_end": 0.5143,
     "vs_similar_start": 0.54,
     "vs_similar_end": 0.61,
     "biggest_drops": [
       {
-        "at": 0.14,
+        "at": 0.12,
         "lost": 0.152,
         "line": "Both of these cars brake at fifty kilometres an hour."
       },
       {
-        "at": 0.53,
-        "lost": 0.1,
-        "line": "Braking works by grip between the tyre and the road, and water gets in between and cuts that grip."
+        "at": 0.25,
+        "lost": 0.128,
+        "line": "One on a dry road, one on a wet road."
       }
     ],
     "countdown": false,

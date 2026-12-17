@@ -1,21 +1,23 @@
 {
   "lessons": [
-    "Lead with bold counter-intuitive claims or extreme scale stats rather than questions (e.g., 'older than the United States', 'use 40 kg of ATP' achieved 1.43–1.85 retention at 10%).",
-    "Never use explicit 'pause and guess' prompts or countdowns, as asking the viewer to pause causes immediate audience drop-offs (e.g., 15.2% lost on foil, 8.3% on maple syrup).",
-    "Avoid repeating the video title or opening with rhetorical question setups in line 1, which routinely trigger 30%+ drop-offs in the first 10-15% of the video (e.g., potato sprout title-hook dropped 31.9%).",
-    "Delay complex cellular or jargon-heavy terminology past the mid-point (e.g., 'ATP synthase in folded inner membrane' dropped 37.5% at second 14; 'intracellular gas spaces' dropped 30% at second 13).",
-    "Maintain high end-of-video retention (>50%) by delivering rapid, progressive visual/scientific facts rather than repeating introductory concepts (e.g., T. rex vision, Greenland Shark, and ATP scale videos held 0.84–0.92 vs. similar videos at the end)."
+    "Prioritize immediate, high-stakes curiosity over preamble: Videos with the highest retention (e.g., Greenland Shark, Kuiper Belt, Old Window Glass) use declarative, counter-intuitive statements as hooks rather than setting the scene.",
+    "Eliminate 'Pause and guess' prompts: These consistently correlate with drops in retention (e.g., Maple Syrup, 400 Degree Foil), suggesting viewers perceive them as a disruption to the flow rather than an invitation to engage.",
+    "Prioritize dynamic, high-energy biological or physical phenomena: Videos discussing active processes (e.g., Tuna vs Cod, ATP energy, T. rex movement) hold retention significantly better than those describing static states or passive definitions.",
+    "Avoid redundant explanations: The video 'You Don't Suck Drinks Up A Straw' shows a notable drop at 0.32 immediately following the repetition of a line from 0.19, confirming that repeating information causes viewers to leave.",
+    "Tighten the transition from the hook: The biggest audience loss across the dataset occurs between 0.08 and 0.15. If the hook line doesn't immediately evolve into a concrete, visualizable problem, the viewership baseline crashes.",
+    "Leverage the 'Myth-Busting' framework: Content that starts by identifying a common misconception (e.g., Old Window Glass, Woodpecker skulls, Tuna/Cod) retains viewers significantly better at both the start and end compared to general informational topics."
   ],
   "worst_moment_types": [
-    "Explicit interactive friction like 'Pause and guess...' or countdown prompts",
-    "Rhetorical/setup questions or re-stating the title as the first line of script",
-    "Early technical jargon dumps (e.g., cellular structures, biochemical names) before establishing clear stakes",
-    "Filler transitional lines that restate obvious visual facts ('They look like similar fruits')"
+    "Pause-and-guess prompts",
+    "Redundant/Repeated lines",
+    "Slow, abstract explanations that lack visual connection",
+    "Transitions that drag on after the initial hook"
   ],
   "best_hook_types": [
-    "Direct myth-busting statements that challenge everyday perception ('You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
-    "Extreme, shocking scale comparisons or historical markers ('This shark is older than the United States', 'You use 40 kg of ATP every day')",
-    "Counter-intuitive mechanical facts framed as absolute certainty ('On a wet road, your car can need at least twice as far to stop')"
+    "Direct challenges to common beliefs or myths",
+    "High-contrast comparisons (e.g., 'Tuna vs Cod')",
+    "Astonishing scale or lifespan claims (e.g., 'Older than the US')",
+    "Simple, counter-intuitive physical contradictions"
   ],
   "studied": "2026-12-17",
   "videos": 45
