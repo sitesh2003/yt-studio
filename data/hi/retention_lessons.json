@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Start with immersive, second-person roleplay ('Socho, tum...') or vivid mechanical analogies ('Turbine', 'Car') to keep 10-second retention well above 1.0.",
-    "Avoid launching into dates/years or complex scientific jargon (e.g., '1997 computer model', 'histone proteins', 'van der Waals force') in the first 15 seconds, as these trigger 30-40% drop-offs.",
-    "Translate raw numbers into relatable human scale early on (e.g., 'raising 3 people with one arm' retained viewers up to 68% above similar videos, whereas '30 trillion cells' lost 37% immediately).",
-    "Maintain momentum by framing the core mystery around the viewer's survival or direct perception ('How would you survive?', 'Could it see you?').",
-    "Effect of countdowns: not enough data (the countdown parameter is False for all videos in the dataset)."
+    "Place the viewer directly inside a second-person scenario ('सोचो, तुम...') or present a surprising physical comparison to maximize initial rewatches and retention (e.g., T. rex arms hit 1.1133 at 10% and 0.2141 at end; Turbine hit 1.0826 at 10% and 0.1651 at end).",
+    "Avoid front-loading dense explanatory text or technical lists in the first 10 seconds; videos that dump the entire explanation immediately experience 30% to 40% viewer drop-offs by 10% elapsed time (e.g., Woodpecker lost 40.3% at 9%, DNA lost 39.0% at 14%).",
+    "Myth-busting pop-culture tropes (e.g., T. rex running speed, standing still to hide, woodpecker shock absorption) consistently outperforms abstract biology topics in overall end retention and performance relative to benchmark.",
+    "Keep hooks under a few sharp, provocative words; wall-of-text hooks (like the Gecko and Hot Pan videos) suffer severe early drop-offs (kept_at_10pct as low as 0.8662).",
+    "Countdowns were not present in any analyzed video (all show countdown: False), so there is not enough data to evaluate countdown structures."
   ],
   "worst_moment_types": [
-    "Introducing academic citations or dates early in the explanation ('उन्नीस सौ सत्तानवे में...')",
-    "Dense biological or technical terminology dumps without visual buildup ('histone proteins', 'base pairs', 'van der Waals force')",
-    "Abstract numerical counting exercises ('अपनी तीस लाख करोड़ इंसानी कोशिकाएँ गिनिए...')"
+    "Immediate technical explanation dumps in the first 15% without a curiosity gap (causing 30-40% drop).",
+    "Overly wordy hook lines that read like paragraph summaries instead of punchy setups.",
+    "Mid-video shifts into dense biological/chemical mechanism descriptions (e.g., ATP synthase/histone details where viewer loss spikes)."
   ],
   "best_hook_types": [
-    "Imaginative second-person scenarios ('सोचो, तुम...')",
-    "Surprising mechanical/physical analogies ('आपकी कोशिकाओं के अंदर एक turbine...')",
-    "Direct counter-intuitive statements backed by strong visual contrast ('T. rex के ये छोटे हाथ... 200 किलो उठा सकता था')"
+    "Direct second-person framing ('सोचो, तुम...', 'आपके अंदर...') connecting the topic to the viewer's body or situation.",
+    "Counter-intuitive scale/power comparisons (e.g., comparing T. rex arm strength to lifting 3 grown men, or mitochondria to spinning turbines).",
+    "Challenging iconic movie/pop science myths with an immediate high-stakes question."
   ],
   "studied": "2026-12-17",
   "videos": 19
