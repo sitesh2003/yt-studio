@@ -1,23 +1,22 @@
 {
   "lessons": [
-    "State a bold, surprising, or counter-intuitive fact immediately in the hook—top performing hooks ('older than the US', '40 kg of a molecule daily', 'don't suck drinks up a straw') reached 1.30–1.85x retention at 10%.",
-    "Never repeat the video title or restate the question in the first line; verbatim repetitions caused massive drops of over 30% immediately ('Why do potatoes sprout shoots...', 'Garlic usually doesn't make you cry...').",
-    "Avoid starting explanations with background backstory, methodology, or filler setup ('When maple trees wake up...', 'Scientists filmed three kinds of woodpecker...'); viewers leave when information delivery is delayed.",
-    "Do not drop heavy technical jargon or formal names early in the script ('It's called ATP synthase...'), which caused the single largest drop in the dataset (-37.5%).",
-    "Eliminate explicit pauses or interactive prompts ('Pause and guess... three, two, one'), as retention drops sharply during mid-video interruptions."
+    "Lead with bold counter-intuitive claims or extreme scale stats rather than questions (e.g., 'older than the United States', 'use 40 kg of ATP' achieved 1.43–1.85 retention at 10%).",
+    "Never use explicit 'pause and guess' prompts or countdowns, as asking the viewer to pause causes immediate audience drop-offs (e.g., 15.2% lost on foil, 8.3% on maple syrup).",
+    "Avoid repeating the video title or opening with rhetorical question setups in line 1, which routinely trigger 30%+ drop-offs in the first 10-15% of the video (e.g., potato sprout title-hook dropped 31.9%).",
+    "Delay complex cellular or jargon-heavy terminology past the mid-point (e.g., 'ATP synthase in folded inner membrane' dropped 37.5% at second 14; 'intracellular gas spaces' dropped 30% at second 13).",
+    "Maintain high end-of-video retention (>50%) by delivering rapid, progressive visual/scientific facts rather than repeating introductory concepts (e.g., T. rex vision, Greenland Shark, and ATP scale videos held 0.84–0.92 vs. similar videos at the end)."
   ],
   "worst_moment_types": [
-    "Title/hook re-statements and rhetorical restatements of the premise",
-    "Slow background setup and research methodology explanations before giving the answer",
-    "Generic filler or stating the obvious ('They look like similar fruits', 'They are not just there to look cool')",
-    "Early technical jargon/naming drops",
-    "Artificial pauses and 'pause and guess' countdown prompts"
+    "Explicit interactive friction like 'Pause and guess...' or countdown prompts",
+    "Rhetorical/setup questions or re-stating the title as the first line of script",
+    "Early technical jargon dumps (e.g., cellular structures, biochemical names) before establishing clear stakes",
+    "Filler transitional lines that restate obvious visual facts ('They look like similar fruits')"
   ],
   "best_hook_types": [
-    "Extreme numerical or historical contrast ('older than the United States', '40 kg of this molecule every day')",
-    "Direct myth-busting / counter-intuitive statements ('Old window glass isn't slowly flowing', 'You don't suck drinks up a straw')",
-    "Surprising visual/physical comparisons ('Tuna meat is red meat while cod is pure white')"
+    "Direct myth-busting statements that challenge everyday perception ('You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
+    "Extreme, shocking scale comparisons or historical markers ('This shark is older than the United States', 'You use 40 kg of ATP every day')",
+    "Counter-intuitive mechanical facts framed as absolute certainty ('On a wet road, your car can need at least twice as far to stop')"
   ],
-  "studied": "2026-12-16",
-  "videos": 44
+  "studied": "2026-12-17",
+  "videos": 45
 }

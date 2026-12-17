@@ -1,18 +1,16 @@
 {
-  "summary": "1. Open in under 10 words with a concrete physical contradiction or extreme metric rather than background context. 2. Anchor all abstract concepts to everyday visceral reference points like cars, body weight, or speed rather than academic trivia. 3. Frame titles as high-stakes mechanical questions ('Could X do Y?') or direct physical paradoxes rather than observational statements. 4. Cut all narrative scene-setting ('Pluto seemed like...', 'Fossilized bones can last...') that delays the core payoff past the first 2 seconds. 5. Target a runtime between 15 and 20 seconds, as longer explanatory Shorts (30s+) drop stayed rates below 45% regardless of topic.",
+  "summary": "1. High stayed-rate (>56%) videos feature titles formatted as direct, vivid comparisons or 'Why' questions ending with a single emoji, whereas low stayed-rate (<38%) titles use passive phrases or long descriptive setups.\n2. Winning opening sentences establish immediate physical contrast or concrete scale (e.g., comparing dinosaurs to family cars or everyday driving speeds) within the first 10 words.\n3. Dinosaurs (T. rex, Apatosaurus) and practical physics/driving mechanics consistently hit top-tier view counts and retention, whereas abstract biology/space topics suffer heavy swipe-away rates.\n4. Low-retention hooks rely on flat declarative facts ('Your blood is never blue', 'Most James Webb images hold secrets') that lack sensory stakes or immediate visual contrast.\n5. Optimal duration for maximum retention and view velocity sits tightly between 15 and 21 seconds with a hook under 15 words.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "The real T. rex probably couldn't run. Not even a jog."
+    "High-Scale Visual Comparison: 'How many family cars would it take to balance one [Subject]?'",
+    "Immediate Action/Consequence: 'Drive twice as fast, and your car needs four times as far to stop.'",
+    "Counter-Intuitive Physical Fact with Daily Action: 'Even sitting perfectly still, your cells burn through forty kilograms of ATP a day.'",
+    "Relatable Misconception Debunk: 'A car that folds up in a crash keeps you safer than one that doesn't.'"
   ],
   "avoid": [
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Most James Webb images hold secrets.",
-    "Your car swerves off the highway right toward a steel guardrail.",
-    "Your frozen pond is secretly keeping fish alive."
+    "Short, flat statements lacking visual stakes (e.g., 'Your blood is never blue').",
+    "Vague, generic curiosity teasers without concrete entities (e.g., 'Most James Webb images hold secrets').",
+    "Long scenario setups that take more than 15 words to hit the punchline (e.g., 'Your car swerves off the highway right toward a steel guardrail').",
+    "Complex biological jargon without everyday real-world anchors."
   ],
-  "next_experiment": "A/B test the opening second of a crash-physics topic: Version A uses an instant counter-intuitive statement ('A car that crumples in a crash keeps you twice as safe as a rigid steel tank'), while Version B uses a scenario hook ('You are driving 60 miles per hour directly toward a concrete wall'). Measure the difference in 3-second stayed_pct across 1,500 test impressions."
+  "next_experiment": "Test framing the exact same topic using 'Concrete Relatable Unit' hook vs 'Flat Fact' hook (e.g., Title: 'How Heavy Is A T. rex Arm? 🦖' | Hook A: 'A T. rex could biceps-curl two adult motorcycles in one arm.' vs Hook B: 'T. rex arms were actually very strong.')."
 }
