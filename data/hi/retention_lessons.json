@@ -1,17 +1,20 @@
 {
   "lessons": [
-    "Hook lines that drop viewers instantly (e.g., woodpecker and gecko videos with ~0.87-0.90 start retention) should avoid dense scientific lists or meta-explanations right at 0.0s; direct visual scenarios yield better starts.",
-    "Videos with high final retention (e.g., ATP synthase at 0.165 and T. rex hands at 0.214) outperform category benchmarks (0.74 and 0.68 vs 0.5 typical) because they pair micro-scale biological visualization with relatable macroscopic comparisons early on.",
-    "Mid-video drop-offs heavily concentrate around timestamps 0.10 to 0.33 where technical definitions and historical computer models are introduced (e.g., Apatosaurus tail model history), indicating pacing stalls when pivoting from the hook to methodology.",
-    "Not enough data to confirm whether countdown structures influence retention since all analyzed videos have 'countdown': false."
+    "Start with immersive, second-person roleplay ('Socho, tum...') or vivid mechanical analogies ('Turbine', 'Car') to keep 10-second retention well above 1.0.",
+    "Avoid launching into dates/years or complex scientific jargon (e.g., '1997 computer model', 'histone proteins', 'van der Waals force') in the first 15 seconds, as these trigger 30-40% drop-offs.",
+    "Translate raw numbers into relatable human scale early on (e.g., 'raising 3 people with one arm' retained viewers up to 68% above similar videos, whereas '30 trillion cells' lost 37% immediately).",
+    "Maintain momentum by framing the core mystery around the viewer's survival or direct perception ('How would you survive?', 'Could it see you?').",
+    "Effect of countdowns: not enough data (the countdown parameter is False for all videos in the dataset)."
   ],
   "worst_moment_types": [
-    "Introducing dry historical citations or outdated scientific computer models mid-script (around 0.12-0.25)",
-    "Dense anatomical lists and nomenclature (e.g., histone proteins, base pairs, bone-by-bone muscle mechanics) introduced too early before the conceptual payoff"
+    "Introducing academic citations or dates early in the explanation ('उन्नीस सौ सत्तानवे में...')",
+    "Dense biological or technical terminology dumps without visual buildup ('histone proteins', 'base pairs', 'van der Waals force')",
+    "Abstract numerical counting exercises ('अपनी तीस लाख करोड़ इंसानी कोशिकाएँ गिनिए...')"
   ],
   "best_hook_types": [
-    "Immersive hypothetical scenarios placing the viewer directly in the subject's perspective (e.g., 'सोचो, तुम एक baby tyrannosaur हो...' or 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...')",
-    "Counter-intuitive physical phenomena framed with direct size/weight scaling (e.g., T. rex weight compared to 6 cars)"
+    "Imaginative second-person scenarios ('सोचो, तुम...')",
+    "Surprising mechanical/physical analogies ('आपकी कोशिकाओं के अंदर एक turbine...')",
+    "Direct counter-intuitive statements backed by strong visual contrast ('T. rex के ये छोटे हाथ... 200 किलो उठा सकता था')"
   ],
   "studied": "2026-12-17",
   "videos": 19

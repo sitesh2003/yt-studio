@@ -1,15 +1,22 @@
 {
-  "summary": "1. High-performing Shorts (1,300+ views, >65% stayed_pct) pair extreme concepts (dinosaurs, car crashes) with everyday relatable scale markers like cars and rain. 2. Winning titles use concise Devanagari question/curiosity frames with relevant emojis (🚗, 🦖, 🦕), whereas failing videos used English titles or abstract academic jargon (ATP, DNA, nucleus). 3. Top hooks immediately present a counter-intuitive statement or direct second-person address ('तुम/तुम्हारी') within the first sentence. 4. Micro-cellular biology topics consistently stalled in the bottom third (<300 views, <40% stayed_pct) due to lack of visual framing and human stakes. 5. Optimal video duration for retention and stayed reach on this channel centers tightly around 14 to 17 seconds.",
+  "summary": [
+    "Prioritize 'Physics-Defying' or 'Common Misconception' themes over abstract biological processes.",
+    "Use conversational, comparative hooks that immediately contrast a common belief with a surprising reality.",
+    "Keep titles under 60 characters and format them as direct questions or intriguing statements.",
+    "Eliminate academic/scientific jargon in the first three seconds to keep 'stayed_pct' above 65%.",
+    "Ensure the hook creates a 'knowledge gap' (e.g., 'X does not do Y; here is why it actually happens')."
+  ],
   "winning_hooks": [
-    "Scale comparisons using everyday objects ('3 छोटी cars', 'आपकी car से तेज़', 'छोटे कुत्ते जितने')",
-    "Immediate counter-intuitive facts in sentence one ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है')",
-    "Direct viewer hypothetical scenarios ('सोचो, तुम T. rex के सामने بالکل खड़े रह जाओ...')"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Abstract cellular/biochemical topics without visual anchors (DNA, ATP, Nucleus, Turbine)",
-    "Full or hybrid English titles on a Hindi-speaking audience channel",
-    "Listicle or meta titles like '6 रोज़मर्रा की बातें' or '3D में'",
-    "Vague hooks that fail to establish the core tension in under 3 seconds ('एक चोट, दर्द के दो संदेश')"
+    "Abstract scientific titles like 'आपके अंदर की घूमती मोटर ऊर्जा कैसे बनाती है'.",
+    "Slow, descriptive starts that don't address the viewer's immediate curiosity.",
+    "Long, complex biology topics that lack a physical or relatable hook.",
+    "Passive statements that fail to challenge common intuition."
   ],
-  "next_experiment": "A/B test a dinosaur scale topic: Title A as a curiosity question ('क्या T. rex का दिमाग़ आपकी Car की चाबी जितना छोटा था? 🦖') vs. Title B as a counter-intuitive statement ('T. rex का दिमाग़ आपकी Car की चाबी से भी छोटा था 🦖'), keeping the 15-second visual script identical to evaluate stayed_pct impact."
+  "next_experiment": "A/B test the same 'misconception' topic using two formats: 1) A direct challenge ('X is not true') vs 2) An inciting incident/question ('How does X actually work if Y is a lie?')."
 }
