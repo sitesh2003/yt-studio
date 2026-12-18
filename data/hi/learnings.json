@@ -1,15 +1,22 @@
 {
-  "summary": "1. Prioritize tangible macro topics (Dinosaurs, Car mechanics, everyday physical forces) over microscopic cell biology/ATP topics which consistently stall below 300 views.\n2. Craft titles as punchy Hindi/Hinglish questions featuring high-stakes comparisons or physical objects (e.g., Car vs T. rex bite) accompanied by relevant emojis.\n3. Open hooks with vivid, human-scale mental imagery (e.g., 'Socho, tumhare daanton par 3 choti cars...') or bold counter-intuitive facts instead of dry educational definitions.\n4. Keep scripts short and fast-paced (10-17 seconds target duration) to maximize rewatches and maintain high completion rates.\n5. Eliminate long English descriptive titles and multi-item listicles which fail to trigger initial swipe-stay (stayed_pct drops below 40%).",
+  "summary": [
+    "Prioritize counter-intuitive 'myth-busting' topics that directly contradict common knowledge in the first 3 seconds.",
+    "Use titles that frame the topic as a question or a shocking revelation to drive curiosity-based clicks.",
+    "Ensure the hook explicitly states the 'why' or the reality-check immediately, avoiding long setups or background context.",
+    "Maintain a tight, fast-paced opening where the first sentence resolves the ambiguity created by the title.",
+    "Focus on high-stakes, relatable physical phenomena (cars, animals, bodily functions) rather than abstract or microscopic biological concepts."
+  ],
   "winning_hooks": [
-    "Vivid scale comparisons starting with 'Socho...' (e.g., imagining 3 cars stacked on teeth for bite force).",
-    "Immediate counter-intuitive facts tied to personal safety or objects (e.g., 'Jo car crash mein pichak jaati hai, wo tumhein zyada bachati hai').",
-    "Direct action-oriented curiosity questions comparing real-world elements (e.g., sound barrier tail snaps, wet road stopping distance)."
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Abstract microscopic biology topics (ATP molecular turbines, DNA length, red blood cell counts).",
-    "Purely English titling and long descriptive topic names ('3 strange everyday objects...', 'Why your smoke detector is...').",
-    "Flat informative statements without sensory or comparative anchors ('Ek nanhe nucleus mein 2 meter DNA hai').",
-    "Longer script formats (>40 seconds) that drop view percentage and lead to low retention."
+    "Vague or academic statements about cellular processes (like '2 meters of DNA' or 'ATP molecules') that lack immediate physical stakes.",
+    "Hooks that start with 'Imagine' or 'Think about' without a concrete, visualizable scenario.",
+    "Long, multi-sentence introductions that don't reveal the twist or the 'why' until halfway through the video.",
+    "Overly scientific or technical titles that don't relate to everyday life experiences."
   ],
-  "next_experiment": "A/B test a single concept (e.g., 'Human bone strength') using two different hooks: Hook A starting with abstract science ('Insaan ki haddi steel jitni majboot hoti hai') vs Hook B using human-scale comparative visual ('Socho, ek chota insani pair 1 ton heavy car ka wazan kaise utha leta hai?'). Measure difference in stayed_pct and view velocity over 48 hours."
+  "next_experiment": "Compare two variations of the same topic: one starting with a direct, jarring contradiction (e.g., 'Stop doing X...') versus one starting with a question, to measure which results in higher stayed_pct."
 }

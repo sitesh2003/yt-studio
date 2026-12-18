@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Start with high-stakes counter-intuitive questions or physical impossibilities (e.g., T. rex speed, car crashes, gecko feet), as hooks achieving 1.0+ retention at 10% correlate with strong visual scale or surprising mechanics.",
-    "Avoid redundant restatements early in the script; videos that suffer sharp audience drops in the first 10-20% (like the mosquito and woodpecker videos losing 30-40%) often over-explain basic premises instead of immediately delivering hard data.",
-    "Keep explanations dense and fast-paced around the 30% to 50% mark, as slow transitions or drawn-out conceptual descriptions consistently trigger the secondary drop-off points.",
-    "Structure scripts to maintain strong relative performance against benchmarks (aiming for >0.35 vs_similar_start and >0.50 vs_similar_end), traits demonstrated by top performers like the ATP synthase and mantis shrimp videos which use tightly coupled micro-facts."
+    "Prioritize immediate, high-stakes scenarios: videos that start with direct, provocative questions like 'Can a T. rex outrun your car?' hold 30-40% better against similar content than those starting with abstract descriptions.",
+    "Eliminate repetitive exposition: drops are largest (up to 40%) when the script restates the premise or repeats long, complex sentences immediately after the hook.",
+    "Minimize technical jargon density: high-retention videos use simple, relatable units (e.g., 'number of cars' instead of complex physical measurements) early on to maintain momentum.",
+    "Favor active, visual descriptions over passive explanations: descriptions of 'how' something moves or happens (e.g., turbines spinning, muscles flexing) perform significantly better than definitions of 'what' something is.",
+    "Avoid slow, multi-sentence setups before the 'meat': the evidence shows a consistent cliff at the 10-15% mark when the script takes too long to get past the initial setup.",
+    "Ensure the 'so what?' is clear: videos that frame the scientific concept within a personal or relatable context (e.g., 'you as a baby T. rex') keep more viewers until the end compared to purely academic explanations."
   ],
   "worst_moment_types": [
-    "Over-explaining simple concepts after the hook",
-    "Repeated phrasing or redundant transitions",
-    "Mid-video slowdowns in pacing where narrative momentum pauses"
+    "Recapping or repeating the premise immediately after the hook",
+    "Transitioning into complex definitions or physics laws (e.g., 'Newton's second law') without an immediate concrete example",
+    "Long, wordy segments that explain 'why' before the audience is fully engaged with the 'what'",
+    "The 10-20% mark where the initial curiosity gap has been stated but the payoff hasn't yet arrived"
   ],
   "best_hook_types": [
-    "Direct physical comparison to everyday objects (cars, weights)",
-    "Challenging deeply held assumptions with immediate scientific numbers",
-    "Action-driven micro-scenarios ('Imagine you are a baby T. rex')"
+    "Direct comparisons between animals/objects and common human experiences (e.g., cars, teeth, weight in tons)",
+    "Contrarian hooks that challenge a common myth (e.g., 'Woodpecker skull is not a shock absorber')",
+    "Immediate visualization of a dynamic action (e.g., 'You are a baby T. rex...')"
   ],
   "studied": "2026-12-18",
   "videos": 20
