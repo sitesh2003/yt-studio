@@ -1,24 +1,16 @@
 {
-  "summary": [
-    "Start every hook with a specific, counter-intuitive statement that immediately negates a common belief (e.g., 'X is not Y').",
-    "Titles must pose a direct question or state a debunking claim that creates a 'knowledge gap' the viewer feels compelled to fill.",
-    "Prioritize topics featuring 'Physical Comparison'—using relatable objects like cars, dogs, or kitchen tools to explain scientific phenomena.",
-    "Eliminate fluff and preamble; ensure the very first word of the video is the subject of the debunk (e.g., 'That,' 'Your,' 'Chilli,' 'A').",
-    "Keep total duration under 25 seconds for maximum impact; once the core fact is delivered, avoid post-conclusion filler to maintain high retention."
-  ],
+  "summary": "1. High-stayed hooks (>55% stayed) deliver a single counter-intuitive visual or concrete mechanical comparison within the first 10 words, avoiding setup background entirely. 2. Top titles use punchy, single-subject questions or direct statements under 8 words paired with a single relevant emoji (e.g., 'Could A T. rex Outrun Your Car? 🦖'). 3. Physics of motion, car dynamics, and megafauna scale comparisons dramatically outperform abstract biology, astronomy news, and microscopic cell processes. 4. Low-stayed videos (<35% stayed) fail because hooks start with multi-clause context or setup sentences like 'Fossilized bones can last millions of years...'. 5. Optimal video duration for audience retention and algorithm reach sits tightly between 15 and 21 seconds with no trailing explanations.",
   "winning_hooks": [
-    "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
+    "State an immediate extreme comparison in sentence one: 'How many family cars would it take to balance one Apatosaurus?'",
+    "Use direct paradoxes about everyday objects: 'A car that folds up in a crash keeps you safer than one that doesn't.'",
+    "Shatter a common belief instantly without warm-up: 'The real T. rex probably couldn't run. Not even a jog.'",
+    "Quantify abstract concepts with physical weight: 'Even resting, you use about forty kilograms of a molecule called ATP every day.'"
   ],
   "avoid": [
-    "Vague introductions like 'Most images hold secrets' or long-winded context setting.",
-    "Topics that require complex scientific definitions before reaching the 'why' (e.g., ATP/biological molecular explanations).",
-    "Using placeholders like 'weekly' or lists in titles, which confuse the feed algorithm.",
-    "Static, lecture-style hooks that lack a physical, visualizable object.",
-    "Videos exceeding 30 seconds that fail to provide a clear, singular 'Aha!' moment."
+    "Background setup clauses that start with background info ('Pluto seemed like our solar system's edge...', 'Fossilized bones can last...').",
+    "Long, wordy title descriptions that read like textbook chapters ('Why Backyards Ponds Do Not Freeze Solid When It Is -15 °C Outside').",
+    "Abstract cellular biology topics lacking clear real-world visual scale ('How Geckos Walk Up Glass', 'Most Of Your Cells Are Red Blood Cells').",
+    "Multi-topic compilation Shorts or listicles ('6 Everyday Things Everyone Gets Wrong')."
   ],
-  "next_experiment": "A/B Test: Create two versions of the same scientific debunk. Version A uses a 'Question' title, while Version B uses a 'Negative Claim' title (e.g., 'Can a lizard walk on water?' vs 'Lizards don't actually walk on water'). Compare the stayed_pct to see which phrasing captures the feed's interest more effectively."
+  "next_experiment": "A/B test the same topic ('Why Rain Doubles Braking Distance') using two different hook structures: Version A opens with an immediate quantitative statement ('On a wet road, your car needs twice as far to stop.'), while Version B opens with a direct question ('Why does a light drizzle double your stopping distance?'), keeping video length identical at 18 seconds."
 }

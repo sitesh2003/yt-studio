@@ -1,19 +1,21 @@
 {
   "lessons": [
-    "Avoid meta-announcements and slow pacing in the second drop window (around 25-35%); lines that introduce filler concepts instead of immediate mechanics cause secondary drop-offs.",
-    "Do not use explicit countdowns or pause-and-guess prompts ('three, two, one') unless paired with high-retention topics; videos with countdowns often show steeper mid-video declines.",
-    "Lead with high-stakes physiological or existential paradoxes (e.g., Greenland sharks, ATP turnover, or extreme deep-time physics) to secure top-tier 10% retention above 1.3.",
-    "Keep hook lines direct and concrete rather than vague or poetic; abstract or overly brief hooks ('The real T.') underperform in vs_similar_start metrics."
+    "Never repeat the title or hook line verbatim in the first 10 seconds, as verbatim repetition causes massive immediate drop-offs (e.g., Garlic and Potato videos lost >30% on repeated text).",
+    "Lead with astonishing scale comparisons or myth-busting statements to achieve rewatches above 1.3x (e.g., 'older than the United States' reached 1.85x retention at 10%).",
+    "Avoid interactive delays like 'Pause and guess' or countdowns, which consistently trigger drop spikes mid-video.",
+    "Deliver the core scientific mechanism immediately rather than setting up background methodology like studies or counting steps (e.g., 'In one study, volunteers wore nylon sleeves' lost 27.9%).",
+    "Keep high pacing past 50% retention; top-performing videos maintain high vs_similar_end (0.80+) by sustaining rapid-fire facts through the conclusion."
   ],
   "worst_moment_types": [
-    "Slow explanations of general circulation or background context instead of immediate mechanical answers",
-    "Meta-commentary, pauses, and interactive prompts ('Pause and guess', countdowns)",
-    "Redundant restatements of the premise within the first third of the video"
+    "Verbatim repetition of the video title or hook line right after starting",
+    "Interactive pauses, guess prompts, and countdown timers ('Pause and guess...')",
+    "Methodology over-explanation (e.g., detailing study setups, volunteers, or cell counts)",
+    "Slow definition building before delivering the core payoff or explanation"
   ],
   "best_hook_types": [
-    "Immediate, counterintuitive biological or physical impossibilities (e.g., sharks older than the US, turbines spinning inside cells)",
-    "High-impact bodily mechanics and chemical defense secrets (e.g., why eyes leak, why fresh pineapples eat you back)",
-    "Surprising scalar contrasts (e.g., 40kg of ATP daily, microscopic mechanics scaling to massive forces)"
+    "Extreme scale comparisons or shocking numerical stats ('older than the United States', '40 kg of ATP')",
+    "Direct myth-busting or challenging common assumptions ('Old window glass isn't slowly flowing')",
+    "High-stakes scenario hooks combined with immediate scientific curiosity ('Pluto seemed like our solar system's edge...')"
   ],
   "studied": "2026-12-18",
   "videos": 46
