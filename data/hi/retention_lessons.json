@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Prioritize immediate, high-stakes scenarios: videos that start with direct, provocative questions like 'Can a T. rex outrun your car?' hold 30-40% better against similar content than those starting with abstract descriptions.",
-    "Eliminate repetitive exposition: drops are largest (up to 40%) when the script restates the premise or repeats long, complex sentences immediately after the hook.",
-    "Minimize technical jargon density: high-retention videos use simple, relatable units (e.g., 'number of cars' instead of complex physical measurements) early on to maintain momentum.",
-    "Favor active, visual descriptions over passive explanations: descriptions of 'how' something moves or happens (e.g., turbines spinning, muscles flexing) perform significantly better than definitions of 'what' something is.",
-    "Avoid slow, multi-sentence setups before the 'meat': the evidence shows a consistent cliff at the 10-15% mark when the script takes too long to get past the initial setup.",
-    "Ensure the 'so what?' is clear: videos that frame the scientific concept within a personal or relatable context (e.g., 'you as a baby T. rex') keep more viewers until the end compared to purely academic explanations."
+    "Second-person roleplay ('सोचो, तुम...') and mechanical action hooks hold early audiences best, driving kept_at_10pct above 1.04-1.11 and vs_similar_start to 0.30-0.40.",
+    "Do not cite experiment protocols, dates, or research apparatus at the 8-15% mark; introducing study details ('उन्नीस सौ सत्तानवे में...', 'रिसर्च में लोगों ने 6 घंटे nylon पहना...', 'high-speed camera से film किया') causes the channel's steepest dropoffs, losing 31% to 40% of viewers in a single beat.",
+    "Negative debunking hooks ('X is not Y' / 'न suction, न गोंद') produce the lowest initial holds (kept_at_10pct dropped below 0.90 for Woodpecker and Gecko, the only videos below 1.0).",
+    "Biomechanical force and power topics (T. rex arm lift force, ATP turbine rotation, Mantis shrimp cavitation punch) hold far better till the end (vs_similar_end 0.57-0.74) than household/everyday physics like straws, wet brakes, or hot pans (vs_similar_end 0.10-0.21).",
+    "There is not enough data to evaluate the impact of countdowns, as 'countdown' was false across all 20 videos."
   ],
   "worst_moment_types": [
-    "Recapping or repeating the premise immediately after the hook",
-    "Transitioning into complex definitions or physics laws (e.g., 'Newton's second law') without an immediate concrete example",
-    "Long, wordy segments that explain 'why' before the audience is fully engaged with the 'what'",
-    "The 10-20% mark where the initial curiosity gap has been stated but the payoff hasn't yet arrived"
+    "Immediate methodological explanations right after the hook (citing research years, computer models, nylon sleeve tests, or camera setups between 8% and 18% of the video).",
+    "Abstract cellular scaling and biochemical trivia without dynamic action (e.g., DNA histone spooling, counting 30 trillion blood cells).",
+    "Dry negative framing in opening lines ('खोपड़ी shock absorber नहीं है', 'न suction cup, न गोंद')."
   ],
   "best_hook_types": [
-    "Direct comparisons between animals/objects and common human experiences (e.g., cars, teeth, weight in tons)",
-    "Contrarian hooks that challenge a common myth (e.g., 'Woodpecker skull is not a shock absorber')",
-    "Immediate visualization of a dynamic action (e.g., 'You are a baby T. rex...')"
+    "Second-person immersive scenarios ('सोचो, तुम T. rex के सामने...', 'सोचो, तुम एक baby tyrannosaur हो...').",
+    "Action-driven mechanical metaphors with punchy numbers ('ये झींगा एक ही मुक्के में दो बार मारता है', 'कोशिकाओं के अंदर एक turbine हर सेकंड सौ बार घूम रहा है').",
+    "Extreme physical capability comparisons ('T. rex के छोटे हाथ हर एक 200 किलो उठा सकते थे')."
   ],
   "studied": "2026-12-18",
   "videos": 20

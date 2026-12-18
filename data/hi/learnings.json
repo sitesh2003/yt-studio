@@ -1,22 +1,16 @@
 {
-  "summary": [
-    "Prioritize counter-intuitive 'myth-busting' topics that directly contradict common knowledge in the first 3 seconds.",
-    "Use titles that frame the topic as a question or a shocking revelation to drive curiosity-based clicks.",
-    "Ensure the hook explicitly states the 'why' or the reality-check immediately, avoiding long setups or background context.",
-    "Maintain a tight, fast-paced opening where the first sentence resolves the ambiguity created by the title.",
-    "Focus on high-stakes, relatable physical phenomena (cars, animals, bodily functions) rather than abstract or microscopic biological concepts."
-  ],
+  "summary": "1. Pair scientific or dinosaur concepts directly with tangible everyday objects like 'Car', 'Bite', or 'Rain' instead of abstract biology terms like 'ATP', 'DNA', or 'Nucleus'.\n2. Use a concise Hindi question in the title featuring a clear subject, real-world comparison, and a single emoji (e.g., 'क्या T. rex आपकी Car से तेज़...? 🦖').\n3. Structure the hook's first sentence with an immediate visual scenario ('सोचो...') or a sharp counter-intuitive statement ('जो car crash में पिचक जाती है...') rather than setup facts.\n4. Maintain tight video scope focused on a single 10–16 second core concept; long videos (40s+) and multi-topic compilations heavily drop both stay rate and total reach.\n5. Eliminate dry textbook premises and purely English titles, which consistently collapse stayed_pct to 25–38% and stall view counts below 100.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "Visual physical scaling: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...' (67.6% stayed)",
+    "Direct counter-intuitive facts: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (66.5% stayed)",
+    "Direct comparative questions with real objects: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (68.6% stayed)",
+    "Relatable immediate danger/safety scenarios: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।' (67.2% stayed)"
   ],
   "avoid": [
-    "Vague or academic statements about cellular processes (like '2 meters of DNA' or 'ATP molecules') that lack immediate physical stakes.",
-    "Hooks that start with 'Imagine' or 'Think about' without a concrete, visualizable scenario.",
-    "Long, multi-sentence introductions that don't reveal the twist or the 'why' until halfway through the video.",
-    "Overly scientific or technical titles that don't relate to everyday life experiences."
+    "Abstract cellular / biochemical terms: 'ATP', 'Nucleus', 'DNA', 'Turbine in cells' (stalls at <300 views, 25-38% stayed)",
+    "Purely English titling or Roman script hooks: 'Why Your Smoke Detector Is Radioactive' (stalls at <75 views)",
+    "Long preamble/multi-topic summaries: '6 रोज़मर्रा की बातें, जो लगभग सब गलत समझते हैं' (stalls at 8 views)",
+    "Generic passive observations without a visceral visual: 'एक चोट, दर्द के दो संदेश' or 'आपका ख़ून कभी नीला नहीं होता'"
   ],
-  "next_experiment": "Compare two variations of the same topic: one starting with a direct, jarring contradiction (e.g., 'Stop doing X...') versus one starting with a question, to measure which results in higher stayed_pct."
+  "next_experiment": "A/B test a single cellular biology fact by reframing it from abstract science ('आप रोज़ 40 kg ATP खर्च करते हैं') to a visceral everyday object visual hook ('सोचो, आपका शरीर रोज़ एक भारी कार जितने वजन का ईंधन जला देता है') using identical visuals to measure if stayed_pct crosses the 60% threshold."
 }
