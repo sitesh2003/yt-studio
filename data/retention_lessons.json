@@ -1,25 +1,23 @@
 {
   "lessons": [
-    "Prioritize high-stakes or counter-intuitive hooks: Videos that start with an immediate, specific anomaly (like the Greenland Shark's longevity or ATP energy requirements) consistently maintain over 1.4-1.8 retention at the 10% mark.",
-    "Avoid meta-commentary or filler in the first 15%: Lines that define the scope of the video or repeat the premise (e.g., 'They look like similar fruits' or 'That's like lifting three grown adults') result in sharp drops exceeding 25%.",
-    "Keep explanations punchy and avoid multi-step logic early: The data shows that when a script explains a mechanism in long sentences (e.g., the 'pins and needles' or 'potatoes sprouting' explanations), retention drops significantly before the 30% mark.",
-    "Avoid 'Pause and guess' prompts: In the videos that used this technique, retention at the 50% mark was noticeably lower (averaging below 0.38) compared to videos that maintained a steady narrative flow.",
-    "Start with the specific subject rather than a general category: Hooks like 'A bluefin tuna and a cod...' (specific) perform significantly better at the start (vs_similar_start 0.57) than hooks that start with a general question or vague setup (e.g., 'Why do potatoes...').",
-    "Visual/Physical action beats conceptual description: Videos describing movement (turbines, spinning, physical breakage) retain viewers better than those describing abstract biology or chemistry, provided the description remains active."
+    "Prioritize immediate, high-stakes curiosity over setups: Videos with the highest retention (e.g., 'Greenland Shark', 'Kuiper Belt', 'Old Window Glass') hook with a counter-intuitive fact or debunking myth immediately, rather than descriptive openers.",
+    "Eliminate 'Pause and guess' prompts: These consistently correlate with drops in retention (see 'Maple Syrup', '40 Degree Foil'), likely because they disrupt the fast-paced flow expected in Shorts.",
+    "Avoid redundant exposition at the start: Several videos with high drop rates at 10-15% (e.g., 'Straw', 'Woodpecker') use repetitive or overly explanatory lines that lose audience momentum.",
+    "Leverage strong 'Why/How' framing: Successful videos consistently use declarative statements that promise a clear, scientific 'reason why' (e.g., 'Why Tuna Meat Is Red', 'Why Rain Doubles Your Braking Distance').",
+    "Keep technical explanations dynamic: Retention holds best when the script quickly transitions from the 'What' to the 'How/Why' without long pauses for definitions or slow structural setups."
   ],
   "worst_moment_types": [
-    "Instructional pauses (e.g., 'Pause and guess... three, two, one')",
-    "Redundant or circular explanations (e.g., repeating that air presses on a drink twice in 15 seconds)",
-    "Slow-paced setup of definitions or background context before the actual scientific 'reveal'",
-    "Self-referential meta-talk about the video content itself",
-    "Long sentences that break down complex mechanisms into secondary clauses rather than simple, cause-and-effect steps"
+    "Instructional pauses ('Pause and guess', 'Three, two, one')",
+    "Slow structural setup lines that do not advance the hook",
+    "Repeated information (e.g., repeating the atmospheric pressure fact in the 'Straw' video)",
+    "Slow transitions between the hook and the core scientific mechanism"
   ],
   "best_hook_types": [
-    "Immediate revelation of a paradox (e.g., 'This shark is older than the United States')",
-    "Startling quantitative facts (e.g., 'You use 40kg of this molecule every day')",
-    "Direct conflict-based hooks (e.g., 'Fresh pineapple is literally eating you back')",
-    "Challenging a common misconception with a simple, punchy sentence (e.g., 'A woodpecker's skull isn't a crash helmet')"
+    "Direct counter-intuitive statements (e.g., 'Old window glass isn't slowly flowing')",
+    "High-stakes comparisons (e.g., 'Older than the United States')",
+    "Immediate conflict framing (e.g., 'Fresh pineapple is eating you back')",
+    "Myth-busting phrases (e.g., 'Your blood is never blue')"
   ],
-  "studied": "2026-12-17",
-  "videos": 45
+  "studied": "2026-12-18",
+  "videos": 46
 }

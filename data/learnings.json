@@ -1,18 +1,23 @@
 {
-  "summary": "1. Keep total video duration strictly between 20 and 26 seconds; longer standard shorts (>30s) collapse stayed rates down into the 20-30% range while sub-26s shorts average over 50%. 2. Direct-question titles paired with everyday physical benchmarks ('Could A T. rex Outrun Your Car?', 'How Many Cars Does One Apatosaurus Weigh?') consistently reach the top third in views (>1,400) and stayed rates (>52%). 3. The first sentence must state a bold, counter-intuitive physical visual ('pressed down like three small cars', 'probably couldn't run. Not even a jog') rather than vague mystery setups or meta-scientific narratives ('evidence that astronomers are investigating'). 4. Frame topics around tangible physical mechanics (speed, impact force, braking, giant dinosaurs) instead of abstract cellular chemistry or space discoveries, which routinely linger in the bottom third (<500 views). 5. Never use passive background exposition or soft openers ('Most James Webb images hold secrets', 'Fossilized bones can last millions of years')—state the disruption in the first 5 words.",
+  "summary": [
+    "Prioritize the 'counter-intuitive fact' hook structure: start with the misconception (e.g., 'A steel spoon isn't colder') immediately followed by the simple physical mechanism.",
+    "Eliminate slow intros; high-performing videos reach the central mechanism within the first 3-5 seconds.",
+    "Use high-contrast, relatable stakes in titles; 'How many cars does a T. rex weigh' outperforms abstract scientific concepts.",
+    "Keep hook sentences punchy and conversational rather than descriptive; address the viewer or a specific object directly to trigger curiosity.",
+    "Target 15-20 second durations for maximum retention; longer videos without active visual engagement see higher drop-offs."
+  ],
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "Your eyes are leaking right now, and your brain is hiding it.",
     "How many family cars would it take to balance one Apatosaurus?",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "Your blood is never blue."
   ],
   "avoid": [
-    "Abstract science meta-commentary: 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...'",
-    "Weak vague hooks that delay the punchline: 'Most James Webb images hold secrets.' or 'Fossilized bones can last millions of years...'",
-    "Cellular/microscopic biochemistry topics without physical scale (e.g., ATP, blood cell counts, tiny turbines which fail to cross 700 views)",
-    "Videos with running times >30 seconds (consistently yield bottom-third swipe rates between 24% and 43%)",
-    "Declarative titles without high stakes or clear comparisons (e.g., 'Did Scientists Find Real Dinosaur Blood? 🩸' vs concrete comparison titles)"
+    "Vague, curiosity-gap-only hooks that don't state the subject (e.g., 'Most James Webb images hold secrets').",
+    "Multi-topic compilation videos, which show significantly lower engagement than single-topic focused shorts.",
+    "Overly academic or technical opening terminology like 'molecule called ATP' before establishing the real-world scale (e.g., '40 kg').",
+    "Passive voice phrasing that delays the reveal of the video's core 'secret'."
   ],
-  "next_experiment": "A/B test hook structure on physics/dinosaur mechanics: Test a direct counter-intuitive fact with a tangible physical unit in the first 7 words (e.g., 'A falling bullet hits with the force of...') versus an immediate question hook addressing the viewer ('Could you survive a falling bullet?'), keeping video length capped at 22 seconds."
+  "next_experiment": "Create two versions of a 'Why your phone battery drains' video: Version A uses a 'Myth' hook (e.g., 'Your phone isn't dying because of apps'), Version B uses a 'High-Stakes' hook (e.g., 'Your phone is burning through energy even when you're sleeping')."
 }
