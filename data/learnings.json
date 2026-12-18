@@ -1,23 +1,24 @@
 {
   "summary": [
-    "Prioritize the 'counter-intuitive fact' hook structure: start with the misconception (e.g., 'A steel spoon isn't colder') immediately followed by the simple physical mechanism.",
-    "Eliminate slow intros; high-performing videos reach the central mechanism within the first 3-5 seconds.",
-    "Use high-contrast, relatable stakes in titles; 'How many cars does a T. rex weigh' outperforms abstract scientific concepts.",
-    "Keep hook sentences punchy and conversational rather than descriptive; address the viewer or a specific object directly to trigger curiosity.",
-    "Target 15-20 second durations for maximum retention; longer videos without active visual engagement see higher drop-offs."
+    "Start every hook with a specific, counter-intuitive statement that immediately negates a common belief (e.g., 'X is not Y').",
+    "Titles must pose a direct question or state a debunking claim that creates a 'knowledge gap' the viewer feels compelled to fill.",
+    "Prioritize topics featuring 'Physical Comparison'—using relatable objects like cars, dogs, or kitchen tools to explain scientific phenomena.",
+    "Eliminate fluff and preamble; ensure the very first word of the video is the subject of the debunk (e.g., 'That,' 'Your,' 'Chilli,' 'A').",
+    "Keep total duration under 25 seconds for maximum impact; once the core fact is delivered, avoid post-conclusion filler to maintain high retention."
   ],
   "winning_hooks": [
+    "Could an Apatosaurus crack its tail faster than the speed of sound?",
+    "Drive twice as fast, and your car needs four times as far to stop.",
     "You don't suck a drink up a straw. The air pushes it.",
-    "Your eyes are leaking right now, and your brain is hiding it.",
     "How many family cars would it take to balance one Apatosaurus?",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "Your blood is never blue."
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
   ],
   "avoid": [
-    "Vague, curiosity-gap-only hooks that don't state the subject (e.g., 'Most James Webb images hold secrets').",
-    "Multi-topic compilation videos, which show significantly lower engagement than single-topic focused shorts.",
-    "Overly academic or technical opening terminology like 'molecule called ATP' before establishing the real-world scale (e.g., '40 kg').",
-    "Passive voice phrasing that delays the reveal of the video's core 'secret'."
+    "Vague introductions like 'Most images hold secrets' or long-winded context setting.",
+    "Topics that require complex scientific definitions before reaching the 'why' (e.g., ATP/biological molecular explanations).",
+    "Using placeholders like 'weekly' or lists in titles, which confuse the feed algorithm.",
+    "Static, lecture-style hooks that lack a physical, visualizable object.",
+    "Videos exceeding 30 seconds that fail to provide a clear, singular 'Aha!' moment."
   ],
-  "next_experiment": "Create two versions of a 'Why your phone battery drains' video: Version A uses a 'Myth' hook (e.g., 'Your phone isn't dying because of apps'), Version B uses a 'High-Stakes' hook (e.g., 'Your phone is burning through energy even when you're sleeping')."
+  "next_experiment": "A/B Test: Create two versions of the same scientific debunk. Version A uses a 'Question' title, while Version B uses a 'Negative Claim' title (e.g., 'Can a lizard walk on water?' vs 'Lizards don't actually walk on water'). Compare the stayed_pct to see which phrasing captures the feed's interest more effectively."
 }

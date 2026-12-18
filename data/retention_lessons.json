@@ -1,22 +1,19 @@
 {
   "lessons": [
-    "Prioritize immediate, high-stakes curiosity over setups: Videos with the highest retention (e.g., 'Greenland Shark', 'Kuiper Belt', 'Old Window Glass') hook with a counter-intuitive fact or debunking myth immediately, rather than descriptive openers.",
-    "Eliminate 'Pause and guess' prompts: These consistently correlate with drops in retention (see 'Maple Syrup', '40 Degree Foil'), likely because they disrupt the fast-paced flow expected in Shorts.",
-    "Avoid redundant exposition at the start: Several videos with high drop rates at 10-15% (e.g., 'Straw', 'Woodpecker') use repetitive or overly explanatory lines that lose audience momentum.",
-    "Leverage strong 'Why/How' framing: Successful videos consistently use declarative statements that promise a clear, scientific 'reason why' (e.g., 'Why Tuna Meat Is Red', 'Why Rain Doubles Your Braking Distance').",
-    "Keep technical explanations dynamic: Retention holds best when the script quickly transitions from the 'What' to the 'How/Why' without long pauses for definitions or slow structural setups."
+    "Avoid meta-announcements and slow pacing in the second drop window (around 25-35%); lines that introduce filler concepts instead of immediate mechanics cause secondary drop-offs.",
+    "Do not use explicit countdowns or pause-and-guess prompts ('three, two, one') unless paired with high-retention topics; videos with countdowns often show steeper mid-video declines.",
+    "Lead with high-stakes physiological or existential paradoxes (e.g., Greenland sharks, ATP turnover, or extreme deep-time physics) to secure top-tier 10% retention above 1.3.",
+    "Keep hook lines direct and concrete rather than vague or poetic; abstract or overly brief hooks ('The real T.') underperform in vs_similar_start metrics."
   ],
   "worst_moment_types": [
-    "Instructional pauses ('Pause and guess', 'Three, two, one')",
-    "Slow structural setup lines that do not advance the hook",
-    "Repeated information (e.g., repeating the atmospheric pressure fact in the 'Straw' video)",
-    "Slow transitions between the hook and the core scientific mechanism"
+    "Slow explanations of general circulation or background context instead of immediate mechanical answers",
+    "Meta-commentary, pauses, and interactive prompts ('Pause and guess', countdowns)",
+    "Redundant restatements of the premise within the first third of the video"
   ],
   "best_hook_types": [
-    "Direct counter-intuitive statements (e.g., 'Old window glass isn't slowly flowing')",
-    "High-stakes comparisons (e.g., 'Older than the United States')",
-    "Immediate conflict framing (e.g., 'Fresh pineapple is eating you back')",
-    "Myth-busting phrases (e.g., 'Your blood is never blue')"
+    "Immediate, counterintuitive biological or physical impossibilities (e.g., sharks older than the US, turbines spinning inside cells)",
+    "High-impact bodily mechanics and chemical defense secrets (e.g., why eyes leak, why fresh pineapples eat you back)",
+    "Surprising scalar contrasts (e.g., 40kg of ATP daily, microscopic mechanics scaling to massive forces)"
   ],
   "studied": "2026-12-18",
   "videos": 46
