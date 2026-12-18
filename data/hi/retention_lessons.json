@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Place the viewer directly inside a second-person scenario ('सोचो, तुम...') or present a surprising physical comparison to maximize initial rewatches and retention (e.g., T. rex arms hit 1.1133 at 10% and 0.2141 at end; Turbine hit 1.0826 at 10% and 0.1651 at end).",
-    "Avoid front-loading dense explanatory text or technical lists in the first 10 seconds; videos that dump the entire explanation immediately experience 30% to 40% viewer drop-offs by 10% elapsed time (e.g., Woodpecker lost 40.3% at 9%, DNA lost 39.0% at 14%).",
-    "Myth-busting pop-culture tropes (e.g., T. rex running speed, standing still to hide, woodpecker shock absorption) consistently outperforms abstract biology topics in overall end retention and performance relative to benchmark.",
-    "Keep hooks under a few sharp, provocative words; wall-of-text hooks (like the Gecko and Hot Pan videos) suffer severe early drop-offs (kept_at_10pct as low as 0.8662).",
-    "Countdowns were not present in any analyzed video (all show countdown: False), so there is not enough data to evaluate countdown structures."
+    "Start with high-stakes counter-intuitive questions or physical impossibilities (e.g., T. rex speed, car crashes, gecko feet), as hooks achieving 1.0+ retention at 10% correlate with strong visual scale or surprising mechanics.",
+    "Avoid redundant restatements early in the script; videos that suffer sharp audience drops in the first 10-20% (like the mosquito and woodpecker videos losing 30-40%) often over-explain basic premises instead of immediately delivering hard data.",
+    "Keep explanations dense and fast-paced around the 30% to 50% mark, as slow transitions or drawn-out conceptual descriptions consistently trigger the secondary drop-off points.",
+    "Structure scripts to maintain strong relative performance against benchmarks (aiming for >0.35 vs_similar_start and >0.50 vs_similar_end), traits demonstrated by top performers like the ATP synthase and mantis shrimp videos which use tightly coupled micro-facts."
   ],
   "worst_moment_types": [
-    "Immediate technical explanation dumps in the first 15% without a curiosity gap (causing 30-40% drop).",
-    "Overly wordy hook lines that read like paragraph summaries instead of punchy setups.",
-    "Mid-video shifts into dense biological/chemical mechanism descriptions (e.g., ATP synthase/histone details where viewer loss spikes)."
+    "Over-explaining simple concepts after the hook",
+    "Repeated phrasing or redundant transitions",
+    "Mid-video slowdowns in pacing where narrative momentum pauses"
   ],
   "best_hook_types": [
-    "Direct second-person framing ('सोचो, तुम...', 'आपके अंदर...') connecting the topic to the viewer's body or situation.",
-    "Counter-intuitive scale/power comparisons (e.g., comparing T. rex arm strength to lifting 3 grown men, or mitochondria to spinning turbines).",
-    "Challenging iconic movie/pop science myths with an immediate high-stakes question."
+    "Direct physical comparison to everyday objects (cars, weights)",
+    "Challenging deeply held assumptions with immediate scientific numbers",
+    "Action-driven micro-scenarios ('Imagine you are a baby T. rex')"
   ],
-  "studied": "2026-12-17",
-  "videos": 19
+  "studied": "2026-12-18",
+  "videos": 20
 }
