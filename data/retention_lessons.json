@@ -1,18 +1,23 @@
 {
   "lessons": [
-    "Start with high-stakes physiological curiosity or dramatic contrasts (e.g., Tuna vs Cod, Greenland Shark, ATP turbine engines), as these outperform generic or overly brief hooks in keeping early retention above 1.1x.",
-    "Avoid redundant phrasing or repeating the same concept across consecutive sentences (such as repeating 'Air presses on your drink' or basic definitions), which triggers immediate drop-offs around the 10% to 30% mark.",
-    "Eliminate explicit pacing pauses or interactive commands like 'Pause and guess... three, two, one', which consistently coincide with significant audience drop-offs.",
-    "Keep early narrative momentum tight; hooks that are too brief or cryptic without immediate context ('The real T.') fail to clear 0.35 in relative start performance."
+    "Lead hooks with an extreme comparison or counter-intuitive paradox ('older than the United States', 'use 40 kg resting', 'standing still won't hide you'), which consistently drove the highest start-retention (vs_similar_start > 0.54 and 10% kept > 1.25).",
+    "Never introduce technical terminology or chemical names right after the hook (e.g., lines naming 'ATP synthase', 'TRPV1', or 'bromelain' triggered the largest drops in the script, shedding 20-37% of viewers by 10-15%).",
+    "Avoid interactive stalls like 'pause and guess' or countdowns; viewers leave during artificial delays ('Pause and guess...' shed 8.3% to 15.2% immediately).",
+    "Eliminate closing rhetorical questions or teaser prompts at the 90%+ mark ('Would you stand behind it?' or end-card questions caused abrupt 10-12% drops right before completion).",
+    "Ditch vague situational hooks ('You just smashed your elbow...', 'Drop an apple or a pear...') in favor of direct myth-busting or bold factual claims, as sensory scenario hooks consistently underperformed (vs_similar_start <= 0.25)."
   ],
   "worst_moment_types": [
-    "Redundant explanatory sentences that restate a point just made",
-    "Explicit countdowns and prompts telling viewers to pause or guess",
-    "Dry definitions or overly slow mechanical breakdowns right after the hook"
+    "Early technical jargon and formal anatomical/chemical naming (e.g., 'ATP synthase', 'TRPV1 receptor', 'intracellular gas spaces')",
+    "Artificial pacing stalls ('Pause and guess...', 'three, two, one' countdown prompts)",
+    "Slow narrative backstories immediately following the hook (e.g., 'When maple trees wake up in spring...')",
+    "Repeated lines or redundant restatements of previously established points",
+    "End-video rhetorical questions and sign-off teasers before the visual concludes"
   ],
   "best_hook_types": [
-    "Startling biological or physical contrasts (e.g., deep red tuna vs pure white cod, living centuries in freezing water)",
-    "Direct challenges to everyday assumptions with immediate mechanistic stakes (e.g., fresh pineapple eating you back, cold water failing against spicy food)"
+    "Extreme contrast or scale comparison ('This shark is older than the United States', 'You use 40 kg of this molecule every day')",
+    "Direct debunking of widely believed physical 'facts' ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "High-stakes pop-culture challenge ('Could a T. rex see you standing still?', 'Could a T. rex outrun your car?')",
+    "Measurable, counter-intuitive physical multipliers ('Rain doubles your braking distance', 'Why tuna meat is red while cod is pure white')"
   ],
   "studied": "2026-12-19",
   "videos": 47

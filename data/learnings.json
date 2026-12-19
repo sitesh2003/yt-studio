@@ -1,23 +1,18 @@
 {
-  "summary": [
-    "Prioritize high-interest, tangible subjects (like prehistoric animals, everyday physics, and human biology) that instantly resonate in a short feed.",
-    "Draft titles that present a clear, direct, and slightly counter-intuitive premise without unnecessary clickbait clutter.",
-    "Craft the first sentence of the hook to immediately challenge a common misconception or state a bold, undeniable fact within the first seven words.",
-    "Keep hooks concise and conversational, immediately establishing stakes or physical comparisons (like cars, body parts, or everyday objects) that viewers can visualize.",
-    "Maintain a focused pacing and moderate video length to encourage high retention rates and avoid early swipe-aways."
-  ],
+  "summary": "Anchor every hook to a visceral, high-contrast metric (e.g., 'three small cars', 'forty kilograms', 'twice as far') within the first 6 words. Frame titles as direct hypothetical questions or counter-intuitive physics comparisons using everyday anchors like cars and dinosaurs rather than abstract science news. Keep target duration tight so average view duration lands between 15 and 20 seconds, avoiding 30+ second multi-clause premises that bleed retention. Drop passive factual declarations (e.g., 'Your blood is never blue') in favor of active, high-stakes physical conflicts or scale paradoxes. Pair question titles with matching opening lines instead of answering the premise before the viewer even understands the question.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "Old window glass isn't slowly flowing. It was made uneven.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
   ],
   "avoid": [
-    "Vague or overly complex academic phrasing in titles and opening lines.",
-    "Slow, meandering intros that delay getting to the core counter-intuitive fact.",
-    "Over-reliance on generic questions that fail to challenge a deeply held belief.",
-    "Extremely long or multi-part hooks that lose viewer attention before the core premise lands."
+    "Vague, low-stakes introductory statements without concrete scale (e.g., 'Most James Webb images hold secrets' or 'One injury, two pain signals').",
+    "Blunt trivia declarations that eliminate curiosity immediately (e.g., 'Your blood is never blue').",
+    "Long multi-clause preamble sentences that exceed 20 words before introducing the core contradiction.",
+    "Niche, passive topics like highway guardrail mechanics, frozen pond biology, or space news that lack relatable physical scale.",
+    "Overly long scripts (32+ seconds) that drag average view duration down without high rewatch loops."
   ],
-  "next_experiment": "Test two distinct hooks on the same high-interest topic (e.g., animal biology): one starting with a direct myth-busting statement versus one starting with an extreme physical scale comparison, and measure which achieves a higher stayed_pct."
+  "next_experiment": "Test Hook Syntax on Car/Physics Topics: Compare a Direct Physical Question title and opening ('Could A T. rex Outrun Your Car? / The real T. rex probably couldn't run.') against a Scale Shock Assertion ('A T. rex Was Slower Than A Bicycle / If you raced a T. rex, a pedal bike is fast enough to get away.') keeping duration locked at 18 seconds."
 }

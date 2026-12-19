@@ -1037,20 +1037,20 @@
   "sc5FjZYuu5s": {
     "title": "Your Veins Aren't Full Of Blue Blood 🩸",
     "hook_line": "Your blood is never blue.",
-    "kept_at_10pct": 1.0606,
-    "kept_at_50pct": 0.4061,
-    "kept_at_end": 0.19390000000000002,
+    "kept_at_10pct": 1.061,
+    "kept_at_50pct": 0.40850000000000003,
+    "kept_at_end": 0.19510000000000002,
     "vs_similar_start": 0.3,
     "vs_similar_end": 0.4,
     "biggest_drops": [
       {
         "at": 0.15,
-        "lost": 0.206,
+        "lost": 0.207,
         "line": "Blood low in oxygen, heading back to your heart, is a darker red."
       },
       {
         "at": 0.31,
-        "lost": 0.139,
+        "lost": 0.134,
         "line": "Packed with oxygen in an artery, the same cells just look brighter."
       }
     ],
