@@ -1,16 +1,17 @@
 {
-  "summary": "1. Pair scientific or dinosaur concepts directly with tangible everyday objects like 'Car', 'Bite', or 'Rain' instead of abstract biology terms like 'ATP', 'DNA', or 'Nucleus'.\n2. Use a concise Hindi question in the title featuring a clear subject, real-world comparison, and a single emoji (e.g., 'क्या T. rex आपकी Car से तेज़...? 🦖').\n3. Structure the hook's first sentence with an immediate visual scenario ('सोचो...') or a sharp counter-intuitive statement ('जो car crash में पिचक जाती है...') rather than setup facts.\n4. Maintain tight video scope focused on a single 10–16 second core concept; long videos (40s+) and multi-topic compilations heavily drop both stay rate and total reach.\n5. Eliminate dry textbook premises and purely English titles, which consistently collapse stayed_pct to 25–38% and stall view counts below 100.",
+  "summary": "1. Replace abstract cellular biology (ATP, DNA, blood cells: all <35% stayed) with macro-scale physical comparisons using cars, dinosaurs, or everyday danger. 2. Frame every title as an open, curious question ending with a single emoji ('क्यों ज़रूरी है?', 'कितना ताकतवर था?') rather than a flat declarative debunk ('...नहीं है'). 3. Open scripts immediately with extreme physical scale or direct second-person sensory anchors ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...', 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है'). 4. Cut total video duration to 15-22 seconds (AVD 11-16s); videos over 40 seconds saw stayed rates collapse to 6-37%. 5. Eliminate English-language titles and Hinglish scripts entirely; pure Hindi conversational phrasing consistently beats English phrasing in initial retention.",
   "winning_hooks": [
-    "Visual physical scaling: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...' (67.6% stayed)",
-    "Direct counter-intuitive facts: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (66.5% stayed)",
-    "Direct comparative questions with real objects: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (68.6% stayed)",
-    "Relatable immediate danger/safety scenarios: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।' (67.2% stayed)"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Direct counter-intuitive survival paradox, 66.5% stayed)",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Visceral physical scale, 67.6% stayed)",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (Curiosity gap matching the title verbatim, 68.6% stayed)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Direct personal driving hazard, 67.2% stayed)"
   ],
   "avoid": [
-    "Abstract cellular / biochemical terms: 'ATP', 'Nucleus', 'DNA', 'Turbine in cells' (stalls at <300 views, 25-38% stayed)",
-    "Purely English titling or Roman script hooks: 'Why Your Smoke Detector Is Radioactive' (stalls at <75 views)",
-    "Long preamble/multi-topic summaries: '6 रोज़मर्रा की बातें, जो लगभग सब गलत समझते हैं' (stalls at 8 views)",
-    "Generic passive observations without a visceral visual: 'एक चोट, दर्द के दो संदेश' or 'आपका ख़ून कभी नीला नहीं होता'"
+    "Microscopic and biochemical topics without macro stakes (e.g., 'एक नन्हे nucleus में 2 मीटर DNA' - 28.8% stayed; ATP motors - 33.8% stayed).",
+    "Ultra-short cryptic openings that lack a sensory image (e.g., 'एक चोट, दर्द के दो संदेश।' - 23.1% stayed).",
+    "Declarative myth-busting titles (e.g., 'पुराने शीशे धीरे-धीरे बह नहीं रहे', 'कठफोड़वा की खोपड़ी Shock Absorber नहीं है' stall at ~56% stayed).",
+    "English titles or Hinglish phrasing (e.g., 'Why Some Leftover Food Tastes Better Next Day', 'Why Your Smoke Detector Is Radioactive' - 6.7% to 37.5% stayed).",
+    "Long-form Shorts (>40s duration) without rapid visual payoff (leads to instant swipe-away and <35% stayed)."
   ],
-  "next_experiment": "A/B test a single cellular biology fact by reframing it from abstract science ('आप रोज़ 40 kg ATP खर्च करते हैं') to a visceral everyday object visual hook ('सोचो, आपका शरीर रोज़ एक भारी कार जितने वजन का ईंधन जला देता है') using identical visuals to measure if stayed_pct crosses the 60% threshold."
+  "next_experiment": "Run a Hook A/B Test on a 15-second script about lightning vs car safety: Hook A (Sensory Comparison): 'सोचो, 30 हज़ार डिग्री की बिजली तुम्हारी car की छत पर गिर जाए, तो अंदर क्या होगा?' vs Hook B (Declarative Fact): 'कार में बिजली गिरने पर रबर के टायर तुम्हें नहीं बचाते, car की धातु बचाती है।' Measure which stays above the channel reach threshold of 65% stayed."
 }
