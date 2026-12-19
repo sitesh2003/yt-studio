@@ -1,16 +1,23 @@
 {
-  "summary": "1. High-stayed hooks (>55% stayed) deliver a single counter-intuitive visual or concrete mechanical comparison within the first 10 words, avoiding setup background entirely. 2. Top titles use punchy, single-subject questions or direct statements under 8 words paired with a single relevant emoji (e.g., 'Could A T. rex Outrun Your Car? 🦖'). 3. Physics of motion, car dynamics, and megafauna scale comparisons dramatically outperform abstract biology, astronomy news, and microscopic cell processes. 4. Low-stayed videos (<35% stayed) fail because hooks start with multi-clause context or setup sentences like 'Fossilized bones can last millions of years...'. 5. Optimal video duration for audience retention and algorithm reach sits tightly between 15 and 21 seconds with no trailing explanations.",
+  "summary": [
+    "Prioritize high-interest, tangible subjects (like prehistoric animals, everyday physics, and human biology) that instantly resonate in a short feed.",
+    "Draft titles that present a clear, direct, and slightly counter-intuitive premise without unnecessary clickbait clutter.",
+    "Craft the first sentence of the hook to immediately challenge a common misconception or state a bold, undeniable fact within the first seven words.",
+    "Keep hooks concise and conversational, immediately establishing stakes or physical comparisons (like cars, body parts, or everyday objects) that viewers can visualize.",
+    "Maintain a focused pacing and moderate video length to encourage high retention rates and avoid early swipe-aways."
+  ],
   "winning_hooks": [
-    "State an immediate extreme comparison in sentence one: 'How many family cars would it take to balance one Apatosaurus?'",
-    "Use direct paradoxes about everyday objects: 'A car that folds up in a crash keeps you safer than one that doesn't.'",
-    "Shatter a common belief instantly without warm-up: 'The real T. rex probably couldn't run. Not even a jog.'",
-    "Quantify abstract concepts with physical weight: 'Even resting, you use about forty kilograms of a molecule called ATP every day.'"
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "Old window glass isn't slowly flowing. It was made uneven.",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Background setup clauses that start with background info ('Pluto seemed like our solar system's edge...', 'Fossilized bones can last...').",
-    "Long, wordy title descriptions that read like textbook chapters ('Why Backyards Ponds Do Not Freeze Solid When It Is -15 °C Outside').",
-    "Abstract cellular biology topics lacking clear real-world visual scale ('How Geckos Walk Up Glass', 'Most Of Your Cells Are Red Blood Cells').",
-    "Multi-topic compilation Shorts or listicles ('6 Everyday Things Everyone Gets Wrong')."
+    "Vague or overly complex academic phrasing in titles and opening lines.",
+    "Slow, meandering intros that delay getting to the core counter-intuitive fact.",
+    "Over-reliance on generic questions that fail to challenge a deeply held belief.",
+    "Extremely long or multi-part hooks that lose viewer attention before the core premise lands."
   ],
-  "next_experiment": "A/B test the same topic ('Why Rain Doubles Braking Distance') using two different hook structures: Version A opens with an immediate quantitative statement ('On a wet road, your car needs twice as far to stop.'), while Version B opens with a direct question ('Why does a light drizzle double your stopping distance?'), keeping video length identical at 18 seconds."
+  "next_experiment": "Test two distinct hooks on the same high-interest topic (e.g., animal biology): one starting with a direct myth-busting statement versus one starting with an extreme physical scale comparison, and measure which achieves a higher stayed_pct."
 }
