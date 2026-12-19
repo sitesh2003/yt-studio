@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Hook with second-person roleplay or dynamic physical actions rather than flat factual statements: scripts opening with viewer-centric prompts ('सोचो...') or kinetic actions reached 1.05–1.11 retention at 10% and 0.30–0.40 vs_similar_start, whereas flat debunking statements started at 0.86–1.00 and 0.16–0.18.",
-    "Eliminate academic and methodology pivots immediately after the hook: across almost all videos, the single largest drop occurs between 8% and 15% (losing 28% to 40% of viewers) exactly when introducing research setups, historical experiments, or computer models (e.g., Woodpecker lost 40.3% at 9%, DNA lost 37.7% at 14%).",
-    "Anchor concepts in tangible, macroscopic comparisons over invisible phenomena: dinosaur mechanics and tangible weight/force comparisons maintained 30%–49% retention at 50%, while microscopic, molecular, and invisible gas/fluid topics (DNA histones, RBC counts, atmospheric pressure) crashed to 9%–22% by 50%.",
-    "Focus on mechanical motion to sustain end-retention: videos revolving around clear physical machinery (ATP synthase turbine at 0.74, T. rex arms at 0.68, Mantis shrimp double punch at 0.57) strongly outperformed abstract thermal or chemistry topics (Leidenfrost pan at 0.10, mosquito body chemistry at 0.13) in vs_similar_end.",
-    "Not enough data to evaluate countdown effects, as 100% of the sample videos had countdown set to False."
+    "Hook with punchy, high-impact physical feats or direct 'Imagine...' roleplay scenarios to secure >100% early retention (e.g., T. rex arms lifting 200kg and Mantis Shrimp double-punch kept >110% at 10%).",
+    "Avoid starting scripts with myth-busting negations ('It is not X') or upfront exclusions, as seen in the Woodpecker (lost 40.3% at 9%) and Gecko (lost 32.8% at 8%) videos.",
+    "Cut heavy technical jargon, base pair counts, and academic research dates from the first 15 seconds; videos citing research models or histone proteins suffered massive drops between 10-15%.",
+    "Use everyday physical comparisons (e.g., '3 cars', 'highway speed') to maintain context without boring viewers, helping T. rex running reach 49.3% retention at 50% duration."
   ],
   "worst_moment_types": [
-    "Early pivot to research methodology or experiment setup (e.g., citing computer models, high-speed cameras, or historical studies at 8–15% timestamp, shedding 30–40% of viewers).",
-    "Dense molecular, biochemical, or anatomical part-listing without direct narrative stakes (e.g., histone subunits, skin acid types, RBC diameter measurements, amorphous atomic structures).",
-    "Abstract thermodynamic or fluid dynamic explanations describing invisible forces (e.g., atmospheric pressure barometers, vapor cushions on pans, tyre groove water displacement)."
+    "Opening with abstract negations or telling viewers what something is NOT before explaining what it IS.",
+    "Introducing dense technical terminology early on (e.g., 'histone proteins', 'van der Waals force', 'amorphous solids').",
+    "Reciting chronological history or dates of scientific studies (e.g., 'In 1997 a computer model... then in 2022...').",
+    "Rapid stat-dumping without an active narrative context."
   ],
   "best_hook_types": [
-    "Second-person roleplay scenarios that place the viewer into the scene ('सोचो, तुम...' / 'सोचो, तुम्हारे दांतों पर...').",
-    "High-speed, violent, or extreme kinetic mechanical claims ('ये झींगा एक ही मुक्के में दो बार मारता है', 'turbine हर सेकंड लगभग सौ बार घूम रहा है').",
-    "Tangible physical feats measured against relatable heavy objects ('दो सौ किलो उठाना', '6 cars, सिर्फ दो पैरों पर')."
+    "Extreme physical capability statements (e.g., lifting 200kg, punching twice in 0.5ms, spinning 100 times a second).",
+    "Direct second-person hypothetical scenarios ('Imagine you are standing completely still...', 'Imagine you are a baby T. rex...').",
+    "Immediate, high-stakes visual comparisons involving cars or heavy forces."
   ],
   "studied": "2026-12-19",
   "videos": 20

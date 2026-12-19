@@ -1,17 +1,22 @@
 {
-  "summary": "1. Replace abstract cellular biology (ATP, DNA, blood cells: all <35% stayed) with macro-scale physical comparisons using cars, dinosaurs, or everyday danger. 2. Frame every title as an open, curious question ending with a single emoji ('क्यों ज़रूरी है?', 'कितना ताकतवर था?') rather than a flat declarative debunk ('...नहीं है'). 3. Open scripts immediately with extreme physical scale or direct second-person sensory anchors ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...', 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है'). 4. Cut total video duration to 15-22 seconds (AVD 11-16s); videos over 40 seconds saw stayed rates collapse to 6-37%. 5. Eliminate English-language titles and Hinglish scripts entirely; pure Hindi conversational phrasing consistently beats English phrasing in initial retention.",
+  "summary": [
+    "High-performing videos (by views and stay-rate) always start with a counter-intuitive fact that immediately challenges the viewer's common knowledge.",
+    "Titles should pose a direct, simple question or make a bold claim that demands an explanation, avoiding abstract or scientific jargon.",
+    "The hook must provide a 'visual anchor' or relatable comparison (cars, teeth, food, animals) within the first 3 seconds to keep retention high.",
+    "Avoid starting with 'Think of...' or abstract biological concepts; start immediately with the phenomenon itself to avoid high swipe-away rates.",
+    "Keep explanations centered on physical, observable real-world mechanics rather than microscopic or theoretical science to maintain a broader appeal."
+  ],
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Direct counter-intuitive survival paradox, 66.5% stayed)",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Visceral physical scale, 67.6% stayed)",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (Curiosity gap matching the title verbatim, 68.6% stayed)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Direct personal driving hazard, 67.2% stayed)"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए。",
+    "स्टील का चम्मच लकड़ी वाले से ठंडा नहीं होता। वो बस आपकी गर्मी जल्दी चुराता है।"
   ],
   "avoid": [
-    "Microscopic and biochemical topics without macro stakes (e.g., 'एक नन्हे nucleus में 2 मीटर DNA' - 28.8% stayed; ATP motors - 33.8% stayed).",
-    "Ultra-short cryptic openings that lack a sensory image (e.g., 'एक चोट, दर्द के दो संदेश।' - 23.1% stayed).",
-    "Declarative myth-busting titles (e.g., 'पुराने शीशे धीरे-धीरे बह नहीं रहे', 'कठफोड़वा की खोपड़ी Shock Absorber नहीं है' stall at ~56% stayed).",
-    "English titles or Hinglish phrasing (e.g., 'Why Some Leftover Food Tastes Better Next Day', 'Why Your Smoke Detector Is Radioactive' - 6.7% to 37.5% stayed).",
-    "Long-form Shorts (>40s duration) without rapid visual payoff (leads to instant swipe-away and <35% stayed)."
+    "Starting with long-winded setup phrases like 'Think of...' or 'Imagine...'",
+    "Using technical, biological terms (e.g., 'nuclei', 'ATP', 'molecules') in the first sentence.",
+    "Titles that read like lecture topics instead of intriguing mysteries.",
+    "Slow-paced intros that don't immediately introduce a conflict between 'what people think' and 'what is actually true'."
   ],
-  "next_experiment": "Run a Hook A/B Test on a 15-second script about lightning vs car safety: Hook A (Sensory Comparison): 'सोचो, 30 हज़ार डिग्री की बिजली तुम्हारी car की छत पर गिर जाए, तो अंदर क्या होगा?' vs Hook B (Declarative Fact): 'कार में बिजली गिरने पर रबर के टायर तुम्हें नहीं बचाते, car की धातु बचाती है।' Measure which stays above the channel reach threshold of 65% stayed."
+  "next_experiment": "A/B test the same topic (e.g., 'Why cars crash') with two different hooks: one starting with a direct, shocking 'Did you know' statement versus one starting with a 'Why you are wrong about [X]' approach."
 }
