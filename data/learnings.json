@@ -1,18 +1,21 @@
 {
-  "summary": "Anchor every hook to a visceral, high-contrast metric (e.g., 'three small cars', 'forty kilograms', 'twice as far') within the first 6 words. Frame titles as direct hypothetical questions or counter-intuitive physics comparisons using everyday anchors like cars and dinosaurs rather than abstract science news. Keep target duration tight so average view duration lands between 15 and 20 seconds, avoiding 30+ second multi-clause premises that bleed retention. Drop passive factual declarations (e.g., 'Your blood is never blue') in favor of active, high-stakes physical conflicts or scale paradoxes. Pair question titles with matching opening lines instead of answering the premise before the viewer even understands the question.",
+  "summary": [
+    "Prioritize high-interest, tangible subjects (such as prehistoric animals and everyday physics misconceptions) that reliably clear the 1,200-view threshold.",
+    "Draft first sentences that immediately challenge a common belief or state a striking counter-intuitive fact without preamble.",
+    "Keep titles concise and direct, incorporating relevant emojis and avoiding overly academic or vague phrasing.",
+    "Design concise scripts (targeting a brisk duration) to maintain high retention and combat early viewer drop-off.",
+    "Discard multi-topic compilations or low-view outliers from future testing pools to focus exclusively on proven single-topic formats."
+  ],
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
     "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Vague, low-stakes introductory statements without concrete scale (e.g., 'Most James Webb images hold secrets' or 'One injury, two pain signals').",
-    "Blunt trivia declarations that eliminate curiosity immediately (e.g., 'Your blood is never blue').",
-    "Long multi-clause preamble sentences that exceed 20 words before introducing the core contradiction.",
-    "Niche, passive topics like highway guardrail mechanics, frozen pond biology, or space news that lack relatable physical scale.",
-    "Overly long scripts (32+ seconds) that drag average view duration down without high rewatch loops."
+    "Vague or academic hook phrasing like 'Pluto seemed like our solar system's edge...' that fails to immediately provoke curiosity.",
+    "Long compilations or multi-topic scripts (e.g., '6 Everyday Things Everyone Gets Wrong') which distort retention metrics.",
+    "Static titles that omit clear capitalization or punchy curiosity gaps."
   ],
-  "next_experiment": "Test Hook Syntax on Car/Physics Topics: Compare a Direct Physical Question title and opening ('Could A T. rex Outrun Your Car? / The real T. rex probably couldn't run.') against a Scale Shock Assertion ('A T. rex Was Slower Than A Bicycle / If you raced a T. rex, a pedal bike is fast enough to get away.') keeping duration locked at 18 seconds."
+  "next_experiment": "A/B test two distinct hooks on a new physics topic: one using a direct second-person challenge ('You don't...') versus a surprising physical measurement ('...takes 40 kilograms of...'), measuring which achieves a higher stayed_pct above 58%."
 }
