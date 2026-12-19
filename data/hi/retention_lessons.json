@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Hook with punchy, high-impact physical feats or direct 'Imagine...' roleplay scenarios to secure >100% early retention (e.g., T. rex arms lifting 200kg and Mantis Shrimp double-punch kept >110% at 10%).",
-    "Avoid starting scripts with myth-busting negations ('It is not X') or upfront exclusions, as seen in the Woodpecker (lost 40.3% at 9%) and Gecko (lost 32.8% at 8%) videos.",
-    "Cut heavy technical jargon, base pair counts, and academic research dates from the first 15 seconds; videos citing research models or histone proteins suffered massive drops between 10-15%.",
-    "Use everyday physical comparisons (e.g., '3 cars', 'highway speed') to maintain context without boring viewers, helping T. rex running reach 49.3% retention at 50% duration."
+    "Start with immersive hypothetical scenarios ('सोचो...') or high-energy physical claims; these consistently achieve >1.04-1.11 retention at 10% and beat benchmark starts (0.30-0.40 vs similar).",
+    "Avoid negative myth-busting hooks ('X is not Y'); videos opening by denying a myth (e.g., Woodpecker shock absorber at 0.8986, Gecko no suction at 0.8662) suffered the lowest initial retention (<0.90 at 10%).",
+    "Do not cite research methodology or experiment setups immediately after the hook; dropping into study descriptions (e.g., Woodpecker at 9%, Apatosaurus 1997 study at 12%, Mosquito nylon sleeve study at 10%) caused the steepest viewer losses (31% to 40% drops).",
+    "Keep biological/technical details grounded in relatable physical metaphors rather than abstract counting; dense molecular counts (e.g., DNA histone protein pairs at 0.094 kept at 50%, RBC cell counts at 0.106 kept at 50%) collapsed mid-video retention.",
+    "Dinosaurs and mechanical biology (T. rex topics, cell turbine, mantis shrimp) consistently sustain retention to the end (vs_similar_end between 0.49 and 0.74), whereas inanimate physics/chemistry (hot pan, glass, straw) underperform (vs_similar_end 0.10 to 0.41).",
+    "Not enough data to evaluate the impact of countdowns (countdown was False across all videos)."
   ],
   "worst_moment_types": [
-    "Opening with abstract negations or telling viewers what something is NOT before explaining what it IS.",
-    "Introducing dense technical terminology early on (e.g., 'histone proteins', 'van der Waals force', 'amorphous solids').",
-    "Reciting chronological history or dates of scientific studies (e.g., 'In 1997 a computer model... then in 2022...').",
-    "Rapid stat-dumping without an active narrative context."
+    "Immediate post-hook shift into scientific study methodology ('Scientists tested...', 'In a 1997 computer model...', 'In a research study...') between 8% and 15% of the video.",
+    "Dense, abstract numerical/technical listings without visceral action (e.g., counting base pairs, histone subunits, or trillions of cells).",
+    "Myth-negation hooks that open with what something is NOT instead of an intriguing positive statement."
   ],
   "best_hook_types": [
-    "Extreme physical capability statements (e.g., lifting 200kg, punching twice in 0.5ms, spinning 100 times a second).",
-    "Direct second-person hypothetical scenarios ('Imagine you are standing completely still...', 'Imagine you are a baby T. rex...').",
-    "Immediate, high-stakes visual comparisons involving cars or heavy forces."
+    "Second-person immersive roleplay ('सोचो, तुम...' / 'सोचो...'), placing the viewer directly in the scenario (consistently 1.04 to 1.11 retention at 10%).",
+    "Extreme kinetic/mechanical action claims ('ये झींगा एक ही मुक्के में दो बार मारता है', 'आपकी कोशिकाओं के अंदर एक turbine हर सेकंड लगभग सौ बार घूम रहा है')."
   ],
   "studied": "2026-12-19",
   "videos": 20

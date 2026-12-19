@@ -1,22 +1,15 @@
 {
-  "summary": [
-    "High-performing videos (by views and stay-rate) always start with a counter-intuitive fact that immediately challenges the viewer's common knowledge.",
-    "Titles should pose a direct, simple question or make a bold claim that demands an explanation, avoiding abstract or scientific jargon.",
-    "The hook must provide a 'visual anchor' or relatable comparison (cars, teeth, food, animals) within the first 3 seconds to keep retention high.",
-    "Avoid starting with 'Think of...' or abstract biological concepts; start immediately with the phenomenon itself to avoid high swipe-away rates.",
-    "Keep explanations centered on physical, observable real-world mechanics rather than microscopic or theoretical science to maintain a broader appeal."
-  ],
+  "summary": "1. Top-performing videos by views consistently use direct, highly relatable question formats in both titles and hook sentences. \n2. High stayed_pct videos (above 65%) instantly challenge a common misconception or pose an impossible physical comparison in the first 3 seconds.\n3. Bottom third videos by views suffer from overly clinical or dense scientific phrasing that fails to trigger immediate curiosity.\n4. Successful titles rely on emotional triggers or surprising everyday paradoxes (e.g., car crashes, dinosaur physics, rain braking distance).\n5. Hook wording in top content bypasses lengthy introductions and immediately drops the viewer into a counter-intuitive scenario.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है。",
     "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए。",
-    "स्टील का चम्मच लकड़ी वाले से ठंडा नहीं होता। वो बस आपकी गर्मी जल्दी चुराता है।"
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए。"
   ],
   "avoid": [
-    "Starting with long-winded setup phrases like 'Think of...' or 'Imagine...'",
-    "Using technical, biological terms (e.g., 'nuclei', 'ATP', 'molecules') in the first sentence.",
-    "Titles that read like lecture topics instead of intriguing mysteries.",
-    "Slow-paced intros that don't immediately introduce a conflict between 'what people think' and 'what is actually true'."
+    "Starting scripts with broad contextual explanations or academic definitions.",
+    "Using English-heavy romanized phrasing in Hindi-first niche titles.",
+    "Drafting titles that merely describe a topic instead of posing a stark contradiction or paradox."
   ],
-  "next_experiment": "A/B test the same topic (e.g., 'Why cars crash') with two different hooks: one starting with a direct, shocking 'Did you know' statement versus one starting with a 'Why you are wrong about [X]' approach."
+  "next_experiment": "Test two variations of a new science short: Variant A uses a direct question title ('क्या बर्फ सच में पानी से हल्की होती है? 🧊'), while Variant B uses a paradoxical statement title ('बर्फ पानी पर तैरती नहीं, बल्कि डूबने से बचती है! 🧊'). Measure which one achieves a higher stayed_pct in the first 3 seconds."
 }
