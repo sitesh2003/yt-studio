@@ -1,21 +1,23 @@
 {
   "lessons": [
-    "Start with immersive hypothetical scenarios ('सोचो...') or high-energy physical claims; these consistently achieve >1.04-1.11 retention at 10% and beat benchmark starts (0.30-0.40 vs similar).",
-    "Avoid negative myth-busting hooks ('X is not Y'); videos opening by denying a myth (e.g., Woodpecker shock absorber at 0.8986, Gecko no suction at 0.8662) suffered the lowest initial retention (<0.90 at 10%).",
-    "Do not cite research methodology or experiment setups immediately after the hook; dropping into study descriptions (e.g., Woodpecker at 9%, Apatosaurus 1997 study at 12%, Mosquito nylon sleeve study at 10%) caused the steepest viewer losses (31% to 40% drops).",
-    "Keep biological/technical details grounded in relatable physical metaphors rather than abstract counting; dense molecular counts (e.g., DNA histone protein pairs at 0.094 kept at 50%, RBC cell counts at 0.106 kept at 50%) collapsed mid-video retention.",
-    "Dinosaurs and mechanical biology (T. rex topics, cell turbine, mantis shrimp) consistently sustain retention to the end (vs_similar_end between 0.49 and 0.74), whereas inanimate physics/chemistry (hot pan, glass, straw) underperform (vs_similar_end 0.10 to 0.41).",
-    "Not enough data to evaluate the impact of countdowns (countdown was False across all videos)."
+    "Lead with visceral mechanical feats or extreme physical force over abstract questions; videos featuring concrete force/action metrics (shrimp punch, T. rex 200kg arm, 100 Hz turbine) achieved the highest retention at 10% (>1.08) and beat typical YouTube starts (0.37-0.40).",
+    "Never open the 10-20% segment with research methodology or experimental setup; lines describing lab setups (e.g. wearing nylon sleeves for 6 hours, high-speed camera recordings, 1997 computer models) consistently caused catastrophic drops of 30% to 40% between 8% and 15% mark.",
+    "Avoid dense microscopic jargon dumps early in the script; explaining multi-part protein complexes, histone spools, base pairs, and cell counts cratered 50% retention to 9-11% (e.g. DNA and RBC videos).",
+    "Replace mundane everyday physics with high-stakes dinosaur/biological mechanics; dinosaur and biomechanics topics retained 15-21% at the end (vs_similar_end up to 0.74), whereas domestic physics (rain braking, hot pan, glass flowing, straws) fell to 3-6% end retention.",
+    "Debunking intuitive animal/body actions with an unexpected physical motion works well, but only when paired with vivid visuals ('dogs bite water columns, not spoon it' kept 39.6% at midpoint).",
+    "Impact of countdowns cannot be assessed due to not enough data (countdown was False for all 21 videos in the dataset)."
   ],
   "worst_moment_types": [
-    "Immediate post-hook shift into scientific study methodology ('Scientists tested...', 'In a 1997 computer model...', 'In a research study...') between 8% and 15% of the video.",
-    "Dense, abstract numerical/technical listings without visceral action (e.g., counting base pairs, histone subunits, or trillions of cells).",
-    "Myth-negation hooks that open with what something is NOT instead of an intriguing positive statement."
+    "Academic study descriptions and methodology right after the hook (e.g., 'Scientists in 1997 filmed with high-speed camera', 'people wore nylon sleeves for 6 hours')",
+    "Dense biochemical terminology dumps (e.g., histone proteins, base pairs, amorphous solid, van der Waals forces)",
+    "Abstract numerical counting without physical stakes (e.g., counting 30 trillion cells, calculating tonnages with conflicting estimates)"
   ],
   "best_hook_types": [
-    "Second-person immersive roleplay ('सोचो, तुम...' / 'सोचो...'), placing the viewer directly in the scenario (consistently 1.04 to 1.11 retention at 10%).",
-    "Extreme kinetic/mechanical action claims ('ये झींगा एक ही मुक्के में दो बार मारता है', 'आपकी कोशिकाओं के अंदर एक turbine हर सेकंड लगभग सौ बार घूम रहा है')."
+    "Extreme physical/mechanical force benchmarks (e.g., mantis shrimp delivering two hits in one punch with 1500 N, T. rex arms lifting 200 kg)",
+    "Engine/machine metaphors for biology (e.g., 'real turbines spinning 100 times per second inside your cells')",
+    "Counter-intuitive action reframes with immediate mechanical alternatives (e.g., 'your dog does not lap water like a spoon; it pulls and bites a water column')",
+    "Dinosaur vs. modern machine/human survival matchups (e.g., 'Could T. rex outrun your car?', 'What if you stood still in front of T. rex?')"
   ],
-  "studied": "2026-12-19",
-  "videos": 20
+  "studied": "2026-12-20",
+  "videos": 21
 }
