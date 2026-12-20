@@ -1,21 +1,23 @@
 {
   "summary": [
-    "Prioritize high-interest, tangible subjects (such as prehistoric animals and everyday physics misconceptions) that reliably clear the 1,200-view threshold.",
-    "Draft first sentences that immediately challenge a common belief or state a striking counter-intuitive fact without preamble.",
-    "Keep titles concise and direct, incorporating relevant emojis and avoiding overly academic or vague phrasing.",
-    "Design concise scripts (targeting a brisk duration) to maintain high retention and combat early viewer drop-off.",
-    "Discard multi-topic compilations or low-view outliers from future testing pools to focus exclusively on proven single-topic formats."
+    "Start every video with a direct, counter-intuitive assertion that instantly challenges conventional wisdom rather than asking vague questions.",
+    "Keep titles punchy by using provocative statements and emojis that clearly define the core misconception being debunked.",
+    "Prioritize everyday physics, biology, and animal facts over abstract macro-science topics to maximize initial swipe-retention.",
+    "Keep video durations tightly bounded to prevent audience drop-off past the 15 to 20-second mark.",
+    "Eliminate slow setups and throat-clearing context; deliver the primary revelation within the first sentence."
   ],
   "winning_hooks": [
-    "Drive twice as fast, and your car needs four times as far to stop.",
+    "The real T. rex probably couldn't run. Not even a jog.",
     "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "Old window glass isn't slowly flowing. It was made uneven.",
+    "You don't suck a drink up a straw. The air pushes it."
   ],
   "avoid": [
-    "Vague or academic hook phrasing like 'Pluto seemed like our solar system's edge...' that fails to immediately provoke curiosity.",
-    "Long compilations or multi-topic scripts (e.g., '6 Everyday Things Everyone Gets Wrong') which distort retention metrics.",
-    "Static titles that omit clear capitalization or punchy curiosity gaps."
+    "Vague introductory questions like 'Did you know...'",
+    "Broad cosmic or astronomical topics that lack immediate physical relevance to the viewer",
+    "Long explanatory preamble before revealing the core myth",
+    "Complex terminology in the first sentence that requires mental effort to parse"
   ],
-  "next_experiment": "A/B test two distinct hooks on a new physics topic: one using a direct second-person challenge ('You don't...') versus a surprising physical measurement ('...takes 40 kilograms of...'), measuring which achieves a higher stayed_pct above 58%."
+  "next_experiment": "Test two distinct hooks for a new physics short: Variant A uses a direct myth-busting statement ('Ice doesn't melt because it's warm') versus Variant B using a curiosity gap question ('Why does ice melt even in a freezing room?'), measuring which achieves a higher stayed_pct."
 }

@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Hook with high-stakes counter-intuitive paradoxes, extreme scale comparisons, or direct myth-busting, which consistently drive vs_similar_start > 0.50 and high rewatches (e.g., Greenland shark, Outer Kuiper Belt, T. rex vision, 40 kg ATP).",
-    "Avoid technical jargon, anatomy names, or dry setup lines in the 10-15% mark; introducing terms like 'intracellular gas spaces', 'TRPV1', or 'ATP synthase' triggers the single biggest drop-offs (25-36% audience loss).",
-    "Eliminate 'pause and guess' prompts or countdowns; they do not improve retention (average vs_similar_start for countdowns is 0.38) and cause major mid-video drops (e.g., losing 8-15% of viewers right at the pause).",
-    "Keep explanations kinetic and visual rather than textbook definitions; videos comparing vivid physical actions (T. rex sprinting, wet vs dry braking) maintain >50% retention at the 50% mark and beat >80% of similar videos at the end.",
-    "Do not open with long, explanatory compound sentences; opening hooks with clause-heavy context (e.g., Garlic at 34% drop, Kuiper Belt at 18.7% drop) lose audience faster than punchy, bold assertions."
+    "Hook with high-stakes paradoxes or mind-bending scale rather than generic setup questions. Top-performing Shorts (e.g., 'This Shark Can Live For Centuries!' at 1.85 10% / 1.09 end and 'Why Scientists Missed an Outer Kuiper Belt' at 1.77 10% / 0.89 end) set an immediate extreme benchmark ('older than the United States') rather than asking bland questions.",
+    "Eliminate immediate introductory setups or setup definitions after the hook. Across almost all videos, the single largest drop occurs between 8% and 19% (frequently dropping 20-35% of the audience) when scripts switch to setup context, history, or formal terminology (e.g., 'When maple trees wake up in spring...', 'It's called ATP synthase...', 'Count your thirty trillion...').",
+    "Avoid interactive delays like countdowns and 'pause and guess' moments; they cause sharp, measurable audience attrition rather than boosting engagement (e.g., 'Why Maple Syrup Takes 40 Gallons' dropped 8.3% at 52% on 'Pause and guess...', and 'How 400 Degree Foil Stays Safe' lost 15.2% at 37% on 'Pause and guess... three, two, one').",
+    "Maintain forward pacing through tangible visual comparisons rather than abstract cellular mechanics. Comparative physics/biology Shorts (e.g., 'Why Tuna Meat Is Red Meat' holding 0.66 at 50% / 0.86 vs similar; 'Could A T. rex See You Standing Still?' holding 0.77 at 50% / 0.84 vs similar) vastly outperform deep molecular explanations (e.g., ATP synthase at 0.33-0.37 at 50%).",
+    "Deliver the core mechanism before the 50% mark; the strongest retained Shorts achieve massive rewatch rates (>1.0 at 10% and >0.50 at end) by sustaining curiosity loops through multi-phase comparisons rather than front-loading the answer."
   ],
   "worst_moment_types": [
-    "Technical jargon and biochemical terminology immediately following the hook (e.g., ATP synthase, TRPV1 sensor, intracellular gas spaces, bromelain enzyme)",
-    "Artificial pauses, viewer-pacing gimmicks, and countdowns (e.g., 'Pause and guess... three, two, one')",
-    "Abstract or repetitive bridge lines between 10% and 15% that delay answering the hook's premise (e.g., 'They look like similar fruits', 'It stays shelf-stable because of its unique chemistry')",
-    "Dry historical or setup framing (e.g., 'Scientists have argued about its weight for over sixty years')"
+    "Interactive hesitation prompts, countdowns, and guess requests (e.g., 'Pause and guess...', 'three, two, one')",
+    "Early transition to textbook definitions and technical jargon (e.g., 'It's called ATP synthase, and it sits in the folded inner membrane...', 'intracellular gas spaces within its cellular structure')",
+    "Historical or contextual preambles right after the hook (e.g., 'In 1997, a computer model said...', 'In one study, volunteers wore nylon sleeves...', 'Scientists have argued about its weight for over sixty years...')",
+    "Slow narrative re-statements or filler setups at 10-15% (e.g., 'When maple trees wake up in spring...', 'They look like similar fruits.')"
   ],
   "best_hook_types": [
-    "Extreme comparative scale or shocking biological metrics (e.g., 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
-    "Direct challenges to common pop-culture knowledge or myths (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')",
-    "Visually contrasting side-by-side paradoxes (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
+    "Extreme temporal or scale counter-intuition (e.g., 'This shark is older than the United States', 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Direct sensory or physical myth-busting with tangible objects (e.g., 'Old window glass isn't slowly flowing', 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "High-contrast counter-intuitive numbers (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day', 'On a wet road, your car can need at least twice as far to stop')"
   ],
-  "studied": "2026-12-19",
+  "studied": "2026-12-20",
   "videos": 47
 }

@@ -1,43 +1,55 @@
 {
   "rules": [
-    "Keep total script length between 72 and 82 words to hit the 35–37 second target runtime while cleanly accommodating the enquiry pause.",
-    "The host hook must be under 14 words and state a direct debunk or paradoxical physical metric; ban vague scene-setting or rhetorical questions.",
-    "Position the mid-video prediction question precisely between seconds 17 and 20, framing it as a concrete two-option mechanical dilemma.",
-    "Anchor all scientific units to common tactile comparisons (e.g., luggage weight, car lengths, or penny thickness) instead of raw metrics.",
-    "Every line of the explainer script must include a parenthetical visual cue specifying the physical motion (e.g., shearing, vaporizing, micro-flexing) for real footage or diagramming.",
-    "Keep titles under 55 characters with title casing, leading with 'Why' or 'The Hidden Engineering Of', and ending with a single relevant emoji."
+    "Keep total script length strictly between 70 and 78 words to hit the 34–36 second sweet spot while allowing breathing room for the pause.",
+    "The host hook must be under 12 words and deliver an immediate paradox or physical debunk; absolutely zero contextual scene-setting or wind-up.",
+    "The explainer must use exactly two causal beats (Beat 1: immediate microscopic or mechanical cause; Beat 2: physical consequence) before handing back to the host.",
+    "Frame the mid-video prediction question as a strict binary mechanical choice (e.g., 'Will it buckle, or snap?') rather than an open-ended enquiry.",
+    "Translate every metric into a tactile, everyday scale comparison (e.g., guitar string tension, credit card thickness, garden hose pressure) rather than metric units alone.",
+    "Tag every line of the explainer with a specific kinetic visual cue in brackets (e.g., '[Macro zoom: shear stress cracks radiating]', '[Diagram: capillary suction vector]')."
   ],
   "formats_now": [
-    "Everyday Sensory & Body Debunks: Revealing that a familiar physical sensation is actually a neurological trick rather than direct physical damage.",
-    "Hidden Infrastructure & Vehicle Physics: Unpacking why ubiquitous roadside or transport designs feature counter-intuitive geometric safety mechanisms.",
-    "Micro-Mechanical Animal Feats: Demonstrating how small animals use specific structural physics rather than muscles or adhesives to achieve extreme capabilities.",
-    "Kitchen & Domestic Phase Transitions: Explaining sudden microscopic reactions occurring in everyday cooking or home tasks."
+    {
+      "format": "Hidden Engineering in Plain Sight",
+      "why": "Massive market traction around everyday civil/industrial design choices viewers walk past daily but never questioned."
+    },
+    {
+      "format": "Sensory & Physiological Counter-Intuition",
+      "why": "Debunking what bodily receptors actually detect drives highest initial retention and share rates on our channel."
+    },
+    {
+      "format": "Extreme Biomechanical Stress Limits",
+      "why": "High-velocity animal mechanics (striking, sticking, absorbing shocks) deliver rapid visual payoff and clear cause-effect clarity."
+    },
+    {
+      "format": "Everyday Fluid & Thermal Paradoxes",
+      "why": "Kitchen and workshop physics (e.g., water dancing on pans) prompt immediate personal validation and repeat loops."
+    }
   ],
   "hook_shapes": [
-    "[Sensation/phenomenon] doesn't actually [expected physical action]—your [organ] is just [biological trick].",
-    "That [feature] on [common object] isn't there to [common assumption]; it's designed to [unintuitive function].",
-    "Right now, your [body part/object] is [shocking concrete action or number] every single [unit of time].",
-    "On a [everyday condition], your [common object] actually needs [shocking multiplier] to [routine action]."
+    "[Subject X] does not actually [perceived action Y]. It [counter-intuitive physical reality].",
+    "[X] isn't a [common assumption Y]. It's a [stark mechanical opposite].",
+    "There is zero [expected adhesive/fastener X] holding [object Y] in place.",
+    "Your [body part X] cannot feel [sensation Y]—only [surprising trigger Z]."
   ],
   "title_shapes": [
-    "Why [Everyday Sensation/Object] Doesn't [Expected Outcome] [Emoji]",
-    "The Hidden Engineering Behind [Everyday Structure] [Emoji]",
-    "Why [Object/Body Part] Is Secretly [Surprising Trait] [Emoji]"
+    "Why [Object/Animal] Doesn't Actually [Common Belief] [Emoji]",
+    "The Hidden Engineering Behind [Everyday Mechanism] ⚙️",
+    "Why [Infrastructure/Object] Is Built With [Bizarre Feature] 🤯"
   ],
   "topic_areas": [
-    "Everyday human sensory paradoxes and reflexes (e.g., brain freeze, cold shivers, phantom phone vibrations)",
-    "Automotive and road infrastructure engineering (e.g., tire tread sipes, crumple zone corrugation, asphalt grooving)",
-    "Domestic phase changes and kitchen thermodynamics (e.g., microwave hot-spots, pressure-cooker whistling, ice cube cloudiness)",
-    "Subtle architectural and transit failsafes (e.g., airplane window tiny bleed holes, escalator step brushes, revolving door drag)",
-    "Micro-scale animal biomechanics (e.g., cat tongue hook papillae, fly wing snap reflexes, ant lifting geometry)"
+    "Everyday civil and highway safety mechanisms (crumple zones, runaway truck ramps, frangible light poles)",
+    "Everyday sensory illusions and neuro-receptors (spicy heat confusion, ice cream headache vascular shifts, paradoxical cold)",
+    "High-speed biomechanical adaptations (mantis shrimp cavitation bubbles, bird skull torque, gecko van der Waals forces)",
+    "Household thermodynamics and fluid flow (Leidenfrost droplet levitation, shower curtain Bernoulli effect, microwave hot spots)",
+    "Extreme material stress failures (tempered glass tension cores, hydroplaning tire siping, straightened wire fatigue)"
   ],
   "stop_doing": [
-    "Stop producing deep-space and distant astronomy topics (e.g., Kuiper belt, exoplanet discoveries), which show significantly lower retention and engagement compared to everyday tactile physics.",
-    "Stop writing hypothetical cinematic scenarios (e.g., racing extinct dinosaurs) that lack tangible real-world verification.",
-    "Stop using slow, mysterious opening hooks (e.g., 'Most images hold secrets') that fail to deliver the core paradox within the first 3 seconds."
+    "Drop narrative scene-setting or situational staging in hooks (e.g., 'Imagine your car swerves...', 'Pluto seemed like our edge...').",
+    "Drop deep-space cosmology and deep-time paleontology topics lacking immediate tactile or physical anchors.",
+    "Drop passive or hesitant title framing like 'Did Scientists Find...' in favor of declarative 'Why' or 'The Hidden Engineering Of'."
   ],
-  "target_seconds": 36,
-  "experiment": "Write the mid-video prediction question as an explicit two-choice dilemma ('Is it A or B?') instead of an open-ended question ('How does it do this?') across half of this week's scripts; compare comment count and retention dip at seconds 17-22 between the two styles.",
+  "target_seconds": 35,
+  "experiment": "Test binary-choice prediction prompts ('Does it bend inward or snap outward?') against single-outcome prediction prompts ('What happens when the pressure peaks?') across 6 uploads; evaluate whether binary choices increase comment rate and average view percentage by lowering cognitive load during the pause.",
   "facts": {
     "median_seconds_top20": 58.0,
     "median_seconds_rest": 62,
@@ -45,8 +57,20 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 56.0
   },
-  "studied": "2026-12-13T18:35:50",
+  "studied": "2026-12-20T00:11:56",
   "history": [
+    {
+      "studied": "2026-12-13T18:35:50",
+      "rules": [
+        "Keep total script length between 72 and 82 words to hit the 35–37 second target runtime while cleanly accommodating the enquiry pause.",
+        "The host hook must be under 14 words and state a direct debunk or paradoxical physical metric; ban vague scene-setting or rhetorical questions.",
+        "Position the mid-video prediction question precisely between seconds 17 and 20, framing it as a concrete two-option mechanical dilemma.",
+        "Anchor all scientific units to common tactile comparisons (e.g., luggage weight, car lengths, or penny thickness) instead of raw metrics.",
+        "Every line of the explainer script must include a parenthetical visual cue specifying the physical motion (e.g., shearing, vaporizing, micro-flexing) for real footage or diagramming.",
+        "Keep titles under 55 characters with title casing, leading with 'Why' or 'The Hidden Engineering Of', and ending with a single relevant emoji."
+      ],
+      "target_seconds": 36
+    },
     {
       "studied": "2026-12-07T14:19:28",
       "rules": [
