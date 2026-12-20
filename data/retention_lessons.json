@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Hook with high-stakes paradoxes or mind-bending scale rather than generic setup questions. Top-performing Shorts (e.g., 'This Shark Can Live For Centuries!' at 1.85 10% / 1.09 end and 'Why Scientists Missed an Outer Kuiper Belt' at 1.77 10% / 0.89 end) set an immediate extreme benchmark ('older than the United States') rather than asking bland questions.",
-    "Eliminate immediate introductory setups or setup definitions after the hook. Across almost all videos, the single largest drop occurs between 8% and 19% (frequently dropping 20-35% of the audience) when scripts switch to setup context, history, or formal terminology (e.g., 'When maple trees wake up in spring...', 'It's called ATP synthase...', 'Count your thirty trillion...').",
-    "Avoid interactive delays like countdowns and 'pause and guess' moments; they cause sharp, measurable audience attrition rather than boosting engagement (e.g., 'Why Maple Syrup Takes 40 Gallons' dropped 8.3% at 52% on 'Pause and guess...', and 'How 400 Degree Foil Stays Safe' lost 15.2% at 37% on 'Pause and guess... three, two, one').",
-    "Maintain forward pacing through tangible visual comparisons rather than abstract cellular mechanics. Comparative physics/biology Shorts (e.g., 'Why Tuna Meat Is Red Meat' holding 0.66 at 50% / 0.86 vs similar; 'Could A T. rex See You Standing Still?' holding 0.77 at 50% / 0.84 vs similar) vastly outperform deep molecular explanations (e.g., ATP synthase at 0.33-0.37 at 50%).",
-    "Deliver the core mechanism before the 50% mark; the strongest retained Shorts achieve massive rewatch rates (>1.0 at 10% and >0.50 at end) by sustaining curiosity loops through multi-phase comparisons rather than front-loading the answer."
+    "Anchor hooks with extreme, concrete comparisons or paradoxes rather than narrative scenarios (e.g., 'older than the United States' and 'use 40 kg of ATP' achieved >1.40 retention at 10%, while relatable scenarios like 'smashed your elbow' fell to 0.21 vs similar).",
+    "Never cite scientific methodology or research history early; introducing studies or debates in the first 15% triggers massive audience abandonment (e.g., woodpecker filming lost 31.5%, study volunteer sleeves lost 27.9%, and dinosaur weight debate lost 34.0%).",
+    "Delay specialized jargon and microscopic anatomy until the core concept is clear; early technical terms caused severe drops (e.g., 'ATP synthase in mitochondria' lost 35.3% and receptor 'TRPV1' lost 29.7%).",
+    "Cut conversational filler and obvious observations after the hook; weak transitional lines like 'They look like similar fruits' and 'They are not just there to look cool' lost 30.0% and 31.5% of viewers.",
+    "Do not insert interactive friction like 'Pause and guess...'; these prompts trigger mid-video drop spikes (up to 15.2% drop at the exact pause line)."
   ],
   "worst_moment_types": [
-    "Interactive hesitation prompts, countdowns, and guess requests (e.g., 'Pause and guess...', 'three, two, one')",
-    "Early transition to textbook definitions and technical jargon (e.g., 'It's called ATP synthase, and it sits in the folded inner membrane...', 'intracellular gas spaces within its cellular structure')",
-    "Historical or contextual preambles right after the hook (e.g., 'In 1997, a computer model said...', 'In one study, volunteers wore nylon sleeves...', 'Scientists have argued about its weight for over sixty years...')",
-    "Slow narrative re-statements or filler setups at 10-15% (e.g., 'When maple trees wake up in spring...', 'They look like similar fruits.')"
+    "Methodology and study attribution ('In one study...', 'Scientists filmed with high-speed cameras...')",
+    "Premature scientific naming and microscopic anatomy ('TRPV1 sensor', 'ATP synthase folded inner membrane')",
+    "Low-information observational filler ('They look like similar fruits', 'They are not just there to look cool')",
+    "Explicit pause or quiz interruptions ('Pause and guess... three, two, one')"
   ],
   "best_hook_types": [
-    "Extreme temporal or scale counter-intuition (e.g., 'This shark is older than the United States', 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Direct sensory or physical myth-busting with tangible objects (e.g., 'Old window glass isn't slowly flowing', 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "High-contrast counter-intuitive numbers (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day', 'On a wet road, your car can need at least twice as far to stop')"
+    "Extreme quantitative paradoxes ('use 40 kg of this molecule every day', 'shark is older than the United States')",
+    "Direct subversion of common assumptions ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "High-contrast visual comparisons ('Tuna meat is red beef, while cod is pure white')"
   ],
   "studied": "2026-12-20",
   "videos": 47

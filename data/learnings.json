@@ -1,23 +1,14 @@
 {
-  "summary": [
-    "Start every video with a direct, counter-intuitive assertion that instantly challenges conventional wisdom rather than asking vague questions.",
-    "Keep titles punchy by using provocative statements and emojis that clearly define the core misconception being debunked.",
-    "Prioritize everyday physics, biology, and animal facts over abstract macro-science topics to maximize initial swipe-retention.",
-    "Keep video durations tightly bounded to prevent audience drop-off past the 15 to 20-second mark.",
-    "Eliminate slow setups and throat-clearing context; deliver the primary revelation within the first sentence."
-  ],
+  "summary": "1. High stayed-rate (>55%) videos lead with immediate concrete numbers or scale comparisons (e.g., family cars, 40 kg, 4x braking distance) in the first 3 words without narrative setup.\n2. Winning titles use clear direct questions combining familiar icons (T. rex, cars) with bold emojis, whereas news-style or abstract headlines perform poorly.\n3. Scripts tightly scoped to 15–20 seconds retain viewers past the initial swipe test significantly better than 30–36 second videos with slow-building intros.\n4. High-stayed hooks drop contextual preamble completely ('Fossilized bones can last millions of years...') and jump straight into the active climax or paradox.\n5. Topic performance heavily favors Pop-Paleontology (T. rex/Apatosaurus vs modern cars) and Driving Physics, whereas internal cellular biology and outer-space news suffer high swipe-away rates (>65-75% swipe away).",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "Old window glass isn't slowly flowing. It was made uneven.",
-    "You don't suck a drink up a straw. The air pushes it."
+    "Immediate physical scale/speed comparison hooks ('Drive twice as fast, and your car needs four times as far to stop.')",
+    "Interactive quantitative challenge hooks ('How many family cars would it take to balance one Apatosaurus?')",
+    "High-contrast counter-intuitive facts using exact measurements ('Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.')"
   ],
   "avoid": [
-    "Vague introductory questions like 'Did you know...'",
-    "Broad cosmic or astronomical topics that lack immediate physical relevance to the viewer",
-    "Long explanatory preamble before revealing the core myth",
-    "Complex terminology in the first sentence that requires mental effort to parse"
+    "Slow narrative preambles and context building before delivering the main fact ('Pluto seemed like our solar system's edge...')",
+    "Flat, punchless negative declarations without visual scale ('Your blood is never blue.')",
+    "Abstract sub-atomic or space topics without immediate everyday physical anchors ('One tiny nucleus holds two metres of DNA.')"
   ],
-  "next_experiment": "Test two distinct hooks for a new physics short: Variant A uses a direct myth-busting statement ('Ice doesn't melt because it's warm') versus Variant B using a curiosity gap question ('Why does ice melt even in a freezing room?'), measuring which achieves a higher stayed_pct."
+  "next_experiment": "A/B test a single driving/dinosaur script topic with two 18-second script variations: Hook A starts immediately with a concrete comparison ('A T. rex bite hits with the weight of three stacked cars'), versus Hook B starting with explanatory context ('When a T. rex bit down, its jaw force was unprecedented'). Measure stayed_pct difference."
 }
