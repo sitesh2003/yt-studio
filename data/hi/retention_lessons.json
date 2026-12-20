@@ -1,22 +1,19 @@
 {
   "lessons": [
-    "Lead with visceral mechanical feats or extreme physical force over abstract questions; videos featuring concrete force/action metrics (shrimp punch, T. rex 200kg arm, 100 Hz turbine) achieved the highest retention at 10% (>1.08) and beat typical YouTube starts (0.37-0.40).",
-    "Never open the 10-20% segment with research methodology or experimental setup; lines describing lab setups (e.g. wearing nylon sleeves for 6 hours, high-speed camera recordings, 1997 computer models) consistently caused catastrophic drops of 30% to 40% between 8% and 15% mark.",
-    "Avoid dense microscopic jargon dumps early in the script; explaining multi-part protein complexes, histone spools, base pairs, and cell counts cratered 50% retention to 9-11% (e.g. DNA and RBC videos).",
-    "Replace mundane everyday physics with high-stakes dinosaur/biological mechanics; dinosaur and biomechanics topics retained 15-21% at the end (vs_similar_end up to 0.74), whereas domestic physics (rain braking, hot pan, glass flowing, straws) fell to 3-6% end retention.",
-    "Debunking intuitive animal/body actions with an unexpected physical motion works well, but only when paired with vivid visuals ('dogs bite water columns, not spoon it' kept 39.6% at midpoint).",
-    "Impact of countdowns cannot be assessed due to not enough data (countdown was False for all 21 videos in the dataset)."
+    "Start with vivid action metaphors or relatable roleplay ('सोचo', internal turbines, shrimp punches)—hooks with these saw initial retention over 1.05 and YouTube performance up to 0.74 vs similar videos.",
+    "Avoid launching into detailed experimental methodology or historical study setups (e.g., 6-hour nylon sleeve tests, 1997 computer models) immediately after the hook; this consistently caused massive viewer drop-offs of 30% to 40% near the 10% mark.",
+    "Do not dump dense technical/biological terminology early (e.g., histone proteins, base pairs, amorphous solids); technical jargon without an immediate punchy visual leads to the sharpest early drops in the channel.",
+    "Use second-person perspective and active questions (' तुम क्या करते?') to sustain mid-to-end retention and encourage rewatches (kept_at_end up to 0.21)."
   ],
   "worst_moment_types": [
-    "Academic study descriptions and methodology right after the hook (e.g., 'Scientists in 1997 filmed with high-speed camera', 'people wore nylon sleeves for 6 hours')",
-    "Dense biochemical terminology dumps (e.g., histone proteins, base pairs, amorphous solid, van der Waals forces)",
-    "Abstract numerical counting without physical stakes (e.g., counting 30 trillion cells, calculating tonnages with conflicting estimates)"
+    "Detailed descriptions of scientific study protocols or experiment procedures (e.g., nylon sleeve mosquito test).",
+    "Early technical jargon dumps (e.g., histone proteins, base pairs, amorphous solid definitions).",
+    "Historical citations and model timelines before delivering the answer (e.g., referencing 1997 vs 2022 computer models)."
   ],
   "best_hook_types": [
-    "Extreme physical/mechanical force benchmarks (e.g., mantis shrimp delivering two hits in one punch with 1500 N, T. rex arms lifting 200 kg)",
-    "Engine/machine metaphors for biology (e.g., 'real turbines spinning 100 times per second inside your cells')",
-    "Counter-intuitive action reframes with immediate mechanical alternatives (e.g., 'your dog does not lap water like a spoon; it pulls and bites a water column')",
-    "Dinosaur vs. modern machine/human survival matchups (e.g., 'Could T. rex outrun your car?', 'What if you stood still in front of T. rex?')"
+    "Surprising mechanical/action comparisons (e.g., internal cellular turbines, punch with shockwaves).",
+    "Hypothetical viewer-centric scenarios ('Imagine you are a baby T. rex...').",
+    "Counter-intuitive power/strength facts anchored in concrete relatable units (e.g., lifting 200kg / 3 humans)."
   ],
   "studied": "2026-12-20",
   "videos": 21
