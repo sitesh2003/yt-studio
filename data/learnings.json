@@ -1,14 +1,16 @@
 {
-  "summary": "1. High stayed-rate (>55%) videos lead with immediate concrete numbers or scale comparisons (e.g., family cars, 40 kg, 4x braking distance) in the first 3 words without narrative setup.\n2. Winning titles use clear direct questions combining familiar icons (T. rex, cars) with bold emojis, whereas news-style or abstract headlines perform poorly.\n3. Scripts tightly scoped to 15–20 seconds retain viewers past the initial swipe test significantly better than 30–36 second videos with slow-building intros.\n4. High-stayed hooks drop contextual preamble completely ('Fossilized bones can last millions of years...') and jump straight into the active climax or paradox.\n5. Topic performance heavily favors Pop-Paleontology (T. rex/Apatosaurus vs modern cars) and Driving Physics, whereas internal cellular biology and outer-space news suffer high swipe-away rates (>65-75% swipe away).",
+  "summary": "1. Scriptwriter must focus topics on high-appeal everyday physics or counter-intuitive biology like dinosaurs, cars, and body mechanics that consistently break the 1,200 view stall threshold. \n2. First sentences of top-performing videos must immediately state a bold, direct contradiction or physical fact rather than using slow preamble or generic framing. \n3. Titles should use concise, curiosity-inducing statements paired with high-recognition emojis to maximize initial click-through and viewer retention. \n4. Content length must remain tightly paced under 30 seconds to prevent early drop-offs and maintain a stayed_pct above 50 percent in the Shorts feed. \n5. Avoid complex multi-topic compilations or overly academic phrasing that leads to immediate swipe-aways and low engagement metrics.",
   "winning_hooks": [
-    "Immediate physical scale/speed comparison hooks ('Drive twice as fast, and your car needs four times as far to stop.')",
-    "Interactive quantitative challenge hooks ('How many family cars would it take to balance one Apatosaurus?')",
-    "High-contrast counter-intuitive facts using exact measurements ('Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.')"
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Slow narrative preambles and context building before delivering the main fact ('Pluto seemed like our solar system's edge...')",
-    "Flat, punchless negative declarations without visual scale ('Your blood is never blue.')",
-    "Abstract sub-atomic or space topics without immediate everyday physical anchors ('One tiny nucleus holds two metres of DNA.')"
+    "Multi-topic roundups or compilations with excessive runtimes",
+    "Slow, descriptive background introductions that delay the core reveal",
+    "Abstract scientific terms in the first sentence without an immediate physical comparison"
   ],
-  "next_experiment": "A/B test a single driving/dinosaur script topic with two 18-second script variations: Hook A starts immediately with a concrete comparison ('A T. rex bite hits with the weight of three stacked cars'), versus Hook B starting with explanatory context ('When a T. rex bit down, its jaw force was unprecedented'). Measure stayed_pct difference."
+  "next_experiment": "Test two variations of a physics hook on a single topic: Variation A using an immediate counter-intuitive statement ('A heavy object falls slower than you think') versus Variation B using a direct question ('Why do heavy objects fall at the same speed?'), measuring which achieves a higher stayed_pct in the first 3 seconds."
 }

@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Anchor hooks with extreme, concrete comparisons or paradoxes rather than narrative scenarios (e.g., 'older than the United States' and 'use 40 kg of ATP' achieved >1.40 retention at 10%, while relatable scenarios like 'smashed your elbow' fell to 0.21 vs similar).",
-    "Never cite scientific methodology or research history early; introducing studies or debates in the first 15% triggers massive audience abandonment (e.g., woodpecker filming lost 31.5%, study volunteer sleeves lost 27.9%, and dinosaur weight debate lost 34.0%).",
-    "Delay specialized jargon and microscopic anatomy until the core concept is clear; early technical terms caused severe drops (e.g., 'ATP synthase in mitochondria' lost 35.3% and receptor 'TRPV1' lost 29.7%).",
-    "Cut conversational filler and obvious observations after the hook; weak transitional lines like 'They look like similar fruits' and 'They are not just there to look cool' lost 30.0% and 31.5% of viewers.",
-    "Do not insert interactive friction like 'Pause and guess...'; these prompts trigger mid-video drop spikes (up to 15.2% drop at the exact pause line)."
+    "Open with jarring, concrete comparisons or myth-busting scale ('older than the United States', 'use 40 kg of ATP') rather than broad curiosity questions, which yield 50% retention above 0.75 and start scores above 0.54.",
+    "Do not introduce formal technical nomenclature or jargon right after the hook; naming 'ATP synthase' or 'TRPV1' between 10% and 15% into the video triggered instant drops of 30% to 35%.",
+    "Eliminate study methodology preambles ('volunteers wore nylon sleeves', 'scientists filmed with high-speed cameras', 'scientists have argued'); narrating how research was conducted caused drops of 28% to 34%.",
+    "Remove filler observation lines and rhetorical re-statements ('They look like similar fruits' shed 30% of viewers; asking already-implied questions lost over 25%).",
+    "Avoid interactive prompts like 'Pause and guess'; scripted pauses caused direct drops of 8% to 15% at the exact moment pacing stalled."
   ],
   "worst_moment_types": [
-    "Methodology and study attribution ('In one study...', 'Scientists filmed with high-speed cameras...')",
-    "Premature scientific naming and microscopic anatomy ('TRPV1 sensor', 'ATP synthase folded inner membrane')",
-    "Low-information observational filler ('They look like similar fruits', 'They are not just there to look cool')",
-    "Explicit pause or quiz interruptions ('Pause and guess... three, two, one')"
+    "Early technical jargon and receptor/enzyme labeling within the first 15% of the video",
+    "Study methodology narratives and research history before explaining the answer",
+    "Low-information transition lines and obvious filler (e.g., 'They look like similar fruits')",
+    "Interactive pauses and countdown calls ('Pause and guess...')"
   ],
   "best_hook_types": [
-    "Extreme quantitative paradoxes ('use 40 kg of this molecule every day', 'shark is older than the United States')",
-    "Direct subversion of common assumptions ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "High-contrast visual comparisons ('Tuna meat is red beef, while cod is pure white')"
+    "Extreme, tangible scale comparisons ('older than the United States', '40 kg of this molecule every day')",
+    "Direct pop-culture or common myth debunks ('Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')",
+    "High-contrast visual comparisons ('Tuna meat is red beef, cod is pure white')"
   ],
   "studied": "2026-12-20",
   "videos": 47
