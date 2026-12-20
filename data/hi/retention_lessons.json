@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Start with vivid action metaphors or relatable roleplay ('सोचo', internal turbines, shrimp punches)—hooks with these saw initial retention over 1.05 and YouTube performance up to 0.74 vs similar videos.",
-    "Avoid launching into detailed experimental methodology or historical study setups (e.g., 6-hour nylon sleeve tests, 1997 computer models) immediately after the hook; this consistently caused massive viewer drop-offs of 30% to 40% near the 10% mark.",
-    "Do not dump dense technical/biological terminology early (e.g., histone proteins, base pairs, amorphous solids); technical jargon without an immediate punchy visual leads to the sharpest early drops in the channel.",
-    "Use second-person perspective and active questions (' तुम क्या करते?') to sustain mid-to-end retention and encourage rewatches (kept_at_end up to 0.21)."
+    "Dinosaur mechanics and high-impact animal combat retain dramatically better across all timestamps than microscopic biology or abstract physics (T. rex speed and arm strength held 40-49% at 50%, whereas DNA packaging and red blood cells collapsed to 9-10%).",
+    "First-person perspective and roleplay hooks ('सोचो, तुम...', 'तुम्हारी Car...') achieve the highest 10% retention and rewatch rates (>1.04 to 1.11 kept at 10%), outperforming factual declarative openers.",
+    "Immediate academic and methodology references ('Scientists ने computer में...', 'Research में...', '1997 में...') in the first 10-15% trigger severe audience mass-exits, losing 30% to 40% of viewers in a single drop.",
+    "Mechanical and bodily action narratives (e.g., ATP synthase spinning like an engine, mantis shrimp double-strike shockwave) deliver the strongest competitive endgame retention (vs_similar_end of 0.57 to 0.74).",
+    "Countdown impact: not enough data (countdown was False across all analyzed videos)."
   ],
   "worst_moment_types": [
-    "Detailed descriptions of scientific study protocols or experiment procedures (e.g., nylon sleeve mosquito test).",
-    "Early technical jargon dumps (e.g., histone proteins, base pairs, amorphous solid definitions).",
-    "Historical citations and model timelines before delivering the answer (e.g., referencing 1997 vs 2022 computer models)."
+    "Early methodology and paper citations (e.g., citing high-speed camera experiments, year-based studies like '1997 में', or lab protocols within the first 15%)",
+    "Abstract microscopic scaling and dense numeric breakdowns (e.g., 30 trillion cells, base pairs, histone protein counts) with no immediate narrative action",
+    "Declarative myth-busting that lacks a personal stake (e.g., explaining why woodpecker heads aren't shock absorbers or how old glass doesn't flow)"
   ],
   "best_hook_types": [
-    "Surprising mechanical/action comparisons (e.g., internal cellular turbines, punch with shockwaves).",
-    "Hypothetical viewer-centric scenarios ('Imagine you are a baby T. rex...').",
-    "Counter-intuitive power/strength facts anchored in concrete relatable units (e.g., lifting 200kg / 3 humans)."
+    "Second-person imagination prompts ('सोचो, तुम...' / 'सोचो, तुम्हारी...') placing the viewer inside the scenario",
+    "Absurd physical capability contrasts involving familiar benchmarks (e.g., lifting three humans with small arms, outrunning a car)",
+    "Counter-intuitive action hooks about animals behaving mechanically (e.g., shrimp delivering two punches in one strike, dog biting water rather than lapping)"
   ],
   "studied": "2026-12-20",
   "videos": 21

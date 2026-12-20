@@ -1,18 +1,16 @@
 {
-  "summary": "Anchor the hook in visceral, concrete physical stakes using second-person framing ('तुम्हारी Car', 'तुम्हारे दांतों पर') rather than abstract cell biology or textbooks. High-stayed titles exclusively pose provocative direct questions ('क्यों ज़रूरी है?', 'कितने ताकतवर थे?') instead of flat declarative statements. Lead the audio hook with an immediate, high-contrast visual comparison in the first 7 words without introductory throat-clearing. Keep video duration strictly between 20 to 35 seconds to maximize average view percentage alongside a 65%+ stayed rate. Completely discard micro-scale abstract biology concepts like ATP, mitochondria, and cell nuclei, as they consistently collapse below 35% stayed.",
+  "summary": "Anchor scripts to violent, high-stakes physical mechanics (car crashes, supersonic whips, bite forces) rather than microscopic or cellular biology (ATP, DNA, blood cells). Start the first sentence immediately with visceral second-person framing ('सोचो, तुम्हारे...' or 'तुम्हारी गाड़ी...') within the first 3 seconds. Frame titles as punchy, curiosity-driven questions ('क्या...?', 'क्यों ज़रूरी है?') paired with relevant emojis instead of flat declarative statements. Keep total script length strictly under 20 seconds (11–16s AVD sweet spot); videos pushing 40–55 seconds cratered retention and stayed_pct. Ban Romanized Hindi/Hinglish text and academic phrasing ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां...') in favor of direct, colloquial Devanagari delivery.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Opening with flat Hindi declarative statements devoid of tension ('एक नन्हे nucleus में दो मीटर DNA है।')",
-    "Abstract microscopic biology concepts like ATP, DNA, turbines, and red blood cells",
-    "Overly long, literary topic titles like 'डायनासोर के जीवाश्मों में मिली रहस्यमयी आकृतियां'",
-    "English/Hinglish phrasing in title or voiceover ('Tumhare ghar ke smoke detector ke andar...')",
-    "Passive declarative hooks that spoil the conclusion in sentence one rather than creating a curiosity gap"
+    "Abstract microscopic biology topics (ATP turbine, DNA inside nucleus, red blood cells) that cannot be visualized with macro objects.",
+    "Flat, one-clause declarative statements as hooks with zero stakes (e.g., 'एक चोट, दर्द के दो संदेश।' or 'आपका ख़ून कभी नीला नहीं होता।').",
+    "Academic or passive sentence structures (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
+    "Long-form Shorts (>40s duration / length_arm: 'standard') which correlated with sub-35% stayed rates.",
+    "Roman script / Hinglish openers (e.g., 'Tumhare ghar ke smoke detector ke andar...')."
   ],
-  "next_experiment": "Test Hook Format on a Dinosaurs vs Modern Vehicles topic: Arm A uses an interactive physical comparison question ('सोचो, अगर T. rex तुम्हारी Car की छत पर पैर रख दे तो क्या होगा?') vs Arm B using a declarative counter-intuitive statement ('T. rex का वज़न तुम्हारी कार को एक सेकंड में चपटा कर सकता था।'), keeping duration locked to 28 seconds."
+  "next_experiment": "Run an A/B test on an everyday physics topic with identical visuals under 15 seconds: Version A uses a visceral 2nd-person car comparison hook ('सोचो, अगर...') with a question title, vs. Version B using a counter-intuitive myth-bust hook ('सच यह है कि...') with a declarative title, measuring swipe-away rate (stayed_pct) threshold over 1,500 impressions."
 }
