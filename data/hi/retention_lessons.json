@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Lead hooks with surprising, concrete numbers or action metrics (e.g., 23 seconds drop time, 200kg lift capacity, 100 rotations/sec) rather than passive negative debunking.",
-    "Avoid citing scientific study details, dates, or complex setup methodology (e.g., 1997 computer models, nylon sleeve tests) in the first 15 seconds, which consistently triggered 30-40% viewer drops.",
-    "Introduce relatable physical visual metaphors early to drive rewatches past 10% (e.g., micro-turbines, double-punching shrimp, copper tube demo).",
-    "Eliminate dense jargon dumps (e.g., histone proteins, van der Waals forces, base pairs) early in the video, as technical explanations cause massive retention drop-offs between 10% and 30% duration.",
-    "Maintain high pacing into the mid-video to avoid steep mid-point drops; top-performing videos retained over 30-66% at the 50% mark by keeping facts punchy."
+    "Anchor hooks with tangible physical comparisons or concrete action (e.g., magnet falling for 23s, shrimp double punch, T. rex small arms) rather than pure myth negation ('X is not Y'), which caused 10% retention to drop below 0.90 in woodpecker and gecko videos.",
+    "Do not transition immediately from hook into experimental methodology or study dates at the 8-15% mark; videos introducing 'In 1997...', 'Scientists filmed with high-speed cameras...', or 'In a research study...' suffered immediate drops of 31% to 40%.",
+    "Focus on tangible mechanical mechanisms over microscopic or biochemical details; videos explaining dynamic mechanical actions (copper pipe induction: 65.9% at 50%, dog drinking mechanism: 39.8% at 50%) drastically outperformed cellular/molecular breakdowns (RBCs: 10.7%, DNA: 13.9%).",
+    "Use imaginative, direct viewer involvement ('सोचो...') or familiar real-world benchmarks (cars, dogs, magnets) to sustain rewatches above 1.05 at 10% and keep 50% retention above 30%.",
+    "Regarding countdown formats: not enough data, as every video in this dataset has countdown set to False."
   ],
   "worst_moment_types": [
-    "Dense scientific methodology descriptions (e.g., wearing nylon sleeves for 6 hours, computer modeling history).",
-    "Abstract negative debunking statements in the first 10 seconds without immediate visual action (e.g., 'X is not a shock absorber').",
-    "Heavy technical jargon dumps without fast visual context (e.g., histone protein counts, molecular force names)."
+    "Early methodology pivots between 8% and 15% (e.g., citing study years like 'उन्नीस सौ सत्तानवे में' or lab setups like 'high-speed camera से film किया', triggering 30-40% drops).",
+    "Microscopic taxonomic/biochemical terminology dumps (e.g., 'histone proteins', 'amorphous ठोस', 'van der Waals force').",
+    "Static myth-refutation setups without immediate visual action (e.g., stating an object does not behave like a shock absorber or spoon before showing what it actually does)."
   ],
   "best_hook_types": [
-    "High-contrast physical demonstrations paired with precise counter-intuitive stats (e.g., magnet falling through non-magnetic copper pipe for 23 seconds).",
-    "Action-driven, surprising biological facts using relatable numbers (e.g., T. rex arms lifting 200kg, cellular turbines spinning 100 times per second)."
+    "Specific, quantified physical paradoxes with clear visual contrast (e.g., a magnet taking 23 seconds to fall through copper vs under 1 second in plastic).",
+    "Curiosity-driven physical capability hooks about recognizable creatures (e.g., mantis shrimp punching twice in one blow, T. rex arm lifting strength).",
+    "Relatable perspective-taking prompts ('सोचो...') placing the viewer inside a visceral scenario."
   ],
   "studied": "2026-12-21",
   "videos": 22
