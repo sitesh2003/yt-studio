@@ -1,18 +1,15 @@
 {
-  "summary": "1. Ground the opening line in an intuitive physical benchmark (e.g., car lengths, family cars, kilograms, or running speeds) rather than abstract micro-facts. 2. Pair physical scaling or immediate vehicle/dinosaur stakes in titles rather than vague novelty or generic space/biology trivia. 3. Replace flat debunking statements (e.g., 'Your blood is never blue') with counterintuitive mechanical paradoxes (e.g., 'A car that folds up in a crash keeps you safer'). 4. Cut wordy background preamble in the hook entirely; state the extreme metric or mechanical consequence in the first 8 words. 5. Keep target video length strictly under 25 seconds (15–20s retention sweet spot) to maximize completion and feed re-testing.",
+  "summary": "1. High stayed-rate videos (>55%) lead instantly with a concrete physical scale comparison or dramatic mechanism (e.g., car crashes, T. rex bite force in stacked cars) rather than background setup. 2. Low stayed-rate videos (<40%) fail because their first sentence uses narrative preamble ('Fossilized bones can last...', 'Most James Webb images hold secrets') instead of the payload stat. 3. Titles with direct relational questions ('Could A T. rex Outrun Your Car?') or specific multiplier metrics ('4x Braking Distance') outperform vague curiosity titles ('Why Ponds Don't Freeze Solid 🤔'). 4. Optimal video length sits strictly between 15 and 21 seconds; videos over 30 seconds suffer severe initial drop-off before reaching the core fact. 5. T. rex, driving physics (crumple zones/braking), and extreme human body stats (40kg ATP) consistently win swipe-away tests over astronomy and marine life topics.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
+    "State concrete physical comparisons in sentence 1 (e.g., 'pressed down like three small cars stacked on its teeth').",
+    "Use direct numeric multipliers immediately (e.g., 'Drive twice as fast, and your car needs four times as far to stop').",
+    "Open with unexpected active mechanical facts rather than background setup (e.g., 'An elephant hits 25 km/h without ever leaving the ground')."
   ],
   "avoid": [
-    "Vague, generic intrigue openers with no immediate visual payoff (e.g., 'Most James Webb images hold secrets.')",
-    "Flat, one-clause negative declarations that kill curiosity instantly (e.g., 'Your blood is never blue.')",
-    "Academic background setups with compound clauses (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Microbiology and cell biology topics without relatable macro-scale comparisons (e.g., 2m of DNA in a nucleus, red blood cell counts, pond freezing)",
-    "Videos with running times stretching beyond 30 seconds that dilute average view percentage below 50%"
+    "Avoid narrative intro sentences that set the scene before giving the core claim (e.g., 'Fossilized bones can last millions of years, but...').",
+    "Avoid abstract cosmic/astronomy setups with low immediate stakes ('Most James Webb images hold secrets').",
+    "Avoid titles using generic curiosity framing with thinking emojis ('Why Ponds Don't Freeze Solid 🤔').",
+    "Avoid scripts exceeding 25 seconds that delay the key visual payoff."
   ],
-  "next_experiment": "Test the same topic (Braking Physics) with Hook A (Direct Macro Metric: 'Hit the brakes at 60 instead of 30, and you slide past four parked cars instead of one.') vs Hook B (Curiosity Question: 'Why does doubling your speed quadruple your skid mark?') keeping title, visuals, and 16-second total runtime identical to isolate hook retention past 3 seconds."
+  "next_experiment": "Test a 15-second Shorts split-test on driving physics: Hook A starts with direct physical impact stats ('A head-on crash at 60 mph hits with 4 times the energy of 30 mph'), paired with a title using direct comparison ('Why 60 MPH Crushes Cars 4x Harder 🚗')."
 }

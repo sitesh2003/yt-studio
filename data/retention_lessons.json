@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Open with a startling scale discrepancy, paradox, or counter-intuitive comparative statement: videos like 'This Shark Can Live For Centuries!' (1.85 at 10%, 1.09 at end) and 'Why Scientists Missed an Outer Kuiper Belt' (1.77 at 10%, 0.89 at end) dramatically outperform direct question hooks.",
-    "Do not jump directly into technical terms, biology definitions, or mechanism names within the first 10-15%: lines introducing 'ATP synthase', 'TRPV1', or 'nodes' triggered massive immediate drops between 29% and 35%.",
-    "Avoid meta-prompts and pauses such as 'Pause and guess...': in 'Why Maple Syrup Takes 40 Gallons' and 'How 400 Degree Foil Stays Safe', these artificial interruptions caused drops of 8.3% to 15.2%.",
-    "Eliminate low-information restatements right after the hook: lines like 'They look like similar fruits' ('Why Fruits Float In Water', 30% drop) and 'Both of these cars hit the wall at the same speed...' ('Why Cars Are Built To Crumple', 21% drop) shed viewers who expect immediate progression.",
-    "Maintain momentum through the middle rather than slowing down to explain complex physical structures: high-performing videos ('Could A T. rex See You Standing Still?', 'Rain Doubles Your Braking Distance') sustain above 70% retention at 50% by keeping the scenario active."
+    "Lead with shocking, concrete numbers or extreme comparisons in the hook line (e.g., 'older than the United States' or '40 kg of a molecule every day' achieved >1.40 retention at 10% and >0.85 vs similar at the end).",
+    "Directly bust a common myth or popular misconception immediately (e.g., 'Old window glass isn't slowly flowing' and 'Kuiper Belt extends much further' retained over 80% to 100%+ past 50%).",
+    "Never use interactive pauses, guess prompts, or countdowns like 'Pause and guess... three, two, one', as they cause sharp drops in retention (e.g., up to 15.2% viewer loss at those exact lines).",
+    "Avoid starting videos by simply restating the title or asking generic setup questions (e.g., repeating 'Why do potatoes sprout shoots...' lost 31.9% of viewers in the first 10%).",
+    "Cut slow filler setup lines like methodology explanations or generic descriptions (e.g., lines like 'They look like similar fruits' or 'In one study, volunteers wore nylon sleeves' caused drops of 27-30%)."
   ],
   "worst_moment_types": [
-    "Sudden introduction of heavy technical jargon or anatomical/chemical nomenclature right after the hook (e.g., 'TRPV1', 'ATP synthase', 'intracellular gas spaces')",
-    "Meta-instructions, viewer pauses, and countdowns (e.g., 'Pause and guess...', 'three, two, one')",
-    "Slow, obvious restatements or filler lines that fail to add immediate new facts (e.g., 'They look like similar fruits', 'First, your muscles')",
-    "Direct setup lines stating obvious experimental parameters (e.g., 'In one study, volunteers wore nylon sleeves...')"
+    "Interactive prompts, countdowns, and guess requests (e.g., 'Pause and guess')",
+    "Literal repetition of the title or asking a broad rhetorical question as the hook",
+    "Generic filler descriptions and slow study methodology setups before giving the core answer"
   ],
   "best_hook_types": [
-    "Grand-scale paradoxes or historical/temporal comparisons (e.g., 'This shark is older than the United States')",
-    "Massive, surprising quantitative contrasts in everyday life (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day')",
-    "Striking visual contrasts between familiar entities (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
-    "Direct challenges to deeply ingrained visual/physical assumptions (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')"
+    "Extreme quantitative facts and vivid scale comparisons (e.g., age, weight, or molecule mass)",
+    "Direct myth-busting statements that challenge everyday assumptions",
+    "Vivid visual contrast between two common objects (e.g., tuna vs. cod meat color)"
   ],
   "studied": "2026-12-21",
   "videos": 47
