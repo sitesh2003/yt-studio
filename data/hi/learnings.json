@@ -1,16 +1,16 @@
 {
-  "summary": "Anchor scripts to violent, high-stakes physical mechanics (car crashes, supersonic whips, bite forces) rather than microscopic or cellular biology (ATP, DNA, blood cells). Start the first sentence immediately with visceral second-person framing ('सोचो, तुम्हारे...' or 'तुम्हारी गाड़ी...') within the first 3 seconds. Frame titles as punchy, curiosity-driven questions ('क्या...?', 'क्यों ज़रूरी है?') paired with relevant emojis instead of flat declarative statements. Keep total script length strictly under 20 seconds (11–16s AVD sweet spot); videos pushing 40–55 seconds cratered retention and stayed_pct. Ban Romanized Hindi/Hinglish text and academic phrasing ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां...') in favor of direct, colloquial Devanagari delivery.",
+  "summary": "1. Scriptwriters must lead with direct counter-intuitive statements or mind-bending scale comparisons rather than generic introductions to maximize stayed percentages. \n2. Titles should pose compelling 'What if?' questions or highlight shocking mechanical truths using concrete objects like cars, teeth, or everyday tools. \n3. High-performing hooks completely omit filler phrases and immediately challenge common everyday assumptions within the first 3 seconds. \n4. Focus content clusters around physical mechanics, animal biology trivia, and scale comparisons, which consistently outperform abstract biological explanations. \n5. Maintain concise narrative phrasing in the opening line to prevent immediate viewer drop-off on the Shorts feed.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।"
   ],
   "avoid": [
-    "Abstract microscopic biology topics (ATP turbine, DNA inside nucleus, red blood cells) that cannot be visualized with macro objects.",
-    "Flat, one-clause declarative statements as hooks with zero stakes (e.g., 'एक चोट, दर्द के दो संदेश।' or 'आपका ख़ून कभी नीला नहीं होता।').",
-    "Academic or passive sentence structures (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
-    "Long-form Shorts (>40s duration / length_arm: 'standard') which correlated with sub-35% stayed rates.",
-    "Roman script / Hinglish openers (e.g., 'Tumhare ghar ke smoke detector ke andar...')."
+    "Abstract biological or molecular topics without a physical anchor object",
+    "Long, winding introductory explanations that delay the core reveal",
+    "Using Hinglish code-switching or English titles for Hindi-native concepts that disrupt initial comprehension",
+    "Vague scientific definitions that lack a direct comparison to everyday items like cars, weight scales, or household tools"
   ],
-  "next_experiment": "Run an A/B test on an everyday physics topic with identical visuals under 15 seconds: Version A uses a visceral 2nd-person car comparison hook ('सोचो, अगर...') with a question title, vs. Version B using a counter-intuitive myth-bust hook ('सच यह है कि...') with a declarative title, measuring swipe-away rate (stayed_pct) threshold over 1,500 impressions."
+  "next_experiment": "Test two distinct Hindi hooks for a new video about physics: Variant A starts with a direct question ('पानी उबलते समय आवाज़ क्यों बंद हो जाती है?'), while Variant B starts with a counter-intuitive statement ('गर्म पानी ठंडे पानी से पहले बर्फ बन सकता है'). Measure which one achieves a higher stayed_pct in the first 3 seconds."
 }

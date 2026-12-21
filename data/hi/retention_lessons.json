@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Dinosaur mechanics and high-impact animal combat retain dramatically better across all timestamps than microscopic biology or abstract physics (T. rex speed and arm strength held 40-49% at 50%, whereas DNA packaging and red blood cells collapsed to 9-10%).",
-    "First-person perspective and roleplay hooks ('सोचो, तुम...', 'तुम्हारी Car...') achieve the highest 10% retention and rewatch rates (>1.04 to 1.11 kept at 10%), outperforming factual declarative openers.",
-    "Immediate academic and methodology references ('Scientists ने computer में...', 'Research में...', '1997 में...') in the first 10-15% trigger severe audience mass-exits, losing 30% to 40% of viewers in a single drop.",
-    "Mechanical and bodily action narratives (e.g., ATP synthase spinning like an engine, mantis shrimp double-strike shockwave) deliver the strongest competitive endgame retention (vs_similar_end of 0.57 to 0.74).",
-    "Countdown impact: not enough data (countdown was False across all analyzed videos)."
+    "Lead with dramatic, specific numbers or physical contrasts in the first line (e.g., magnet video with '23 seconds vs 1 second' achieved 0.75 vs_similar_end and 35.7% end retention).",
+    "Avoid starting hooks with lengthy experiment setups or study descriptions (e.g., mosquito research sleeve setup lost 31% at 0.10; woodpecker experiment line lost 40.3% at 0.09).",
+    "Anchor biological concepts in direct human body scales or vivid visual metaphors (e.g., 'turbines spinning 100 times/sec in cells' held 0.74 vs_similar_end).",
+    "Cut dense academic jargon early in the script (e.g., DNA histone explanation dropped to 13.9% at 50%; glass amorphous state dropped 21.1% early).",
+    "Maintain momentum by introducing fresh visual steps instead of repeating the core thesis (videos repeating initial claim without new visual progress suffered drops of 10-20% midway)."
   ],
   "worst_moment_types": [
-    "Early methodology and paper citations (e.g., citing high-speed camera experiments, year-based studies like '1997 में', or lab protocols within the first 15%)",
-    "Abstract microscopic scaling and dense numeric breakdowns (e.g., 30 trillion cells, base pairs, histone protein counts) with no immediate narrative action",
-    "Declarative myth-busting that lacks a personal stake (e.g., explaining why woodpecker heads aren't shock absorbers or how old glass doesn't flow)"
+    "Detailed descriptions of experimental setups or research methods before establishing the payoff.",
+    "Dense technical terminology introduced early without immediate intuitive context (e.g., histone proteins, amorphous solids, van der Waals forces).",
+    "Repetitive explanations that restate the core premise without adding new visual or narrative progression."
   ],
   "best_hook_types": [
-    "Second-person imagination prompts ('सोचो, तुम...' / 'सोचो, तुम्हारी...') placing the viewer inside the scenario",
-    "Absurd physical capability contrasts involving familiar benchmarks (e.g., lifting three humans with small arms, outrunning a car)",
-    "Counter-intuitive action hooks about animals behaving mechanically (e.g., shrimp delivering two punches in one strike, dog biting water rather than lapping)"
+    "Vivid physical/numerical contrasts introduced instantly (e.g., 23-second magnet fall in non-magnetic copper).",
+    "Surprising, relatable claims about the viewer's own body (e.g., 100-RPS turbines inside your cells).",
+    "Extreme force or scale comparisons involving familiar objects (e.g., tiny T. rex arms lifting 200kg / 3 adults)."
   ],
-  "studied": "2026-12-20",
-  "videos": 21
+  "studied": "2026-12-21",
+  "videos": 22
 }
