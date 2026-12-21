@@ -1,20 +1,19 @@
 {
   "lessons": [
-    "Lead with dramatic, specific numbers or physical contrasts in the first line (e.g., magnet video with '23 seconds vs 1 second' achieved 0.75 vs_similar_end and 35.7% end retention).",
-    "Avoid starting hooks with lengthy experiment setups or study descriptions (e.g., mosquito research sleeve setup lost 31% at 0.10; woodpecker experiment line lost 40.3% at 0.09).",
-    "Anchor biological concepts in direct human body scales or vivid visual metaphors (e.g., 'turbines spinning 100 times/sec in cells' held 0.74 vs_similar_end).",
-    "Cut dense academic jargon early in the script (e.g., DNA histone explanation dropped to 13.9% at 50%; glass amorphous state dropped 21.1% early).",
-    "Maintain momentum by introducing fresh visual steps instead of repeating the core thesis (videos repeating initial claim without new visual progress suffered drops of 10-20% midway)."
+    "Lead hooks with surprising, concrete numbers or action metrics (e.g., 23 seconds drop time, 200kg lift capacity, 100 rotations/sec) rather than passive negative debunking.",
+    "Avoid citing scientific study details, dates, or complex setup methodology (e.g., 1997 computer models, nylon sleeve tests) in the first 15 seconds, which consistently triggered 30-40% viewer drops.",
+    "Introduce relatable physical visual metaphors early to drive rewatches past 10% (e.g., micro-turbines, double-punching shrimp, copper tube demo).",
+    "Eliminate dense jargon dumps (e.g., histone proteins, van der Waals forces, base pairs) early in the video, as technical explanations cause massive retention drop-offs between 10% and 30% duration.",
+    "Maintain high pacing into the mid-video to avoid steep mid-point drops; top-performing videos retained over 30-66% at the 50% mark by keeping facts punchy."
   ],
   "worst_moment_types": [
-    "Detailed descriptions of experimental setups or research methods before establishing the payoff.",
-    "Dense technical terminology introduced early without immediate intuitive context (e.g., histone proteins, amorphous solids, van der Waals forces).",
-    "Repetitive explanations that restate the core premise without adding new visual or narrative progression."
+    "Dense scientific methodology descriptions (e.g., wearing nylon sleeves for 6 hours, computer modeling history).",
+    "Abstract negative debunking statements in the first 10 seconds without immediate visual action (e.g., 'X is not a shock absorber').",
+    "Heavy technical jargon dumps without fast visual context (e.g., histone protein counts, molecular force names)."
   ],
   "best_hook_types": [
-    "Vivid physical/numerical contrasts introduced instantly (e.g., 23-second magnet fall in non-magnetic copper).",
-    "Surprising, relatable claims about the viewer's own body (e.g., 100-RPS turbines inside your cells).",
-    "Extreme force or scale comparisons involving familiar objects (e.g., tiny T. rex arms lifting 200kg / 3 adults)."
+    "High-contrast physical demonstrations paired with precise counter-intuitive stats (e.g., magnet falling through non-magnetic copper pipe for 23 seconds).",
+    "Action-driven, surprising biological facts using relatable numbers (e.g., T. rex arms lifting 200kg, cellular turbines spinning 100 times per second)."
   ],
   "studied": "2026-12-21",
   "videos": 22
