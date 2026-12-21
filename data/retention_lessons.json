@@ -1,22 +1,23 @@
 {
   "lessons": [
-    "Open with jarring, concrete comparisons or myth-busting scale ('older than the United States', 'use 40 kg of ATP') rather than broad curiosity questions, which yield 50% retention above 0.75 and start scores above 0.54.",
-    "Do not introduce formal technical nomenclature or jargon right after the hook; naming 'ATP synthase' or 'TRPV1' between 10% and 15% into the video triggered instant drops of 30% to 35%.",
-    "Eliminate study methodology preambles ('volunteers wore nylon sleeves', 'scientists filmed with high-speed cameras', 'scientists have argued'); narrating how research was conducted caused drops of 28% to 34%.",
-    "Remove filler observation lines and rhetorical re-statements ('They look like similar fruits' shed 30% of viewers; asking already-implied questions lost over 25%).",
-    "Avoid interactive prompts like 'Pause and guess'; scripted pauses caused direct drops of 8% to 15% at the exact moment pacing stalled."
+    "Open with a startling scale discrepancy, paradox, or counter-intuitive comparative statement: videos like 'This Shark Can Live For Centuries!' (1.85 at 10%, 1.09 at end) and 'Why Scientists Missed an Outer Kuiper Belt' (1.77 at 10%, 0.89 at end) dramatically outperform direct question hooks.",
+    "Do not jump directly into technical terms, biology definitions, or mechanism names within the first 10-15%: lines introducing 'ATP synthase', 'TRPV1', or 'nodes' triggered massive immediate drops between 29% and 35%.",
+    "Avoid meta-prompts and pauses such as 'Pause and guess...': in 'Why Maple Syrup Takes 40 Gallons' and 'How 400 Degree Foil Stays Safe', these artificial interruptions caused drops of 8.3% to 15.2%.",
+    "Eliminate low-information restatements right after the hook: lines like 'They look like similar fruits' ('Why Fruits Float In Water', 30% drop) and 'Both of these cars hit the wall at the same speed...' ('Why Cars Are Built To Crumple', 21% drop) shed viewers who expect immediate progression.",
+    "Maintain momentum through the middle rather than slowing down to explain complex physical structures: high-performing videos ('Could A T. rex See You Standing Still?', 'Rain Doubles Your Braking Distance') sustain above 70% retention at 50% by keeping the scenario active."
   ],
   "worst_moment_types": [
-    "Early technical jargon and receptor/enzyme labeling within the first 15% of the video",
-    "Study methodology narratives and research history before explaining the answer",
-    "Low-information transition lines and obvious filler (e.g., 'They look like similar fruits')",
-    "Interactive pauses and countdown calls ('Pause and guess...')"
+    "Sudden introduction of heavy technical jargon or anatomical/chemical nomenclature right after the hook (e.g., 'TRPV1', 'ATP synthase', 'intracellular gas spaces')",
+    "Meta-instructions, viewer pauses, and countdowns (e.g., 'Pause and guess...', 'three, two, one')",
+    "Slow, obvious restatements or filler lines that fail to add immediate new facts (e.g., 'They look like similar fruits', 'First, your muscles')",
+    "Direct setup lines stating obvious experimental parameters (e.g., 'In one study, volunteers wore nylon sleeves...')"
   ],
   "best_hook_types": [
-    "Extreme, tangible scale comparisons ('older than the United States', '40 kg of this molecule every day')",
-    "Direct pop-culture or common myth debunks ('Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')",
-    "High-contrast visual comparisons ('Tuna meat is red beef, cod is pure white')"
+    "Grand-scale paradoxes or historical/temporal comparisons (e.g., 'This shark is older than the United States')",
+    "Massive, surprising quantitative contrasts in everyday life (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day')",
+    "Striking visual contrasts between familiar entities (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "Direct challenges to deeply ingrained visual/physical assumptions (e.g., 'Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')"
   ],
-  "studied": "2026-12-20",
+  "studied": "2026-12-21",
   "videos": 47
 }

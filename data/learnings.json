@@ -1,16 +1,18 @@
 {
-  "summary": "1. Scriptwriter must focus topics on high-appeal everyday physics or counter-intuitive biology like dinosaurs, cars, and body mechanics that consistently break the 1,200 view stall threshold. \n2. First sentences of top-performing videos must immediately state a bold, direct contradiction or physical fact rather than using slow preamble or generic framing. \n3. Titles should use concise, curiosity-inducing statements paired with high-recognition emojis to maximize initial click-through and viewer retention. \n4. Content length must remain tightly paced under 30 seconds to prevent early drop-offs and maintain a stayed_pct above 50 percent in the Shorts feed. \n5. Avoid complex multi-topic compilations or overly academic phrasing that leads to immediate swipe-aways and low engagement metrics.",
+  "summary": "1. Ground the opening line in an intuitive physical benchmark (e.g., car lengths, family cars, kilograms, or running speeds) rather than abstract micro-facts. 2. Pair physical scaling or immediate vehicle/dinosaur stakes in titles rather than vague novelty or generic space/biology trivia. 3. Replace flat debunking statements (e.g., 'Your blood is never blue') with counterintuitive mechanical paradoxes (e.g., 'A car that folds up in a crash keeps you safer'). 4. Cut wordy background preamble in the hook entirely; state the extreme metric or mechanical consequence in the first 8 words. 5. Keep target video length strictly under 25 seconds (15–20s retention sweet spot) to maximize completion and feed re-testing.",
   "winning_hooks": [
-    "Drive twice as fast, and your car needs four times as far to stop.",
     "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
-    "How many family cars would it take to balance one Apatosaurus?"
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
   ],
   "avoid": [
-    "Multi-topic roundups or compilations with excessive runtimes",
-    "Slow, descriptive background introductions that delay the core reveal",
-    "Abstract scientific terms in the first sentence without an immediate physical comparison"
+    "Vague, generic intrigue openers with no immediate visual payoff (e.g., 'Most James Webb images hold secrets.')",
+    "Flat, one-clause negative declarations that kill curiosity instantly (e.g., 'Your blood is never blue.')",
+    "Academic background setups with compound clauses (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Microbiology and cell biology topics without relatable macro-scale comparisons (e.g., 2m of DNA in a nucleus, red blood cell counts, pond freezing)",
+    "Videos with running times stretching beyond 30 seconds that dilute average view percentage below 50%"
   ],
-  "next_experiment": "Test two variations of a physics hook on a single topic: Variation A using an immediate counter-intuitive statement ('A heavy object falls slower than you think') versus Variation B using a direct question ('Why do heavy objects fall at the same speed?'), measuring which achieves a higher stayed_pct in the first 3 seconds."
+  "next_experiment": "Test the same topic (Braking Physics) with Hook A (Direct Macro Metric: 'Hit the brakes at 60 instead of 30, and you slide past four parked cars instead of one.') vs Hook B (Curiosity Question: 'Why does doubling your speed quadruple your skid mark?') keeping title, visuals, and 16-second total runtime identical to isolate hook retention past 3 seconds."
 }
