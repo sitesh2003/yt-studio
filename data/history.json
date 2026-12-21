@@ -7356,7 +7356,7 @@
       "shorts"
     ],
     "hook": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds.",
-    "status": "scheduled",
+    "status": "public",
     "narration": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds. Copper isn't magnetic. In a plastic pipe, the magnet drops in under a second. But the moving magnet makes electric currents swirl round the copper. Those currents make their own magnetic field, and it pushes back. The faster it falls, the harder they brake. So it drifts down at one steady speed. Six grams, one point seven metres of copper, almost twenty-three seconds to fall.",
     "voice_engine": "chatterbox",
     "countdown": false,
