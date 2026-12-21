@@ -1,15 +1,24 @@
 {
-  "summary": "1. High stayed-rate videos (>55%) lead instantly with a concrete physical scale comparison or dramatic mechanism (e.g., car crashes, T. rex bite force in stacked cars) rather than background setup. 2. Low stayed-rate videos (<40%) fail because their first sentence uses narrative preamble ('Fossilized bones can last...', 'Most James Webb images hold secrets') instead of the payload stat. 3. Titles with direct relational questions ('Could A T. rex Outrun Your Car?') or specific multiplier metrics ('4x Braking Distance') outperform vague curiosity titles ('Why Ponds Don't Freeze Solid 🤔'). 4. Optimal video length sits strictly between 15 and 21 seconds; videos over 30 seconds suffer severe initial drop-off before reaching the core fact. 5. T. rex, driving physics (crumple zones/braking), and extreme human body stats (40kg ATP) consistently win swipe-away tests over astronomy and marine life topics.",
+  "summary": [
+    "Open the first sentence with a specific number, weight, or speed comparison (forty kilograms, four times as far, small dog); high-stay videos put the measurement in clause one, while low-stay videos open with general categories like \"your blood\" or \"most cells.\"",
+    "Address the viewer directly in the hook (\"You're a baby...\", \"your car needs\", \"your cells burn\") instead of third-person observation; direct-address hooks held above 52% stayed, impersonal declarations fell to roughly 32%.",
+    "Title the video as the exact counterintuitive claim from the hook plus an emoji so the title and first sentence say the same thing; mismatched title/hook pairs stalled near 44% stayed or lower.",
+    "Lead with the myth being overturned in the opening words (\"isn't colder,\" \"isn't flowing,\" \"don't suck\") rather than building context; setup-heavy openings lost more than a third of viewers before the payoff.",
+    "Pick topics that compare one familiar object to another (car vs T. rex, spoon vs wood, glass vs gecko feet) and resolve the comparison early; abstract single-fact topics like vein color or cell type underperformed on stayed_pct."
+  ],
   "winning_hooks": [
-    "State concrete physical comparisons in sentence 1 (e.g., 'pressed down like three small cars stacked on its teeth').",
-    "Use direct numeric multipliers immediately (e.g., 'Drive twice as fast, and your car needs four times as far to stop').",
-    "Open with unexpected active mechanical facts rather than background setup (e.g., 'An elephant hits 25 km/h without ever leaving the ground')."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "On a wet road, your car can need at least twice as far to stop."
   ],
   "avoid": [
-    "Avoid narrative intro sentences that set the scene before giving the core claim (e.g., 'Fossilized bones can last millions of years, but...').",
-    "Avoid abstract cosmic/astronomy setups with low immediate stakes ('Most James Webb images hold secrets').",
-    "Avoid titles using generic curiosity framing with thinking emojis ('Why Ponds Don't Freeze Solid 🤔').",
-    "Avoid scripts exceeding 25 seconds that delay the key visual payoff."
+    "Your blood is never blue.",
+    "Most of your cells are red blood cells. Not muscle, not brain.",
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Opening with slow context or third-person facts instead of the counterintuitive claim in the first clause."
   ],
-  "next_experiment": "Test a 15-second Shorts split-test on driving physics: Hook A starts with direct physical impact stats ('A head-on crash at 60 mph hits with 4 times the energy of 30 mph'), paired with a title using direct comparison ('Why 60 MPH Crushes Cars 4x Harder 🚗')."
+  "next_experiment": "A/B test the same car-braking Short with Hook A: \"Drive twice as fast, and your car needs four times as far to stop.\" (number-first statement) versus Hook B: \"Why does doubling your speed quadruple your braking distance?\" (question); compare stayed_pct at 3 seconds and total reach."
 }

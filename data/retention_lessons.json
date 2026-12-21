@@ -1,20 +1,21 @@
 {
   "lessons": [
-    "Lead with shocking, concrete numbers or extreme comparisons in the hook line (e.g., 'older than the United States' or '40 kg of a molecule every day' achieved >1.40 retention at 10% and >0.85 vs similar at the end).",
-    "Directly bust a common myth or popular misconception immediately (e.g., 'Old window glass isn't slowly flowing' and 'Kuiper Belt extends much further' retained over 80% to 100%+ past 50%).",
-    "Never use interactive pauses, guess prompts, or countdowns like 'Pause and guess... three, two, one', as they cause sharp drops in retention (e.g., up to 15.2% viewer loss at those exact lines).",
-    "Avoid starting videos by simply restating the title or asking generic setup questions (e.g., repeating 'Why do potatoes sprout shoots...' lost 31.9% of viewers in the first 10%).",
-    "Cut slow filler setup lines like methodology explanations or generic descriptions (e.g., lines like 'They look like similar fruits' or 'In one study, volunteers wore nylon sleeves' caused drops of 27-30%)."
+    "Lead with extreme numerical contrasts or direct myth debunking; videos opening with shocking scale ('Shark older than the United States' at 1.85x retention at 10%) or firm myth refutations ('Glass isn't slowly flowing' at 1.68x) massively outperform standard questions and scenarios.",
+    "Do not cite studies, methodology, or academic debate immediately after the hook; lines detailing scientific setups ('Scientists filmed three kinds...', 'volunteers wore nylon sleeves...', 'argued for over sixty years') trigger the largest early drops (-28% to -34%).",
+    "Avoid front-loading technical jargon and cellular terminology early; drops spike above -30% as soon as terms like 'ATP synthase', 'intracellular gas spaces', or 'defense chemicals' appear in the first 15%.",
+    "Cut interactive pauses and countdowns; 'Pause and guess...' prompts caused sharp mid-video drops (-8.3% in Maple Syrup, -15.2% in Foil).",
+    "Keep hook lines declarative rather than rhetorical questions; question-based hooks ('Why do potatoes sprout...?', 'Could an Apatosaurus...?') scored low competitive start percentiles (0.28 and 0.32 vs. similar videos)."
   ],
   "worst_moment_types": [
-    "Interactive prompts, countdowns, and guess requests (e.g., 'Pause and guess')",
-    "Literal repetition of the title or asking a broad rhetorical question as the hook",
-    "Generic filler descriptions and slow study methodology setups before giving the core answer"
+    "Immediate academic setup lines detailing scientific methods, computer simulations, or study procedures right after the hook (e.g., 'Scientists filmed...', 'In one study, volunteers wore nylon sleeves').",
+    "Early technical jargon and complex naming before the core phenomenon is demonstrated (e.g., 'ATP synthase', 'intracellular gas spaces', 'TRPV1 sensor').",
+    "Pause-and-guess cues or countdowns prompting viewer interaction (e.g., 'Pause and guess... three, two, one').",
+    "Tautological or filler transition lines that state the obvious (e.g., 'They look like similar fruits', 'They are not just there to look cool')."
   ],
   "best_hook_types": [
-    "Extreme quantitative facts and vivid scale comparisons (e.g., age, weight, or molecule mass)",
-    "Direct myth-busting statements that challenge everyday assumptions",
-    "Vivid visual contrast between two common objects (e.g., tuna vs. cod meat color)"
+    "Extreme comparative scale or shocking quantification stated as a simple fact (e.g., 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day').",
+    "Direct, confident refutations of intuitive physics or common beliefs (e.g., 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw', 'Standing still probably wouldn't hide you from a T. rex').",
+    "Immediate high-contrast visual or mechanical paradoxes (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals', 'On a wet road, your car can need at least twice as far to stop')."
   ],
   "studied": "2026-12-21",
   "videos": 47
