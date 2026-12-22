@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Lead with extreme numerical contrasts or direct myth debunking; videos opening with shocking scale ('Shark older than the United States' at 1.85x retention at 10%) or firm myth refutations ('Glass isn't slowly flowing' at 1.68x) massively outperform standard questions and scenarios.",
-    "Do not cite studies, methodology, or academic debate immediately after the hook; lines detailing scientific setups ('Scientists filmed three kinds...', 'volunteers wore nylon sleeves...', 'argued for over sixty years') trigger the largest early drops (-28% to -34%).",
-    "Avoid front-loading technical jargon and cellular terminology early; drops spike above -30% as soon as terms like 'ATP synthase', 'intracellular gas spaces', or 'defense chemicals' appear in the first 15%.",
-    "Cut interactive pauses and countdowns; 'Pause and guess...' prompts caused sharp mid-video drops (-8.3% in Maple Syrup, -15.2% in Foil).",
-    "Keep hook lines declarative rather than rhetorical questions; question-based hooks ('Why do potatoes sprout...?', 'Could an Apatosaurus...?') scored low competitive start percentiles (0.28 and 0.32 vs. similar videos)."
+    "Open with bold declarative claims or extreme comparative scales rather than rhetorical questions; questions like 'Ever noticed...?' (Car Dots: 0.25 vs_start) and 'Why do potatoes sprout...?' (0.28 vs_start) score lowest at launch, while extreme scale hooks ('Shark older than the US', '40 kg of ATP') achieve >1.40 kept_at_10pct.",
+    "Do not cite research methodology right after the hook; sentences describing the setup ('In one study, volunteers wore...', 'Scientists filmed three kinds of woodpeckers...', 'Scientists have argued...') trigger the largest early viewer drop-offs (28% to 34% lost at 11-14%).",
+    "Avoid interactive delays or guess prompts; moments pausing for viewer participation like 'Pause and guess...' shed significant retention (15.2% lost on Foil, 8.3% lost on Maple Syrup).",
+    "Delay specialized scientific jargon until the core concept is visually clear; introducing terms like 'TRPV1', 'ATP synthase', or 'intracellular gas spaces' before 30% duration caused immediate losses between 26% and 35%.",
+    "Directly challenge widespread pop-culture assumptions; debunks of iconic beliefs ('Standing still wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw') consistently maintain >0.53 vs_start and >0.60 vs_end."
   ],
   "worst_moment_types": [
-    "Immediate academic setup lines detailing scientific methods, computer simulations, or study procedures right after the hook (e.g., 'Scientists filmed...', 'In one study, volunteers wore nylon sleeves').",
-    "Early technical jargon and complex naming before the core phenomenon is demonstrated (e.g., 'ATP synthase', 'intracellular gas spaces', 'TRPV1 sensor').",
-    "Pause-and-guess cues or countdowns prompting viewer interaction (e.g., 'Pause and guess... three, two, one').",
-    "Tautological or filler transition lines that state the obvious (e.g., 'They look like similar fruits', 'They are not just there to look cool')."
+    "Methodology and study setup descriptions ('Scientists filmed...', 'In one study, volunteers wore...', 'Scientists rebuilt it in a computer...')",
+    "Interactive pauses and countdown calls-to-action ('Pause and guess... three, two, one')",
+    "Early technical jargon and biochemical naming ('TRPV1', 'ATP synthase', 'intracellular gas spaces')",
+    "Redundant filler lines right after the hook ('They look like similar fruits', 'Both of these cars hit the wall at the same speed')"
   ],
   "best_hook_types": [
-    "Extreme comparative scale or shocking quantification stated as a simple fact (e.g., 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day').",
-    "Direct, confident refutations of intuitive physics or common beliefs (e.g., 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw', 'Standing still probably wouldn't hide you from a T. rex').",
-    "Immediate high-contrast visual or mechanical paradoxes (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals', 'On a wet road, your car can need at least twice as far to stop')."
+    "Extreme scale comparisons anchored to everyday references ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
+    "Pop-culture and common myth refutations ('Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Visual contrast paradoxes between identical categories ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
   ],
-  "studied": "2026-12-21",
-  "videos": 47
+  "studied": "2026-12-22",
+  "videos": 48
 }

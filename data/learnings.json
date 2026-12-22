@@ -1,24 +1,23 @@
 {
   "summary": [
-    "Open the first sentence with a specific number, weight, or speed comparison (forty kilograms, four times as far, small dog); high-stay videos put the measurement in clause one, while low-stay videos open with general categories like \"your blood\" or \"most cells.\"",
-    "Address the viewer directly in the hook (\"You're a baby...\", \"your car needs\", \"your cells burn\") instead of third-person observation; direct-address hooks held above 52% stayed, impersonal declarations fell to roughly 32%.",
-    "Title the video as the exact counterintuitive claim from the hook plus an emoji so the title and first sentence say the same thing; mismatched title/hook pairs stalled near 44% stayed or lower.",
-    "Lead with the myth being overturned in the opening words (\"isn't colder,\" \"isn't flowing,\" \"don't suck\") rather than building context; setup-heavy openings lost more than a third of viewers before the payoff.",
-    "Pick topics that compare one familiar object to another (car vs T. rex, spoon vs wood, glass vs gecko feet) and resolve the comparison early; abstract single-fact topics like vein color or cell type underperformed on stayed_pct."
+    "Start titles with counterintuitive facts or direct questions using recognizable emojis to immediately signal high-value science curiosities.",
+    "Deliver the core contradiction or shocking premise in the very first sentence without filler or slow introductions.",
+    "Keep hook sentences under 15 words to ensure high viewer retention in the critical first-second feed test window.",
+    "Focus topics on biological misconceptions, physics myths, and everyday objects with hidden mechanics rather than generic broad science.",
+    "Maintain tight video pacing around 15-20 seconds to maximize average view percentage and push past the typical 1,200 view ceiling."
   ],
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
-    "On a wet road, your car can need at least twice as far to stop."
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "An elephant hits twenty-five kilometres an hour without ever leaving the ground.",
+    "One injury, two pain signals.",
+    "Your blood is never blue."
   ],
   "avoid": [
-    "Your blood is never blue.",
-    "Most of your cells are red blood cells. Not muscle, not brain.",
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Opening with slow context or third-person facts instead of the counterintuitive claim in the first clause."
+    "Starting hooks with slow setup phrases like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
+    "Using generic or descriptive titles that fail to challenge common beliefs or present a distinct mystery.",
+    "Writing long, multi-clause introductory sentences that cause viewers to immediately swipe away before the feed test passes.",
+    "Covering overly broad scientific topics without a hyper-specific, tangible focal point like a car, a T. rex, or an everyday household item."
   ],
-  "next_experiment": "A/B test the same car-braking Short with Hook A: \"Drive twice as fast, and your car needs four times as far to stop.\" (number-first statement) versus Hook B: \"Why does doubling your speed quadruple your braking distance?\" (question); compare stayed_pct at 3 seconds and total reach."
+  "next_experiment": "Test two distinct hooks on the exact same topic (e.g., mosquito attraction): Hook A states a direct myth-busting command ('Stop blaming your sweet blood for mosquito bites'), while Hook B states a shocking statistical premise ('Mosquitoes pick you over your friends for this one chemical reason'). Measure which secures a higher stayed_pct above 55%."
 }
