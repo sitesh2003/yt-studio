@@ -1,17 +1,16 @@
 {
-  "summary": "1. Prioritize tactile, counter-intuitive physical phenomena (e.g., cars crushing, falling magnets, rain friction) over abstract biological trivia which underperformed in views.\n2. Craft titles that directly challenge common assumptions using bold statements and questions containing emojis.\n3. Write first sentences (hooks) that drop a direct, jarring truth within the first 5 words rather than building slow contexts.\n4. Maintain concise, single-thought hooks that rely on extreme comparisons (e.g., matching dinosaur bite force to three small cars).\n5. Avoid multi-topic compilation formats or overly academic phrasing, as single-focus physics and mechanics drive higher initial retention.",
+  "summary": "1. High-performing Shorts focus on macro physics, car mechanics, and dinosaur scale comparisons rather than microscopic abstract biology (like ATP, DNA, or cellular turbines).\n2. Top titles consistently use pure Devanagari Hindi, question/paradox formats, and a single concrete emoji (e.g., 🚗, 🦖, 🦕) rather than Hinglish/English text.\n3. Winning first sentences (hooks) immediately introduce a physical, relatable anchor or extreme comparison (e.g., placing 3 cars on teeth, car crumpling saving lives) in under 8 words.\n4. Videos with abstract medical/cellular hooks (e.g., 'nuclei', 'ATP molecules') trigger high instant swipe-away rates (stayed_pct < 40%).\n5. Short, punchy videos with target durations under 20 seconds consistently convert high stayed_pct into >1,200 view scale.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
+    " जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    " तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं।",
+    " ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।",
+    " बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Long, winding historical or contextual openings",
-    "Abstract cellular or microscopic topics without immediate physical scale",
-    "Multi-topic roundups or compilations that ruin early viewer retention",
-    "Passive statements that don't challenge everyday beliefs"
+    "Hinglish or full English titles (e.g., 'Why Your Smoke Detector Is Radioactive')",
+    "Abstract cellular/biochemical topics (ATP, DNA, nucleus, turbine motors in cells)",
+    "Long multi-point compilation hooks (e.g., listing 3-6 myths in the first line)",
+    "Wordy questions without a clear visual anchor"
   ],
-  "next_experiment": "Test two distinct hooks for a new physics short: Hook A uses a direct counter-intuitive claim ('Metal does not get colder than wood') vs Hook B uses a scaling comparison ('Your hand touches heat like a thief steals cold'), measuring which yields a higher stayed_pct."
+  "next_experiment": "A/B test a dinosaur/physics topic using a direct paradox question title ('क्या [Object A] [Object B] से तेज़ टकराता है?') vs a baseline statement title, keeping the hook duration under 15 seconds."
 }
