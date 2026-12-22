@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Anchor hooks with tangible physical comparisons or concrete action (e.g., magnet falling for 23s, shrimp double punch, T. rex small arms) rather than pure myth negation ('X is not Y'), which caused 10% retention to drop below 0.90 in woodpecker and gecko videos.",
-    "Do not transition immediately from hook into experimental methodology or study dates at the 8-15% mark; videos introducing 'In 1997...', 'Scientists filmed with high-speed cameras...', or 'In a research study...' suffered immediate drops of 31% to 40%.",
-    "Focus on tangible mechanical mechanisms over microscopic or biochemical details; videos explaining dynamic mechanical actions (copper pipe induction: 65.9% at 50%, dog drinking mechanism: 39.8% at 50%) drastically outperformed cellular/molecular breakdowns (RBCs: 10.7%, DNA: 13.9%).",
-    "Use imaginative, direct viewer involvement ('सोचो...') or familiar real-world benchmarks (cars, dogs, magnets) to sustain rewatches above 1.05 at 10% and keep 50% retention above 30%.",
-    "Regarding countdown formats: not enough data, as every video in this dataset has countdown set to False."
+    "Start with high-stakes physics or counter-intuitive phenomena: Videos like 'Copper Tube Magnet' and 'T. rex Hands' (highest retention) immediately present a mystery or a surprising physical capability.",
+    "Avoid descriptive preamble: Hooks that jump straight into a specific, measurable scenario (e.g., 'Copper tube', 'Magnet') outperform vague, philosophical openings that require abstract visualization.",
+    "Maintain high semantic density: The biggest drops occur when lines become repetitive or descriptive (e.g., repeating the T. rex car weight comparison) rather than advancing the core argument.",
+    "Prioritize active, fast-paced technical explanations: Videos that explain a mechanic (e.g., 'ATP synthase', 'Magnet in copper') without unnecessary pauses maintain significantly higher mid-video retention than those explaining biological or historical contexts.",
+    "Avoid slow, deductive explanations: The largest audience losses happen when a video spends too much time on background (e.g., 'Scientists measured this for 60 years') instead of explaining the immediate 'why' or 'how'."
   ],
   "worst_moment_types": [
-    "Early methodology pivots between 8% and 15% (e.g., citing study years like 'उन्नीस सौ सत्तानवे में' or lab setups like 'high-speed camera से film किया', triggering 30-40% drops).",
-    "Microscopic taxonomic/biochemical terminology dumps (e.g., 'histone proteins', 'amorphous ठोस', 'van der Waals force').",
-    "Static myth-refutation setups without immediate visual action (e.g., stating an object does not behave like a shock absorber or spoon before showing what it actually does)."
+    "Recap of previously stated facts (e.g., re-mentioning the 8-tonne weight in the T. rex video).",
+    "Sentences involving long, non-action-oriented setups ('Scientists have been debating this for 60 years...').",
+    "Transitions that pause for rhetorical questions rather than providing immediate visual or narrative payoff.",
+    "Detailed descriptions of methodology that delay the visual demonstration of the physical phenomenon."
   ],
   "best_hook_types": [
-    "Specific, quantified physical paradoxes with clear visual contrast (e.g., a magnet taking 23 seconds to fall through copper vs under 1 second in plastic).",
-    "Curiosity-driven physical capability hooks about recognizable creatures (e.g., mantis shrimp punching twice in one blow, T. rex arm lifting strength).",
-    "Relatable perspective-taking prompts ('सोचो...') placing the viewer inside a visceral scenario."
+    "Direct conflict/phenomenon: 'This magnet falls in 23 seconds' (immediate conflict vs. gravity).",
+    "Physical capability comparison: 'Your T. rex hands could lift 200kg' (relatable scale applied to an exotic subject).",
+    "Counter-intuitive mechanism: 'Straws don't pull water, air pushes it' (reversing the user's assumed logic)."
   ],
-  "studied": "2026-12-21",
+  "studied": "2026-12-22",
   "videos": 22
 }

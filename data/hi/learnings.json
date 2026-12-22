@@ -1,14 +1,17 @@
 {
-  "summary": "1. Top third videos by views (1,327–2,534 views) combine tangible physics or megafauna comparisons anchored to everyday scales (cars, 200kg weights, rain stopping distance), whereas the bottom third covers abstract internal biology (ATP, nucleus, DNA, cell turbines) that universally stalls below 300 views. 2. High-stayed videos (>65% stayed_pct) use counter-intuitive physics claims or vivid hypothetical scenarios ('Crash में Car का पिचकना क्यों ज़रूरी है?', 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...'), while low-stayed videos (<35% stayed_pct) rely on generic textbook statements ('एक नन्हे nucleus में 2 मीटर DNA') or clumsy Hinglish framing. 3. First sentences in high-stayed shorts immediately introduce conflict or surprise within 8-12 Hindi words, avoiding wind-ups or textbook setups. 4. Videos with higher views cluster around an average view duration (AVD) of 14–24 seconds; longer 40–60s videos experience severe swipe-away rates and AVP drops to 7–33%. 5. Titles that ask high-stakes comparative questions ('क्या X car से तेज़...', 'Crash में car का पिचकना क्यों ज़रूरी है?') with a single topical emoji achieve both high initial retention (>66%) and escape the sub-1,000 algorithmic view trap.",
+  "summary": "1. Prioritize tactile, counter-intuitive physical phenomena (e.g., cars crushing, falling magnets, rain friction) over abstract biological trivia which underperformed in views.\n2. Craft titles that directly challenge common assumptions using bold statements and questions containing emojis.\n3. Write first sentences (hooks) that drop a direct, jarring truth within the first 5 words rather than building slow contexts.\n4. Maintain concise, single-thought hooks that rely on extreme comparisons (e.g., matching dinosaur bite force to three small cars).\n5. Avoid multi-topic compilation formats or overly academic phrasing, as single-focus physics and mechanics drive higher initial retention.",
   "winning_hooks": [
-    "Crash hook with counter-intuitive safety: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
-    "Sensory physical scale comparison: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।'",
-    "Direct relatable driving physics: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।'"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?"
   ],
   "avoid": [
-    "Abstract microscopic/cellular biology topics (ATP molecule production, cell nucleus dimensions, microscopic turbine motors) which consistently drop views below 300 and stayed_pct below 40%.",
-    "Flat expository opening statements that read like textbook facts ('एक नन्हे nucleus में दो मीटर DNA है', 'Tumhare ghar ke smoke detector ke andar...') without immediate human stakes or conflict.",
-    "English/Hinglish titles with generic YouTube tropes ('Why Your Smoke Detector Is Radioactive 😱')—pure Devanagari Hindi science hooks decisively outperform mixed phrasing on this channel."
+    "Long, winding historical or contextual openings",
+    "Abstract cellular or microscopic topics without immediate physical scale",
+    "Multi-topic roundups or compilations that ruin early viewer retention",
+    "Passive statements that don't challenge everyday beliefs"
   ],
-  "next_experiment": "Test Hook Frame A vs Hook Frame B on an everyday physics topic (e.g., microwave ovens or plane turbulence): Frame A tests a direct counter-intuitive assertion ('X actually does Y, not Z') vs Frame B testing an imaginative physical scale hook ('सोचो, अगर [extreme physical scale comparison]'). Keep duration fixed at 15–18 seconds."
+  "next_experiment": "Test two distinct hooks for a new physics short: Hook A uses a direct counter-intuitive claim ('Metal does not get colder than wood') vs Hook B uses a scaling comparison ('Your hand touches heat like a thief steals cold'), measuring which yields a higher stayed_pct."
 }
