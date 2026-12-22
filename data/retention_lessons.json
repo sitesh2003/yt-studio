@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Keep hooks direct and immediately surprising; questions or statements without filler retain over 1.0 at 10% (e.g. shark and ATP videos).",
-    "Avoid redundant script writing or repeating the exact same concept in consecutive lines, which triggers major drop-offs near the 20-30% mark.",
-    "Do not include slow pauses, self-answering countdowns, or prompts to guess ('three, two, one') near the start or end, as they consistently depress retention metrics.",
-    "Jump straight into the core paradox or physical mechanism without setting up secondary context or definitions in the first 15% of the video.",
-    "Videos with the highest final retention (like the Greenland shark and T. rex sprinting) rely on continuous narrative acceleration and high-stakes trivia rather than slowing down for abstract explanations."
+    "Keep hooks direct and punchy: questions and bold statements that immediately introduce a surprising mechanism (like pineapple 'eating you back' or Greenland sharks living for centuries) achieve much higher start retention than vague or overly poetic setups.",
+    "Avoid redundant restatements or slow transitions: lines that repeat information already stated earlier in the script reliably trigger sharp viewer drop-offs between 20% and 40% into the video.",
+    "Eliminate countdowns and artificial pauses: prompts asking viewers to 'guess' or wait through a countdown ('three, two, one') consistently fail to hold attention compared to fast-paced narrative delivery.",
+    "Anchor high-retention endings in counter-intuitive facts: videos maintaining exceptional end retention (such as the Greenland shark or outer Kuiper Belt pieces) deliver continuous, novel information rather than padding the conclusion."
   ],
   "worst_moment_types": [
-    "Repeating the exact same phrase or premise twice within a few seconds",
-    "Slow-paced definitional preamble that explains background context before giving the core answer",
-    "Interactive prompts like pause-and-guess or countdown timers near the start",
-    "Abstract mechanical descriptions without immediate visual or conceptual stakes"
+    "Redundant restatements of the premise or immediate repetition of ideas",
+    "Interactive pauses and countdowns (e.g., 'Pause and guess... three, two, one')",
+    "Slow-paced definitions or semantic clarifications that delay getting to the core science",
+    "Vague filler lines at major drop-off points (around 10% to 30% mark)"
   ],
   "best_hook_types": [
-    "Direct, counterintuitive science facts stated plainly ('This shark is older than the United States')",
-    "Immediate physiological or everyday paradoxes ('Fresh pineapple is literally eating you back')",
-    "High-impact numeric scale shockers ('Even resting, you use about forty kilograms of a molecule called ATP')"
+    "Direct physiological or biological paradoxes ('Your fingers prune in water, but not because you absorb it')",
+    "Astonishing scale or age claims ('This shark is older than the United States')",
+    "Immediate visceral threats or body reactions ('Fresh pineapple is literally eating you back')",
+    "Challenging deeply held everyday assumptions ('You don't suck drinks up a straw')"
   ],
   "studied": "2026-12-22",
   "videos": 48

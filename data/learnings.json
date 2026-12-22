@@ -1,22 +1,15 @@
 {
-  "summary": [
-    "Prioritize myth-busting titles (e.g., 'X isn't Y') over question-based titles to drive higher curiosity and perceived authority.",
-    "Keep hooks under 15 words; high-performing intros lead with a direct, counter-intuitive statement about the viewer's immediate reality.",
-    "Avoid descriptive or vague intros; the strongest videos immediately frame the topic as a misconception about common objects or biological functions.",
-    "Ensure the first sentence creates a binary conflict (e.g., 'You think X, but actually Y') to maximize the stayed_pct threshold.",
-    "Limit video duration to 15-20 seconds; longer videos in the data show lower retention unless the opening hook is exceptionally provocative."
-  ],
+  "summary": "1. Top-performing videos (>54% stayed_pct and top views) focus heavily on Dinosaurs (T. rex, Apatosaurus) and tangible Physics/Vehicle mechanics (braking distance, crumple zones) rather than abstract space or cellular biology topics.\n2. High-stayed hooks open immediately with concrete visual scales, precise numbers, or direct counter-intuitive comparisons in the first sentence (e.g., 'three small cars stacked on its teeth', '40 kilograms of ATP') without preamble.\n3. Low-stayed videos (<42% stayed_pct) use generic setup sentences ('Most James Webb images hold secrets', 'Your car swerves off...') or ultra-short statements ('One injury, two pain signals') that fail to create an immediate visual spike.\n4. Winning titles consistently use a direct question or clear paradox paired with a single relevant emoji at the end (e.g., 'How Many Cars Does One Apatosaurus Weigh? 🦕', 'Why Double Speed Means 4x Braking Distance 🚗').\n5. Optimal video duration rests between 15 and 21 seconds with a direct voice track; longer explanations (>30s) or multi-topic compilations completely collapse early audience retention.",
   "winning_hooks": [
-    "You don't suck a drink up a straw. The air pushes it.",
-    "Old window glass isn't slowly flowing. It was made uneven.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "You're a baby tyrannosaur, no bigger than a small dog."
+    "Open with unexpected, highly specific scale comparisons in sentence 1 (e.g., comparing dinosaur bites to 'stacked family cars' or 'small dogs').",
+    "State concrete physical trade-offs with explicit numbers (e.g., 'Drive twice as fast, and your car needs four times as far to stop').",
+    "Deliver immediate punchy assertions that challenge common assumptions in under 12 words (e.g., 'A car that folds up in a crash keeps you safer than one that doesn't')."
   ],
   "avoid": [
-    "Abstract scientific terminology in the first 3 seconds (e.g., 'ATP', 'molecular processes').",
-    "Long, multi-clause sentences that delay the reveal of the 'twist'.",
-    "Generic questions like 'How hard could a T. rex bite?' which can be swiped past without needing an answer.",
-    "Titles that lack a specific subject or object, making the content feel less tangible."
+    "Vague storytelling setups or cinematic scenarios ('Your car swerves off the highway right toward...').",
+    "Generic teaser statements without specific facts ('Most James Webb images hold secrets').",
+    "Abstract biology or astronomical topics lacking clear everyday physical analogies ('One tiny nucleus holds 2 metres of DNA').",
+    "Multi-topic roundups or weekly digests in a single short video."
   ],
-  "next_experiment": "Create two versions of the same scientific fact: Version A uses a 'Did you know...?' question, Version B uses a 'Stop doing [X], it's actually [Y]' declarative myth-bust to compare the impact on stayed_pct."
+  "next_experiment": "Test an A/B split on hook structure for dinosaur/physics topics: Option A uses a direct quantitative scale question ('How many city buses equal the weight of a Megalodon? 🦈'), while Option B uses a immediate direct statement ('A Megalodon bite could crush two city buses at once'). Keep video duration strictly at 18 seconds."
 }
