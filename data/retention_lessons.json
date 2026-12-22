@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Open with bold declarative claims or extreme comparative scales rather than rhetorical questions; questions like 'Ever noticed...?' (Car Dots: 0.25 vs_start) and 'Why do potatoes sprout...?' (0.28 vs_start) score lowest at launch, while extreme scale hooks ('Shark older than the US', '40 kg of ATP') achieve >1.40 kept_at_10pct.",
-    "Do not cite research methodology right after the hook; sentences describing the setup ('In one study, volunteers wore...', 'Scientists filmed three kinds of woodpeckers...', 'Scientists have argued...') trigger the largest early viewer drop-offs (28% to 34% lost at 11-14%).",
-    "Avoid interactive delays or guess prompts; moments pausing for viewer participation like 'Pause and guess...' shed significant retention (15.2% lost on Foil, 8.3% lost on Maple Syrup).",
-    "Delay specialized scientific jargon until the core concept is visually clear; introducing terms like 'TRPV1', 'ATP synthase', or 'intracellular gas spaces' before 30% duration caused immediate losses between 26% and 35%.",
-    "Directly challenge widespread pop-culture assumptions; debunks of iconic beliefs ('Standing still wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw') consistently maintain >0.53 vs_start and >0.60 vs_end."
+    "Keep hooks direct and immediately surprising; questions or statements without filler retain over 1.0 at 10% (e.g. shark and ATP videos).",
+    "Avoid redundant script writing or repeating the exact same concept in consecutive lines, which triggers major drop-offs near the 20-30% mark.",
+    "Do not include slow pauses, self-answering countdowns, or prompts to guess ('three, two, one') near the start or end, as they consistently depress retention metrics.",
+    "Jump straight into the core paradox or physical mechanism without setting up secondary context or definitions in the first 15% of the video.",
+    "Videos with the highest final retention (like the Greenland shark and T. rex sprinting) rely on continuous narrative acceleration and high-stakes trivia rather than slowing down for abstract explanations."
   ],
   "worst_moment_types": [
-    "Methodology and study setup descriptions ('Scientists filmed...', 'In one study, volunteers wore...', 'Scientists rebuilt it in a computer...')",
-    "Interactive pauses and countdown calls-to-action ('Pause and guess... three, two, one')",
-    "Early technical jargon and biochemical naming ('TRPV1', 'ATP synthase', 'intracellular gas spaces')",
-    "Redundant filler lines right after the hook ('They look like similar fruits', 'Both of these cars hit the wall at the same speed')"
+    "Repeating the exact same phrase or premise twice within a few seconds",
+    "Slow-paced definitional preamble that explains background context before giving the core answer",
+    "Interactive prompts like pause-and-guess or countdown timers near the start",
+    "Abstract mechanical descriptions without immediate visual or conceptual stakes"
   ],
   "best_hook_types": [
-    "Extreme scale comparisons anchored to everyday references ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
-    "Pop-culture and common myth refutations ('Standing still probably wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "Visual contrast paradoxes between identical categories ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
+    "Direct, counterintuitive science facts stated plainly ('This shark is older than the United States')",
+    "Immediate physiological or everyday paradoxes ('Fresh pineapple is literally eating you back')",
+    "High-impact numeric scale shockers ('Even resting, you use about forty kilograms of a molecule called ATP')"
   ],
   "studied": "2026-12-22",
   "videos": 48

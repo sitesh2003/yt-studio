@@ -1,23 +1,22 @@
 {
   "summary": [
-    "Start titles with counterintuitive facts or direct questions using recognizable emojis to immediately signal high-value science curiosities.",
-    "Deliver the core contradiction or shocking premise in the very first sentence without filler or slow introductions.",
-    "Keep hook sentences under 15 words to ensure high viewer retention in the critical first-second feed test window.",
-    "Focus topics on biological misconceptions, physics myths, and everyday objects with hidden mechanics rather than generic broad science.",
-    "Maintain tight video pacing around 15-20 seconds to maximize average view percentage and push past the typical 1,200 view ceiling."
+    "Prioritize myth-busting titles (e.g., 'X isn't Y') over question-based titles to drive higher curiosity and perceived authority.",
+    "Keep hooks under 15 words; high-performing intros lead with a direct, counter-intuitive statement about the viewer's immediate reality.",
+    "Avoid descriptive or vague intros; the strongest videos immediately frame the topic as a misconception about common objects or biological functions.",
+    "Ensure the first sentence creates a binary conflict (e.g., 'You think X, but actually Y') to maximize the stayed_pct threshold.",
+    "Limit video duration to 15-20 seconds; longer videos in the data show lower retention unless the opening hook is exceptionally provocative."
   ],
   "winning_hooks": [
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
     "You don't suck a drink up a straw. The air pushes it.",
-    "An elephant hits twenty-five kilometres an hour without ever leaving the ground.",
-    "One injury, two pain signals.",
-    "Your blood is never blue."
+    "Old window glass isn't slowly flowing. It was made uneven.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "You're a baby tyrannosaur, no bigger than a small dog."
   ],
   "avoid": [
-    "Starting hooks with slow setup phrases like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
-    "Using generic or descriptive titles that fail to challenge common beliefs or present a distinct mystery.",
-    "Writing long, multi-clause introductory sentences that cause viewers to immediately swipe away before the feed test passes.",
-    "Covering overly broad scientific topics without a hyper-specific, tangible focal point like a car, a T. rex, or an everyday household item."
+    "Abstract scientific terminology in the first 3 seconds (e.g., 'ATP', 'molecular processes').",
+    "Long, multi-clause sentences that delay the reveal of the 'twist'.",
+    "Generic questions like 'How hard could a T. rex bite?' which can be swiped past without needing an answer.",
+    "Titles that lack a specific subject or object, making the content feel less tangible."
   ],
-  "next_experiment": "Test two distinct hooks on the exact same topic (e.g., mosquito attraction): Hook A states a direct myth-busting command ('Stop blaming your sweet blood for mosquito bites'), while Hook B states a shocking statistical premise ('Mosquitoes pick you over your friends for this one chemical reason'). Measure which secures a higher stayed_pct above 55%."
+  "next_experiment": "Create two versions of the same scientific fact: Version A uses a 'Did you know...?' question, Version B uses a 'Stop doing [X], it's actually [Y]' declarative myth-bust to compare the impact on stayed_pct."
 }
