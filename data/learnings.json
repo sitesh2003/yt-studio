@@ -1,17 +1,22 @@
 {
-  "summary": "High-stayed videos (>55%) hook viewers instantly by pairing a familiar scale or object (cars, wet roads, sitting still) with a concrete metric or direct question. Dinosaurs compared to modern objects (T. rex vs car speed/bite force) and real-world driving physics consistently score the highest views and stayed percentages. Titles that use direct 'Could/How' questions or bold numerical statements alongside a trailing emoji vastly outperform passive or news-style titles. Low-stayed videos (<35%) fail because their first sentence is either a generic statement ('Most James Webb images hold secrets') or an abstract biological fact without immediate relatable context. Videos with punchy 15–20 second durations retain viewers better through the critical first seconds than 30+ second standard-arm Shorts.",
+  "summary": [
+    "Prioritize 'counter-intuitive myths' over 'interesting facts' to drive higher stayed_pct.",
+    "Hooks must resolve a specific tension or debunk a common belief within the first 3 seconds.",
+    "Avoid long, descriptive sentences in the opening; use punchy, declarative statements that challenge the viewer's existing knowledge.",
+    "Keep titles under 60 characters and ensure they mirror the hook's core promise rather than posing abstract, searchable questions.",
+    "Limit video duration to 15-20 seconds for maximum retention; data suggests longer videos lead to immediate drop-off after the initial hook."
+  ],
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
+    "You don't suck a drink up a straw. The air pushes it.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Vague teasers like 'Most James Webb images hold secrets' that delay the core scientific concept.",
-    "Short, non-disruptive statements like 'Your blood is never blue' or 'One tiny nucleus holds two metres of DNA' without an action verb or metric anchor.",
-    "Wordy titles formatted like long-form YouTube titles without emojis (e.g., 'Why Backyards Ponds Do Not Freeze Solid When It Is -15 °C Outside').",
-    "Hypothetical scenario setups that take too long to develop, such as 'Your car swerves off the highway right toward a steel guardrail.'"
+    "Vague, curiosity-gap titles like 'How James Webb Spots Hidden Planets'.",
+    "Multi-topic compilation hooks (e.g., '6 Everyday Things...'), which cause immediate, massive audience decay.",
+    "Complex scientific explanations or technical jargon in the first 3 seconds.",
+    "Questions that require the viewer to have prior knowledge to find the answer interesting."
   ],
-  "next_experiment": "Test framing dinosaur physics using high-stayed car metrics: Title 'Could A T. rex Crush A Minivan? 🦖' vs Hook 'One step from a T. rex landed with the weight of two full-size SUVs.'"
+  "next_experiment": "Create two versions of the same scientific fact: Version A begins with a 'myth-busting' declarative statement (e.g., 'Your eyes are not actually leaking'), and Version B begins with a question (e.g., 'Why are your eyes leaking?'). Measure which achieves a higher stayed_pct in the first 5 seconds."
 }

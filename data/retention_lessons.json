@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Lead immediately with a specific, high-stat, or counter-intuitive fact (e.g., 'older than the United States', '40 kg of ATP daily') to drive early rewatches and top retention (>1.4 at 10%).",
-    "Never use interactive stalls or countdowns ('Pause and guess...', 'three, two, one') as they reliably trigger viewer drop-off.",
-    "Cut generic setup lines and visual fillers ('They look like similar fruits', 'They are not just there to look cool') which cause immediate 20-30%+ audience drops.",
-    "Never repeat identical concepts or lines, as duplicate phrasing causes immediate drop-offs (e.g., repeating pressure statistics on the straw video).",
-    "Deliver the scientific mechanism quickly without lingering on re-stating the hook premise."
+    "Hooks framed as counterintuitive questions or direct paradoxes maintain stronger retention past 10% than vague introductory statements.",
+    "Immediate payoff after the hook prevents severe early drop-offs; explanations delayed past the 15% mark consistently trigger the largest audience losses.",
+    "Repetitive phrasing or redundant elaboration causes sharp declines between 20% and 30%, indicating viewers prefer concise pacing over reiterated points.",
+    "Interactive pauses or explicit countdowns (e.g., 'three, two, one') fail to hold engagement in this dataset and correlate with increased drop-offs.",
+    "Videos with the highest final retention and outperformance against benchmarks lead with extreme, highly tangible phenomena (such as centuries-old Greenland sharks) rather than abstract comparisons."
   ],
   "worst_moment_types": [
-    "Interactive pauses and countdown prompts ('Pause and guess', 'three, two, one')",
-    "Repeated or redundant explanatory lines",
-    "Generic filler and low-information setup statements ('They look like similar fruits')",
-    "Rhetorical questioning that delays answering the premise"
+    "Redundant restatements of the premise shortly after the hook",
+    "Slow-paced mechanistic explanations without immediate visual or conceptual payoffs",
+    "Explicit countdowns or pauses asking the viewer to guess"
   ],
   "best_hook_types": [
-    "Shocking numerical or historical reference points ('older than the United States', '40 kg of ATP')",
-    "Direct, declarative myth-busting ('Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you')",
-    "Dramatic sensory or physical contrast claims ('Tuna meat is red meat while cod is pure white')"
+    "Immediate shocking scale or longevity claims",
+    "Direct subversion of common everyday assumptions",
+    "Concise, active statements posing a sharp biological or physical mystery"
   ],
   "studied": "2026-12-23",
   "videos": 48
