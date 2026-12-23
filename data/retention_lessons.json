@@ -1,20 +1,22 @@
 {
   "lessons": [
-    "Lead immediately with an astonishing, counter-intuitive scale or historical myth (e.g., 'older than the United States', '40 kg of ATP a day') to drive high initial retention and rewashes.",
-    "Eliminate 'pause and guess' prompts or countdowns, as retention drops sharply during artificial delays.",
-    "Never repeat lines or core concepts verbatim across consecutive sentences, which triggers immediate viewer fatigue.",
-    "Skip filler transition lines after the hook (such as 'They look like similar fruits' or 'They are not just there to look cool') and go straight to the mechanism."
+    "Prioritize immediate contrast or counter-intuitive facts in the first 10% (e.g., 'Greenland shark' or 'Tuna vs. Cod' hooks) to drive rewatches > 1.0.",
+    "Eliminate long, multi-sentence setups in the hook; videos with high drop-offs at ~0.10s often feature dense, explanatory intros rather than direct, punchy statements.",
+    "Avoid meta-commentary or filler pauses like 'Pause and guess' as these correlate with immediate viewer attrition across multiple topics.",
+    "Ensure technical explanations are concise; long sentences describing mechanisms (like the woodpecker skull or straw mechanics) consistently trigger the largest audience exits.",
+    "Maintain high pacing in the transition to the 50% mark; videos that sustain higher retention at 50% focus on active descriptions rather than abstract reasoning."
   ],
   "worst_moment_types": [
-    "Interactive delays and countdown pauses ('Pause and guess... three, two, one')",
-    "Verbatim text repetition",
-    "Generic filler transitions and stating the obvious ('They are not just there to look cool')",
-    "Immediate technical jargon overload right after the hook"
+    "Meta-instructions or audience interaction requests (e.g., 'Pause and guess', 'Wait, doesn't all glass...').",
+    "Over-explained scientific mechanisms that use multiple dense sentences before providing a clear result.",
+    "Redundant narration that repeats a concept already established in the hook.",
+    "Transition points where the script switches from the primary hook to a complex, descriptive setup."
   ],
   "best_hook_types": [
-    "Shocking numerical contrast or impossible scale ('40 kg of ATP every day', 'older than the United States')",
-    "Direct pop-culture or common myth debunking ('Standing still wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')",
-    "Strong declarative paradoxes ('Pluto seemed like our solar system's edge, yet...')"
+    "Direct challenges to common intuition (e.g., 'Your blood is never blue', 'Popcorn doesn't just explode').",
+    "High-stakes comparisons (e.g., 'Tuna vs. Cod', 'T. rex speed vs. cars').",
+    "Extreme, curiosity-piquing scenarios (e.g., 'This shark is older than the United States').",
+    "Fact-based startling reveals (e.g., 'Fresh pineapple is literally eating you back')."
   ],
   "studied": "2026-12-23",
   "videos": 48

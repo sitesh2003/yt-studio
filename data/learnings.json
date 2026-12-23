@@ -1,24 +1,18 @@
 {
-  "summary": [
-    "Prioritize 'counter-intuitive fact' structure in titles: Challenge a common belief directly (e.g., 'X isn't Y').",
-    "Hook within 3 seconds using a specific, surprising physical claim that contradicts the viewer's mental model.",
-    "Eliminate preamble; start directly with the core myth-busting statement to keep stayed_pct above 55%.",
-    "Use high-stakes comparisons in the hook (e.g., '3 cars,' '40 kilograms,' '20 seconds') to anchor abstract science in reality.",
-    "Avoid academic or vague language in titles; ensure the title acts as a direct promise of a simplified answer to a specific question."
-  ],
+  "summary": "1. Prioritize high-relatability topics anchored in dinosaurs (T. rex/Apatosaurus) or everyday driving/body physics over abstract astronomy or niche biology. 2. Front-load immediate numerical contrasts or vivid scale comparisons in sentence one (e.g., comparing a dinosaur's weight/bite to everyday cars or resting energy to 40 kg of ATP). 3. Keep video runtime short and punchy so average view duration sits between 15-21 seconds, avoiding 30+ second multi-sentence setups. 4. Structure titles as direct questions or punchy statements with a single relevant emoji at the end to match top performers. 5. Avoid ultra-short flat declarative hooks like 'Your blood is never blue' or vague teasers like 'Most James Webb images hold secrets' which cause 55-75% swipe-away rates in the first seconds.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "How many family cars would it take to balance one Apatosaurus?"
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Vague titles that ask generic 'Why' questions without stating a conflict.",
-    "Hooks that start with 'Imagine' or 'Did you know' instead of a concrete, punchy assertion.",
-    "Explanations that start with scientific jargon or process-heavy descriptions (e.g., ATP, molecular structures) before stating the physical impact.",
-    "Titles that do not mention the subject of the video immediately (e.g., '6 Everyday Things...').",
-    "Soft openings that require the viewer to wait for the premise."
+    "Your blood is never blue.",
+    "One tiny nucleus holds two metres of DNA.",
+    "Most James Webb images hold secrets.",
+    "Your frozen pond is secretly keeping fish alive.",
+    "That fresh farm salmon you bought is actually completely gray under its skin."
   ],
-  "next_experiment": "A/B test the same topic (e.g., 'How a woodpecker pecks') using two hooks: one that starts with a 'Myth' (e.g., 'Woodpeckers do NOT have shock-absorbing skulls') vs one that starts with an 'Action' (e.g., 'A woodpecker hits a tree at 1,200g, so why doesn't its brain turn to mush?')."
+  "next_experiment": "A/B test the first sentence format on the same topic (e.g., T. rex speed): Test a flat statement ('A T. rex couldn't run fast') vs. a concrete everyday scale comparison ('A T. rex couldn't outrun a standard bicycle'). Track stayed_pct over the first 1,000 views to confirm if immediate human-scale comparisons reduce early swiping."
 }
