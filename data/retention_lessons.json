@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Prioritize dynamic, high-stakes facts over slow setup: Videos with the highest retention (e.g., 'Greenland Shark', 'Old Window Glass') start with a provocative, counter-intuitive fact rather than a descriptive lead-in.",
-    "Avoid redundant explanations: Retention drops significantly (up to 26%) when the script repeats a premise or explains a concept too slowly (e.g., 'You Don't Suck Drinks Up A Straw' had a 32% drop due to repeating the premise).",
-    "Eliminate 'Pause and Guess' prompts: These consistently trigger 8-12% drop-offs at the 50% mark across multiple videos; the audience prefers a continuous, value-packed narrative over interaction.",
-    "Avoid empty setup lines: Hook lines that serve as filler (e.g., 'It stays shelf-stable...') lead to higher early-exit rates; keep the hook focused on the core conflict or surprising outcome.",
-    "Leverage the first 10-15% for visual impact: The biggest audience losses occur between 0.08 and 0.15; script lines that immediately connect the visual to the mystery outperform those that only define the subject."
+    "Lead immediately with an astonishing, counter-intuitive scale or historical myth (e.g., 'older than the United States', '40 kg of ATP a day') to drive high initial retention and rewashes.",
+    "Eliminate 'pause and guess' prompts or countdowns, as retention drops sharply during artificial delays.",
+    "Never repeat lines or core concepts verbatim across consecutive sentences, which triggers immediate viewer fatigue.",
+    "Skip filler transition lines after the hook (such as 'They look like similar fruits' or 'They are not just there to look cool') and go straight to the mechanism."
   ],
   "worst_moment_types": [
-    "Repetitive narrative segments where the same fact is restated within a few seconds.",
-    "Active 'Pause and guess' prompts that interrupt the flow of scientific information.",
-    "Abstract or overly technical setups that lack an immediate, high-stakes real-world connection.",
-    "Transitions that drag on for more than 5 seconds without introducing a new variable or outcome."
+    "Interactive delays and countdown pauses ('Pause and guess... three, two, one')",
+    "Verbatim text repetition",
+    "Generic filler transitions and stating the obvious ('They are not just there to look cool')",
+    "Immediate technical jargon overload right after the hook"
   ],
   "best_hook_types": [
-    "Direct, high-contrast comparisons (e.g., Tuna vs. Cod, Steel vs. Wood).",
-    "Counter-intuitive claims that debunk common myths (e.g., 'Old Window Glass Isn't Flowing', 'Woodpecker's Skull Is NOT a Shock Absorber').",
-    "Urgent, high-stakes, life-related questions (e.g., 'Why your eyes are secretly leaking').",
-    "Specific, large-scale quantitative facts (e.g., '40 kg of ATP')."
+    "Shocking numerical contrast or impossible scale ('40 kg of ATP every day', 'older than the United States')",
+    "Direct pop-culture or common myth debunking ('Standing still wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')",
+    "Strong declarative paradoxes ('Pluto seemed like our solar system's edge, yet...')"
   ],
   "studied": "2026-12-23",
   "videos": 48

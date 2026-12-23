@@ -1,22 +1,24 @@
 {
   "summary": [
-    "Prioritize 'Myth-Busting' titles that use a clear contrast (X isn't Y) to trigger immediate curiosity.",
-    "Hooks must drop the premise in the first 5 words, avoiding setup fluff or slow scientific buildup.",
-    "Use high-contrast, relatable analogies (e.g., 'three small cars') to make complex physics feel intuitive.",
-    "Maintain a tight duration of 12-20 seconds to maximize average view percentage, as longer videos correlate with lower retention.",
-    "Directly address the user's misconceptions about their own body or environment to trigger higher 'stayed_pct' engagement."
+    "Prioritize 'counter-intuitive fact' structure in titles: Challenge a common belief directly (e.g., 'X isn't Y').",
+    "Hook within 3 seconds using a specific, surprising physical claim that contradicts the viewer's mental model.",
+    "Eliminate preamble; start directly with the core myth-busting statement to keep stayed_pct above 55%.",
+    "Use high-stakes comparisons in the hook (e.g., '3 cars,' '40 kilograms,' '20 seconds') to anchor abstract science in reality.",
+    "Avoid academic or vague language in titles; ensure the title acts as a direct promise of a simplified answer to a specific question."
   ],
   "winning_hooks": [
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "Could an Apatosaurus crack its tail faster than the speed of sound?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
     "You don't suck a drink up a straw. The air pushes it.",
-    "Your eyes are leaking right now, and your brain is hiding it.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth."
+    "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Vague or abstract introductions (e.g., 'Most [subject] images hold secrets').",
-    "Long scientific explanations or excessive naming of molecules before explaining why the user should care.",
-    "Titles that read like a textbook instead of a challenge to common knowledge.",
-    "Videos exceeding 30 seconds unless there is a powerful visual payoff early on."
+    "Vague titles that ask generic 'Why' questions without stating a conflict.",
+    "Hooks that start with 'Imagine' or 'Did you know' instead of a concrete, punchy assertion.",
+    "Explanations that start with scientific jargon or process-heavy descriptions (e.g., ATP, molecular structures) before stating the physical impact.",
+    "Titles that do not mention the subject of the video immediately (e.g., '6 Everyday Things...').",
+    "Soft openings that require the viewer to wait for the premise."
   ],
-  "next_experiment": "Create two versions of a video on the same topic: Version A uses a 'How to' style title (e.g., 'How a Spoon Keeps You Warm'), and Version B uses a 'Myth-Busting' style title (e.g., 'Your Spoon Isn't Actually Cold'). Compare which produces a higher 'stayed_pct' to determine if users prefer debunking over explanation."
+  "next_experiment": "A/B test the same topic (e.g., 'How a woodpecker pecks') using two hooks: one that starts with a 'Myth' (e.g., 'Woodpeckers do NOT have shock-absorbing skulls') vs one that starts with an 'Action' (e.g., 'A woodpecker hits a tree at 1,200g, so why doesn't its brain turn to mush?')."
 }
