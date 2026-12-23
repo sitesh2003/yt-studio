@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Lead with a stark, concrete paradox or shocking number rather than a rhetorical question (e.g., 'This shark is older than the United States' had 1.85 retention at 10%, while question hooks like 'Why do potatoes sprout shoots...' lost 31.9% at 9%).",
-    "Never introduce heavy technical jargon or anatomical structures in the first 15% (e.g., 'It's called ATP synthase, and it sits in the folded inner membrane...' triggered a 35.3% loss, the largest single drop in the dataset).",
-    "Cut interactive pauses and guessing prompts; viewers swipe away immediately (e.g., 'Pause and guess...' prompted drops of 8.3% at 52% in Maple Syrup and 15.2% at 37% in Foil).",
-    "State the finding instead of describing the research methodology early on (lines opening with 'Scientists filmed...', 'Scientists rebuilt...', or 'Scientists have argued...' consistently lost 20% to 34% of viewers around 10-18%).",
-    "Focus topics on stark counter-intuitive myths or dramatic physical scales (e.g., Greenland shark, Kuiper belt, moving glass, ATP weight all held >0.54 vs. similar start) rather than mundane physiological quirks (pruning fingers, funny bone, leg falling asleep all underperformed at <=0.24 vs. similar start)."
+    "Lead immediately with a specific, high-stat, or counter-intuitive fact (e.g., 'older than the United States', '40 kg of ATP daily') to drive early rewatches and top retention (>1.4 at 10%).",
+    "Never use interactive stalls or countdowns ('Pause and guess...', 'three, two, one') as they reliably trigger viewer drop-off.",
+    "Cut generic setup lines and visual fillers ('They look like similar fruits', 'They are not just there to look cool') which cause immediate 20-30%+ audience drops.",
+    "Never repeat identical concepts or lines, as duplicate phrasing causes immediate drop-offs (e.g., repeating pressure statistics on the straw video).",
+    "Deliver the scientific mechanism quickly without lingering on re-stating the hook premise."
   ],
   "worst_moment_types": [
-    "Immediate technical/anatomical naming right after the hook (e.g., ATP synthase, membrane pumps, cellular structures).",
-    "Methodology and study narration in early beats ('Scientists filmed...', 'Scientists have argued for 60 years...').",
-    "Forced viewer pauses and guessing prompts ('Pause and guess...', 'three, two, one').",
-    "Rhetorical or obvious transitional lines ('They are not just there to look cool', 'They look like similar fruits')."
+    "Interactive pauses and countdown prompts ('Pause and guess', 'three, two, one')",
+    "Repeated or redundant explanatory lines",
+    "Generic filler and low-information setup statements ('They look like similar fruits')",
+    "Rhetorical questioning that delays answering the premise"
   ],
   "best_hook_types": [
-    "Shocking historical/scale comparisons ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day').",
-    "Direct, authoritative myth-busting ('Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you from a T. rex').",
-    "High-contrast visual paradoxes ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals').",
-    "Surprising, quantifiable physical consequences ('On a wet road, your car can need at least twice as far to stop')."
+    "Shocking numerical or historical reference points ('older than the United States', '40 kg of ATP')",
+    "Direct, declarative myth-busting ('Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you')",
+    "Dramatic sensory or physical contrast claims ('Tuna meat is red meat while cod is pure white')"
   ],
   "studied": "2026-12-23",
   "videos": 48

@@ -1,18 +1,17 @@
 {
-  "summary": "1. Frame titles as direct counter-intuitive questions or physical comparisons (e.g., prehistoric giants vs. everyday cars) rather than abstract textbook facts. 2. Start the first sentence with an immediate, definitive contradiction or a concrete metric, skipping any atmospheric exposition or context-setting entirely. 3. Target video runtimes strictly between 15 and 20 seconds, as longer durations (>30s) see steep drops in stayed percentage and view velocity. 4. Front-load visceral, familiar physical anchors (cars, running speed, bite force) into the first five words of both hook and title. 5. Eliminate vague news/documentary phrasing ('scientists just found', 'investigating evidence') which consistently populates the bottom third in swipe-through performance.",
+  "summary": "High-stayed videos (>55%) hook viewers instantly by pairing a familiar scale or object (cars, wet roads, sitting still) with a concrete metric or direct question. Dinosaurs compared to modern objects (T. rex vs car speed/bite force) and real-world driving physics consistently score the highest views and stayed percentages. Titles that use direct 'Could/How' questions or bold numerical statements alongside a trailing emoji vastly outperform passive or news-style titles. Low-stayed videos (<35%) fail because their first sentence is either a generic statement ('Most James Webb images hold secrets') or an abstract biological fact without immediate relatable context. Videos with punchy 15–20 second durations retain viewers better through the critical first seconds than 30+ second standard-arm Shorts.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "How many family cars would it take to balance one Apatosaurus?",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
   ],
   "avoid": [
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Most James Webb images hold secrets.",
-    "Your frozen pond is secretly keeping fish alive.",
-    "One tiny nucleus holds two metres of DNA."
+    "Vague teasers like 'Most James Webb images hold secrets' that delay the core scientific concept.",
+    "Short, non-disruptive statements like 'Your blood is never blue' or 'One tiny nucleus holds two metres of DNA' without an action verb or metric anchor.",
+    "Wordy titles formatted like long-form YouTube titles without emojis (e.g., 'Why Backyards Ponds Do Not Freeze Solid When It Is -15 °C Outside').",
+    "Hypothetical scenario setups that take too long to develop, such as 'Your car swerves off the highway right toward a steel guardrail.'"
   ],
-  "next_experiment": "A/B test a dinosaur biomechanics topic: Variant A uses a comparison question title ('Could A Velociraptor Jump Over A Car?') with a hard contrast hook ('A Velociraptor could barely leap waist-high'), vs Variant B using a curiosity statement title ('How High Velociraptors Actually Jumped') with an open-ended narrative hook."
+  "next_experiment": "Test framing dinosaur physics using high-stayed car metrics: Title 'Could A T. rex Crush A Minivan? 🦖' vs Hook 'One step from a T. rex landed with the weight of two full-size SUVs.'"
 }
