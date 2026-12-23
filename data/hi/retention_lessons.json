@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Ground the hook in an immediate, direct contrast rather than a general fact: the top performer ('ताँबे की नली में चुंबक') contrasted copper (23 seconds) vs plastic (<1 second), reaching a 0.65 retention at 50% and 0.34 at the end.",
-    "Do not transition from the hook into research history or experiment setups; citations of studies, years, or lab setups (e.g., 1997 computer model, high-speed cameras on woodpeckers, nylon arm sleeves) triggered the worst retention drops (31% to 40% lost by 8-14%).",
-    "Anchor biomechanics and forces to familiar, tangible units (e.g., T. rex lifting 3 humans, shrimp punch equal to 2 men's weight); these videos sustained over 1.10 rewatches at 10% and beat 57-68% of similar videos at the end.",
-    "Subverting intuitive visual myths with active physical mechanics (e.g., dogs biting a rising column of water, standing still in front of a T. rex) retains 39-42% at mid-video compared to abstract explanations.",
-    "Not enough data to evaluate countdown effects, as all tested videos had countdown set to false."
+    "Lead immediately with a shocking physical contrast or specific numeric paradox (e.g., Copper pipe taking 23s vs 1s in plastic achieved 34.1% end retention and 1.158 start retention).",
+    "Avoid dumping heavy academic setup or experimental methodology in the first 10 seconds; videos detailing lab procedures early (e.g., nylon sleeve mosquito test, 3-woodpecker high-speed camera study) lost 30-40% of viewers instantly at t=0.08-0.12.",
+    "Frame facts around relatable units of scale (e.g., T. rex arms lifting 200kg / 3 adults) to keep retention above 0.35 at the midpoint.",
+    "Keep hooks under 10 words of setup—hooks that cram entire dense explanations into a single paragraph before the 10% mark suffer massive drop-offs below 0.90 kept_at_10pct.",
+    "Maintain momentum by introducing continuous new visual or mechanical steps rather than re-explaining the hook premise mid-video."
   ],
   "worst_moment_types": [
-    "Experimental setup and methodology explanations immediately following the hook (e.g., 'Scientists ने computer में...', 'research में nylon की आस्तीन पहनी', '1997 में computer model ने कहा')",
-    "Dense structural or biochemical detail dumps lacking immediate motion (e.g., DNA histone spooling, amorphous solid atomic structures, skin fatty acid sensors)",
-    "Repetitive restatements of the premise before demonstrating the actual mechanism"
+    "Dense technical breakdowns of research methodology early in the video (e.g., explaining lab sleeve experiments or camera setups).",
+    "Abstract biochemical terminology introduced without immediate visual payoff (e.g., histone proteins, base pairs, van der Waals forces).",
+    "Repetitive recap of the main premise around the 30-50% mark instead of introducing the next logical step."
   ],
   "best_hook_types": [
-    "Sharp physical A-vs-B comparison with extreme disparity (e.g., copper taking 23 seconds vs plastic taking under 1 second)",
-    "Counter-intuitive reframing of a familiar action (e.g., dogs biting upward water jets instead of spooning, T. rex 3D vision detecting still targets)",
-    "Extreme action/force claims with relatable scale anchors (e.g., tiny shrimp delivering two punches in half a millisecond, small T. rex arms lifting three men)"
+    "Direct counter-intuitive physical paradoxes stated with clear time/weight metrics (e.g., magnet taking 23 seconds to fall through copper vs plastic).",
+    "Relatable body/animal superpower facts using immediate scale comparison (e.g., T-rex small arms lifting 200kg, cellular turbines spinning 100 times per second).",
+    "Action-driven hypotheticals that put the viewer in the scenario immediately (e.g., 'Socho, tum ek baby T. rex ho...')."
   ],
   "studied": "2026-12-23",
   "videos": 22

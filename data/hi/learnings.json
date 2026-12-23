@@ -1,17 +1,16 @@
 {
-  "summary": "1. Macro-scale physics and visceral animal combat (cars, crash mechanics, T. rex bites) consistently beat microscopic biology (ATP, cellular turbines, DNA) which dropped stayed_pct below 35% and killed distribution. 2. Elite retention (>65% stayed) requires a hook framed with sensory scale comparisons using everyday heavy objects ('सोचो + 3 cars on your teeth') rather than textbook facts. 3. Pure conversational Devanagari titles with 1-2 transliterated English nouns (Car, Crash, Bite) reach 1,200–2,500 views; English titles or Romanized Hinglish fail immediately (<100 views, 6–37% stayed). 4. Short scripts yielding 12–16 second average watch times hit the algorithm feed; bloated scripts (40–53 seconds) suffer catastrophic swipe-away rates under 35%. 5. High-stayed hooks never start with dry labels ('एक चोट...', 'Kuch everyday objects...'); they lead with a direct paradox or physical stakes within the first 6 words.",
+  "summary": "1. Focus strictly on visual, macroscopic physics and mega-fauna (cars, dinosaurs, magnets) which consistently cross 1,200+ views and 65%+ stayed rates, while completely dropping abstract cellular biology (DNA, ATP, turbines) which stall under 300 views.\n2. Open hooks within the first 1.5 seconds using direct personal address ('तुम्हारी car', 'सोचो') paired with extreme everyday visual comparisons (e.g., comparing bite force to stacking 3 cars on your teeth).\n3. Phrase high-performing hooks and titles around counter-intuitive paradoxes ('car crushing actually saves you', 'straws don't suck, air pushes') rather than passive textbook facts.\n4. Keep video duration strictly short (12–16 seconds) and scripts tightly focused on a single rapid fact to keep average view percentage high.\n5. Title using clean Hindi script with high-contrast emojis (🚗, 🦖, 🧲) asking a simple provocative question instead of standard descriptive Hinglish sentences.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.6% stayed, 1,345 views)",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed, 1,572 views)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed, 1,328 views)",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.6% stayed, 1,358 views)"
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Abstract microscopic biology topics (ATP motor, 2m DNA in nucleus, red blood cells) — all stalled at 25-300 views with <35% stayed.",
-    "English/Romanized titles and hooks (e.g. 'Why Your Smoke Detector Is Radioactive' / 'Kuch everyday objects...') — yielded 6.7% to 37.5% stayed.",
-    "Passive journalistic or textbook phrasing ('वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...') instead of addressing the viewer directly.",
-    "Poetic one-liners without immediate visual anchors ('एक चोट, दर्द के दो संदेश' stalled at 14 views, 28.6% stayed).",
-    "Long-form Shorts (>40s runtimes) with slow wind-ups that drag average completion under 30%."
+    "Abstract microscopic topics like ATP energy cycles, cell turbines, DNA length, or blood cell counts.",
+    "English/Hinglish text-heavy technical terms like 'hydroplaning', 'radioactive element', or 'nucleus'.",
+    "Passive declarative hook openings that sound like textbooks without addressing the viewer directly (e.g., 'एक नन्हे nucleus में दो मीटर DNA है').",
+    "Longer script formats (>35 seconds) that dilute pacing and drop stayed rates below 40%."
   ],
-  "next_experiment": "Run an A/B hook test on the exact same topic ('हाथी और कूदना'): Hook A (Statement/Fact): 'हाथी पच्चीस किलोमीटर प्रति घंटा दौड़ता है, पर ज़मीन कभी नहीं छोड़ता।' vs Hook B (Visceral/Relatable Scale): 'सोचो, 5000 किलो का हाथी क्या कभी अपनी चारों टांगें हवा में उठा सकता है?' Keep total video length strictly under 22 seconds."
+  "next_experiment": "Test 'Relatable Object Visual Comparison' vs 'Direct Paradox Question': Create two Shorts on the same physics topic (e.g., gravity/speed). Version A opens with 'Socho, agar...' framing the stat using 3 stacked cars, versus Version B opening with a direct counter-intuitive question title and hook ('Kya 100km/h ki speed se...?'). Keep duration identical at 14 seconds."
 }
