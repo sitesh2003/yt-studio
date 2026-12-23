@@ -1,22 +1,22 @@
 {
   "summary": [
-    "Prioritize 'counter-intuitive myths' over 'interesting facts' to drive higher stayed_pct.",
-    "Hooks must resolve a specific tension or debunk a common belief within the first 3 seconds.",
-    "Avoid long, descriptive sentences in the opening; use punchy, declarative statements that challenge the viewer's existing knowledge.",
-    "Keep titles under 60 characters and ensure they mirror the hook's core promise rather than posing abstract, searchable questions.",
-    "Limit video duration to 15-20 seconds for maximum retention; data suggests longer videos lead to immediate drop-off after the initial hook."
+    "Prioritize 'Myth-Busting' titles that use a clear contrast (X isn't Y) to trigger immediate curiosity.",
+    "Hooks must drop the premise in the first 5 words, avoiding setup fluff or slow scientific buildup.",
+    "Use high-contrast, relatable analogies (e.g., 'three small cars') to make complex physics feel intuitive.",
+    "Maintain a tight duration of 12-20 seconds to maximize average view percentage, as longer videos correlate with lower retention.",
+    "Directly address the user's misconceptions about their own body or environment to trigger higher 'stayed_pct' engagement."
   ],
   "winning_hooks": [
     "You don't suck a drink up a straw. The air pushes it.",
+    "Your eyes are leaking right now, and your brain is hiding it.",
     "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "One T. rex bite pressed down like three small cars stacked on its teeth."
   ],
   "avoid": [
-    "Vague, curiosity-gap titles like 'How James Webb Spots Hidden Planets'.",
-    "Multi-topic compilation hooks (e.g., '6 Everyday Things...'), which cause immediate, massive audience decay.",
-    "Complex scientific explanations or technical jargon in the first 3 seconds.",
-    "Questions that require the viewer to have prior knowledge to find the answer interesting."
+    "Vague or abstract introductions (e.g., 'Most [subject] images hold secrets').",
+    "Long scientific explanations or excessive naming of molecules before explaining why the user should care.",
+    "Titles that read like a textbook instead of a challenge to common knowledge.",
+    "Videos exceeding 30 seconds unless there is a powerful visual payoff early on."
   ],
-  "next_experiment": "Create two versions of the same scientific fact: Version A begins with a 'myth-busting' declarative statement (e.g., 'Your eyes are not actually leaking'), and Version B begins with a question (e.g., 'Why are your eyes leaking?'). Measure which achieves a higher stayed_pct in the first 5 seconds."
+  "next_experiment": "Create two versions of a video on the same topic: Version A uses a 'How to' style title (e.g., 'How a Spoon Keeps You Warm'), and Version B uses a 'Myth-Busting' style title (e.g., 'Your Spoon Isn't Actually Cold'). Compare which produces a higher 'stayed_pct' to determine if users prefer debunking over explanation."
 }
