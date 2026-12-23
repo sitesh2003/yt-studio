@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Lead with specific, counter-intuitive numbers or physical visual paradoxes (e.g., '23 seconds to fall', 'strikes twice in one punch') which consistently achieve >1.08 initial retention and strong relative performance.",
-    "Avoid dumping long setup explanations or dense study methodology upfront; videos with verbose background setups (like the mosquito nylon sleeve test or woodpecker skull study) suffered massive drops of 30-40% in the first 10-15 seconds.",
-    "Frame biology concepts around the viewer's body ('inside your cells', 'your dog') to improve mid-to-end retention compared to abstract dinosaur/geometry facts.",
-    "Keep hook lines concise; single-sentence surprising statements outperform multi-sentence paragraph hooks which trigger immediate drop-offs under 0.90 at 10%.",
-    "Avoid asking passive rhetorical wrap-up questions at the end unless the core paradox is already proven, as mid-script drops occur when explanation density slows down before the climax."
+    "Ground the hook in an immediate, direct contrast rather than a general fact: the top performer ('ताँबे की नली में चुंबक') contrasted copper (23 seconds) vs plastic (<1 second), reaching a 0.65 retention at 50% and 0.34 at the end.",
+    "Do not transition from the hook into research history or experiment setups; citations of studies, years, or lab setups (e.g., 1997 computer model, high-speed cameras on woodpeckers, nylon arm sleeves) triggered the worst retention drops (31% to 40% lost by 8-14%).",
+    "Anchor biomechanics and forces to familiar, tangible units (e.g., T. rex lifting 3 humans, shrimp punch equal to 2 men's weight); these videos sustained over 1.10 rewatches at 10% and beat 57-68% of similar videos at the end.",
+    "Subverting intuitive visual myths with active physical mechanics (e.g., dogs biting a rising column of water, standing still in front of a T. rex) retains 39-42% at mid-video compared to abstract explanations.",
+    "Not enough data to evaluate countdown effects, as all tested videos had countdown set to false."
   ],
   "worst_moment_types": [
-    "Dense scientific methodology or experiment details introduced before establishing the main intrigue",
-    "Overly verbose, multi-sentence hook text causing early viewer fatigue",
-    "Technical jargon and unit breakdowns presented without immediate visual payoff"
+    "Experimental setup and methodology explanations immediately following the hook (e.g., 'Scientists ने computer में...', 'research में nylon की आस्तीन पहनी', '1997 में computer model ने कहा')",
+    "Dense structural or biochemical detail dumps lacking immediate motion (e.g., DNA histone spooling, amorphous solid atomic structures, skin fatty acid sensors)",
+    "Repetitive restatements of the premise before demonstrating the actual mechanism"
   ],
   "best_hook_types": [
-    "Action-oriented counter-intuitive facts featuring exact measurements or unexpected numbers",
-    "Direct personal framing ('inside your body', 'your dog') creating immediate personal relevance",
-    "Vivid physical mechanics paradoxes (e.g., magnets falling slowly through copper, tiny arms lifting huge weight)"
+    "Sharp physical A-vs-B comparison with extreme disparity (e.g., copper taking 23 seconds vs plastic taking under 1 second)",
+    "Counter-intuitive reframing of a familiar action (e.g., dogs biting upward water jets instead of spooning, T. rex 3D vision detecting still targets)",
+    "Extreme action/force claims with relatable scale anchors (e.g., tiny shrimp delivering two punches in half a millisecond, small T. rex arms lifting three men)"
   ],
-  "studied": "2026-12-22",
+  "studied": "2026-12-23",
   "videos": 22
 }

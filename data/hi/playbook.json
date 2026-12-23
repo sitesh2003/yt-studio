@@ -1,40 +1,41 @@
 {
   "rules": [
-    "Keep total script length strictly between 110 and 125 words to match the 45-second duration sweet spot.",
-    "Open with an uncompromising physical paradox or counter-intuitive mechanism within the first 10 words.",
-    "Enforce a strict two-narrator division where the host sets up the mystery and prediction while the co-narrator delivers the physical explanation.",
-    "Replace all abstract concepts with extreme comparative scales using everyday massive objects familiar to US viewers.",
-    "Write exclusively in clear, direct English, completely avoiding any Hinglish or bilingual formatting.",
-    "Ensure every explanation anchors on a tangible structural or thermodynamic threshold rather than biological trivia."
+    "Limit scripts strictly to 110-130 words to ensure a fast-paced 40-45 second runtime.",
+    "Use a two-narrator structure: Host delivers the high-tension hook and the 'pause' challenge, Explainer delivers the physical mechanism.",
+    "Replace vague adjectives with US-centric physical comparisons (e.g., 'size of a football field', 'weight of 10 school buses').",
+    "Anchor every explanation in observable, mechanical, or thermodynamic principles rather than abstract biological functions.",
+    "Write in professional, conversational American English; remove all bilingual, Hinglish, or non-English terminology.",
+    "End every video by circling back to the 'Ever thought why...' question to encourage a seamless loop."
   ],
   "formats_now": [
-    "Invisible Engineering: revealing the hidden physical design choices behind massive daily infrastructure because it satisfies high viewer curiosity.",
-    "Lethal Physical Thresholds: explaining what happens when extreme pressures or speeds break human or mechanical limits because high-stakes scenarios drive retention.",
-    "Counter-Intuitive Material Physics: dissecting why mundane objects behave oppositely to expectation because it directly triggers the 'Ever thought why' premise."
+    "Mechanical Engineering Deep-Dive: Explaining how everyday objects (trains, engines) handle extreme forces.",
+    "Physical Paradox Breakdown: Investigating why common sensations (like hitting a toe) feel like two separate events.",
+    "Hidden Utility Reveal: Showing why common objects have non-obvious engineering features (e.g., runway grooves)."
   ],
   "hook_shapes": [
-    "Why X happens even when Y should completely destroy it",
-    "If you do X at Y speed, your body experiences Z times normal gravity",
-    "The reason X fails isn't Y; it's entirely because of Z"
+    "The 'Counter-Intuitive Truth': 'You think X happens because of Y, but that is physically impossible. Here is why.'",
+    "The 'Hidden Scale' Hook: 'This object/force is doing X every single second, and you have no idea how it works.'",
+    "The 'Immediate Threat/Solution' Hook: 'If you ever do X, your body/machine will react like Y. Here is the engineering secret behind it.'"
   ],
   "title_shapes": [
-    "Why X Happens When You Do Y 😱",
-    "The Hidden Physics Inside Every X ⚙️",
-    "Why You Should Never X Inside a Y 🛑"
+    "Why [Object] is secretly [Adjective] 😱",
+    "The secret engineering behind [Object] 🏗️",
+    "What actually happens to your body when [Event] 🧬"
   ],
   "topic_areas": [
-    "Extreme aviation and high-speed transit failure physics",
-    "Hidden structural engineering in modern mega-infrastructure",
-    "Surprising thermodynamic properties of everyday objects and materials",
-    "Geophysical and atmospheric phenomena affecting daily life",
-    "High-pressure industrial processes and material stress limits"
+    "Infrastructure engineering (tunnels, runways, bridges)",
+    "Everyday thermodynamic phenomena (heat transfer, fluid dynamics)",
+    "Human sensory mechanics (why the brain misinterprets pain/time)",
+    "Hidden atomic/molecular scales in common household items",
+    "Aviation and transport physics"
   ],
   "stop_doing": [
-    "Using micro-biological trivia or abstract cellular counts that fail to connect with macro-level tangible scales.",
-    "Writing ambiguous mid-video dilemmas that lack clear binary physical outcomes."
+    "Dropping or ignoring the 'pause and predict' segment for complex topics.",
+    "Using topics that rely purely on biological trivia without a mechanical/physical 'how it works' component.",
+    "Using ambiguous hooks that don't immediately present a specific, filmable mystery."
   ],
   "target_seconds": 45,
-  "experiment": "Testing whether starting the script directly with the physical failure consequence before introducing the object improves the 30-second retention percentage by more than 5%.",
+  "experiment": "Introduce a 3-second 'Visual Proof' segment immediately after the hook where the co-narrator shows a diagram of the mechanism to anchor the abstract question, then compare retention against scripts that jump straight into narration.",
   "facts": {
     "median_seconds_top20": 74.0,
     "median_seconds_rest": 57.0,
@@ -42,8 +43,20 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 67.0
   },
-  "studied": "2026-12-17T07:51:18",
+  "studied": "2026-12-23T07:55:28",
   "history": [
+    {
+      "studied": "2026-12-17T07:51:18",
+      "rules": [
+        "Keep total script length strictly between 110 and 125 words to match the 45-second duration sweet spot.",
+        "Open with an uncompromising physical paradox or counter-intuitive mechanism within the first 10 words.",
+        "Enforce a strict two-narrator division where the host sets up the mystery and prediction while the co-narrator delivers the physical explanation.",
+        "Replace all abstract concepts with extreme comparative scales using everyday massive objects familiar to US viewers.",
+        "Write exclusively in clear, direct English, completely avoiding any Hinglish or bilingual formatting.",
+        "Ensure every explanation anchors on a tangible structural or thermodynamic threshold rather than biological trivia."
+      ],
+      "target_seconds": 45
+    },
     {
       "studied": "2026-12-11T02:36:44",
       "rules": [
