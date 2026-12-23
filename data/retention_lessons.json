@@ -1,22 +1,23 @@
 {
   "lessons": [
-    "Keep hooks direct and punchy: questions and bold statements that immediately introduce a surprising mechanism (like pineapple 'eating you back' or Greenland sharks living for centuries) achieve much higher start retention than vague or overly poetic setups.",
-    "Avoid redundant restatements or slow transitions: lines that repeat information already stated earlier in the script reliably trigger sharp viewer drop-offs between 20% and 40% into the video.",
-    "Eliminate countdowns and artificial pauses: prompts asking viewers to 'guess' or wait through a countdown ('three, two, one') consistently fail to hold attention compared to fast-paced narrative delivery.",
-    "Anchor high-retention endings in counter-intuitive facts: videos maintaining exceptional end retention (such as the Greenland shark or outer Kuiper Belt pieces) deliver continuous, novel information rather than padding the conclusion."
+    "Lead with a stark, concrete paradox or shocking number rather than a rhetorical question (e.g., 'This shark is older than the United States' had 1.85 retention at 10%, while question hooks like 'Why do potatoes sprout shoots...' lost 31.9% at 9%).",
+    "Never introduce heavy technical jargon or anatomical structures in the first 15% (e.g., 'It's called ATP synthase, and it sits in the folded inner membrane...' triggered a 35.3% loss, the largest single drop in the dataset).",
+    "Cut interactive pauses and guessing prompts; viewers swipe away immediately (e.g., 'Pause and guess...' prompted drops of 8.3% at 52% in Maple Syrup and 15.2% at 37% in Foil).",
+    "State the finding instead of describing the research methodology early on (lines opening with 'Scientists filmed...', 'Scientists rebuilt...', or 'Scientists have argued...' consistently lost 20% to 34% of viewers around 10-18%).",
+    "Focus topics on stark counter-intuitive myths or dramatic physical scales (e.g., Greenland shark, Kuiper belt, moving glass, ATP weight all held >0.54 vs. similar start) rather than mundane physiological quirks (pruning fingers, funny bone, leg falling asleep all underperformed at <=0.24 vs. similar start)."
   ],
   "worst_moment_types": [
-    "Redundant restatements of the premise or immediate repetition of ideas",
-    "Interactive pauses and countdowns (e.g., 'Pause and guess... three, two, one')",
-    "Slow-paced definitions or semantic clarifications that delay getting to the core science",
-    "Vague filler lines at major drop-off points (around 10% to 30% mark)"
+    "Immediate technical/anatomical naming right after the hook (e.g., ATP synthase, membrane pumps, cellular structures).",
+    "Methodology and study narration in early beats ('Scientists filmed...', 'Scientists have argued for 60 years...').",
+    "Forced viewer pauses and guessing prompts ('Pause and guess...', 'three, two, one').",
+    "Rhetorical or obvious transitional lines ('They are not just there to look cool', 'They look like similar fruits')."
   ],
   "best_hook_types": [
-    "Direct physiological or biological paradoxes ('Your fingers prune in water, but not because you absorb it')",
-    "Astonishing scale or age claims ('This shark is older than the United States')",
-    "Immediate visceral threats or body reactions ('Fresh pineapple is literally eating you back')",
-    "Challenging deeply held everyday assumptions ('You don't suck drinks up a straw')"
+    "Shocking historical/scale comparisons ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day').",
+    "Direct, authoritative myth-busting ('Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you from a T. rex').",
+    "High-contrast visual paradoxes ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals').",
+    "Surprising, quantifiable physical consequences ('On a wet road, your car can need at least twice as far to stop')."
   ],
-  "studied": "2026-12-22",
+  "studied": "2026-12-23",
   "videos": 48
 }

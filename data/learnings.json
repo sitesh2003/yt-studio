@@ -1,15 +1,18 @@
 {
-  "summary": "1. Top-performing videos (>54% stayed_pct and top views) focus heavily on Dinosaurs (T. rex, Apatosaurus) and tangible Physics/Vehicle mechanics (braking distance, crumple zones) rather than abstract space or cellular biology topics.\n2. High-stayed hooks open immediately with concrete visual scales, precise numbers, or direct counter-intuitive comparisons in the first sentence (e.g., 'three small cars stacked on its teeth', '40 kilograms of ATP') without preamble.\n3. Low-stayed videos (<42% stayed_pct) use generic setup sentences ('Most James Webb images hold secrets', 'Your car swerves off...') or ultra-short statements ('One injury, two pain signals') that fail to create an immediate visual spike.\n4. Winning titles consistently use a direct question or clear paradox paired with a single relevant emoji at the end (e.g., 'How Many Cars Does One Apatosaurus Weigh? 🦕', 'Why Double Speed Means 4x Braking Distance 🚗').\n5. Optimal video duration rests between 15 and 21 seconds with a direct voice track; longer explanations (>30s) or multi-topic compilations completely collapse early audience retention.",
+  "summary": "1. Frame titles as direct counter-intuitive questions or physical comparisons (e.g., prehistoric giants vs. everyday cars) rather than abstract textbook facts. 2. Start the first sentence with an immediate, definitive contradiction or a concrete metric, skipping any atmospheric exposition or context-setting entirely. 3. Target video runtimes strictly between 15 and 20 seconds, as longer durations (>30s) see steep drops in stayed percentage and view velocity. 4. Front-load visceral, familiar physical anchors (cars, running speed, bite force) into the first five words of both hook and title. 5. Eliminate vague news/documentary phrasing ('scientists just found', 'investigating evidence') which consistently populates the bottom third in swipe-through performance.",
   "winning_hooks": [
-    "Open with unexpected, highly specific scale comparisons in sentence 1 (e.g., comparing dinosaur bites to 'stacked family cars' or 'small dogs').",
-    "State concrete physical trade-offs with explicit numbers (e.g., 'Drive twice as fast, and your car needs four times as far to stop').",
-    "Deliver immediate punchy assertions that challenge common assumptions in under 12 words (e.g., 'A car that folds up in a crash keeps you safer than one that doesn't')."
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Vague storytelling setups or cinematic scenarios ('Your car swerves off the highway right toward...').",
-    "Generic teaser statements without specific facts ('Most James Webb images hold secrets').",
-    "Abstract biology or astronomical topics lacking clear everyday physical analogies ('One tiny nucleus holds 2 metres of DNA').",
-    "Multi-topic roundups or weekly digests in a single short video."
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Most James Webb images hold secrets.",
+    "Your frozen pond is secretly keeping fish alive.",
+    "One tiny nucleus holds two metres of DNA."
   ],
-  "next_experiment": "Test an A/B split on hook structure for dinosaur/physics topics: Option A uses a direct quantitative scale question ('How many city buses equal the weight of a Megalodon? 🦈'), while Option B uses a immediate direct statement ('A Megalodon bite could crush two city buses at once'). Keep video duration strictly at 18 seconds."
+  "next_experiment": "A/B test a dinosaur biomechanics topic: Variant A uses a comparison question title ('Could A Velociraptor Jump Over A Car?') with a hard contrast hook ('A Velociraptor could barely leap waist-high'), vs Variant B using a curiosity statement title ('How High Velociraptors Actually Jumped') with an open-ended narrative hook."
 }
