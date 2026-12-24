@@ -1,20 +1,17 @@
 {
   "lessons": [
-    "Start with a single, concrete, visual paradox or striking stat (e.g., magnet falling for 23 seconds, T-rex lifting 200kg) to achieve >1.08 retention at 10%.",
-    "Avoid dense, multi-sentence background hooks; videos with long text-block setups (e.g., Lizard glass walking, Woodpecker shock absorber) lost 32%–40% of viewers by 10%.",
-    "Delay complex jargon and lab methodology (e.g., histone proteins, van der Waals forces, nylon sleeve experiments) until after the core visual hook is established.",
-    "Use vivid mechanical analogies (e.g., microscopic turbines spinning 100x/sec, water-biting dog tongue) to keep mid-video retention (50%) above 30-60%.",
-    "High initial hook retention directly correlates with outperforming YouTube benchmarks at the end (top initial hooks achieved 0.57–0.74 vs_similar_end)."
+    "Start with high-stakes paradoxes or counter-intuitive physical claims (e.g., copper tube magnet tests, T. rex bite force, gecko wall climbing) to push 10% retention above 1.05 and outperform similar starts (0.35+ vs typical 0.5).",
+    "Avoid multi-clause historical context or heavy technical definitions early, as dense setup lines cause immediate drop-offs of up to 40% (e.g., woodpecker and mosquito videos).",
+    "Eliminate redundant phrasings and self-repeating explanations mid-video, as these trigger secondary user drop-offs between 30% and 50% retention.",
+    "Structure scripts around active physical mechanisms and measurable comparisons (cars, weight, speed) rather than abstract theory to sustain end retention above 0.20."
   ],
   "worst_moment_types": [
-    "Dense multi-sentence introductory text dump in the first 3 seconds",
-    "Explaining scientific experimental procedures and methodology early in the script",
-    "Introducing abstract technical terms (e.g., histone proteins, base pairs, van der Waals forces) without prior visual grounding"
+    "Dense, multi-clause introductory definitions that bog down pacing before the core premise lands.",
+    "Mid-script conceptual repetitions where the same physical principle is re-explained in similar words."
   ],
   "best_hook_types": [
-    "Concrete physical paradoxes featuring specific measurements (e.g., magnet taking 23s to fall through copper vs 1s in plastic)",
-    "Surprising mechanical action claims about everyday animals or objects (e.g., shrimp punching twice per strike, dog biting water)",
-    "High-contrast physical stat comparisons (e.g., tiny T-rex arms lifting 200kg / 3 adult humans)"
+    "Direct challenges to everyday assumptions (e.g., straws not pulling water, heavy objects falling slowly through non-magnetic pipes).",
+    "Astonishing scalar contrasts involving familiar objects (e.g., T. rex bite force vs. three cars, two meters of DNA in a microscopic nucleus)."
   ],
   "studied": "2026-12-24",
   "videos": 22
