@@ -1,23 +1,24 @@
 {
   "summary": [
-    "Start every video with a direct, counter-intuitive statement that dismantles common knowledge within the first seven words.",
-    "Keep titles punchy and curiosity-driven by highlighting misconceptions rather than broad topic descriptions.",
-    "Focus topics heavily on high-interest creature mechanics (dinosaurs, dogs, geckos) and everyday physical phenomena.",
-    "Maintain concise pacing to keep audience retention high and prevent viewers from swiping away early.",
-    "Avoid generic introductions and multi-topic compilations that confuse the initial Shorts feed test audience."
+    "Start immediately with a counter-intuitive fact that invalidates a common belief.",
+    "Eliminate 'fluff' intros; the hook must land in the first two seconds.",
+    "Keep titles frame-shifting by posing a direct question or stating a surprising 'No/Not' fact.",
+    "Aim for a consistent length of 15-20 seconds to maximize the completion rate.",
+    "Focus on 'body/biology' or 'everyday physics' topics as they consistently drive the highest stay rates."
   ],
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Your dog doesn't scoop water. It yanks a column up and bites it.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
     "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
     "You don't suck a drink up a straw. The air pushes it.",
-    "One injury, two pain signals."
+    "One injury, two pain signals.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Starting hooks with vague questions like 'Did you know' or 'Have you ever wondered'.",
-    "Using compilation videos or mixing multiple distinct topics into a single short.",
-    "Overcomplicating titles with overly scientific jargon that lowers click-through appeal.",
-    "Writing long, winding introductory sentences that delay the core surprise."
+    "Long, descriptive intros that don't immediately contradict a viewer's assumption.",
+    "Titles that function as generic statements rather than specific questions or 'debunks'.",
+    "Complex scientific jargon in the first sentence before the core mystery is established.",
+    "Videos over 30 seconds unless the hook is exceptionally high-stakes.",
+    "Topics that lack a tangible, everyday connection (e.g., distant space phenomena performed worse than body mechanics)."
   ],
-  "next_experiment": "A/B test two videos on the same dinosaur topic: one starting with a shocking direct statement about speed ('A T. rex was slower than a toddler') versus one starting with a question ('Could you outrun a T. rex?'), measuring differences in stayed_pct."
+  "next_experiment": "A/B test the same 'myth-busting' topic using two formats: one starting with a direct, aggressive 'No' (e.g., 'You are wrong about X') vs. one starting with a curious observation (e.g., 'Why does X actually happen?') to measure the impact on initial stay_pct."
 }

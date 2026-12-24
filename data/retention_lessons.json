@@ -1,23 +1,23 @@
 {
   "lessons": [
-    "Start immediately with a mind-bending fact, myth-debunking claim, or extreme stat rather than a setup scenario (e.g., 'This shark is older than the United States' held 1.85x viewers at 10% vs 0.21 vs_similar_start for setup scenarios like 'You just smashed your elbow').",
-    "Never repeat the hook or title as the first sentence after the hook; exact repetitions or rephrasings (e.g., in Potato Sprouting and Garlic videos) caused instant drops of over 31-34% of viewers at ~10% into the video.",
-    "Avoid interactive delays like 'Pause and guess...' or artificial countdowns, which consistently triggered sharp drops in viewer retention (e.g., a 15.2% drop in the aluminum foil video).",
-    "Avoid launching into heavy technical jargon or background history immediately after the hook (e.g., 'ATP synthase... inner membrane of your mitochondria' lost 35.3% at 14%), but rather build up to technical details gradually.",
-    "Cut filler transition phrases that provide zero new information (e.g., 'They look like similar fruits' lost 30% at 13%, and 'They are not just there to look cool' lost 31.5% at 11%)."
+    "State a bold, counter-intuitive fact or bust a common myth immediately in the hook (e.g. Greenland shark, Old Window Glass, 40kg ATP) rather than asking generic questions.",
+    "Never repeat the video title or hook line verbatim in the second sentence; repeating the hook causes immediate drops of 30-34% (e.g. Potato Sprout drop of 31.9%, Garlic drop of 34%).",
+    "Avoid meta-commentary about scientific debate or heavy technical jargon early in the script, which loses up to 35% of viewers (e.g. Apatosaurus weight debate lost 34%, ATP Synthase lost 35.3%).",
+    "Do not use interactive delays like 'Pause and guess' or countdowns; viewers drop off immediately during these artificial pauses (e.g. 400 Degree Foil lost 15.2% at the countdown prompt).",
+    "Anchor facts to vivid, relatable reference points or pop-culture myths (e.g. T. rex Jurassic Park movement myth held 57.5% at end vs. generic dino stats)."
   ],
   "worst_moment_types": [
-    "Interactive pauses and countdown calls ('Pause and guess...', 'three, two, one')",
-    "Literal repetition of the video title or hook question right after the opening",
-    "Vague filler statements and non-answers ('They are not just there to look cool')",
-    "Early technical jargon dumps before context is established",
-    "Meta-commentary about scientific debate or research methodology ('Scientists have argued for over 60 years...')"
+    "Verbatim repetition of the hook or title right after the opening",
+    "Artificial pauses, 'pause and guess' prompts, and countdown timers",
+    "Meta-commentary ('Scientists have argued for 60 years...') before delivering the explanation",
+    "Immediate technical jargon overload (e.g. naming specific organelles or enzymes in the first 10 seconds)",
+    "Restating the main question rhetorically without introducing new information"
   ],
   "best_hook_types": [
-    "Shocking human-scale or time-scale comparisons ('older than the United States', 'use 40kg of this molecule every day')",
-    "Direct myth-busting of common misconceptions ('Old window glass isn't slowly flowing', 'Pluto seemed like our solar system's edge...')",
-    "Striking physical visual contrasts ('Tuna meat is red meat while cod is pure white')",
-    "Immediate counter-intuitive statements of fact ('This shark can live for centuries', 'A hotter pan makes water drops last longer')"
+    "Shocking human/personal numerical statistics ('You use 40 kg of this molecule every day')",
+    "Direct myth-busting of ubiquitous everyday assumptions ('You don't suck drinks up a straw', 'Glass isn't flowing')",
+    "Extreme comparative facts ('This shark is older than the United States')",
+    "Challenging iconic pop-culture tropes with science ('Standing still wouldn't hide you from a T. rex')"
   ],
   "studied": "2026-12-24",
   "videos": 50
