@@ -1,24 +1,16 @@
 {
-  "summary": [
-    "Start immediately with a counter-intuitive fact that invalidates a common belief.",
-    "Eliminate 'fluff' intros; the hook must land in the first two seconds.",
-    "Keep titles frame-shifting by posing a direct question or stating a surprising 'No/Not' fact.",
-    "Aim for a consistent length of 15-20 seconds to maximize the completion rate.",
-    "Focus on 'body/biology' or 'everyday physics' topics as they consistently drive the highest stay rates."
-  ],
+  "summary": "1. High-stayed videos (>54% stayed_pct) open immediately with a concrete, physical unit of comparison (e.g., family cars, 40kg of ATP, braking distance multipliers) in under 10 words. 2. Low-stayed videos (<42% stayed_pct) waste the first 3 seconds setting up a scenario or backstory (e.g., 'Your car swerves off...', 'Pluto seemed like...', 'Fossilized bones can last...'). 3. High-performing topics combine prehistoric creatures or real-world driving/physics with direct human comparisons, while micro-cellular biology without everyday visual anchors consistently tanks stay-rate. 4. Top-performing titles frame the video as a direct question or action-oriented paradox ('Could A T. rex Outrun Your Car?') featuring relevant emojis. 5. Ideal video duration is locked between 15 and 20 seconds; extending videos beyond 30 seconds causes stayed_pct to collapse as low as 24-44%.",
   "winning_hooks": [
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "One injury, two pain signals.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
+    "Direct numerical comparison: 'How many family cars would it take to balance one Apatosaurus?' (60.5% stayed)",
+    "Everyday paradox: 'A car that folds up in a crash keeps you safer than one that doesn't.' (59.5% stayed)",
+    "Extreme body metric: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.' (58.8% stayed)",
+    "Second-person roleplay grounding: 'You're a baby tyrannosaur, no bigger than a small dog.' (53.1% stayed)"
   ],
   "avoid": [
-    "Long, descriptive intros that don't immediately contradict a viewer's assumption.",
-    "Titles that function as generic statements rather than specific questions or 'debunks'.",
-    "Complex scientific jargon in the first sentence before the core mystery is established.",
-    "Videos over 30 seconds unless the hook is exceptionally high-stakes.",
-    "Topics that lack a tangible, everyday connection (e.g., distant space phenomena performed worse than body mechanics)."
+    "Narrative scene-setting intros that delay the premise: 'Your car swerves off the highway right toward a steel guardrail.' (30.6% stayed)",
+    "Broad textbook statements lacking visual metrics: 'One tiny nucleus holds two metres of DNA.' (26.5% stayed)",
+    "Vague news-style preamble: 'Pluto seemed like our solar system's edge, yet astronomers are investigating...' (44.2% stayed, low view scaling)",
+    "Durations over 30 seconds for single-fact physics questions."
   ],
-  "next_experiment": "A/B test the same 'myth-busting' topic using two formats: one starting with a direct, aggressive 'No' (e.g., 'You are wrong about X') vs. one starting with a curious observation (e.g., 'Why does X actually happen?') to measure the impact on initial stay_pct."
+  "next_experiment": "Test an 18-second video pairing Dinosaur vs. Modern Object using the highest-performing hook formula: A/B test Title 'Could A T. rex Crush A Car?' with Hook A: 'A T. rex bite pressed down with the weight of three family cars.' vs Hook B: 'If a T. rex stepped on your car, here is what would happen.'"
 }

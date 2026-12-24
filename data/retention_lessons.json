@@ -1,23 +1,22 @@
 {
   "lessons": [
-    "State a bold, counter-intuitive fact or bust a common myth immediately in the hook (e.g. Greenland shark, Old Window Glass, 40kg ATP) rather than asking generic questions.",
-    "Never repeat the video title or hook line verbatim in the second sentence; repeating the hook causes immediate drops of 30-34% (e.g. Potato Sprout drop of 31.9%, Garlic drop of 34%).",
-    "Avoid meta-commentary about scientific debate or heavy technical jargon early in the script, which loses up to 35% of viewers (e.g. Apatosaurus weight debate lost 34%, ATP Synthase lost 35.3%).",
-    "Do not use interactive delays like 'Pause and guess' or countdowns; viewers drop off immediately during these artificial pauses (e.g. 400 Degree Foil lost 15.2% at the countdown prompt).",
-    "Anchor facts to vivid, relatable reference points or pop-culture myths (e.g. T. rex Jurassic Park movement myth held 57.5% at end vs. generic dino stats)."
+    "Never repeat the title or re-ask the premise verbatim in the opening seconds; re-stating the hook caused huge viewer drop-offs (up to 34% lost on Garlic and 32.7% on Ponds).",
+    "Eliminate 'pause and guess' gimmicks and countdowns; stopping the pacing for viewer interaction consistently triggered drops (e.g., 15.2% lost on Foil and 8.3% on Maple Syrup).",
+    "Hook viewers with mind-bending extreme stats or myth-busting claims; videos stating shocking facts upfront (e.g., Greenland Shark older than the US, 40 kg of ATP used daily) held over 140%-185% retention at 10%.",
+    "Cut filler setup lines that restate the obvious; passive transition phrases like 'They look like similar fruits' immediately lost 30% of viewers.",
+    "Deliver the core mechanism immediately instead of giving dry, chemical background definitions at the start."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the hook or title right after the opening",
-    "Artificial pauses, 'pause and guess' prompts, and countdown timers",
-    "Meta-commentary ('Scientists have argued for 60 years...') before delivering the explanation",
-    "Immediate technical jargon overload (e.g. naming specific organelles or enzymes in the first 10 seconds)",
-    "Restating the main question rhetorically without introducing new information"
+    "Verbatim repetition of the title question or hook premise",
+    "Artificial pauses, 'pause and guess' prompts, or interactive countdowns",
+    "Dry background exposition and passive setup/filler lines",
+    "Generic rhetorical questions that delay the explanation"
   ],
   "best_hook_types": [
-    "Shocking human/personal numerical statistics ('You use 40 kg of this molecule every day')",
-    "Direct myth-busting of ubiquitous everyday assumptions ('You don't suck drinks up a straw', 'Glass isn't flowing')",
-    "Extreme comparative facts ('This shark is older than the United States')",
-    "Challenging iconic pop-culture tropes with science ('Standing still wouldn't hide you from a T. rex')"
+    "Surprising comparisons or extreme historical/scale facts ('older than the US')",
+    "Direct, aggressive myth-busting statements ('Old window glass isn't slowly flowing')",
+    "Mind-bending stats directly related to the viewer's body ('40 kg of this molecule every day')",
+    "Counter-intuitive practical hazard facts ('Rain doubles your braking distance')"
   ],
   "studied": "2026-12-24",
   "videos": 50
