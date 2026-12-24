@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Lead with direct myth-busting or extreme comparative statistics instead of rhetorical questions (e.g., 'This shark is older than the United States' hit 1.85 retention at 10%, and 'Old window glass isn't slowly flowing' hit 1.68).",
-    "Never include 'Pause and guess' countdowns or artificial stops (interactive prompts in '400 Degree Foil' and 'Maple Syrup' caused immediate drop-offs of up to 15% right at the pause).",
-    "Eliminate immediate title re-statements and re-phrased questions in the first 5 seconds (restating the premise in 'Garlic' lost 34% of viewers, and asking 'why doesn't it freeze solid?' in 'Ponds' lost 32.7%).",
-    "Cut filler transition lines and obvious statements (e.g., 'They look like similar fruits' in 'Fruits Float' lost 30% retention instantly; 'First, your muscles' in 'Body's Energy' lost 23.7%).",
-    "Deliver dense, fast-paced scientific mechanisms continuously to maintain end retention (top end-performers like 'Greenland Shark' at 1.08 end retention and 'ATP 40kg' at 0.60 end retention kept explaining mechanics without narrative fluff)."
+    "State a shocking, counter-intuitive metric or myth-debunking fact immediately in the first sentence (e.g. 'This shark is older than the United States' achieved 185% retention at 10%).",
+    "Never repeat the video title verbatim as the opening script line; repeating title questions causes major drop-offs of 30%+ in the first 5 seconds.",
+    "Eliminate mid-video countdowns or 'pause and guess' gimmicks, as asking viewers to wait directly causes immediate drops of 8-15%.",
+    "Avoid generic filler lines ('They look like similar fruits', 'They are not just there to look cool') which fail to deliver new information and lose up to 31% of audience.",
+    "Delay complex jargon (like 'ATP synthase in the inner membrane of mitochondria') until after establishing the core visual metaphor to prevent drop-offs above 35%."
   ],
   "worst_moment_types": [
-    "Interactive countdowns and explicit 'pause and guess' prompts",
-    "Immediate re-statement of the video title or asking rhetorical questions right after the hook",
-    "Stating obvious observations or filler setup lines (e.g., 'They look like similar fruits')",
-    "Slow narrative setup or backstory before introducing the core scientific mechanism"
+    "Verbatim repetition of the title in the opening line",
+    "Interactive pauses and countdowns ('Pause and guess... three, two, one')",
+    "Non-informative teaser filler ('They are not just there to look cool')",
+    "Early technical jargon dumps before intuitive framing"
   ],
   "best_hook_types": [
-    "Direct debunking of popular myths or common misconceptions",
-    "Extreme scale comparisons and shocking numerical facts ('older than the United States', 'use 40 kg of ATP every day')",
-    "High-contrast visual or physical comparisons ('Tuna red meat vs Cod white meat', 'Rain doubles braking distance')"
+    "Extreme scale comparisons anchored in relatable concepts ('older than the United States')",
+    "Direct debunking of famous pop-culture or common myths ('Standing still probably wouldn't hide you from a T. rex')",
+    "Shocking personal statistics about the human body ('You use 40 kg of this molecule every day')"
   ],
   "studied": "2026-12-24",
   "videos": 50

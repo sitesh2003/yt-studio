@@ -1,22 +1,14 @@
 {
-  "summary": [
-    "Top-performing videos by stayed_pct and views focus on high-stakes, tangible subjects like T. rex capabilities and car safety physics, avoiding abstract cellular or astronomical topics.",
-    "High-stayed hooks deliver an immediate, quantitative, or punchy comparative statement in the very first sentence without preamble (e.g., comparing a bite force or weight to 'small cars').",
-    "Low-stayed hooks fail by using slow background context ('Fossilized bones can last millions of years...'), vague claims ('Most James Webb images hold secrets'), or passive setups.",
-    "Titles that perform best feature explicit visual contrast or relatable unit comparisons (e.g., '4x Braking Distance', 'Could A T. rex Outrun Your Car?'), matching the first frame visually.",
-    "Shorter, tightly focused scripts with duration under 25 seconds achieve higher retention and initial stay rates than 30+ second news-style explainer scripts."
-  ],
+  "summary": "1. High-stayed videos (>55% retention) focus heavily on high-impact physical dynamics (dinosaurs, car crashes, speed/braking) rather than passive biological or astronomical facts. 2. Winning titles pose direct physical questions ('Could an Apatosaurus Tail...') or state jarring scale comparisons ('How Many Cars Does One Apatosaurus Weigh?'). 3. High-stayed hooks state the counter-intuitive metric or action in the very first sentence without setup (e.g., 'Drive twice as fast, and your car needs four times as far to stop'). 4. Low-stayed videos (<35% retention) fail due to narrative preambles ('Pluto seemed like...', 'Fossilized bones can last...') or abstract molecular topics without concrete real-world anchors. 5. Optimal video duration sits tightly between 15–21 seconds; videos stretching past 30 seconds lose viewer momentum rapidly.",
   "winning_hooks": [
-    "Direct relative comparison: 'Drive twice as fast, and your car needs four times as far to stop.' (54.7% stayed, 1,512 views)",
-    "Tangible everyday scale conversion: 'One T. rex bite pressed down like three small cars stacked on its teeth.' (50.6% stayed, 1,959 views)",
-    "Hypothetical roleplay / direct address: 'You're a baby tyrannosaur, no bigger than a small dog.' (53.1% stayed, 1,609 views)",
-    "Immediate counter-intuitive physics mechanism: 'A car that folds up in a crash keeps you safer than one that doesn't.' (59.5% stayed, 1,248 views)"
+    "Start with an immediate numerical scale or physical dynamic in under 10 words (e.g., 'Drive twice as fast...', 'Even sitting perfectly still, your cells burn 40kg...').",
+    "Use direct action statements over passive explanations (e.g., 'A car that folds up in a crash keeps you safer' vs 'Why highway guardrails feature steel boxes').",
+    "Pair dinosaur subjects with familiar everyday reference objects (e.g., cars, bicycles, sound barrier)."
   ],
   "avoid": [
-    "Slow setup/preamble before the core fact: 'Fossilized bones can last millions of years, but sometimes...' (43.9% stayed, 107 views)",
-    "Vague, generic hook statements lacking concrete detail: 'Most James Webb images hold secrets.' (30.2% stayed, 202 views)",
-    "Abstract cellular biology facts without relatable macro-anchors: 'One tiny nucleus holds two metres of DNA.' (26.5% stayed, 83 views)",
-    "Third-person background commentary: 'Your frozen pond is secretly keeping fish alive.' (24.2% stayed, 455 views)"
+    "Academic or narrative setup sentences before getting to the main point ('Pluto seemed like our solar system's edge...', 'Fossilized bones can last millions of years...').",
+    "Abstract cellular topics without extreme physical scale comparisons (e.g., DNA length, red blood cell counts).",
+    "Video durations over 30 seconds for single-fact scientific premises."
   ],
-  "next_experiment": "A/B test the first 3 seconds of the same topic (e.g., Animal Physics): Script A uses an abstract fact hook ('Cheetahs are the fastest land animal'), while Script B opens with an immediate everyday unit comparison ('A cheetah accelerates faster than a modern sports car'). Measure the stayed_pct difference."
+  "next_experiment": "A/B test the first sentence frame on the same topic: Test 'Direct Scale Metric' ('A T. rex bite pressed down like three stacked cars') vs 'Abstract Question' ('How hard could a dinosaur actually bite?') while keeping visual length at 16 seconds."
 }
