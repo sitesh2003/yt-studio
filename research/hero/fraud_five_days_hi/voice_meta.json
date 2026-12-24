@@ -1,0 +1,30 @@
+{
+ "engine": "edge-tts",
+ "cast": {
+  "padosi": [
+   "hi-IN-MadhurNeural",
+   "-26Hz",
+   -2
+  ],
+  "sudha": [
+   "hi-IN-SwaraNeural",
+   "-6Hz",
+   0
+  ],
+  "officer": [
+   "hi-IN-SwaraNeural",
+   "+26Hz",
+   2
+  ],
+  "beta": [
+   "hi-IN-MadhurNeural",
+   "+16Hz",
+   4
+  ],
+  "thug": [
+   "hi-IN-MadhurNeural",
+   "-14Hz",
+   4
+  ]
+ }
+}

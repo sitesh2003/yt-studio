@@ -73,6 +73,44 @@ def share_check():
         fails.append("share: the script mocks the viewer or others; make the viewer clever, never the other person small")
 
 
+# 24 Dec 2026, owner: "do all that is needed to make all the channels multimillion". Every Short stopped at
+# 1,000-1,600 views (the feed's test group). The 27 benchmark Shorts with 2 lakh to 1.2 crore views
+# (research/benchmark/2026-12-23_playlist.md) all share what ours lacked, so every NEW script carries a REACH block:
+#   stake     what it means for the viewer's own home, money, health or safety today (not "an interesting fact")
+#   case      a dated, sourced real case or news item spoken in the first 10 s ("July 2022 ban", "police said")
+#   title     a question to the viewer ("you"/tum/aap) with a number or a stake; never a lesson title
+#   steps     3-5 short stage labels for the progress bar at the top (story Shorts over 45 s)
+# Scripts made before 24 Dec 2026 have no block and are not failed for it.
+LESSON = re.compile(r"\b(explained|chapter|ch-\d|class \d+|day \d+|in 60 seconds|the physics of|introduction)\b", re.I)
+YOU = re.compile(r"\b(you|your|you're|tum|tumhar\w*|tumhe|aap|aapk\w*|apn\w*)\b|तुम|आप|अपन", re.I)
+
+
+def reach_check():
+    made = str(script.get("made", ""))
+    new = made >= "2026-12-24" if made else (d / "script.json").stat().st_mtime > 1798070400   # 24 Dec 2026
+    r = script.get("reach")
+    if not r:
+        (fails if new else notes).append("reach: no REACH block (stake, case, title, steps)" +
+                                         ("" if new else " - older script, not failed"))
+        return
+    for k in ("stake", "case", "title"):
+        if not str(r.get(k, "")).strip():
+            fails.append(f"reach: '{k}' missing")
+    t = str(r.get("title", ""))
+    if LESSON.search(t):
+        fails.append(f"reach: title reads like a lesson ({LESSON.search(t).group(0)!r}); lesson titles got 500-700 views")
+    if t and not (YOU.search(t) or "?" in t):
+        fails.append("reach: title neither asks a question nor speaks to the viewer (you / tum / aap)")
+    if hindi and t and not re.search(r"[A-Za-z]", t):
+        notes.append("WARN reach: Hindi title has no Roman Hinglish; most Hindi hits use Roman titles")
+    if r.get("case_at_s") is not None and float(r["case_at_s"]) > 10:
+        fails.append(f"reach: the real case comes at {r['case_at_s']} s; it must come inside 10 s")
+    secs_ = words[-1]["end"] if words else 0
+    if secs_ > 45 and not (3 <= len(r.get("steps") or []) <= 5):
+        fails.append("reach: a story Short over 45 s needs 3-5 progress-bar steps")
+    notes.append(f"reach: stake = {str(r.get('stake', ''))[:70]}")
+
+
 if stage in ("voice", "script"):
     share_check()
 if stage == "script":
@@ -92,10 +130,16 @@ if stage == "script":
         # 30 Nov council (ChatGPT + Gemini, research/council/2026-11-30.md): 22-28 s main and Hindi, 18-25 s Why It
         # Works; the biggest drop is at ~13-15% of runtime and Hindi ran 38-40 s at 34-42% watched
         cap = 25 if name.startswith("wiw_") else 28
+        # 17 Dec 2026: a declared test of a longer Short (owner, 16 Dec) states its own cap and why, in script.json
+        lt = script.get("length_test") or {}
+        if lt.get("cap_s") and lt.get("why"):
+            cap = float(lt["cap_s"])
+            notes.append(f"length test: cap {cap:.0f} s ({lt['why']})")
         (notes if secs <= cap else fails).append(f"short length ~{secs:.0f} s (cap {cap} s from the growth check)")
         first = re.split(r"(?<=[.!?।])\s", script["scenes"][0]["narration"].strip())[0]
         nf = len(first.split())
         (notes if nf <= 12 else fails).append(f"first line {nf} words (max 12: the myth breaks in the first 4-6)")
+        reach_check()
         last = script["scenes"][-1]["narration"]
         if not re.search(r"\d|one|two|three|four|five|six|seven|eight|nine|ten|hundred|thousand|million|"
                          r"एक|दो|तीन|चार|पांच|दस|सौ|हज़ार|लाख", last, re.I):
@@ -184,7 +228,7 @@ elif stage == "video":
         want = [key(t) for t in clean(sc["narration"]).split()[:3]]
         expect = int(sum(written[:k]) * len(heard) / max(1, sum(written)))
         for i in range(max(j, expect - 4), len(heard)):
-            if heard[i:i + 3] == want:
+            if (" ".join(heard[i:i + 3]) + " ").startswith(" ".join(want) + " "):   # a number may be one heard word
                 lag = scenes[k][0] - (0 if k == 0 else words[i]["start"])
                 (notes if abs(lag) <= 0.25 else fails).append(f"cut {k + 1} is {lag:+.2f} s from its first word")
                 j = i + 1

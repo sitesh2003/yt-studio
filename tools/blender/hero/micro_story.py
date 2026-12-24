@@ -1,0 +1,1079 @@
+"""Story Shorts (17 Dec 2026): toy-style people (toon.py) in built rooms, acting out one real rule. Look "cycles".
+First used by fraud_five_days_hi (make_story_fraud.py holds the script and the sources). Kinds start with st_.
+
+Frame plan (portrait): the label sits over the top fifth and the captions at 61% of the height, so faces are kept
+between 25% and 55% and props that must be read go at 25-55% or below 68%. Events are timed on the spoken words.
+"""
+import json
+import math
+import pathlib
+import random
+
+import toon as T
+from mathutils import Matrix, Vector
+from toon import arm, ball, blink, breathe, ease, empty, gaze, grid, grip, mat, mood, nod, talk, toon, torus, tube
+
+SIZE = 1.22
+FILM = True                                                          # the film cast (film_rig.py); False = the first toy cast
+if FILM:
+    import film_cast
+
+    def toon(nm, c, loc=(0, 0, 0), turn=0.0):  # noqa: F811
+        a = film_cast.cast(nm, c, loc, turn)
+        for o in bpy.data.objects:                                   # skin and cloth sleep while the acting is worked out
+            if o.type == "MESH":
+                o.hide_viewport = True
+        a["root"].scale = (SIZE,) * 3                                # as tall as the rooms and tables were built for
+        return a
+
+ASSETS = pathlib.Path(__file__).resolve().parents[4] / "yt-studio-assets"
+
+
+def install(g):
+    mine = set(globals())
+    globals().update({k: v for k, v in g.items() if not k.startswith("__") and k not in mine})
+
+
+# ------------------------------------------------------------------ time
+def said(word, nth=1, default=0.5):
+    """The frame on which a word of this shot is spoken."""
+    d = pathlib.Path(args.spec).parent
+    ws = json.loads((d / "words.json").read_text(encoding="utf-8"))
+    a, b = json.loads((d / "scenes.json").read_text(encoding="utf-8"))[args.shot]
+    hit = [w for w in ws if a - 0.01 <= w["start"] < b and w["text"].strip("।,.?!").startswith(word)]
+    return max(1, int((hit[nth - 1]["start"] - a) * FPS) + 1) if len(hit) >= nth else int(N * default)
+
+
+def pop_in(o, f, dur=9, size=1.0):
+    """Appears at frame f with a small overshoot."""
+    for df, s in ((-1, 0.001), (0, 0.001), (int(dur * 0.65), 1.14), (dur, 1.0)):
+        if f + df < 1:
+            continue
+        o.scale = (s * size,) * 3
+        o.keyframe_insert("scale", frame=f + df)
+
+
+def gone_at(o, f):
+    """Out of the picture from frame f: a close-up must not show half a sign."""
+    for q in [o] + list(o.children_recursive):
+        for g, h in ((1, False), (f - 1, False), (f, True)):
+            q.hide_render = h
+            q.keyframe_insert("hide_render", frame=g)
+
+
+def move(o, keys, what="location"):
+    for f, v in keys:
+        setattr(o, what, v)
+        o.keyframe_insert(what, frame=max(1, int(f)))
+    smooth(o)
+
+
+# ------------------------------------------------------------------ things
+def box(name, size, loc, m, parent=None, bevel=0.012, rot=(0, 0, 0)):
+    bpy.ops.mesh.primitive_cube_add(size=1)
+    o = bpy.context.object
+    o.name = name
+    for v in o.data.vertices:
+        v.co = Vector((v.co.x * size[0], v.co.y * size[1], v.co.z * size[2]))
+    o.location, o.rotation_euler = loc, rot
+    if bevel:
+        b = o.modifiers.new("b", "BEVEL")
+        b.width, b.segments = min(bevel, min(size) * 0.45), 4
+    return T.link(o, parent, m)
+
+
+def pic_mat(tex, emit=0.0, rough=0.5):
+    m = bpy.data.materials.get("Pic" + tex)
+    if m:
+        return m
+    m = bpy.data.materials.new("Pic" + tex)
+    m.use_nodes = True
+    nt = m.node_tree
+    b = nt.nodes["Principled BSDF"]
+    im = nt.nodes.new("ShaderNodeTexImage")
+    im.image = bpy.data.images.load(str(ASSETS / "story" / f"{tex}.png"))
+    nt.links.new(im.outputs["Color"], b.inputs["Base Color"])
+    b.inputs["Roughness"].default_value = rough
+    if emit:
+        nt.links.new(im.outputs["Color"], b.inputs["Emission Color"])
+        b.inputs["Emission Strength"].default_value = emit
+    return m
+
+
+def picture(name, tex, w, h, loc=(0, 0, 0), rot=(0, 0, 0), parent=None, emit=0.0):
+    """A flat picture standing up, facing -y."""
+    me = bpy.data.meshes.new(name)
+    me.from_pydata([(-w / 2, 0, -h / 2), (w / 2, 0, -h / 2), (w / 2, 0, h / 2), (-w / 2, 0, h / 2)], [], [(0, 1, 2, 3)])
+    uv = me.uv_layers.new(name="UV")
+    for k, c in enumerate(((0, 0), (1, 0), (1, 1), (0, 1))):
+        uv.data[k].uv = c
+    o = bpy.data.objects.new(name, me)
+    o.location, o.rotation_euler = loc, rot
+    return T.link(o, parent, pic_mat(tex, emit))
+
+
+def board(name, tex, w, h, loc, rot=(0, 0, 0), parent=None, rim=(0.9, 0.88, 0.82), emit=0.12, thick=0.035):
+    """A chunky sign: a rounded slab with the picture set on its front."""
+    r = empty(name, parent, loc)
+    r.rotation_euler = rot
+    box(name + "B", (w + 0.03, thick, h + 0.03), (0, 0, 0), mat("Rim%s" % (rim,), rim, 0.4), r, 0.014)
+    picture(name + "P", tex, w, h, (0, -thick / 2 - 0.0012, 0), parent=r, emit=emit)
+    return r
+
+
+def phone(name, parent, tex="call", s=1.0, emit=1.2):
+    """A toy phone; screen towards local -y."""
+    r = empty(name, parent)
+    box(name + "B", (0.092 * s, 0.014 * s, 0.180 * s), (0, 0, 0), mat("PhoneBody", (0.02, 0.02, 0.025), 0.25, coat=0.6), r, 0.006 * s)
+    picture(name + "S", tex, 0.080 * s, 0.164 * s, (0, -0.0078 * s, 0), parent=r, emit=emit)
+    return r
+
+
+def hold_phone(a, side, tex="call"):
+    """The phone against the palm. Hand space: z = fingers, the palm faces -s * x."""
+    s = a["arms"][side]["s"]
+    p = phone(a["name"] + "Phone", a["arms"][side]["w"], tex)
+    p.location = (-s * 0.0235, -0.004, 0.102)
+    grip(a, side, [(1, "hold")])
+    p.rotation_euler = (0, 0, math.radians(-90 * s))                 # the screen looks away from the palm
+    return p
+
+
+def at_ear(a, side):
+    s = a["arms"][side]["s"]
+    if a.get("film"):
+        return (s * 0.150, -0.105, 0.975), (-0.10 * s, 0.42, 1.0), (-s, 0.05, 0.0)
+    return (s * 0.345, -0.075, 1.055), (0.05 * -s, 0.10, 1.0), (-s, -0.05, 0.0)
+
+
+NL, NW = 0.185, 0.081                                               # a note, at the size these hands need
+
+
+def note(name, parent=None, loc=(0, 0, 0), curl=0.25):
+    """One ₹500 note: a thin sheet that bends. Keys: "curl" (a lasting bend) and "flap" (a wave, for a note in the air)."""
+    nx, ny = 14, 3
+    flat = [(NL * (i / nx - 0.5), NW * (j / ny - 0.5), 0.0) for j in range(ny + 1) for i in range(nx + 1)]
+    me = bpy.data.meshes.new(name)
+    me.from_pydata(flat, [], [(j * (nx + 1) + i, j * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i + 1, (j + 1) * (nx + 1) + i) for j in range(ny) for i in range(nx)])
+    uv = me.uv_layers.new(name="UV")
+    for lp in me.loops:
+        x, y, _ = flat[lp.vertex_index]
+        uv.data[lp.index].uv = (x / NL + 0.5, y / NW + 0.5)
+    o = bpy.data.objects.new(name, me)
+    o.location = loc
+    T.link(o, parent, pic_mat("cash", 0.0, 0.62))
+    o.shape_key_add(name="Basis")
+    for key, fn in (("curl", lambda x: 0.9 * x * x / NL), ("flap", lambda x: 0.022 * math.sin(x / NL * 2 * math.pi * 1.1))):
+        k = o.shape_key_add(name=key)
+        for q, (x, y, _) in zip(k.data, flat):
+            q.co = (x * (0.97 if key == "flap" else 0.985), y, fn(x))
+    o.data.shape_keys.key_blocks["curl"].value = curl
+    o.data.shape_keys.key_blocks["flap"].value = 0.0
+    return o
+
+
+def flutter(o, f0, f1, seed=0):
+    kb = o.data.shape_keys.key_blocks["flap"]
+    if f0 > 3:
+        kb.value = 0.0
+        kb.keyframe_insert("value", frame=f0 - 2)
+    for f in range(max(1, f0), f1 + 1, 2):
+        kb.value = 0.5 + 0.5 * math.sin(f / 2.1 + seed)
+        kb.keyframe_insert("value", frame=f)
+    kb.value = 0.0
+    kb.keyframe_insert("value", frame=f1 + 4)
+
+
+def fan(name, n=9, spread=((1, 7.0),)):
+    """Notes held together at one end and fanned out at the other. Local: x = length, z = the face; the grip is at x = -0.06.
+    spread = [(frame, degrees between notes)]."""
+    r = empty(name)
+    for k in range(n):
+        piv = empty(f"{name}P{k}", r, (-0.06, 0, 0.0013 * (k - n / 2)))
+        note(f"{name}N{k}", piv, (0.06, 0, 0), 0.10)
+        for f, d in spread:
+            piv.rotation_euler.z = math.radians(-(k - (n - 1) / 2) * d)
+            piv.keyframe_insert("rotation_euler", frame=max(1, f))
+    return r
+
+
+def stack(name, n, loc, seed=1):
+    """Notes lying in a pile, edges not quite square."""
+    random.seed(seed)
+    r = empty(name, None, loc)
+    for k in range(n):
+        o = note(f"{name}S{k}", r, (random.uniform(-0.005, 0.005), random.uniform(-0.004, 0.004), 0.0016 * k), random.uniform(0, 0.03))
+        o.rotation_euler.z = random.uniform(-0.05, 0.05)
+    return r
+
+
+# ------------------------------------------------------------------ giving and taking
+HELD = []
+
+
+def face(p, x=(1, 0, 0), n=(0, -1, 0)):
+    """A placing: at world point p, local x along x, local z (the printed side) facing n."""
+    n = Vector(n).normalized()
+    x = Vector(x)
+    x = (x - n * x.dot(n)).normalized()
+    return Matrix.Translation(Vector(p)) @ Matrix((x, n.cross(x), n)).transposed().to_4x4()
+
+
+def held(o, segs):
+    """Who holds o, and when: segs = [(frame, who, side, (ref frame, world placing) or None)] or [(frame, "put", placing)].
+    At a hand-over the new hand takes o exactly where it is, so it never jumps; with a placing, it turns in the fingers
+    to reach that placing on the ref frame. Baked in build(), after every arm is animated."""
+    HELD.append((o, segs))
+
+
+def bake_held():
+    if not HELD:
+        return
+    ref = sorted({s[3][0] for _, segs in HELD for s in segs if s[1] != "put" and len(s) > 3 and s[3]})
+    wr = lambda s: s[1]["arms"][s[2]]["w"].matrix_world.copy()
+    at_ref = {}
+    for f in ref:
+        SC.frame_set(f)
+        for o, segs in HELD:
+            for k, s in enumerate(segs):
+                if s[1] != "put" and len(s) > 3 and s[3] and s[3][0] == f:
+                    at_ref[(o.name, k)] = wr(s).inverted() @ s[3][1]
+    st = {o.name: dict(k=-1, rel=None, m=None) for o, _ in HELD}
+
+    def mix(a, b, t):
+        la, qa, sa = a.decompose()
+        lb, qb, _ = b.decompose()
+        return Matrix.LocRotScale(la.lerp(lb, t), qa.slerp(qb, t), sa)
+    for f in range(1, N + 3):
+        SC.frame_set(f)
+        for o, segs in HELD:
+            q = st[o.name]
+            while q["k"] + 1 < len(segs) and segs[q["k"] + 1][0] <= f:
+                q["k"] += 1
+                s = segs[q["k"]]
+                q["f0"] = f
+                if s[1] == "put":
+                    q["from"] = q["m"] or s[2]
+                else:
+                    q["rel"] = wr(s).inverted() @ q["m"] if q["m"] else at_ref[(o.name, q["k"])]
+            s = segs[q["k"]]
+            if s[1] == "put":
+                q["m"] = mix(q["from"], s[2], ease((f - q["f0"]) / 10))
+            else:
+                g = at_ref.get((o.name, q["k"]))
+                span = max(1, (s[3][0] if g and s[3][0] > q["f0"] else q["f0"] + 12) - q["f0"])
+                rel = mix(q["rel"], g, ease((f - q["f0"]) / span)) if g else q["rel"]
+                q["m"] = wr(s) @ rel
+            o.rotation_mode = "QUATERNION"
+            l_, r_, _ = q["m"].decompose()
+            if "r" in q and q["r"].dot(r_) < 0:
+                r_.negate()
+            q["r"] = r_
+            o.location, o.rotation_quaternion = l_, r_
+            o.keyframe_insert("location", frame=f)
+            o.keyframe_insert("rotation_quaternion", frame=f)
+
+
+def at(a, p, fingers, palm, pose="hold", gap=None):
+    """The wrist placing that puts the pinch of this hand on world point p: use it as a key in hands()."""
+    bpy.context.view_layer.update()
+    inv = a["root"].matrix_world.inverted()
+    gap = gap or (0.128 if a.get("film") else 0.112)
+    z = Vector(fingers).normalized()
+    n = Vector(palm)
+    n = (n - z * n.dot(z)).normalized()
+    r = inv.to_3x3().normalized()
+    return inv @ (Vector(p) - z * gap - n * 0.024), r @ z, r @ n, pose
+
+
+def hands(a, side, keys):
+    """keys = [(frame, (wrist, fingers, palm, pose))] in the character's space; at() makes them from world points."""
+    ks = keys + [(N + 2, keys[-1][1])]
+    arm(a, side, [(f, tuple(k[0])) for f, k in ks], point=[(f, tuple(k[1])) for f, k in ks], palm=[(f, tuple(k[2])) for f, k in ks])
+    grip(a, side, [(f, k[3]) for f, k in keys])
+
+
+def light(name, loc, at, e, size, col=(1, 1, 1)):
+    ld = bpy.data.lights.new(name, "AREA")
+    ld.energy, ld.size, ld.color = e, size, col
+    o = bpy.data.objects.new(name, ld)
+    bpy.context.scene.collection.objects.link(o)
+    o.location = loc
+    o.rotation_euler = (Vector(at) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+    return o
+
+
+def ambient(rgb, e):
+    w = bpy.data.worlds.new("W")
+    bpy.context.scene.world = w
+    w.use_nodes = True
+    bg = w.node_tree.nodes["Background"]
+    bg.inputs[0].default_value, bg.inputs[1].default_value = (*rgb, 1), e
+
+
+def asset(aid, loc, scale=1.0, rot_z=0.0):
+    f = next((ASSETS / "polyhaven" / "models" / aid).glob("*.blend"))
+    with bpy.data.libraries.load(str(f), link=False) as (src, dst):
+        dst.objects = list(src.objects)
+    root = empty(aid, None, loc)
+    for o in dst.objects:
+        if o is None or o.type not in {"MESH", "EMPTY"}:
+            continue
+        bpy.context.scene.collection.objects.link(o)
+        if o.parent is None:
+            o.parent = root
+    root.scale, root.rotation_euler.z = (scale,) * 3, rot_z
+    return root
+
+
+def wood(name="Floor", a=(0.30, 0.15, 0.07), b=(0.42, 0.23, 0.11), plank=True):
+    m = bpy.data.materials.get(name)
+    if m:
+        return m
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    p = nt.nodes["Principled BSDF"]
+    tc, mp = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeMapping")
+    nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
+    br = nt.nodes.new("ShaderNodeTexBrick")
+    br.inputs["Color1"].default_value, br.inputs["Color2"].default_value = (*a, 1), (*b, 1)
+    br.inputs["Mortar"].default_value = (*[x * 0.35 for x in a], 1)
+    br.inputs["Scale"].default_value = 1.0
+    br.inputs["Brick Width"].default_value, br.inputs["Row Height"].default_value = (1.1, 0.14) if plank else (9, 9)
+    br.inputs["Mortar Size"].default_value = 0.004 if plank else 0.0
+    nt.links.new(mp.outputs["Vector"], br.inputs["Vector"])
+    nz, mp2 = nt.nodes.new("ShaderNodeTexNoise"), nt.nodes.new("ShaderNodeMapping")
+    mp2.inputs["Scale"].default_value = (2.0, 26.0, 26.0)
+    nt.links.new(tc.outputs["Object"], mp2.inputs["Vector"])
+    nt.links.new(mp2.outputs["Vector"], nz.inputs["Vector"])
+    mx = nt.nodes.new("ShaderNodeMix")
+    mx.data_type, mx.blend_type = "RGBA", "MULTIPLY"
+    mx.inputs[0].default_value = 0.45
+    nt.links.new(br.outputs["Color"], mx.inputs[6])
+    nt.links.new(nz.outputs["Color"], mx.inputs[7])
+    nt.links.new(mx.outputs[2], p.inputs["Base Color"])
+    p.inputs["Roughness"].default_value = 0.42
+    return m
+
+
+# ------------------------------------------------------------------ sets
+def home(evening=False, wall=(0.62, 0.50, 0.33), key=1.0, sofa=True):
+    """A small Indian living room: two-tone wall, window with a grille, sofa, shelf, plant, picture."""
+    SC.render.film_transparent = False
+    ambient((0.85, 0.80, 0.75) if not evening else (0.55, 0.42, 0.45), 0.34 if not evening else 0.22)
+    box("FloorB", (7, 5, 0.1), (0, 0.4, -0.05), wood(), None, 0)
+    w1, w2 = mat("WallUp", wall, 0.85), mat("WallLow", tuple(x * y for x, y in zip(wall, (0.35, 0.62, 0.80))), 0.8)
+    Y = 1.55
+    box("Wall", (7, 0.1, 2.4), (0, Y, 2.1), w1, None, 0)
+    box("WallL", (7, 0.12, 0.9), (0, Y, 0.45), w2, None, 0)
+    box("Dado", (7, 0.15, 0.04), (0, Y, 0.92), mat("Cream", (0.80, 0.72, 0.58), 0.5), None, 0.01)
+    box("Skirt", (7, 0.15, 0.10), (0, Y, 0.05), mat("Cream", (0.80, 0.72, 0.58), 0.5), None, 0.01)
+    # window on the left
+    sky = mat("SkyPane", (0.55, 0.78, 1.0) if not evening else (1.0, 0.40, 0.14), 0.4, emit=2.2 if not evening else 2.6)
+    fr = mat("Frame", (0.22, 0.10, 0.05), 0.45)
+    wx, wz = -0.98, 1.72
+    box("Pane", (0.80, 0.02, 0.90), (wx, Y - 0.055, wz), sky, None, 0)
+    for x, z, sx, sz in ((0, 0.47, 0.92, 0.07), (0, -0.47, 0.92, 0.07), (-0.43, 0, 0.07, 1.0), (0.43, 0, 0.07, 1.0)):
+        box("Fr", (sx, 0.07, sz), (wx + x, Y - 0.075, wz + z), fr, None, 0.008)
+    for k in range(5):
+        tube("Grille", [(wx - 0.30 + 0.15 * k, Y - 0.085, wz - 0.45), (wx - 0.30 + 0.15 * k, Y - 0.085, wz + 0.45)], 0.008, mat("Iron", (0.03, 0.03, 0.03), 0.4, 0.8), None)
+    for s in (-1, 1):                                                # curtains
+        rows = [[Vector((wx + s * (0.50 + 0.14 * (u - 0.5)), Y - 0.11 + 0.022 * math.sin(u * 22), z)) for u in [k / 40 for k in range(41)]]
+                for z in (1.0, 1.4, 1.8, 2.34)]
+        grid("Curtain", rows, mat("CurtainM", (0.55, 0.06, 0.05), 0.7, fabric=0.6), None, thick=0.006)
+    tube("Rod", [(wx - 0.68, Y - 0.12, 2.35), (wx + 0.68, Y - 0.12, 2.35)], 0.014, mat("Brass", (0.75, 0.5, 0.18), 0.3, 1.0), None)
+    board("Art", "art", 0.42, 0.53, (0.62, Y - 0.08, 1.80), rim=(0.16, 0.07, 0.03), emit=0)
+    # sofa
+    sf = mat("Sofa", (0.05, 0.22, 0.24), 0.75, fabric=0.7)
+    if sofa:
+        box("SofaSeat", (1.7, 0.60, 0.26), (0.15, 1.12, 0.28), sf, None, 0.06)
+        box("SofaBack", (1.7, 0.20, 0.55), (0.15, 1.37, 0.62), sf, None, 0.08)
+    for s in (-1, 1) if sofa else ():
+        box("SofaArm", (0.20, 0.64, 0.40), (0.15 + s * 0.88, 1.12, 0.42), sf, None, 0.08)
+        box("Cushion", (0.34, 0.14, 0.34), (0.15 + s * 0.55, 1.20, 0.57), mat("CushionM", (0.80, 0.33, 0.04), 0.7, fabric=0.7), None, 0.06,
+            (-0.25, 0.12 * s, 0))
+    try:
+        asset("potted_plant_02", (1.42, 1.18, 0), 1.0, 0.6)
+    except Exception as e:
+        print("plant skipped", e)
+    rug = [[Vector((0.95 * r * math.cos(t), 0.2 + 0.62 * r * math.sin(t), 0.008)) for t in T._ring(80)] for r in (0.001, 0.5, 0.82, 1.0)]
+    grid("Rug", rug[:3], mat("RugIn", (0.52, 0.10, 0.07), 0.9, fabric=0.4), None, closed=True)
+    grid("Rug2", rug[2:], mat("RugOut", (0.80, 0.62, 0.34), 0.9, fabric=0.4), None, closed=True)
+    light("Key", (1.5, -2.6, 2.7), (0, 0, 1.0), 105 * key, 1.4, (1.0, 0.90, 0.78) if not evening else (1.0, 0.74, 0.52))
+    light("Win", (-1.9, 0.9, 2.2), (0, 0, 0.9), 70 if not evening else 95, 0.9, (0.75, 0.88, 1.0) if not evening else (1.0, 0.46, 0.20))
+    light("Back", (1.6, 1.2, 2.5), (0, 0, 1.1), 42, 0.6, (1.0, 0.92, 0.82))
+
+
+def table(x, y, w, d, h, name="Tbl"):
+    m = wood("TableWood", (0.24, 0.10, 0.04), (0.26, 0.11, 0.045), plank=False)
+    box(name, (w, d, 0.05), (x, y, h - 0.025), m, None, 0.018)
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            box(name + "L", (0.05, 0.05, h - 0.05), (x + sx * (w / 2 - 0.06), y + sy * (d / 2 - 0.05), (h - 0.05) / 2), m, None, 0.01)
+
+
+def shot_cam(cam, tgt, keys, lens=50, fstop=5.6, focus=None):
+    """keys = [(frame, camera, target)]."""
+    move(cam, [(f, c) for f, c, _ in keys])
+    move(tgt, [(f, t) for f, _, t in keys])
+    cam.data.lens = lens
+    cam.data.dof.aperture_fstop = fstop
+    if focus:
+        cam.data.dof.focus_object = focus
+
+
+LENS = 60.0
+
+
+def view(p, h=0.8, az=0.0, up=0.06, low=0.10):
+    """A camera that sees h metres of height with point p at 40% from the top (clear of the label and the captions).
+    az = degrees round to the camera's right; up = how far above the point it stands, as a share of the distance."""
+    t = Vector(p) - Vector((0, 0, low * h))
+    d = h * LENS / 36.0
+    a = math.radians(az)
+    return t + Vector((math.sin(a) * d, -math.cos(a) * d, up * d)), t
+
+
+def face_at(a, f):
+    """Where this person's face is on frame f, in the world."""
+    SC.frame_set(max(1, int(f)))
+    return a["head"].matrix_world @ Vector((0, -0.115, 0.105))
+
+
+def cuts(cam, tgt, segs):
+    """The edit inside one shot: segs = [(first frame, view at the start, view at the end, f-stop)]. Straight cuts between them."""
+    cam.data.lens = LENS
+    cam.data.dof.focus_object = None
+    for o in (cam, tgt, cam.data):
+        o.animation_data_clear()
+    segs = [(max(1, int(q[0])), *q[1:]) for q in segs]
+    for k, (f0, v0, v1, stop) in enumerate(segs):
+        f1 = segs[k + 1][0] - 1 if k + 1 < len(segs) else N + 2
+        for f in range(f0, f1 + 1):
+            u = (f - f0) / max(1, f1 - f0)
+            u = 0.5 * u + 0.5 * ease(u)
+            cam.location = v0[0].lerp(v1[0], u)
+            tgt.location = v0[1].lerp(v1[1], u)
+            cam.data.dof.focus_distance = (cam.location - tgt.location).length
+            cam.data.dof.aperture_fstop = stop
+            cam.keyframe_insert("location", frame=f)
+            tgt.keyframe_insert("location", frame=f)
+            cam.data.dof.keyframe_insert("focus_distance", frame=f)
+            cam.data.dof.keyframe_insert("aperture_fstop", frame=f)
+    for o in (cam, tgt, cam.data):
+        ad = o.animation_data
+        if ad and ad.action:
+            for fc in curves(ad):
+                for kp in fc.keyframe_points:
+                    kp.interpolation = "CONSTANT" if o is cam.data else "LINEAR"
+    CUTS[:] = [q[0] for q in segs[1:]]
+
+
+CUTS = []
+
+
+def curves(ad):
+    act = ad.action
+    if hasattr(act, "fcurves"):
+        return act.fcurves
+    out = []
+    for ly in act.layers:
+        for st in ly.strips:
+            bag = st.channelbag(ad.action_slot)
+            if bag:
+                out += list(bag.fcurves)
+    return out
+
+
+def giant_phone(loc, turn):
+    """A phone as tall as a person, its screen a window into a dark room."""
+    r = empty("Giant", None, loc)
+    r.rotation_euler.z = turn
+    b = mat("PhoneBody", (0.02, 0.02, 0.025), 0.25, coat=0.6)
+    W_, H_ = 0.98, 1.86
+    for nm, size, p in (("L", (0.07, 0.10, H_), (-W_ / 2, 0, H_ / 2)), ("R", (0.07, 0.10, H_), (W_ / 2, 0, H_ / 2)),
+                        ("T", (W_ + 0.07, 0.10, 0.08), (0, 0, H_)), ("B", (W_ + 0.07, 0.10, 0.10), (0, 0, 0.05))):
+        box("G" + nm, size, p, b, r, 0.03)
+    dk = mat("Void", (0.012, 0.016, 0.035), 0.8)
+    for nm, size, p in (("Bk", (W_, 0.02, H_), (0, 0.62, H_ / 2)), ("SL", (0.02, 0.62, H_), (-W_ / 2, 0.31, H_ / 2)),
+                        ("SR", (0.02, 0.62, H_), (W_ / 2, 0.31, H_ / 2)), ("SB", (W_, 0.62, 0.02), (0, 0.31, 0.06)), ("ST", (W_, 0.62, 0.02), (0, 0.31, H_))):
+        box("V" + nm, size, p, dk, r, 0)
+    gl = mat("ScreenGlow", (0.05, 0.35, 1.0), 0.5, emit=7.0)         # a thin glowing edge, so it reads as a lit screen
+    for size, p in (((0.012, 0.012, H_ - 0.12), (-W_ / 2 + 0.042, -0.045, H_ / 2)), ((0.012, 0.012, H_ - 0.12), (W_ / 2 - 0.042, -0.045, H_ / 2)),
+                    ((W_ - 0.07, 0.012, 0.012), (0, -0.045, H_ - 0.048)), ((W_ - 0.07, 0.012, 0.012), (0, -0.045, 0.108))):
+        box("Glow", size, p, gl, r, 0)
+    ld = bpy.data.lights.new("PhoneIn", "AREA")
+    ld.energy, ld.size, ld.color = 16, 0.5, (0.35, 0.60, 1.0)
+    lo = bpy.data.objects.new("PhoneIn", ld)
+    bpy.context.scene.collection.objects.link(lo)
+    lo.parent, lo.location, lo.rotation_euler = r, (0, 0.05, 1.78), (math.radians(20), 0, 0)
+    return r
+
+
+# ------------------------------------------------------------------ the twelve shots
+def st_hook(cam, tgt):
+    home(sofa=False)
+    table(-0.22, -0.46, 0.86, 0.34, 0.46)
+    g = giant_phone((0.43, 0.42, 0.0), -0.42)
+    back = said("पर")
+    yank, give = int(back * 0.42), back + 17                         # they let go; he is made to give it back
+    th = toon("thug", T.THUG, (-0.02, -0.20, 0.005))
+    th["root"].parent = g
+    breathe(th, N, lean=4)
+    mood(th, [(1, "sly"), (back + 4, "shock"), (give + 26, "sad")])
+    nod(th, [(1, 8, 4, -24), (yank + 10, 2, -4, -6), (back, 2, -4, -6), (back + 8, 4, 0, -22), (give + 4, 4, 0, -24), (give + 26, 10, 5, -20)])
+    gaze(th, [(1, -0.5, -0.6), (yank + 8, 0, 0), (back, 0, 0), (back + 8, -0.6, -0.5)])
+    a = toon("sudha", T.SUDHA, (-0.285, 0.06, 0), 0.34)
+    breathe(a, N)
+    mood(a, [(1, "shock"), (back + 2, "firm"), (give + 10, "happy")])
+    blink(a, N, first=give + 6)
+    gaze(a, [(1, 0.9, -0.5), (yank + 8, 0.9, 0.1), (back + 4, 0.8, -0.4), (give, 0.7, -0.6), (give + 14, 0.1, -0.8), (said("कैसे") - 6, 0.0, 0.0)])
+    nod(a, [(1, 10, 0, 16), (yank + 8, 0, 0, 18), (back + 6, 6, 0, 18), (give + 16, 12, 0, -4), (said("कैसे") - 4, 0, 5, -14), (N, 1, 5, -16)])
+    P = Vector((0.04, -0.20, 0.90))                                  # where the two hands meet
+    up = Vector((0, -0.75, 0.65))                                    # the printed side looks at the camera
+    tug = [(f, Vector((0.018 * math.sin(f / 2.4), 0, 0.006 * math.sin(f / 1.7)))) for f in range(1, yank, 4)]
+    L, R = Vector((-0.062, 0, 0)), Vector((0.062, 0, 0))
+    chest = Vector((-0.17, -0.34, 1.00))
+    sh = (0.9, -0.30, 0.10)
+    hands(a, "L", [(f, at(a, P + L + d, sh, up, "hold")) for f, d in tug] +
+          [(yank + 5, at(a, P + L + Vector((-0.03, 0, 0.03)), sh, up, "open")), (back + 4, at(a, P + L + Vector((-0.03, 0, 0)), sh, up, "take")),
+           (give - 3, at(a, P + L, sh, up, "hold")), (give + 4, at(a, P + L, sh, up, "hold")), (give + 18, at(a, chest, (0.55, -0.25, 0.80), (-0.35, -0.75, 0.5), "hold"))])
+    cnt = [(f, ((-0.02 + 0.035 * (k % 2), -0.315, 0.82 + 0.015 * (k % 2)), (0.75, -0.25, 0.55), (0.2, 0.9, -0.1), "two" if k % 2 else "take"))
+           for k, f in enumerate(range(give + 24, said("कैसे") - 6, 7))]
+    hands(a, "R", [(1, ((-0.24, -0.28, 0.98), (0.1, -0.2, 1), (0.5, -1, 0), "claw")), (back, ((-0.24, -0.28, 1.00), (0.1, -0.2, 1), (0.5, -1, 0), "claw")),
+                   (give + 14, ((-0.10, -0.30, 0.80), (0.75, -0.25, 0.55), (0.2, 0.9, -0.1), "take"))] + cnt +
+          [(said("कैसे") + 2, ((-0.26, -0.28, 0.90), (-0.35, -0.5, 0.7), (0.1, -0.3, 1), "open"))])
+    t_ = (-0.9, -0.35, 0.05)
+    near = at(th, (0.22, -0.14, 0.92), (-0.55, -0.5, 0.65), (-0.2, -0.8, 0.5), "hold")
+    scare = lambda s: ((s * 0.31, -0.20, 1.00), (s * 0.1, -0.15, 1), (0, -1, 0), "open")
+    hands(th, "R", [(f, at(th, P + R + d, t_, up, "hold")) for f, d in tug] +
+          [(yank + 12, near), (back, near), (give - 4, at(th, P + R, t_, up, "hold")), (give + 1, at(th, P + R, t_, up, "open")), (give + 14, scare(-1))])
+    hands(th, "L", [(1, ((0.16, -0.36, 0.84), (-0.6, -0.6, 0.2), (-0.3, 0, -1), "claw")), (yank + 10, ((0.12, -0.34, 0.92), (-0.5, -0.4, 0.7), (-0.6, 0.6, 0), "claw")),
+                    (back, ((0.12, -0.34, 0.92), (-0.5, -0.4, 0.7), (-0.6, 0.6, 0), "claw")), (back + 10, scare(1))])
+    w = fan("Cash", 9, [(1, 5.0), (give + 10, 5.0), (give + 26, 9.0)])
+    w.scale = (1.2,) * 3
+    held(w, [(1, a, "L", (1, face(P + tug[0][1], (1, 0, 0.05), up))), (yank, th, "R"), (give, a, "L", (give + 18, face(chest + Vector((0.03, -0.01, 0.055)), (0.45, -0.1, 0.9), (-0.1, -1, 0.25))))])
+    move(th["root"], [(1, (-0.02, -0.20, 0.005)), (give + 2, (-0.02, -0.20, 0.005)), (give + 11, (-0.01, 0.0, 0.13)), (give + 20, (0, 0.20, 0.10)), (N, (0, 0.24, 0.10))])
+    # loose notes stream off the table into the phone; most of them fly home
+    random.seed(5)
+    inside = Vector((0.50, 0.50, 1.00))
+    for k in range(26):
+        hp = Vector((-0.50 + 0.28 * (k % 3), -0.46 + random.uniform(-0.02, 0.02), 0.464 + 0.0022 * (k // 3)))
+        b = note(f"B{k}", None, hp, 0.05)
+        go = -30 + int(k * 3.5)
+        rx = [random.uniform(-2.6, 2.6) for _ in range(3)]
+        mid = hp.lerp(inside, 0.5) + Vector((random.uniform(-0.12, 0.10), random.uniform(-0.16, 0.05), 0.30 + random.uniform(-0.14, 0.22)))
+        r0 = back + 10 + int(k * 2.2)
+
+        def path(u, p0, p1):
+            return p0 * (1 - u) ** 2 + mid * 2 * u * (1 - u) + p1 * u ** 2
+        for f in range(1, N + 3):
+            if f <= back:
+                u = ease((f - go) / 34)
+            elif k < 22:
+                u = min(u_, 1 - ease((f - r0) / 26)) if u_ < 1 else 1 - ease((f - r0) / 26)
+            else:
+                u = max(u_, ease((f - go) / 34))
+            u_ = u if f <= back else u_
+            b.location = path(u, hp, inside)
+            b.rotation_euler = [r * math.sin(math.pi * u) for r in rx[:2]] + [rx[2] * math.sin(math.pi * u) + 0.06 * (k % 5 - 2)]
+            b.scale = (max(0.02, 1 - max(0, u - 0.86) / 0.14),) * 3
+            for c in ("location", "rotation_euler", "scale"):
+                b.keyframe_insert(c, frame=f)
+        flutter(b, max(1, go), min(back, go + 34), k)
+        if k < 22:
+            flutter(b, r0, r0 + 24, k)
+    fa = face_at(a, give + 30)
+    cuts(cam, tgt, [(1, view((0.045, -0.1, 1.33), 1.24, 4, low=0.18), view((0.045, -0.1, 1.33), 1.14, 2, low=0.18), 8),
+                    (yank + 4, view((0.05, 0.0, 1.32), 1.62, 4, low=0.12), view((0.05, 0.0, 1.32), 1.50, 2, low=0.12), 11),
+                    (back - 2, view((0.04, 0.0, 1.33), 1.36, 0, low=0.16), view((0.02, 0.0, 1.33), 1.24, -2, low=0.16), 8),
+                    (said("कैसे") - 12, view(fa, 0.92, 2, low=0.12), view(face_at(a, N), 0.80, 2, low=0.10), 5.6)])
+
+
+def st_thug(cam, tgt):
+    ambient((0.05, 0.07, 0.14), 0.45)
+    box("Fl", (6, 5, 0.1), (0, 0, 0.01), mat("DarkF", (0.02, 0.02, 0.025), 0.5), None, 0)
+    box("Wl", (6, 0.1, 4), (0, 1.1, 2), mat("DarkW", (0.045, 0.05, 0.075), 0.9), None, 0)
+    for k in range(9):                                               # sticky notes and strings on the wall
+        random.seed(k)
+        box("Note", (0.13, 0.006, 0.13), (-0.85 + 0.21 * k, 1.04, 1.62 + 0.30 * random.random()), mat(f"N{k % 3}", [(0.9, 0.7, 0.1), (0.8, 0.2, 0.25), (0.2, 0.6, 0.7)][k % 3], 0.7),
+            None, 0, (0, random.uniform(-0.2, 0.2), 0))
+    table(0, -0.36, 1.7, 0.50, 0.66)
+    a = toon("thug", T.THUG, (0.0, 0.08, 0.06))
+    breathe(a, N, lean=-3)
+    mood(a, [(1, "sly")])
+    blink(a, N, first=50)
+    ear, pt, pal = at_ear(a, "L")
+    hold_phone(a, "L", "call")
+    arm(a, "L", [(1, ear), (N + 2, ear)], point=[(1, pt)], palm=[(1, pal)])
+    q = said("ओटीपी")
+    arm(a, "R", [(1, (-0.07, -0.42, 0.71)), (q - 14, (-0.07, -0.42, 0.71)), (q, (-0.20, -0.38, 0.95)), (q + 10, (-0.22, -0.40, 0.90)), (N + 2, (-0.20, -0.38, 0.95))],
+        palm=[(1, (0, 0, -1)), (q - 14, (0, 0, -1)), (q, (0.4, 0, 1))], point=[(1, (0, -1, 0.1)), (q - 14, (0, -1, 0.1)), (q, (0.1, -1, 0.35))])
+    talk(a, said("आज"), N - 6, 4)
+    nod(a, [(1, 4, 0, 6), (said("बिजली"), 0, 4, -8), (said("बचना"), 6, -3, 4), (q, -2, 5, -4), (N, 2, 5, -4)])
+    gaze(a, [(1, 0.5, -0.2), (said("बिजली"), -0.2, 0), (q, 0, 0.05)])
+    grip(a, "R", [(1, "flat"), (q - 14, "flat"), (q - 2, "open"), (q + 6, "claw"), (q + 14, "open"), (q + 22, "claw")])
+    # the laptop with the calling list, and a second screen behind
+    lp = empty("Lap", None, (-0.42, -0.34, 0.665))
+    lp.rotation_euler.z = -0.55
+    box("LapB", (0.40, 0.27, 0.018), (0, 0, 0.009), mat("LapM", (0.20, 0.20, 0.22), 0.35, 0.7), lp, 0.006)
+    s = board("LapS", "list", 0.38, 0.236, (0, 0.14, 0.14), (-0.22, 0, 0), lp, (0.03, 0.03, 0.035), emit=2.4, thick=0.012)
+    board("Mon", "list", 0.62, 0.386, (0.60, 0.55, 1.12), (0, 0, -0.35), None, (0.02, 0.02, 0.025), emit=1.7)
+    box("MonL", (0.05, 0.05, 0.55), (0.60, 0.60, 0.72), mat("Iron", (0.03, 0.03, 0.03), 0.4, 0.8), None, 0.01)
+    light("Scr", (-0.55, -1.0, 0.95), (0, 0.05, 1.2), 5, 0.4, (0.45, 0.95, 0.85))
+    light("Red", (1.3, 0.3, 1.9), (0, 0.1, 1.1), 42, 0.3, (1.0, 0.16, 0.10))
+    light("Blue", (-1.4, 0.5, 2.1), (0, 0.1, 1.2), 46, 0.4, (0.20, 0.40, 1.0))
+    light("Soft", (0.4, -2.4, 2.2), (0, 0, 1.2), 34, 1.0, (0.95, 0.88, 0.82))
+    f1, f2 = face_at(a, said("आज")), face_at(a, N)
+    cuts(cam, tgt, [(1, view((0.03, 0, 1.36), 1.55, 8, low=0.10), view((0.03, 0, 1.36), 1.36, 5, low=0.10), 5.6),
+                    (said("आज") - 2, view(f1, 0.62, -10), view(f1, 0.54, -7), 4),
+                    (said("बचना") - 3, view((-0.02, -0.1, 1.36), 1.16, 4, low=0.14), view((-0.02, -0.1, 1.35), 1.00, 2, low=0.14), 4)])
+
+
+def st_otp(cam, tgt):
+    home()
+    gone = said("बीस")
+    a = toon("sudha", T.SUDHA, (-0.05, 0, 0), 0.08)
+    breathe(a, N)
+    mood(a, [(1, "worry"), (gone - 4, "shock")])
+    blink(a, gone - 8, first=22)
+    talk(a, said("ओटीपी"), said("दिया") + 8, 6)
+    ear, pt, pal = at_ear(a, "R")
+    p = hold_phone(a, "R", "call")
+    low = (-0.16, -0.34, 0.92)
+    arm(a, "R", [(1, ear), (gone - 16, ear), (gone, low), (N + 2, low)], point=[(1, pt), (gone - 16, pt), (gone, (0.05, -0.35, 1))],
+        palm=[(1, pal), (gone - 16, pal), (gone, (0.2, 1, 0.1))])
+    arm(a, "L", [(1, (0.17, -0.24, 0.80)), (gone - 10, (0.17, -0.24, 0.80)), (gone + 4, (0.31, -0.16, 1.10)), (N + 2, (0.31, -0.16, 1.12))],
+        palm=[(1, (-1, 0, 0)), (gone - 10, (-1, 0, 0)), (gone + 4, (-1, -0.3, 0))], point=[(1, (-0.5, -0.4, 0.8)), (gone - 10, (-0.5, -0.4, 0.8)), (gone + 4, (-0.1, 0, 1))])
+    nod(a, [(1, 4, 4, -6), (said("बता"), 8, 4, -4), (gone - 14, 2, 3, -4), (gone, 10, 0, -8), (N, 6, 0, -6)])
+    gaze(a, [(1, 0.4, 0.2), (said("बता"), -0.5, 0.1), (gone - 12, 0, 0), (gone, -0.4, -0.7), (N - 14, -0.4, -0.7), (N - 6, 0, 0)])
+    grip(a, "L", [(1, "flat"), (gone - 10, "flat"), (gone + 4, "claw")])
+    c = board("Card", "debit", 0.56, 0.262, (0.03, -0.52, 0.72), (-0.14, 0, 0.05), None, (0.80, 0.10, 0.08), emit=0.35)
+    pop_in(c, gone)
+    k = bpy.data.objects["Key"].data                                 # the lights dip, as the caller threatened
+    for f in range(1, said("ओटीपी")):
+        k.energy = 105 * (0.35 if (f // 3) % 4 == 1 else 1.0)
+        k.keyframe_insert("energy", frame=f)
+    k.energy = 105
+    k.keyframe_insert("energy", frame=said("ओटीपी"))
+    f1, f2 = face_at(a, said("बता")), face_at(a, gone + 8)
+    cuts(cam, tgt, [(1, view(f1, 1.10, 8), view(f1, 0.98, 5), 5.6), (said("ओटीपी") - 3, view(f1, 0.62, 14), view(f1, 0.55, 10), 4),
+                    (gone - 3, view(f2, 0.70, -3), view(f2, 0.64, -2), 5.6), (gone + 16, view((0.0, -0.1, 1.33), 1.50, 0, low=0.14), view((0.0, -0.1, 1.33), 1.40, 0, low=0.14), 8)])
+
+
+def st_advice(cam, tgt):
+    home(evening=True)
+    turn = max(2, said("चुप") - 9)
+    a = toon("sudha", T.SUDHA, (0.0, -0.15, 0))
+    breathe(a, N)
+    mood(a, [(1, "sad")])
+    blink(a, N, first=30)
+    nod(a, [(1, 10, 0, 0), (12, 9, -3, 14), (turn - 2, 10, -3, 14), (turn + 12, 11, 3, -14), (N, 12, 3, -12)])
+    gaze(a, [(1, 0, -0.6), (12, 0.5, -0.3), (turn, 0.4, -0.4), (turn + 12, -0.5, -0.5)])
+    for s, side in ((1, "L"), (-1, "R")):
+        arm(a, side, [(1, (s * 0.075, -0.255, 0.66)), (N + 2, (s * 0.075, -0.255, 0.65))], point=[(1, (-s * 0.75, -0.45, -0.30))], palm=[(1, (0, 1, 0))])
+    for sd in "LR":
+        grip(a, sd, [(1, "clasp")])
+    b = toon("beta", T.BETA, (0.52, 0.28, 0.0), -0.42)
+    b["root"].scale = (1.06,) * 3
+    breathe(b, N, period=62)
+    mood(b, [(1, "worry")])
+    talk(b, said("अब"), said("सकता") + 12, 8)
+    blink(b, N, seed=8)
+    nod(b, [(f, 4, 0, -10 + 13 * math.sin((f - 14) / 4.2)) for f in range(14, turn, 4)] + [(turn + 6, 5, 0, -8)])
+    arm(b, "L", [(1, (0.30, -0.12, 0.55)), (14, (0.33, -0.28, 0.90)), (turn, (0.33, -0.28, 0.88)), (turn + 14, (0.30, -0.06, 0.48)), (N + 2, (0.30, -0.06, 0.48))],
+        palm=[(1, (-1, 0, 0)), (14, (0, -0.4, 1)), (turn, (0, -0.4, 1)), (turn + 14, (-1, 0, 0))])
+    arm(b, "R", [(1, (-0.30, -0.12, 0.55)), (14, (-0.33, -0.28, 0.90)), (turn, (-0.33, -0.28, 0.88)), (turn + 14, (-0.30, -0.06, 0.48)), (N + 2, (-0.30, -0.06, 0.48))],
+        palm=[(1, (1, 0, 0)), (14, (0, -0.4, 1)), (turn, (0, -0.4, 1)), (turn + 14, (1, 0, 0))])
+    for sd in "LR":
+        grip(b, sd, [(1, "relax"), (14, "open"), (turn, "open"), (turn + 14, "relax")])
+    p = toon("padosi", T.PADOSI, (-0.54, 0.26, 0.0), 0.42)
+    p["root"].scale = (1.02,) * 3
+    breathe(p, N, period=80)
+    mood(p, [(1, "calm"), (turn, "firm")])
+    talk(p, said("चुप"), N - 5, 9)
+    blink(p, N, seed=11)
+    hush = said("चुप") + 3
+    nod(p, [(1, 3, 0, 8), (turn, 2, 0, 10), (hush, 9, 4, 12), (said("लोग"), 3, -4, 6), (N, 5, -2, 10)])
+    arm(p, "R", [(1, (-0.34, -0.05, 0.48)), (turn, (-0.34, -0.05, 0.48)), (hush, (-0.030, -0.215, 0.872)), (hush + 12, (-0.030, -0.215, 0.872)),
+                 (said("लोग") + 8, (-0.34, -0.30, 0.86)), (N + 2, (-0.36, -0.28, 0.88))],
+        point=[(1, (0, 0, -1)), (turn, (0, -0.2, -1)), (hush, (0.20, 0.02, 1)), (hush + 12, (0.20, 0.02, 1)), (said("लोग") + 8, (-0.3, -0.8, 0.4))],
+        palm=[(1, (1, 0, 0)), (turn, (1, 0, 0)), (hush, (0.9, 0.5, 0)), (hush + 12, (0.9, 0.5, 0)), (said("लोग") + 8, (0, 0, 1))])
+    grip(p, "R", [(1, "relax"), (turn, "relax"), (hush, "one"), (hush + 12, "one"), (said("लोग") + 8, "open")])
+    fb, fp, fa = face_at(b, turn - 8), face_at(p, said("लोग")), face_at(a, N)
+    cuts(cam, tgt, [(1, view((0.22, 0.1, 1.40), 1.66, 8, low=0.12), view((0.23, 0.1, 1.41), 1.52, 6, low=0.12), 8), (int(turn * 0.45), view(fb, 0.78, -24), view(fb, 0.70, -20), 5.6),
+                    (turn + 6, view(fp, 0.80, 26), view(fp, 0.70, 22), 5.6), (N - 24, view(fa, 0.74, 4, 0.0), view(fa, 0.68, 3, 0.0), 4)])
+
+
+def st_decide(cam, tgt):
+    home(evening=True)
+    do = said("मैंने")
+    a = toon("sudha", T.SUDHA, (0, 0, 0))
+    breathe(a, N)
+    mood(a, [(1, "sad"), (said("चुप"), "firm"), (do + 8, "proud")])
+    blink(a, N, first=said("नहीं"))
+    nod(a, [(1, 15, 0, 6), (said("चुप") - 6, 15, 0, 6), (said("नहीं"), -2, 0, -2), (do + 20, 1, 3, 0), (N, 0, 2, 0)])
+    gaze(a, [(1, 0.3, -0.8), (said("चुप") - 4, 0.3, -0.8), (said("नहीं"), 0, 0.05)])
+    tie = said("दो")
+    arm(a, "R", [(1, (-0.10, -0.25, 0.66)), (said("चुप"), (-0.10, -0.25, 0.66)), (do, (-0.28, -0.08, 0.60)), (tie - 8, (-0.28, -0.08, 0.60)), (tie + 4, (-0.24, -0.32, 0.96)), (N + 2, (-0.24, -0.32, 0.97))],
+        point=[(1, (0.7, -0.4, -0.3)), (said("चुप"), (0.7, -0.4, -0.3)), (do, (0, 0, -1)), (tie - 8, (0, -0.1, -1)), (tie + 4, (0, -0.1, 1))],
+        palm=[(1, (0, 1, 0)), (do, (1, 0, 0)), (tie - 8, (1, 0, 0)), (tie + 4, (0.2, -1, 0))])
+    hip = (0.265, -0.03, 0.585)
+    arm(a, "L", [(1, (0.10, -0.25, 0.66)), (said("चुप"), (0.10, -0.25, 0.66)), (do, hip), (N + 2, hip)], flare=1.6,
+        point=[(1, (-0.7, -0.4, -0.3)), (said("चुप"), (-0.7, -0.4, -0.3)), (do, (-0.5, -0.8, -0.1))], palm=[(1, (0, 1, 0)), (do, (-1, 0.3, 0))])
+    grip(a, "R", [(1, "clasp"), (said("चुप"), "clasp"), (do, "fist"), (tie - 8, "fist"), (tie + 3, "two")])
+    grip(a, "L", [(1, "clasp"), (said("चुप"), "clasp"), (do, "wrap")])
+    f1 = face_at(a, do)
+    cuts(cam, tgt, [(1, view(face_at(a, 1), 0.72, 8, 0.0), view(f1, 0.66, 4, 0.02), 4), (do + 2, view((0, -0.1, 1.34), 1.12, 3), view((-0.02, -0.1, 1.34), 0.96, 0), 5.6)])
+
+
+def digit(ch, x, y, z, size, m, font):
+    cu = bpy.data.curves.new("D" + ch, "FONT")
+    cu.body, cu.font, cu.size, cu.extrude, cu.bevel_depth, cu.align_x = ch, font, size, size * 0.11, size * 0.02, "CENTER"
+    o = bpy.data.objects.new("D" + ch, cu)
+    bpy.context.scene.collection.objects.link(o)
+    o.data.materials.append(m)
+    o.location, o.rotation_euler = (x, y, z), (math.pi / 2, 0, 0)
+    return o
+
+
+def st_1930(cam, tgt):
+    home(evening=True)
+    table(0, -0.52, 1.50, 0.40, 0.42)
+    a = toon("sudha", T.SUDHA, (0, 0, 0))
+    breathe(a, N)
+    num = said("एक")
+    mood(a, [(1, "firm"), (said("सरकारी"), "calm")])
+    blink(a, N, first=26)
+    ear, pt, pal = at_ear(a, "L")
+    hold_phone(a, "L", "call")
+    look_at = (0.15, -0.36, 0.95)
+    arm(a, "L", [(1, look_at), (num - 2, look_at), (said("पर") + 4, ear), (N + 2, ear)], point=[(1, (-0.1, -0.3, 1)), (num - 2, (-0.1, -0.3, 1)), (said("पर") + 4, pt)],
+        palm=[(1, (-0.3, 1, 0.1)), (num - 2, (-0.3, 1, 0.1)), (said("पर") + 4, pal)])
+    arm(a, "R", [(1, (-0.02, -0.40, 0.92)), (num + 6, (0.02, -0.42, 0.98)), (num + 14, (-0.02, -0.40, 0.92)), (num + 22, (0.02, -0.42, 0.97)), (said("पर") + 4, (-0.20, -0.22, 0.66)), (N + 2, (-0.20, -0.22, 0.66))],
+        point=[(1, (0.6, -0.3, 0.6)), (num + 22, (0.6, -0.3, 0.6)), (said("पर") + 4, (0.5, -0.6, -0.3))])
+    talk(a, said("फ़ोन") + 10, N - 4, 12)
+    nod(a, [(1, 12, 0, 8), (num + 20, 12, 0, 8), (said("पर") + 8, 1, -3, 3), (said("सरकारी"), 4, 2, -5), (N, 0, 2, -3)])
+    gaze(a, [(1, 0.4, -0.8), (num + 20, 0.4, -0.8), (said("पर") + 6, 0, 0)])
+    grip(a, "R", [(1, "point"), (num + 22, "point"), (said("पर") + 4, "relax")])
+    font = bpy.data.fonts.load(str(pathlib.Path(__file__).resolve().parents[3] / "assets" / "fonts" / "ArchivoBlack-Regular.ttf"))
+    red = mat("BigRed", (0.80, 0.035, 0.02), 0.25, coat=0.8)
+    for k, ch in enumerate("1930"):
+        f0 = num + int(k * 0.30 * FPS)
+        x = -0.27 + 0.18 * k
+        o = digit(ch, x, -0.56, 0.425, 0.29, red, font)
+        move(o, [(max(1, f0 - 8), (x, -0.56, 0.92)), (f0, (x, -0.56, 0.425)), (f0 + 4, (x, -0.56, 0.465)), (f0 + 8, (x, -0.56, 0.425))])
+        for f in (1, f0 - 9):
+            if f >= 1:
+                o.hide_render = True
+                o.keyframe_insert("hide_render", frame=f)
+        o.hide_render = False
+        o.keyframe_insert("hide_render", frame=max(1, f0 - 8))
+        pop_in(o, f0 - 8, 7)
+    f1 = face_at(a, N)
+    cuts(cam, tgt, [(1, view((0, -0.2, 1.30), 1.62, -5, low=0.18), view((0, -0.2, 1.30), 1.50, -2, low=0.18), 11), (said("ये") - 3, view(f1, 0.84, 12), view(f1, 0.72, 8), 5.6)])
+
+
+def bank_room():
+    ambient((0.82, 0.88, 0.95), 0.42)
+    box("Fl", (6, 5, 0.1), (0, 0, -0.05), mat("BankF", (0.50, 0.50, 0.49), 0.22, coat=0.4), None, 0)
+    box("Wl", (6, 0.1, 4), (0, 1.5, 2), mat("BankW", (0.60, 0.67, 0.74), 0.85), None, 0)
+    box("WlL", (6, 0.12, 0.9), (0, 1.5, 0.45), mat("BankW2", (0.10, 0.20, 0.38), 0.7), None, 0)
+    for x in (-0.85, 0.95):
+        box("Sh", (0.6, 0.3, 1.5), (x, 1.3, 0.75), wood("TableWood", (0.24, 0.10, 0.04), (0.26, 0.11, 0.045), plank=False), None, 0.015)
+        for k in range(12):
+            random.seed(k + int(x * 10))
+            box("File", (0.07, 0.2, 0.26), (x - 0.24 + 0.085 * (k % 6), 1.12, 0.72 + 0.42 * (k // 6)),
+                mat(f"File{k % 4}", [(0.7, 0.15, 0.1), (0.1, 0.35, 0.5), (0.8, 0.6, 0.15), (0.15, 0.4, 0.25)][k % 4], 0.6), None, 0.006)
+    wht, blk = mat("ClockW", (0.88, 0.88, 0.85), 0.4), mat("ClockK", (0.03, 0.03, 0.035), 0.4)
+    ball("Clock", (0.135, 0.012, 0.135), (-0.64, 1.42, 1.80), wht, None, 40)
+    torus("ClockR", 0.135, 0.013, (-0.64, 1.42, 1.80), (math.pi / 2, 0, 0), blk, None)
+    for ln, an in ((0.075, -0.9), (0.105, 0.9)):
+        tube("Hand", [(-0.64, 1.40, 1.80), (-0.64 + ln * math.sin(an), 1.40, 1.80 + ln * math.cos(an))], 0.006, blk, None)
+    box("Cnt2", (1.6, 0.35, 0.78), (0.55, 1.00, 0.39), mat("CtrM", (0.75, 0.76, 0.78), 0.5), None, 0.02)
+    box("Mon", (0.34, 0.03, 0.24), (0.62, 0.95, 1.00), blk, None, 0.01, (0, 0, 0.35))
+    box("MonS", (0.04, 0.04, 0.12), (0.62, 0.97, 0.84), blk, None, 0.01)
+    pot = mat("Pot", (0.62, 0.25, 0.12), 0.6)
+    ball("Pot", (0.085, 0.085, 0.085), (0.20, 0.98, 0.84), pot, None, 32)
+    lf = mat("Leaf", (0.05, 0.26, 0.07), 0.5)
+    random.seed(4)
+    for k in range(16):
+        t_ = 2 * math.pi * k / 16 + random.uniform(-0.2, 0.2)
+        r_, h_ = random.uniform(0.07, 0.15), random.uniform(0.16, 0.30)
+        ball("Leaf", (0.022, 0.010, h_ * 0.45), (0.20 + r_ * 0.6 * math.cos(t_), 0.98 + r_ * 0.6 * math.sin(t_), 0.88 + h_ * 0.5), lf, None, 16, (-0.5 * math.sin(t_), 0.5 * math.cos(t_), t_))
+    light("Key", (1.4, -2.6, 2.8), (0, 0, 1.0), 110, 1.5, (1.0, 0.96, 0.90))
+    light("Rim", (-1.7, 1.0, 2.5), (0, 0, 1.1), 70, 0.8, (0.8, 0.9, 1.0))
+    light("Rim2", (1.8, 0.9, 2.3), (0, 0, 1.1), 40, 0.8, (1.0, 0.9, 0.8))
+
+
+def counter_pair():
+    """Aunty and the officer across a narrow counter, turned so the near hands are the ones that give and take."""
+    bank_room()
+    board("BankS", "bank", 0.92, 0.25, (0.06, 1.40, 1.92), rim=(0.85, 0.85, 0.88), emit=0.5)
+    top = wood("CounterTop", (0.34, 0.17, 0.08), (0.36, 0.18, 0.085), plank=False)
+    box("Ctr", (0.14, 1.1, 0.60), (0.03, 0.05, 0.30), mat("CtrM", (0.75, 0.76, 0.78), 0.5), None, 0.02)
+    box("CtrT", (0.21, 1.2, 0.04), (0.03, 0.05, 0.62), top, None, 0.015)
+    a = toon("sudha", T.SUDHA, (-0.35, 0.0, 0), math.radians(52))
+    o = toon("officer", T.OFFICER, (0.38, 0.04, 0), math.radians(-50))
+    for c, sd in ((a, 5), (o, 9)):
+        breathe(c, N, period=64 + sd)
+        blink(c, N, seed=sd)
+    return a, o
+
+
+def st_bank(cam, tgt):
+    a, o = counter_pair()
+    give, lij = said("बैंक"), said("लीजिए")
+    get = lij + 10
+    mood(a, [(1, "firm"), (get + 6, "proud")])
+    mood(o, [(1, "calm"), (give + 10, "proud")])
+    nod(a, [(1, 2, 0, -8), (give, 8, 0, 6), (give + 16, 2, 0, 8), (lij, 8, 0, 6), (get + 18, 14, 0, -10), (N, 4, 2, -30)])
+    nod(o, [(1, 2, 0, 8), (give, 10, 0, -6), (give + 18, 14, 0, 4), (lij - 4, 6, 0, -4), (get, 4, 0, -4), (N, 2, 0, 0)])
+    gaze(o, [(1, -0.3, 0), (give, -0.2, -0.8), (lij, -0.2, -0.6), (get + 8, -0.4, 0.1)])
+    gaze(a, [(1, 0.3, 0), (give, 0.2, -0.7), (give + 14, 0.4, 0), (get, 0.2, -0.7), (said("संभालकर") + 8, 0, -0.6), (N - 8, 0, 0)])
+    P, n = Vector((0.0, -0.40, 0.88)), Vector((0, -0.95, 0.30))
+    e = Vector((0.095, 0, 0))
+    right, left = (0.95, -0.15, 0.10), (-0.95, -0.15, 0.10)
+    rest = ((-0.20, -0.25, 0.70), (0.3, -0.8, 0.2), (0.4, 0.3, -1), "relax")
+    resto = ((0.20, -0.25, 0.72), (-0.3, -0.8, 0.2), (-0.4, 0.3, -1), "relax")
+    S = Vector((-0.40, -0.42, 0.84))
+    hands(a, "R", [(1, at(a, P - e + Vector((-0.22, 0.02, -0.04)), right, n, "hold")), (give, at(a, P - e, right, n, "hold")), (give + 8, at(a, P - e, right, n, "open")),
+                   (give + 22, rest), (get - 14, rest), (get - 3, at(a, P - e, right, n, "take")), (get + 2, at(a, P - e, right, n, "hold")), (get + 8, at(a, P - e, right, n, "hold")),
+                   (get + 24, at(a, S, (0.6, -0.1, 0.75), (0, -1, 0.2), "hold"))])
+    drop = at(o, (0.10, -0.30, 0.67), (-0.75, 0.1, -0.35), (0, -0.5, -0.8), "hold")
+    hands(o, "L", [(1, resto), (give - 10, at(o, P + e + Vector((0.10, 0, 0)), left, n, "open")), (give, at(o, P + e, left, n, "take")), (give + 4, at(o, P + e, left, n, "hold")),
+                   (give + 10, at(o, P + e, left, n, "hold")), (give + 24, drop), (lij - 16, drop), (lij - 2, at(o, P + e, left, n, "hold")), (get + 4, at(o, P + e, left, n, "hold")), (get + 10, at(o, P + e, left, n, "open")), (get + 26, resto)])
+    hands(a, "L", [(1, ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")), (get + 10, ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")),
+                   (get + 28, ((0.10, -0.33, 0.78), (-0.7, -0.3, 0.5), (-0.3, 1, 0), "flat"))])
+    hands(o, "R", [(1, ((-0.20, -0.28, 0.72), (0.3, -0.8, 0), (0.2, 0, -1), "flat")), (give + 24, ((-0.16, -0.30, 0.73), (0.4, -0.8, 0), (0.2, 0, -1), "flat"))])
+
+    def paper(name, tex, w, h):                                      # local x = width, z = the printed side
+        r = empty(name)
+        box(name + "B", (w, h, 0.0022), (0, 0, -0.0016), mat("Paper", (0.88, 0.85, 0.78), 0.7), r, 0)
+        picture(name + "P", tex, w, h, (0, 0, 0.0002), (-math.pi / 2, 0, 0), r, 0.15)
+        return r
+    up_ = (1, 0, 0)
+    f = paper("Form", "form", 0.215, 0.290)
+    held(f, [(1, a, "R", (give, face(P, up_, n))), (give + 6, o, "L"), (give + 26, "put", face((0.06, -0.10, 0.645), (0.9, 0.3, 0), (0, 0, 1)))])
+    s = paper("Slip", "slip", 0.235, 0.120)
+    k = face((0.06, -0.33, 0.650), (1, 0.1, 0), (0, -0.1, 1))
+    held(s, [(1, "put", k), (lij - 16, o, "L", (lij - 2, face(P, up_, n))), (get + 5, a, "R", (get + 24, face(S + Vector((0.085, -0.024, 0.03)), (1, 0, 0.05), (0.05, -1, 0.15))))])
+    fo, fa = face_at(o, lij), face_at(a, N)
+    cuts(cam, tgt, [(1, view((0.01, 0, 1.33), 1.58, 2, low=0.12), view((0.01, 0, 1.33), 1.48, 0, low=0.12), 8),
+                    (give - 8, view((0.0, -0.36, 0.93), 0.62, 6, 0.10), view((0.02, -0.36, 0.93), 0.56, 2, 0.10), 5.6),
+                    (lij - 22, view(fo, 0.86, -14), view(fo, 0.78, -10), 5.6),
+                    (get - 7, view((0.0, -0.36, 0.92), 0.60, -4, 0.10), view((-0.04, -0.36, 0.92), 0.54, -2, 0.10), 5.6),
+                    (get + 16, view(fa, 0.96, 8, low=0.18), view(fa, 0.86, 4, low=0.18), 5.6)])
+
+
+def st_rule(cam, tgt):
+    home()
+    flip = said("एक", 1)
+    cal = empty("Cal", None, (0.27, 0.22, 1.10))
+    cal.scale = (0.80,) * 3
+    cal.rotation_euler.z = -0.16
+    W_, H_ = 0.66, 0.792
+    box("CalBack", (W_ + 0.05, 0.03, H_ + 0.10), (0, 0.03, 0.02), mat("CalB", (0.30, 0.14, 0.06), 0.4), cal, 0.012)
+    for s in (-1, 1):                                                # an easel
+        box("Leg", (0.035, 0.035, 1.0), (s * 0.30, 0.10, -0.66), mat("CalB", (0.30, 0.14, 0.06), 0.4), cal, 0.006, (0.10, 0, 0))
+    picture("New", "cal1", W_, H_, (0, 0.008, 0), parent=cal, emit=0.12)
+    piv = empty("Piv", cal, (0, 0.0, H_ / 2))
+    picture("Old", "cal0", W_, H_, (0, 0, -H_ / 2), parent=piv, emit=0.12)
+    bk = picture("OldBack", "cal0", W_, H_, (0, 0.002, -H_ / 2), (0, 0, math.pi), piv)      # plain paper behind the page
+    bk.data.materials.clear()
+    bk.data.materials.append(mat("Paper", (0.88, 0.85, 0.78), 0.7))
+    move(piv, [(1, (0, 0, 0)), (flip - 4, (0, 0, 0)), (flip + 10, (-1.9, 0.1, 0)), (flip + 22, (-3.4, 0.5, 0.6))], "rotation_euler")
+    move(piv, [(1, (0, 0, H_ / 2)), (flip + 6, (0, 0, H_ / 2)), (flip + 24, (0.5, -0.5, 2.6))])     # the old year tears off
+    for k in range(11):
+        torus(f"Coil{k}", 0.022, 0.005, (-0.295 + 0.059 * k, -0.002, H_ / 2 + 0.006), (0, math.pi / 2, 0), mat("Steel2", (0.7, 0.7, 0.72), 0.2, 1.0), cal)
+    a = toon("sudha", T.SUDHA, (-0.31, 0.0, 0), 0.30)
+    breathe(a, N)
+    blink(a, N, first=30)
+    mood(a, [(1, "calm"), (flip + 10, "happy")])
+    gaze(a, [(1, 0, 0), (flip - 10, 0.9, 0.1), (said("नया"), 0.9, 0.0), (N - 8, 0, 0)])
+    nod(a, [(1, 0, 0, -10), (flip - 10, 0, 0, 22), (said("नया"), 0, 3, 18), (N, 1, 2, -8)])
+    arm(a, "L", [(1, (0.28, -0.08, 0.50)), (flip + 14, (0.24, -0.08, 0.52)), (flip + 30, (0.30, -0.17, 0.98)), (N + 2, (0.31, -0.17, 0.98))],
+        palm=[(1, (-1, 0, 0)), (flip + 14, (-1, 0, 0)), (flip + 30, (0, -0.5, 1))])
+    grip(a, "L", [(1, "relax"), (flip + 14, "relax"), (flip + 30, "open")])
+    fa = face_at(a, 6)
+    cuts(cam, tgt, [(1, view(fa, 0.84, 4), view(fa, 0.76, 3), 5.6), (flip - 12, view((0.27, 0.2, 1.15), 1.12, 2, 0.02), view((0.27, 0.2, 1.15), 1.02, 0, 0.02), 11),
+                    (said("रिज़र्व") - 4, view((0.03, 0.1, 1.34), 1.74, 2, low=0.13), view((0.03, 0.1, 1.34), 1.62, 0, low=0.13), 11)])
+
+
+def days(y, z, size, step, lit):
+    """Five day cubes in a row; each turns over to its green face at lit[k]."""
+    for k in range(5):
+        e = empty(f"Day{k}", None, ((k - 2) * step, y, z + size / 2))
+        box(f"Cube{k}", (size, size, size), (0, 0, 0), mat("CubeM", (0.90, 0.85, 0.74), 0.4), e, 0.018)
+        picture(f"CA{k}", f"d{k + 1}", size * 0.90, size * 0.90, (0, -size / 2 - 0.001, 0), parent=e, emit=0.1)
+        picture(f"CB{k}", f"d{k + 1}on", size * 0.90, size * 0.90, (0, 0, size / 2 + 0.001), (-math.pi / 2, 0, 0), e, 0.25)
+        f = lit[k]
+        move(e, [(max(1, f - 1), (0, 0, 0)), (f + 9, (math.pi / 2, 0, 0))], "rotation_euler")
+        x0, z0 = (k - 2) * step, z + size / 2
+        move(e, [(max(1, f - 1), (x0, y, z0)), (f + 4, (x0, y, z0 + size * 0.28)), (f + 9, (x0, y, z0))])
+
+
+def st_five(cam, tgt):
+    home()
+    table(0, -0.50, 1.52, 0.42, 0.42)
+    a = toon("sudha", T.SUDHA, (0, 0.02, 0))
+    breathe(a, N)
+    blink(a, N, first=34)
+    five, both, pay = said("पाँच"), said("दोनों"), said("बैंक")
+    mood(a, [(1, "calm"), (five, "firm"), (pay + 4, "happy")])
+    nod(a, [(1, 0, 0, 0), (five, 9, 0, -10), (five + 24, 9, 0, 10), (both, 0, -3, -12), (both + 14, 0, 3, 12), (pay, 0, 0, 0), (N, 2, 4, 0)])
+    gaze(a, [(1, 0, 0), (five, -0.6, -0.8), (five + 24, 0.6, -0.8), (both, -0.9, 0.1), (both + 14, 0.9, 0.1), (pay, 0, 0)])
+    days(-0.56, 0.42, 0.120, 0.131, [five + 5 * k for k in range(5)])
+    up = {"R": (-0.31, -0.20, 0.96), "L": (0.31, -0.20, 0.96)}
+    for side, s, t0 in (("R", -1, both - 2), ("L", 1, both + 11)):
+        arm(a, side, [(1, (s * 0.22, -0.22, 0.62)), (t0 - 10, (s * 0.22, -0.22, 0.62)), (t0, up[side]), (N + 2, up[side])],
+            palm=[(1, (0, 0.3, -1)), (t0 - 10, (0, 0.3, -1)), (t0, (0, -0.3, 1))], point=[(1, (0, -1, 0)), (t0 - 10, (0, -1, 0)), (t0, (s * 0.5, -0.5, 0.7))])
+        grip(a, side, [(1, "flat"), (t0 - 10, "flat"), (t0, "open")])
+        b = board("Sg" + side, "s1930" if s < 0 else "sbank", 0.34, 0.34, (s * 0.325, -0.02, 1.43), (0, 0, -s * 0.12), None, emit=0.35)
+        pop_in(b, t0 + 2, size=0.80)
+    for sd in "RL":
+        gone_at(bpy.data.objects["Sg" + sd], pay - 3)
+    fa = face_at(a, N)
+    cuts(cam, tgt, [(1, view(face_at(a, 5), 0.96, 5), view(face_at(a, 5), 0.86, 3), 5.6), (five - 5, view((0, -0.56, 0.52), 1.32, 0, 0.16), view((0, -0.56, 0.52), 1.22, 0, 0.16), 8),
+                    (both - 7, view((0, -0.1, 1.32), 1.66, 0, low=0.16), view((0, -0.1, 1.32), 1.56, 0, low=0.16), 11), (pay - 3, view(fa, 0.90, -4), view(fa, 0.78, -2), 5.6)])
+
+
+def st_check(cam, tgt):
+    bank_room()
+    once, chk, ok = said("ज़िंदगी"), said("जाँचेगा"), said("सच्ची")
+    top = wood("CounterTop", (0.34, 0.17, 0.08), (0.36, 0.18, 0.085), plank=False)
+    box("Desk", (1.5, 0.46, 0.05), (0, -0.46, 0.60), top, None, 0.016)
+    box("DeskF", (1.4, 0.04, 0.56), (0, -0.30, 0.30), mat("BankW2", (0.10, 0.20, 0.38), 0.7), None, 0.01)
+    a = toon("officer", T.OFFICER, (0, 0.02, 0.06))
+    breathe(a, N)
+    blink(a, N, first=40)
+    mood(a, [(1, "calm"), (chk - 6, "firm"), (ok + 6, "happy")])
+    talk(a, 4, said("बार") + 10, 14)
+    nod(a, [(1, 0, 0, -5), (said("पच्चीस"), 4, 0, 4), (once, 0, 4, 6), (chk - 10, 1, 0, 0), (chk, 14, 0, -3), (ok - 3, 14, 0, 4), (ok + 10, 1, 4, 0), (N, 4, 3, 0)])
+    gaze(a, [(1, 0, 0), (chk - 8, 0, 0), (chk, -0.1, -0.9), (ok - 2, 0.2, -0.9), (ok + 8, 0, 0)])
+    f = picture("Form", "form", 0.30, 0.405, (0.0, -0.50, 0.630), (-math.pi / 2 + 0.42, 0, 0), None, 0.08)
+    f.location = (0.0, -0.395, 0.722)
+    box("Pad", (0.34, 0.012, 0.44), (0.0, -0.3905, 0.7125), mat("PadM", (0.30, 0.14, 0.06), 0.5), None, 0.005, (0.42 - math.pi / 2 + 0.0, 0, 0))
+    b1 = board("Once", "once", 0.34, 0.34, (0.33, -0.02, 1.46), (0, 0, -0.12), None, emit=0.35)
+    pop_in(b1, once, size=0.85)
+    # the magnifying glass travels down the form
+    mg = empty("Mag", a["arms"]["R"]["w"], (0.020, 0, 0.10))
+    gold = mat("Brass", (0.75, 0.5, 0.18), 0.3, 1.0)
+    tube("MagH", [(0, 0, -0.05), (0, 0, 0.04)], 0.011, mat("CalB", (0.30, 0.14, 0.06), 0.4), mg)
+    torus("MagR", 0.056, 0.0070, (0, 0, 0.095), (0, math.pi / 2, 0), gold, mg)
+    gl = mat("Lens", (0.92, 0.97, 1.0), 0.02)
+    gl.node_tree.nodes["Principled BSDF"].inputs["Transmission Weight"].default_value = 1.0
+    gl.node_tree.nodes["Principled BSDF"].inputs["IOR"].default_value = 1.01
+    ball("MagL", (0.006, 0.053, 0.053), (0, 0, 0.095), gl, mg, 32)
+    rest = (-0.27, -0.28, 0.72)
+    sc1 = [(chk - 14, rest), (chk, (-0.155, -0.255, 0.725)), (chk + 14, (-0.115, -0.265, 0.700)), (ok - 2, (-0.155, -0.275, 0.672)), (ok + 10, rest), (N + 2, rest)]
+    arm(a, "R", [(1, rest)] + sc1, point=[(1, (0.1, -0.7, 0.5)), (chk - 14, (0.1, -0.7, 0.5)), (chk, (0.8, -0.50, -0.30)), (ok - 2, (0.8, -0.50, -0.30)), (ok + 10, (0.1, -0.7, 0.5))],
+        palm=[(1, (1, 0, 0.2)), (chk - 14, (1, 0, 0.2)), (chk, (0.1, 0.65, -0.8)), (ok - 2, (0.1, 0.65, -0.8)), (ok + 10, (1, 0, 0.2))])
+    arm(a, "L", [(1, (0.22, -0.30, 0.70)), (once - 8, (0.22, -0.30, 0.70)), (once + 4, (0.34, -0.22, 0.94)), (chk - 10, (0.34, -0.22, 0.94)), (chk, (0.22, -0.32, 0.70)), (N + 2, (0.22, -0.32, 0.70))],
+        palm=[(1, (0, 0, -1)), (once - 8, (0, 0, -1)), (once + 4, (0, -0.4, 1)), (chk - 10, (0, -0.4, 1)), (chk, (0, 0, -1))])
+    grip(a, "R", [(1, "wrap")])
+    grip(a, "L", [(1, "flat"), (once - 8, "flat"), (once + 4, "open"), (chk - 10, "open"), (chk, "flat")])
+    b2 = board("Ok", "ok", 0.34, 0.34, (-0.33, -0.02, 1.46), (0, 0, 0.12), None, emit=0.35)
+    pop_in(b2, ok, size=0.85)
+    gone_at(b1, ok - 4)
+    fa, fe = face_at(a, 6), face_at(a, N)
+    cuts(cam, tgt, [(1, view(fa, 0.98, 6), view(fa, 0.88, 4), 5.6), (once - 5, view((0.11, -0.1, 1.40), 1.44, 0), view((0.11, -0.1, 1.40), 1.34, 0), 8),
+                    (chk - 7, view((0.0, -0.38, 0.80), 0.78, 0, 0.55), view((0.0, -0.38, 0.79), 0.70, 0, 0.55), 8), (ok - 4, view((-0.11, -0.1, 1.40), 1.44, 0), view((-0.10, -0.1, 1.40), 1.32, 0), 8)])
+
+
+def st_math(cam, tgt):
+    a, o = counter_pair()
+    seven, lij, thx = said("सत्रह"), said("लीजिए"), said("धन्यवाद")
+    give = lij + 9
+    mood(a, [(1, "calm"), (seven, "proud"), (thx, "happy")])         # a listener smiles with the mouth shut
+    mood(o, [(1, "calm"), (seven, "proud")])
+    nod(o, [(1, 12, 0, 4), (seven - 4, 12, 0, 4), (seven + 8, 2, 0, -6), (give, 6, 0, -4), (N, 2, 3, -4)])
+    nod(a, [(1, 6, 0, 6), (seven, 6, 0, 8), (give, 10, 0, 4), (thx, 1, 0, 8), (thx + 18, 12, 0, -10), (N, 3, 4, -28)])
+    gaze(o, [(1, 0, -0.8), (seven, 0, -0.7), (seven + 8, -0.4, 0)])
+    gaze(a, [(1, 0.2, -0.6), (give, 0.2, -0.8), (thx, 0.4, 0), (thx + 18, 0, -0.8), (N - 8, 0, 0)])
+    P, n = Vector((0.0, -0.41, 0.88)), Vector((0, -0.95, 0.30))
+    e = Vector((0.062, 0, 0))
+    right, left = (0.95, -0.15, 0.10), (-0.95, -0.15, 0.10)
+    C = Vector((0.31, -0.35, 0.94))                                  # the officer counts the notes here
+    S = Vector((-0.34, -0.44, 0.84))
+    hold_c = at(o, C, (-0.75, -0.2, 0.55), (-0.1, -1, 0.3), "hold")
+    hands(o, "L", [(1, hold_c), (seven, hold_c), (lij, at(o, P + e, left, n, "hold")), (give + 3, at(o, P + e, left, n, "hold")), (give + 9, at(o, P + e, left, n, "open")),
+                   (give + 26, ((0.20, -0.25, 0.72), (-0.3, -0.8, 0.2), (-0.4, 0.3, -1), "relax"))])
+    cnt = [(f, at(o, C + Vector((-0.10 - 0.035 * (k % 2), -0.035, 0.075 + 0.02 * (k % 2))), (0.80, 0.05, -0.25), (0.15, 0.75, -0.6), "take" if k % 2 else "hold")) for k, f in enumerate(range(1, seven - 6, 6))]
+    hands(o, "R", cnt + [(seven + 6, ((-0.20, -0.26, 0.72), (0.3, -0.8, 0), (0.2, 0, -1), "relax"))])
+    rest = ((-0.20, -0.25, 0.70), (0.3, -0.8, 0.2), (0.4, 0.3, -1), "relax")
+    hands(a, "R", [(1, rest), (lij - 8, rest), (give - 4, at(a, P - e, right, n, "take")), (give + 1, at(a, P - e, right, n, "hold")), (give + 7, at(a, P - e, right, n, "hold")),
+                   (give + 24, at(a, S, (0.6, -0.1, 0.75), (0, -1, 0.2), "hold"))])
+    hands(a, "L", [(1, ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")), (give + 8, ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")),
+                   (give + 26, ((0.12, -0.33, 0.80), (-0.7, -0.3, 0.5), (-0.3, 1, 0), "two")), (N - 12, ((0.15, -0.33, 0.83), (-0.7, -0.3, 0.5), (-0.3, 1, 0), "take"))])
+    w = fan("Cash", 12, [(1, 0.6), (seven - 8, 6.5), (give, 6.5), (give + 24, 6.0)])
+    w.scale = (1.05,) * 3
+    flip = lambda p, x: face(p, x, (0, -0.95, 0.30))
+    held(w, [(1, o, "L", (1, flip(C + Vector((-0.04, 0, 0.045)), (-0.75, 0, 0.55)))), (lij - 6, o, "L", (lij, flip(P, (-1, 0, 0.08)))), (give + 4, a, "R", (give + 24, flip(S + Vector((0.03, -0.01, 0.06)), (0.55, 0, 0.85))))])
+    for k in range(3):                                               # the rest of the till, so the counter is a working one
+        stack(f"Till{k}", 8, (0.06 - 0.02 * k, 0.02 + 0.13 * k, 0.643), k + 2)
+    fo, fa = face_at(o, 10), face_at(a, thx)
+    cuts(cam, tgt, [(1, view(fo, 1.02, -12, low=0.18), view(fo, 0.92, -9, low=0.18), 5.6), (seven - 6, view((0.02, 0, 1.33), 1.55, 2, low=0.12), view((0.01, 0, 1.33), 1.46, 0, low=0.12), 8),
+                    (lij - 3, view((0.0, -0.38, 0.93), 0.62, 4, 0.10), view((-0.02, -0.38, 0.93), 0.54, 0, 0.10), 5.6), (thx - 5, view(fa, 0.92, 12, low=0.16), view(face_at(a, N), 0.82, 6, low=0.16), 5.6)])
+
+
+def st_end(cam, tgt):
+    home(sofa=False)
+    table(0, -0.50, 1.52, 0.42, 0.42)
+    stop, then, five, num, bank = said("किसी"), said("और"), said("पाँच"), said("एक"), said("बैंक")
+    g = giant_phone((0.46, 0.62, 0.0), -0.25)                        # the thug, small and beaten, still in his phone
+    th = toon("thug", T.THUG, (0, 0.22, 0.10))
+    th["root"].parent = g
+    breathe(th, N)
+    mood(th, [(1, "sly"), (stop + 4, "shock"), (then, "sad")])
+    nod(th, [(1, 0, 0, 0), (then, 0, 0, 0), (then + 14, 16, 0, 0)])
+    move(g, [(1, (0.46, 0.62, 0.0)), (then, (0.46, 0.62, 0.0)), (then + 16, (1.75, 0.95, 0.0))])
+    a = toon("sudha", T.SUDHA, (-0.10, 0.02, 0))
+    breathe(a, N)
+    blink(a, N, first=then)
+    mood(a, [(1, "firm"), (then + 4, "calm"), (num, "happy")])
+    talk(a, 3, said("बताइए") + 12, 15)
+    talk(a, then + 2, N - 16, 16)
+    move(a["root"], [(1, (-0.16, 0.02, 0)), (then, (-0.16, 0.02, 0)), (then + 16, (0, 0.02, 0))])
+    flat = (-0.14, -0.40, 0.98)
+    up = (-0.31, -0.20, 0.96)
+    arm(a, "R", [(1, (-0.24, -0.22, 0.66)), (max(6, stop - 10), (-0.24, -0.22, 0.66)), (stop, flat), (then, flat), (then + 14, (-0.22, -0.24, 0.64)), (num - 10, (-0.22, -0.24, 0.64)), (num + 2, up), (N + 2, up)],
+        point=[(1, (0, -1, 0)), (max(6, stop - 10), (0, -1, 0)), (stop, (0, -0.1, 1)), (then, (0, -0.1, 1)), (then + 14, (0, -1, 0)), (num - 10, (0, -1, 0)), (num + 2, (-0.5, -0.5, 0.7))],
+        palm=[(1, (0, 0.2, -1)), (max(6, stop - 10), (0, 0.2, -1)), (stop, (0, -1, 0)), (then, (0, -1, 0)), (then + 14, (0, 0.2, -1)), (num - 10, (0, 0.2, -1)), (num + 2, (0, -0.3, 1))])
+    arm(a, "L", [(1, (0.265, -0.03, 0.585)), (then, (0.265, -0.03, 0.585)), (then + 14, (0.22, -0.24, 0.64)), (bank - 10, (0.22, -0.24, 0.64)), (bank + 2, (0.31, -0.20, 0.96)), (N + 2, (0.31, -0.20, 0.96))], flare=1.0,
+        point=[(1, (-0.5, -0.8, -0.1)), (then, (-0.5, -0.8, -0.1)), (then + 14, (0, -1, 0)), (bank - 10, (0, -1, 0)), (bank + 2, (0.5, -0.5, 0.7))],
+        palm=[(1, (-1, 0.3, 0)), (then, (-1, 0.3, 0)), (then + 14, (0, 0.2, -1)), (bank - 10, (0, 0.2, -1)), (bank + 2, (0, -0.3, 1))])
+    grip(a, "R", [(1, "relax"), (max(6, stop - 10), "relax"), (stop, "open"), (then, "open"), (then + 14, "flat"), (num - 10, "flat"), (num + 2, "open")])
+    grip(a, "L", [(1, "wrap"), (then, "wrap"), (then + 14, "flat"), (bank - 10, "flat"), (bank + 2, "open")])
+    nod(a, [(1, 2, 0, 0), (stop, 0, 0, -6), (stop + 8, 0, 0, 6), (stop + 16, 0, 0, -4), (then, 0, 0, 0), (five, 9, 0, 0), (num, 0, -3, -8), (bank, 0, 3, 8), (said("दोनों"), 4, 0, 0), (N, 0, 4, 0)])
+    gaze(a, [(1, 0, 0), (then, 0, 0), (five, 0, -0.8), (num - 4, -0.8, 0.1), (bank, 0.8, 0.1), (said("दोनों"), 0, 0)])
+    days(-0.56, 0.42, 0.120, 0.131, [five + 4 * k for k in range(5)])
+    for nm, s, t in (("s1930", -1, num), ("sbank", 1, bank)):
+        b = board("E" + nm, nm, 0.34, 0.34, (s * 0.325, -0.02, 1.43), (0, 0, -s * 0.12), None, emit=0.35)
+        pop_in(b, t + 2, size=0.80)
+    for nm in ("s1930", "sbank"):
+        gone_at(bpy.data.objects["E" + nm], said("बताइए", 2) - 3)
+    fa, fe = face_at(a, stop), face_at(a, N)
+    cuts(cam, tgt, [(1, view((0.06, 0, 1.36), 1.50, 3), view((0.04, 0, 1.36), 1.32, 2), 8), (stop - 8, view(fa, 0.92, 0), view(fa, 0.82, 0), 5.6),
+                    (then - 1, view((0.13, 0, 1.36), 1.60, 2), view((0.04, 0, 1.36), 1.42, 0), 8),
+                    (five - 5, view((0, -0.56, 0.52), 1.32, 0, 0.16), view((0, -0.56, 0.52), 1.22, 0, 0.16), 8),
+                    (num - 5, view((0, -0.1, 1.32), 1.66, 0, low=0.16), view((0, -0.1, 1.32), 1.54, 0, low=0.16), 11), (said("बताइए", 2) - 3, view(fe, 0.86, 3), view(fe, 0.76, 2), 5.6)])
+
+
+def build(cam, tgt):
+    T.bpy = bpy
+    T.CAST.clear()
+    HELD.clear()
+    out = globals()[KIND](cam, tgt)
+    d = pathlib.Path(args.spec).parent
+    ws = json.loads((d / "words.json").read_text(encoding="utf-8"))
+    a0, b0 = json.loads((d / "scenes.json").read_text(encoding="utf-8"))[args.shot]
+    for c in T.CAST:
+        T.bake_mouth(c, N, [w for w in ws if a0 - 0.01 <= w["start"] < b0 and w.get("who") == c["name"]], a0, FPS)
+        T.bake_hands(c, N)
+    bake_held()
+    for o in bpy.data.objects:
+        o.hide_viewport = False
+    SC.frame_set(1)
+    return out

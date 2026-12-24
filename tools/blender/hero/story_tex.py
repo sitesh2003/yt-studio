@@ -1,0 +1,106 @@
+"""Screens, signs and papers for the story Shorts (17 Dec 2026), drawn as HTML and photographed by headless Chrome, because
+Blender's text and PIL here cannot join Devanagari letters properly. Nothing copies a real bank, app or bank note.
+
+    python tools/blender/hero/story_tex.py      # -> yt-studio-assets/story/<name>.png
+"""
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[3]
+OUT = ROOT.parent / "yt-studio-assets" / "story"
+CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
+FONT = (ROOT / "assets" / "fonts" / "Hind-Bold.ttf").as_uri()
+CSS = f"""@font-face{{font-family:H;src:url('{FONT}')}}*{{box-sizing:border-box;margin:0}}
+html,body{{width:100%;overflow:hidden;font-family:H,'Nirmala UI',sans-serif;font-weight:700}}
+.c{{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}}"""
+
+
+def sign(txt, bg, fg="#fff", size=200, sub=""):
+    return (f'<div class="c" style="background:{bg};color:{fg}"><div style="font-size:{size}px;line-height:1.15">{txt}</div>'
+            + (f'<div style="font-size:{int(size * .42)}px">{sub}</div>' if sub else "") + "</div>")
+
+
+def day(n, on):
+    return (f'<div class="c" style="background:{"#1f9d57" if on else "#f4efe4"};color:{"#fff" if on else "#3a3028"}">'
+            f'<div style="font-size:330px;line-height:.95">{n}</div><div style="font-size:92px">{"दिन ✓" if on else "दिन"}</div></div>')
+
+
+def cal(head, num, sub, col):
+    return (f'<div style="height:100%;background:#fbf7ee;text-align:center;color:#2b2320">'
+            f'<div style="background:{col};color:#fff;font-size:120px;padding:34px 0 18px">{head}</div>'
+            f'<div style="font-size:560px;line-height:1.02;margin-top:30px;color:{col}">{num}</div>'
+            f'<div style="font-size:100px;margin-top:-30px">{sub}</div></div>')
+
+
+def row(a, b):
+    return (f'<div style="display:flex;justify-content:space-between;border-bottom:4px solid #cfc6b4;padding:26px 0;font-size:54px">'
+            f'<span>{a}</span><span style="color:#1b4f9c">{b}</span></div>')
+
+
+def _note():
+    """Our own story-bank 500 note: no emblem, portrait, signature or real bank name, so nobody can take it for money."""
+    import math
+    g = "".join(f'<ellipse cx="620" cy="270" rx="{60 + 11 * i}" ry="{210 - 6 * i}" transform="rotate({i * 15} 620 270)"/>' for i in range(12))
+    w = "".join('<path d="M' + " ".join(f"{x},{40 + 26 * r + 9 * math.sin(x / 38 + r):.1f}" for x in range(0, 1241, 20)) + '"/>' for r in range(19))
+    return (f'<svg width="1240" height="540" viewBox="0 0 1240 540" style="background:linear-gradient(100deg,#b9c4ae,#dfe3cf 45%,#b4c2b4)">'
+            f'<g fill="none" stroke="#7f937e" stroke-width="2" opacity=".55">{w}</g><g fill="none" stroke="#4f6b58" stroke-width="3" opacity=".75">{g}</g>'
+            '<rect x="16" y="16" width="1208" height="508" fill="none" stroke="#2f4a3c" stroke-width="10"/><rect x="34" y="34" width="1172" height="472" fill="none" stroke="#2f4a3c" stroke-width="3"/>'
+            '<circle cx="620" cy="270" r="118" fill="#e9ecd9" stroke="#2f4a3c" stroke-width="6"/>'
+            '<path d="M540 330h160v-18h-12v-70h12v-14l-80-50-80 50v14h12v70h-12zM566 242h22v70h-22zM609 242h22v70h-22zM652 242h22v70h-22z" fill="#2f4a3c" fill-rule="evenodd"/>'
+            '<rect x="840" y="16" width="20" height="508" fill="#2f8f6a"/><g fill="#d9e6cf"><rect x="843" y="60" width="14" height="40"/><rect x="843" y="170" width="14" height="40"/><rect x="843" y="280" width="14" height="40"/><rect x="843" y="390" width="14" height="40"/></g>'
+            '<g font-family="Nirmala UI,Arial" font-weight="700" fill="#21382c"><text x="70" y="190" font-size="150">₹500</text><text x="886" y="468" font-size="132">₹500</text>'
+            '<text x="72" y="268" font-size="54">पाँच सौ</text><text x="896" y="120" font-size="44">कहानी बैंक</text><text x="72" y="470" font-size="40" font-family="Consolas">5KB 000500</text></g></svg>')
+
+
+NOTE = _note()
+T = {
+    "call": (540, 1080, '<div class="c" style="background:linear-gradient(#26324a,#0c1220);color:#fff;gap:34px">'
+             '<div style="font-size:54px;opacity:.85">फ़ोन आ रहा है</div><div style="width:230px;height:230px;border-radius:50%;background:#5b6b8c;'
+             'font-size:170px;line-height:250px">?</div><div style="font-size:72px">अनजान नंबर</div></div>'),
+    "debit": (900, 420, '<div style="height:100%;background:#fff;border-radius:0;padding:44px 54px;color:#222">'
+              '<div style="font-size:50px;color:#777">बैंक का संदेश</div><div style="font-size:128px;color:#c81e1e;line-height:1.25">−₹20,000</div>'
+              '<div style="font-size:62px">आपके खाते से निकले</div></div>'),
+    "form": (800, 1080, '<div style="height:100%;background:#fdfbf4;padding:60px;color:#2b2320"><div style="font-size:84px;text-align:center;'
+             'border-bottom:8px solid #1b4f9c;padding-bottom:16px;margin-bottom:24px">शिकायत</div>' + row("नाम", "सुधा") + row("नुकसान", "₹20,000")
+             + row("कब हुआ", "आज") + row("1930 को बताया", "हाँ ✓") + row("शिकायत नंबर", "लिखा है ✓") + "</div>"),
+    "slip": (900, 460, '<div class="c" style="background:#fff6c9;color:#2b2320;border:14px dashed #b98a1c"><div style="font-size:84px">शिकायत नंबर</div>'
+             '<div style="font-size:120px;letter-spacing:14px;color:#1b4f9c">● ● ● ● ● ●</div><div style="font-size:60px">संभालकर रखें</div></div>'),
+    "cal0": (900, 1080, cal("दिसंबर", "31", "2026", "#8a5a2b")),
+    "cal1": (900, 1080, cal("जनवरी", "1", "2027", "#c2261f")),
+    "s1930": (700, 700, sign("1930", "#c2261f", size=250, sub="हेल्पलाइन")),
+    "sbank": (700, 700, sign("बैंक", "#1b4f9c", size=250, sub="शिकायत")),
+    "bank": (1400, 380, sign("बैंक", "#1b4f9c", size=250)),
+    "counter": (900, 200, sign("शिकायत काउंटर", "#f4efe4", "#1b4f9c", 110)),
+    "ok": (700, 700, sign("✓", "#1f9d57", size=215, sub="सच्ची शिकायत")),
+    "once": (700, 700, sign("1 बार", "#7a3aa8", size=190, sub="ज़िंदगी में")),
+    "cash": (1240, 540, NOTE),
+    "list": (900, 560, '<div style="height:100%;background:#071018;padding:34px;color:#39d98a;font-size:46px;line-height:1.5">'
+             + "".join(f"<div>नंबर ●●●●●●{k} &nbsp; {t}</div>" for k, t in ((1, "उठाया नहीं"), (2, "काट दिया"), (3, "बात जारी…"), (4, "बाकी"), (5, "बाकी"), (6, "बाकी"))) + "</div>"),
+    "art": (600, 760, '<div style="height:100%;background:#f3e3c3;position:relative"><div style="position:absolute;left:150px;top:120px;width:300px;'
+            'height:300px;border-radius:50%;background:#e2762b"></div><div style="position:absolute;left:0;right:0;bottom:0;height:300px;background:#2f7f79;'
+            'clip-path:polygon(0 40%,30% 0,55% 45%,78% 12%,100% 50%,100% 100%,0 100%)"></div></div>'),
+}
+for n_ in range(1, 6):
+    T[f"d{n_}"] = (460, 460, day(n_, False))
+    T[f"d{n_}on"] = (460, 460, day(n_, True))
+
+
+def main():
+    OUT.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        for name, (w, h, body) in T.items():
+            page = Path(tmp) / f"{name}.html"
+            page.write_text(f"<!doctype html><meta charset=utf-8><style>{CSS}</style><body><div style='width:{w}px;height:{h}px;overflow:hidden'>{body}</div>", encoding="utf-8")
+            # a tall window, then cut: headless Chrome keeps part of the window height for itself
+            subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={tmp}/u",
+                            "--allow-file-access-from-files", f"--window-size={max(w, 520)},{h + 200}", f"--screenshot={OUT / (name + '.png')}",
+                            page.as_uri()], capture_output=True, timeout=90)
+            from PIL import Image
+            p = OUT / f"{name}.png"
+            Image.open(p).convert("RGB").crop((0, 0, w, h)).save(p)
+    print(len(list(OUT.glob("*.png"))), "textures in", OUT)
+
+
+if __name__ == "__main__":
+    main()

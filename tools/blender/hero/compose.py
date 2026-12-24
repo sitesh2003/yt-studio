@@ -57,6 +57,8 @@ def card_events(shot, t0, t1):
                              f"\\bord5\\shad0\\fad(350,350)}}{small}"))
         out.append((t0, end, f"{{\\an5\\pos({fw // 2},{int(fh * 0.23)})\\fn{font_}\\fs{int(tsize)}\\c&H00FFFFFF&"
                              f"\\bord7\\shad0\\fad(350,350)}}{title}"))
+    if shot.get("note"):                   # 17 Dec 2026: a small line that is not a source ("fictional story, real rule")
+        out.append((t0, t1, f"{{\\an2\\pos({fw // 2},{int(fh * 0.955)})\\fn{font_}\\fs{int(44 * fh / 1920)}\\c&H00FFFFFF&\\bord4\\shad0}}{shot['note']}"))
     if shot.get("source"):
         out.append((t0 + 0.3, t1, f"{{\\an1\\pos({int(fw * 0.02)},{int(fh * 0.985)})\\fn{font_}\\fs{int(26 * big)}"
                                   f"\\c&H00FFFFFF&\\bord3\\shad0\\alpha&H30&\\fad(300,300)}}Source: {shot['source']}"))
@@ -199,7 +201,8 @@ def hindi_label_events():
 def text(d, xy, s, size, fill=WHITE, anchor="mm", stroke=10):
     if size < 4:
         return
-    if HINDI["on"] and re.search(r"[A-Za-z]{2,}", s) and not re.fullmatch(r"[\d\s~.,+%x=\-]*(km/h|km|kg|m|N|%)?", s):
+    # "₹" too (24 Dec 2026): the Latin title font has no rupee sign, so "−₹20,000" printed a box.
+    if HINDI["on"] and (re.search(r"[A-Za-z]{2,}", s) or "₹" in s) and not re.fullmatch(r"[\d\s~.,+%x=\-]*(km/h|km|kg|m|N|%)?", s):
         h_ = _hindi_of(s)
         if h_ is not None:                # drawn later by libass, in the Hindi font
             k_ = (h_, xy[0], xy[1], tuple(fill), anchor)
@@ -668,6 +671,12 @@ def main():
             if have < n:
                 raise SystemExit(f"shot {i}: {have} of {n} frames rendered")
             inp = ["-framerate", str(FPS), "-i", str(src / "%05d.png")]
+        if shot["kind"].startswith("st_"):                           # story films: richer colour, like a family cartoon
+            rich = "eq=saturation=1.18"
+            if "-vf" in inp:
+                inp[inp.index("-vf") + 1] += "," + rich
+            else:
+                inp += ["-vf", rich]
         run(["ffmpeg", "-y", "-loglevel", "error", *inp,
              "-frames:v", str(n), "-c:v", "libx264", "-crf", "12", "-preset", "medium", "-pix_fmt", "yuv420p",
              f"shot{i}.mp4"], job)

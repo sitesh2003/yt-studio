@@ -914,6 +914,148 @@
         "main": "bJ8B8S02rWA",
         "hi": "vFnaWBFrIjA"
       }
+    },
+    {
+      "id": "fraud_five_days",
+      "title": "Cheated online? What the first five days decide",
+      "status": "uploaded",
+      "score": 0,
+      "from": "owner",
+      "format": "useful_story",
+      "note": "RBI final directions, effective 01 Jan 2027 (commercial banks read): small-value compensation 85% of net loss or Rs 25,000, whichever is less; gross loss up to Rs 50,000; once in a lifetime; report to 1930/NCRP AND bank within 5 calendar days; scheme covers one year. Publish on or after 01 Jan 2027.",
+      "sources": [
+        {
+          "name": "RBI/2026-27/167, paras 76L-76U",
+          "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13543",
+          "checked": true
+        }
+      ],
+      "uploaded": {
+        "hi": "YhL2r2GgMEU, public 01 Jan 2027 07:00 IST"
+      }
+    },
+    {
+      "id": "cooker_safety",
+      "title": "Why do pressure cookers burst, and the check before every use",
+      "status": "idea",
+      "score": 0,
+      "from": "owner",
+      "format": "useful_story",
+      "note": "75-90 s; reuses cooker and kitchen models. Say 'follow your manual'. Never say: blow through the vent, 81% of blasts (one Turkish hospital), ISI means it cannot burst, lift the weight to release pressure.",
+      "sources": [
+        {
+          "name": "Hawkins Hevibase manual",
+          "url": "https://www.hawkinscookers.com/Cookbooks/Hevibase%20IM26.pdf",
+          "checked": true,
+          "claim": "look through vent tube before every use; max 2/3, 1/2 for rice and dried vegetables, 1/3 for dal/pulses which sprout; overfilling can clog the vent and build excess pressure"
+        },
+        {
+          "name": "Prestige manual (copy on Amazon)",
+          "url": "https://m.media-amazon.com/images/I/A1IL5qKpGML.pdf",
+          "checked": true,
+          "claim": "2/3 and 1/2 limits; light must be visible through the vent tube hole"
+        }
+      ]
+    },
+    {
+      "id": "lpg_expiry",
+      "title": "The letter and number on your gas cylinder",
+      "status": "idea",
+      "score": 0,
+      "from": "owner",
+      "format": "useful_story",
+      "note": "Never say: it expires, it will explode, the law says refuse it, call 1906 about the date (1906 is for leaks), or that HP uses the same code (not confirmed). Test interval: sources differ, do not state one.",
+      "sources": [
+        {
+          "name": "Bharatgas FAQ",
+          "url": "https://www.ebharatgas.com/ebharat/forHome/faq.html",
+          "checked": true,
+          "claim": "A/B/C/D = quarter ending Mar/Jun/Sep/Dec + two-digit year the statutory test is due; A30 = by March 2030; NOT an expiry date"
+        },
+        {
+          "name": "Gas Cylinders Rules 2016, rule 26",
+          "url": "https://peso.gov.in/web/sites/default/files/2019-12/GCR-2016_bilingual.pdf",
+          "checked": false,
+          "claim": "overdue cylinder not to be filled until re-tested (reported by research agent, re-read before scripting)"
+        }
+      ]
+    },
+    {
+      "id": "co_angithi",
+      "title": "Angithi in a closed room: the gas you cannot smell",
+      "status": "picked",
+      "score": 0,
+      "from": "claude 24 Dec reach list",
+      "format": "useful_story",
+      "note": "CDC CO basics; fresh winter cases (Kurukshetra 23 Dec 2025); end: never sleep with it burning, take it outside. Never promise a window gap makes it safe.",
+      "sources": [],
+      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+    },
+    {
+      "id": "best_before_use_by",
+      "title": "Best before vs use by: which date can make you ill",
+      "status": "picked",
+      "score": 0,
+      "from": "claude 24 Dec reach list",
+      "format": "useful_story",
+      "note": "FSS Labelling & Display Regs 2020 (compendium 04 Dec 2026): use-by/expiry mandatory = do not eat after; best before = quality. Never say past best-before is always safe.",
+      "sources": [],
+      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+    },
+    {
+      "id": "rear_seat_belt",
+      "title": "Back seat, no belt? The law and the 25%",
+      "status": "picked",
+      "score": 0,
+      "from": "claude 24 Dec reach list",
+      "format": "useful_story",
+      "note": "CMVR 138(3); fine via MVA 194B(1) Rs 1,000; WHO GSRRS 2018: rear belts cut death AND serious injury ~25%. Mistry 04 Sep 2022 'could have'.",
+      "sources": [],
+      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+    },
+    {
+      "id": "isi_helmet",
+      "title": "Fake ISI sticker: check the licence number",
+      "status": "idea",
+      "score": 0,
+      "from": "claude 24 Dec reach list",
+      "format": "useful_story",
+      "note": "MoRTH S.O. 4252(E) 26 Nov 2020, in force 01 Jun 2021, IS 4151:2015; check CM/L number in BIS Care app.",
+      "sources": [],
+      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+    },
+    {
+      "id": "upi_pin_receive",
+      "title": "PIN is only for paying, never for receiving",
+      "status": "idea",
+      "score": 0,
+      "from": "claude 24 Dec reach list",
+      "format": "useful_story",
+      "note": "NPCI UPI Safety Shield. P2P collect requests ended 01 Oct 2025: rebuild around QR-refund / cashback-PIN scams. Crowded angle.",
+      "sources": [],
+      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+    },
+    {
+      "id": "reused_oil",
+      "title": "Reused oil: the 25% rule",
+      "status": "idea",
+      "score": 0,
+      "from": "claude 24 Dec reach list",
+      "format": "useful_story",
+      "note": "FSSAI TPC 25% (businesses, 01 Jul 2018), RUCO. Health harm needs a peer-reviewed source before scripting.",
+      "sources": [],
+      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+    },
+    {
+      "id": "ev_fire_2022",
+      "title": "Why EVs caught fire in 2022 and what changed",
+      "status": "idea",
+      "score": 0,
+      "from": "claude 24 Dec reach list",
+      "format": "useful_story",
+      "note": "Cause = cell/pack defects (DRDO CFEES per reports); AIS-156 amendments S.O. 4567(E) 28 Sep 2022. NOT 'overnight charging'.",
+      "sources": [],
+      "checked_by": "web search 24 Dec; open each primary page before locking the script"
     }
   ]
 }

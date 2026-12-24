@@ -555,5 +555,760 @@
    "Prolonged sedentary sitting in poor posture contributed to developing a slip disc condition."
   ],
   "_model": "gemini-3.8-flash"
+ },
+ "JJ7IdShm_p8": {
+  "language": "Hindi",
+  "duration_s": 75,
+  "voice": {
+   "kind": "AI",
+   "style": "Energetic narrative explainer",
+   "words_per_minute": 190
+  },
+  "first_3_seconds": "Seen: Animated grandmother getting cash at bank. Heard: Narration explaining bank pays her every month despite no job.",
+  "hook_promise": "Reveals how an elderly woman creates passive monthly income using a smart financial trick.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 6,
+    "what_happens": "Introduces grandmother getting monthly payouts without a job or business.",
+    "new_question_or_twist": "How does she get money from the bank every month?",
+    "visual": "2D scene",
+    "place_and_people": "Bank branch; Grandmother, Bank Teller"
+   },
+   {
+    "from_s": 6,
+    "to_s": 16,
+    "what_happens": "Family gives advice on investing ₹1,20,000 inheritance.",
+    "new_question_or_twist": "Whose investment advice will she follow?",
+    "visual": "2D scene",
+    "place_and_people": "Living room; Grandmother, Son, Daughter-in-law"
+   },
+   {
+    "from_s": 16,
+    "to_s": 28,
+    "what_happens": "Grandmother splits funds into 12 laddered fixed deposits.",
+    "new_question_or_twist": "Will this laddering strategy actually work?",
+    "visual": "2D scene with chart overlays",
+    "place_and_people": "Bank manager office; Grandmother, Manager"
+   },
+   {
+    "from_s": 28,
+    "to_s": 40,
+    "what_happens": "Reinvests maturing FDs for 1 year each, creating endless monthly liquidity.",
+    "new_question_or_twist": "How does this help during a financial crisis?",
+    "visual": "2D scene with graphic diagrams",
+    "place_and_people": "Living room; Grandmother, Son"
+   },
+   {
+    "from_s": 41,
+    "to_s": 48,
+    "what_happens": "Shows envelope system aligned with calendar months.",
+    "new_question_or_twist": "What happens when an urgent need arises?",
+    "visual": "2D scene",
+    "place_and_people": "Living room; Grandmother"
+   },
+   {
+    "from_s": 49,
+    "to_s": 105,
+    "what_happens": "Emergency college fee arises; grandmother saves the day without penalties.",
+    "new_question_or_twist": "Will the family realize her strategy's genius?",
+    "visual": "2D scene",
+    "place_and_people": "Living room; Grandmother, Son, Daughter-in-law, Grandson"
+   },
+   {
+    "from_s": 105,
+    "to_s": 115,
+    "what_happens": "Compares FD laddering against breaking single large FDs.",
+    "new_question_or_twist": "Final takeaway on financial laddering.",
+    "visual": "Split-screen comparison chart",
+    "place_and_people": "Living room & Bank; Grandmother"
+   }
+  ],
+  "open_loops": "Starts with mysterious monthly cash (0s) -> reveals inheritance (6s) -> introduces 12 FD plan (16s) -> tests strategy with emergency (49s) -> solves with zero penalty (1:02s).",
+  "average_shot_seconds": 6.8,
+  "distinct_scenes": 4,
+  "camera": "Static medium shots with flat frontal perspective.",
+  "people_or_characters": "Animated vector characters: Grandmother, Son, Daughter-in-law, Grandson, Bank Manager.",
+  "callouts_and_captions": "Bold yellow/white Hindi text captions, financial charts, calendar graphics, money values.",
+  "music_and_sfx": "Upbeat acoustic background track, pop sound effects for UI overlays and cash sounds.",
+  "look": "Clean 2D vector animation with vibrant flat colors and motion graphic callouts.",
+  "how_made": "Created with 2D animation tools (e.g., After Effects/Moho) paired with AI Hindi voiceover.",
+  "ending": "Reiterates the FD laddering benefit and shows grandmother continuing her monthly ritual.",
+  "share_reason": "Teaches a simple, practical financial strategy (FD laddering) wrapped in an entertaining story.",
+  "hardest_thing_to_match": "Snappy pacing and precise audio-visual timing of financial diagrams.",
+  "weaknesses": "Simple rigged puppet animations with limited expression variation.",
+  "science_claims": [
+   "FD laddering allows regular monthly liquidity without paying premature withdrawal penalties on the full capital amount."
+  ],
+  "_model": "gemini-3.5-flash"
+ },
+ "ApatS_TdiwY": {
+  "language": "Hindi",
+  "duration_s": 87,
+  "voice": {
+   "kind": "AI",
+   "style": "Urgent, instructional narration",
+   "words_per_minute": 175
+  },
+  "first_3_seconds": "A woman turns off a stove knob, flips a light switch the next morning, and an explosion erupts with a fire SFX.",
+  "hook_promise": "Explains why turning off the stove knob still causes deadly LPG explosions if the regulator stays ON.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 5,
+    "what_happens": "Stove knob turned off at night; light switch flipped in morning causes massive fireball.",
+    "new_question_or_twist": "Why did it explode if the stove was turned off?",
+    "visual": "3D scene",
+    "place_and_people": "Modern kitchen, woman in sari"
+   },
+   {
+    "from_s": 5,
+    "to_s": 17,
+    "what_happens": "Focus shifts to the LPG cylinder regulator as the actual gatekeeper of gas.",
+    "new_question_or_twist": "How does leaving the regulator on keep gas flowing?",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "Kitchen, close-up of gas cylinder"
+   },
+   {
+    "from_s": 17,
+    "to_s": 30,
+    "what_happens": "Cutaway shows the regulator pin depressing the cylinder valve, keeping gas pressurized against pipe vulnerabilities (worn ring, rat bites, loose joints).",
+    "new_question_or_twist": "Where does the gas escape if the burner is closed?",
+    "visual": "3D cutaway",
+    "place_and_people": "Internal mechanism of regulator, kitchen pipe with rat"
+   },
+   {
+    "from_s": 30,
+    "to_s": 44,
+    "what_happens": "LPG leaks at 2 AM, pooling heavily on the floor into the bedroom; explains why sleeping people cannot smell gas.",
+    "new_question_or_twist": "Why don't residents wake up from the odor?",
+    "visual": "3D scene",
+    "place_and_people": "Kitchen to bedroom, sleeping man"
+   },
+   {
+    "from_s": 44,
+    "to_s": 52,
+    "what_happens": "At 6 AM, woman flips a wall switch; a tiny spark inside ignites the pooled LPG in an explosion.",
+    "new_question_or_twist": "How does a standard light switch trigger an explosion?",
+    "visual": "3D cutaway / scene",
+    "place_and_people": "Kitchen wall, woman flipping switch"
+   },
+   {
+    "from_s": 52,
+    "to_s": 59,
+    "what_happens": "Real-world news snippet shown about a Bengaluru family of six burned in an October 2026 gas leak incident.",
+    "new_question_or_twist": "Is this a common real-world occurrence?",
+    "visual": "3D map / graphic overlay",
+    "place_and_people": "Tabletop map of India with figurines"
+   },
+   {
+    "from_s": 59,
+    "to_s": 71,
+    "what_happens": "Demonstrates prevention: switch off regulator nightly, check pipe expiry date (5-year rule), and use soapy water test for leaks.",
+    "new_question_or_twist": "What exact safety checklist prevents this?",
+    "visual": "3D cutaway / scene",
+    "place_and_people": "Kitchen cylinder and hose"
+   },
+   {
+    "from_s": 71,
+    "to_s": 81,
+    "what_happens": "Safety steps if gas smells: do not flip switches, shut regulator, ventilate, evacuate, and call 1906.",
+    "new_question_or_twist": "What emergency action should be taken if gas is already smelled?",
+    "visual": "3D scene",
+    "place_and_people": "Apartment hallway and outdoor street"
+   },
+   {
+    "from_s": 81,
+    "to_s": 87,
+    "what_happens": "Reiterates stove knob vs regulator distinction, asks viewer to share with family, and teases next video on gas geysers.",
+    "new_question_or_twist": "What danger does a gas geyser pose in a closed bathroom?",
+    "visual": "3D scene",
+    "place_and_people": "Kitchen, transition to tiled bathroom"
+   }
+  ],
+  "open_loops": "0:05 blames regulator instead of stove -> 0:17 cuts inside to show why gas leaks -> 0:38 asks why sleeping people don't smell it -> 0:59 pivots to actionable prevention -> 1:23 teases dangerous bathroom gas geysers for next episode.",
+  "average_shot_seconds": 2.5,
+  "distinct_scenes": 6,
+  "camera": "Dynamic push-ins, macro internal cutaway zooms, architectural pans, and POV switch clicks.",
+  "people_or_characters": "Stylized 3D Indian woman in a yellow sari, 3D sleeping adult male, plastic miniature figures on map.",
+  "callouts_and_captions": "Synchronized Hindi subtitles with colored emphasis words ('ON', 'OFF', '1906', 'Dhamaka', 'KHULA HAI').",
+  "music_and_sfx": "Tense synthetic pulse, gas hiss, switch clicks, explosion blast, clock ticks, and phone dial tones.",
+  "look": "Stylized architectural visualization rendered with warm indoor lighting and clean materials. Volumetric green smoke clearly illustrates dense LPG pooling across rooms.",
+  "how_made": "Blender or Unreal Engine for 3D modeling, cutaways, and fluid FX, edited in Premiere/After Effects with kinetic captions.",
+  "ending": "Direct call-to-action to share video with mothers followed by a hook teasing bathroom gas geyser dangers.",
+  "share_reason": "High-utility life-safety advisory targeting common household negligence in Indian homes.",
+  "hardest_thing_to_match": "Precise mechanical cutaway modeling demonstrating regulator pin engagement and spring dynamics.",
+  "weaknesses": "Future-dated fictional newspaper graphic (October 2026) reduces real-world credibility.",
+  "science_claims": [
+   "Turning off the stove knob only cuts gas at the burner, leaving the hose under pressure.",
+   "LPG is heavier than air and sinks along the floor rather than rising.",
+   "People in deep sleep do not reliably wake up to odorants like ethyl mercaptan (supported by olfactory sleep studies).",
+   "Standard wall switch contact points generate miniature sparks capable of igniting stoichiometric gas mixtures.",
+   "LPG safety hose expiry should be replaced every 5 years.",
+   "1906 is the official national emergency LPG leak helpline number in India."
+  ],
+  "_model": "gemini-3.7-flash"
+ },
+ "FvtGLXAA0dA": {
+  "language": "en",
+  "duration_s": 157,
+  "voice": {
+   "kind": "AI",
+   "style": "calm, clear, instructional, pacing each problem-solution beat steadily",
+   "words_per_minute": 145
+  },
+  "first_3_seconds": "A blue plastic barrel appears on cinder blocks under an elevated wooden house as the narrator says: 'If you put an old drum under the edge of your roof, you already have a rain catcher.'",
+  "hook_promise": "Starts with the simplest possible DIY rain barrel and methodically upgrades every single failure point until a complete off-grid water system is built.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 11,
+    "what_happens": "A blue drum sits on concrete blocks under the roof, but when rain falls across the tin roof, most of the water misses the single barrel.",
+    "new_question_or_twist": "How do you collect water along the whole length of the roof?",
+    "visual": "3D scene",
+    "place_and_people": "Outside a wooden cabin on stilts, no people"
+   },
+   {
+    "from_s": 11,
+    "to_s": 19,
+    "what_happens": "A sloped metal gutter is installed along the roof edge, channeling all runoff to one corner.",
+    "new_question_or_twist": "Water pours from high up and wind blows it away from the barrel.",
+    "visual": "3D scene",
+    "place_and_people": "Roofline of cabin, exterior"
+   },
+   {
+    "from_s": 19,
+    "to_s": 32,
+    "what_happens": "A vertical downspout pipe connects the gutter directly down to the barrel opening.",
+    "new_question_or_twist": "Leaves, twigs, and acorns from nearby trees wash down and clog the pipe.",
+    "visual": "3D scene",
+    "place_and_people": "Cabin wall corner, exterior"
+   },
+   {
+    "from_s": 32,
+    "to_s": 48,
+    "what_happens": "An angled mesh leaf filter is inserted into the downspout, allowing water through while debris slides off.",
+    "new_question_or_twist": "One inch of rain yields 600 gallons (11 barrels), quickly overflowing the small drum.",
+    "visual": "3D scene with cutaway insert",
+    "place_and_people": "Downspout on cabin wall, yard"
+   },
+   {
+    "from_s": 48,
+    "to_s": 108,
+    "what_happens": "An underground concrete cistern with fine mosquito screens is excavated and sealed beside the house.",
+    "new_question_or_twist": "Incoming water plummets from the top and stirs up settled bottom sludge, muddying the entire tank.",
+    "visual": "3D cutaway",
+    "place_and_people": "Underground cutaway beneath cabin yard"
+   },
+   {
+    "from_s": 108,
+    "to_s": 126,
+    "what_happens": "A calming inlet pipe extends down to the floor with an upward curve, allowing new water to rise gently.",
+    "new_question_or_twist": "The clean water is now trapped underground and cannot reach the house.",
+    "visual": "3D cutaway",
+    "place_and_people": "Underground cistern interior"
+   },
+   {
+    "from_s": 126,
+    "to_s": 136,
+    "what_happens": "An electric surface pump is placed next to the cabin with an intake line descending into the tank.",
+    "new_question_or_twist": "The static intake pipe pulls directly from the bottom where sludge gathers.",
+    "visual": "3D scene / cutaway",
+    "place_and_people": "Yard surface and underground cistern"
+   },
+   {
+    "from_s": 136,
+    "to_s": 147,
+    "what_happens": "A floating intake ball and flexible hose are attached, drawing only clean water from just below the surface.",
+    "new_question_or_twist": "The first flush of every storm carries dust, pollen, and bird droppings off the roof.",
+    "visual": "3D cutaway",
+    "place_and_people": "Underground cistern interior"
+   },
+   {
+    "from_s": 147,
+    "to_s": 213,
+    "what_happens": "A first-flush diverter with a floating ball collects the initial dirty runoff before clean water diverts to the cistern; a bottom trickle valve drains it between storms.",
+    "new_question_or_twist": "The pump would need to turn on and wear out every time someone opens a faucet.",
+    "visual": "3D cutaway",
+    "place_and_people": "Downspout section on cabin exterior"
+   },
+   {
+    "from_s": 213,
+    "to_s": 224,
+    "what_happens": "Water is pumped up into an elevated water tower so gravity supplies constant tap pressure without cycling the pump.",
+    "new_question_or_twist": "The gravity-fed water still carries microscopic bacteria and pathogens.",
+    "visual": "3D scene",
+    "place_and_people": "Cabin exterior and steel water tower"
+   },
+   {
+    "from_s": 224,
+    "to_s": 232,
+    "what_happens": "Two inline sediment/carbon filters and a UV sterilizer chamber are installed before the plumbing enters the kitchen.",
+    "new_question_or_twist": "The system is finally fully sealed, automated, and safe.",
+    "visual": "3D cutaway",
+    "place_and_people": "External utility board on cabin exterior"
+   },
+   {
+    "from_s": 232,
+    "to_s": 237,
+    "what_happens": "The camera pulls back to reveal the full functioning interconnected system from roof to tap as celebratory music plays.",
+    "new_question_or_twist": "System complete.",
+    "visual": "3D scene",
+    "place_and_people": "Aerial view of cabin and water harvesting setup"
+   }
+  ],
+  "open_loops": "Every solution directly creates an immediate flaw introduced by 'Except...', 'But...', or 'So you...': Gutter at 0:18 creates splashing wind loss (0:22); downspout at 0:31 creates leaf clogging (0:33); leaf filter at 0:47 exposes tiny storage capacity (0:49); cistern at 1:07 creates bottom turbulence (1:11); calming inlet at 1:24 leaves water stuck underground (1:26); pump at 1:32 pulls floor sludge (1:34); floating intake at 1:46 exposes dirty initial roof runoff (1:48); diverter at 2:12 exposes pump wear (2:14); water tower at 2:23 exposes biological pathogens (2:25).",
+  "average_shot_seconds": 4.5,
+  "distinct_scenes": 6,
+  "camera": "Smooth 3D orbital, panning, cutaway cross-sections, and perspective zoom transitions showing mechanical details and wide contextual views.",
+  "people_or_characters": "None; only animated mechanical elements, water simulation, and the house environment.",
+  "callouts_and_captions": "Word-by-word animated subtitles centered at the bottom; bold 3D capitalised labels popping up on each new component ('GUTTER', 'DOWNSPOUT', 'LEAF FILTER', 'CISTERN', 'CALMING INLET', 'PUMP', 'FLOATING INTAKE', 'FIRST FLUSH DIVERTER', 'WATER TOWER', 'UV FILTER'); small callout circle icons for 'MOSQUITOES' and 'GERMS'.",
+  "music_and_sfx": "Upbeat acoustic folk guitar/banjo background track; rain sounds, water splashing, pipe clicking, metallic clanks, and suction sound effects accompanying animations.",
+  "look": "Stylized cell-shaded 3D art style with visible black outlines, flat cartoon colors, and sunny outdoor lighting. Transparent cutaway views reveal underground soil layers and interior pipe water dynamics with clean semi-realistic mechanics.",
+  "how_made": "Modeled, rigged, and animated in Blender or Maya using a non-photorealistic (NPR) / toon shader, combined with particle/fluid keyframing and edited with Premiere/After Effects for text callouts and audio sync.",
+  "ending": "A smooth aerial pull-out revealing the complete working compound with animated water flowing through all sections, ending on 'Congratulations! You just built a rainwater harvesting system.'",
+  "share_reason": "High educational payoff, extremely clear engineering progression, and practical off-grid / homesteading utility broken down into simple, intuitive steps.",
+  "hardest_thing_to_match": "The seamless story structure where every engineering upgrade is motivated organically by a newly introduced physical failure of the previous version.",
+  "weaknesses": "At over two and a half minutes, it is exceptionally long for YouTube Shorts format and risks algorithmic drop-off despite strong beat-by-beat retention.",
+  "science_claims": [
+   "One inch of rain on a 1,000 square foot roof yields approximately 600 gallons of runoff (Accurate: standard calculation is 1,000 sq ft * 1 in * 0.623 gal/sq ft-in ≈ 623 gallons).",
+   "A calming inlet pointing upward stops sediment disruption on the cistern floor (Accurate: standard DIN 1989 rainwater harvesting engineering standard).",
+   "A floating intake draws water roughly 4–6 inches below the surface where water is cleanest (Accurate: avoids surface floaters and bottom anaerobic sludge).",
+   "First flush diverters remove the highest concentration of roof pollutants before storage (Accurate: standard rule of thumb is diverting roughly 1-2 mm of initial rainfall).",
+   "Sediment filtration combined with UV disinfection inactivates waterborne bacteria and pathogens without chlorine (Accurate: UV-C light neutralizes microbial DNA when water turbidity is sufficiently low)."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "p9I66heKROI": {
+  "language": "Hindi with English on-screen text",
+  "duration_s": 150,
+  "voice": {
+   "kind": "human",
+   "style": "engaging, explanatory, technical educator tone",
+   "words_per_minute": 135
+  },
+  "first_3_seconds": "Seen: A white sedan approaching a toll booth barrier with animated countdown text '1 SEC', '2 SEC'. Heard: Voiceover in Hindi describing car slowing at toll gate and barrier opening in two seconds.",
+  "hook_promise": "Every day over 1.2 crore vehicles pass tolls unpaid in real time: how does FASTag let you drive through instantly without waiting for bank clearance, and who pays if someone has no balance?",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 17,
+    "what_happens": "Shows the quick barrier opening and the delayed SMS notification received down the road, posing the puzzle: are cars passing without upfront payment?",
+    "new_question_or_twist": "Is passing unpaid a flaw or deliberate system design?",
+    "visual": "3D scene of toll lane, driver POV inside car looking at phone notification, overhead toll drone shot",
+    "place_and_people": "Highway toll plaza, driver behind steering wheel"
+   },
+   {
+    "from_s": 17,
+    "to_s": 40,
+    "what_happens": "Introduces the Paytm system design interview prompt and simulates what happens if toll booths had to wait for synchronous bank authorization over slow networks.",
+    "new_question_or_twist": "What if the bank server is slow and stalls thousands of cars?",
+    "visual": "3D animated packet line traveling between toll and bank building, causing traffic jam simulation",
+    "place_and_people": "Highway plaza and bank building exterior"
+   },
+   {
+    "from_s": 40,
+    "to_s": 56,
+    "what_happens": "Explains Asynchronous Processing: the toll creates a passage receipt and puts it into an asynchronous queue, processing payments after the car has passed.",
+    "new_question_or_twist": "What happens if network duplication causes the entry to send twice?",
+    "visual": "3D floating receipt graphic traveling in a highway queue to the bank server",
+    "place_and_people": "Open highway with passing cars"
+   },
+   {
+    "from_s": 56,
+    "to_s": 105,
+    "what_happens": "Explains Idempotency: unique crossing IDs ensure duplicate entries are cancelled automatically at the bank backend.",
+    "new_question_or_twist": "If payment is delayed, what stops drivers with zero balance from passing for free?",
+    "visual": "3D cutaway of bank automated terminal rejecting duplicate tickets with 'CANCELLED' stamp",
+    "place_and_people": "Bank server kiosk exterior"
+   },
+   {
+    "from_s": 105,
+    "to_s": 129,
+    "what_happens": "Explains Denylists: banks sync a list of low-balance/blocked FASTag IDs to toll plazas, which block blacklisted tags locally without checking real-time balances.",
+    "new_question_or_twist": "What if internet drops at remote rural toll plazas?",
+    "visual": "3D billboard display showing blacklisted FASTag IDs beside the toll barrier",
+    "place_and_people": "Toll plaza booth and gate"
+   },
+   {
+    "from_s": 129,
+    "to_s": 142,
+    "what_happens": "Explains Local Caching: toll plazas maintain an offline local copy of the denylist so operations never freeze during internet outages.",
+    "new_question_or_twist": "What if a driver runs out of balance right before arriving and the local cache hasn't updated yet?",
+    "visual": "3D interior of toll booth showing terminal monitor with local cache counter",
+    "place_and_people": "Toll operator cabin"
+   },
+   {
+    "from_s": 142,
+    "to_s": 205,
+    "what_happens": "Explains Cache Staleness and Financial Risk Sharing: the first 20 minutes of unpaid loss are covered by the issuing bank; afterwards liability transfers to the toll concessionaire.",
+    "new_question_or_twist": "Why accept unpaid passage risk at all?",
+    "visual": "Overhead highway visual showing color-coded liability zones ('Bank's Loss' vs 'Toll's Loss')",
+    "place_and_people": "Highway overhead drone shot"
+   },
+   {
+    "from_s": 205,
+    "to_s": 230,
+    "what_happens": "Summarizes the architectural insight: tolls don't process payments quickly; they don't process payments at the gate at all, operating on trust and asynchronous reconciliation.",
+    "new_question_or_twist": "When does your own SMS alert arrive?",
+    "visual": "White sedan driving into the night sunset past the toll gate, phone floating at car front and outside home",
+    "place_and_people": "Suburban house driveway with car parked outside"
+   }
+  ],
+  "open_loops": "0:14 ('All unpaid? Yes, but not a bug') hooks viewers into the architectural rationale. At 0:26 ('What if pay first?') raises latency issues, leading into queues at 0:45. At 0:56 ('What if duplicate entry?') introduces idempotency. At 1:06 ('What about zero balance?') introduces denylists. At 1:30 ('What if no internet?') introduces local caching. At 1:44 ('What if cache is stale?') introduces financial liability division.",
+  "average_shot_seconds": 4.5,
+  "distinct_scenes": 5,
+  "camera": "Dynamic 3D camera with orbital panning around toll lanes, third-person car follow, overhead satellite-style road tracking, and interior cockpit view",
+  "people_or_characters": "Minimal stylized driver arms on the steering wheel inside the car; no fully visible talking human characters",
+  "callouts_and_captions": "Large bold text overlays in yellow and white, UI floating graphics (FASTag ID, bank balance meter, denylist signboard, mobile phone notification)",
+  "music_and_sfx": "Subtle ambient synth tech background music paired with physical sound design: car horn, mechanical gate rise, digital notification pings, and receipt sliding whooshes",
+  "look": "Stylized 3D render with clean low-to-mid poly assets and realistic dusk/night highway lighting. Surfaces have smooth textures with realistic headlights, asphalt reflections, and neon signage.",
+  "how_made": "Modeled and rendered using a 3D pipeline like Blender, Maya, or Unreal Engine, composited with 2D motion graphics and user interface elements in Adobe After Effects.",
+  "ending": "Poses an engagement question asking viewers whether their SMS arrives at the toll or after reaching home, followed by brand outro card for 'Few Shot Studio'.",
+  "share_reason": "Breaks down a universal everyday mystery with concrete software engineering and system architecture insights, appealing strongly to developers, engineers, and curious motorists.",
+  "hardest_thing_to_match": "The clear translation of abstract computer science concepts (queues, idempotency, caching, cache staleness, liability windows) into intuitive, spatially animated 3D visual metaphors.",
+  "weaknesses": "Simplifies the multi-party clearance process (NPCI/NETC clearing house and acquiring bank roles are omitted to keep the bank-toll explanation concise).",
+  "science_claims": [
+   "Over 1.2 crore gate openings occur daily across Indian highway tolls.",
+   "Toll gates do not process live financial deduction synchronously before opening.",
+   "FASTag system uses asynchronous message queues to settle debits after passage.",
+   "Idempotency keys prevent duplicate deductions for single crossings.",
+   "Toll lanes store offline local negative/deny lists to operate without active internet connection.",
+   "Negative lists at toll plazas refresh on an approximate 10-minute cadence.",
+   "Risk of stale cache passage within the initial synchronization window (first 20 minutes) is absorbed by the issuing bank rather than halting the lane."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "yH-2b0cJDO4": {
+  "language": "English",
+  "duration_s": 57,
+  "voice": {
+   "kind": "AI",
+   "style": "calm, instructional explainer",
+   "words_per_minute": 145
+  },
+  "first_3_seconds": "An office chair on an airport tarmac with a ceiling fan bolted to a pole above it is shown spinning, as the voiceover says: 'If you bolt a ceiling fan above a chair, you have a helicopter.'",
+  "hook_promise": "Transforms a ridiculous premise (office chair + ceiling fan) into an actual functioning helicopter by solving engineering problems step by step.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 7,
+    "what_happens": "Ceiling fan paddles are replaced with long aerodynamic rotor blades powered by a combustion engine.",
+    "new_question_or_twist": "Will this lift the chair off the ground?",
+    "visual": "3D scene",
+    "place_and_people": "Airport runway with hangar in background, no people"
+   },
+   {
+    "from_s": 7,
+    "to_s": 19,
+    "what_happens": "The assembly lifts off, but torque causes the chair to spin rapidly in the opposite direction.",
+    "new_question_or_twist": "How do you stop the chair from spinning out of control?",
+    "visual": "3D scene",
+    "place_and_people": "Hovering above helipad markings on runway"
+   },
+   {
+    "from_s": 19,
+    "to_s": 27,
+    "what_happens": "A truss tail boom with a vertical anti-torque tail rotor is attached to counteract rotation.",
+    "new_question_or_twist": "How do you move anywhere besides straight up and down?",
+    "visual": "3D scene",
+    "place_and_people": "Airfield"
+   },
+   {
+    "from_s": 27,
+    "to_s": 36,
+    "what_happens": "A tilting swashplate ring mechanism is added beneath the rotor hub to tilt the blades and provide directional thrust.",
+    "new_question_or_twist": "What happens if the engine fails mid-flight?",
+    "visual": "3D scene / mechanical close-up",
+    "place_and_people": "Airfield, zoomed in on swashplate assembly"
+   },
+   {
+    "from_s": 36,
+    "to_s": 50,
+    "what_happens": "A freewheel ratchet mechanism is installed, demonstrating autorotation like a falling maple seed.",
+    "new_question_or_twist": "Can it actually survive a complete descent and look like a real helicopter?",
+    "visual": "3D scene with close-up mechanism and maple seed cutaway",
+    "place_and_people": "Airfield mid-air descending to ground"
+   },
+   {
+    "from_s": 50,
+    "to_s": 57,
+    "what_happens": "A bubble cabin enclosure and landing skids snap into place, turning the contraption into a Bell 47 style helicopter that flies away.",
+    "new_question_or_twist": "Resolution: the complete transformation is achieved.",
+    "visual": "3D scene",
+    "place_and_people": "Airfield runway"
+   }
+  ],
+  "open_loops": "At 0:11 (chair spins uncontrollably -> solved at 0:21 by tail rotor); at 0:26 (can only move vertically -> solved at 0:31 by swashplate); at 0:37 (engine failure means crash -> solved at 0:41 by freewheel/autorotation).",
+  "average_shot_seconds": 9.5,
+  "distinct_scenes": 1,
+  "camera": "3D continuous camera with dynamic orbit, tracking pans, and mechanical zooms.",
+  "people_or_characters": "None",
+  "callouts_and_captions": "Center-aligned high-contrast animated subtitles displaying key terminology in uppercase bold font.",
+  "music_and_sfx": "Engine startup rumble, helicopter rotor whirring, ratchet clicking sounds, air whoosh.",
+  "look": "Rendered in 3D CGI with realistic PBR textures, daylight environment, and soft ground shadows. The lighting mimics an open tarmac with distant hills and volumetric clouds.",
+  "how_made": "3D modeling and animation software such as Blender or Unreal Engine, combined with automated text generation and AI voiceover.",
+  "ending": "The completed bubble helicopter lifts off and flies forward as the narrator concludes: 'and your ceiling fan is a helicopter.'",
+  "share_reason": "High visual novelty and clear, intuitive educational breakdown of complex helicopter physics.",
+  "hardest_thing_to_match": "Detailed mechanical animation of the swashplate linkage and freewheel clutch synchronized with the explanatory narrative.",
+  "weaknesses": "Simplifies complex aerodynamics (e.g., gyroscopic precession and collective pitch control) for brevity.",
+  "science_claims": [
+   "Rotor torque makes an unconstrained helicopter body spin in the opposite direction of the rotor blades.",
+   "A tail rotor counteracts main rotor torque to prevent spinning.",
+   "A swashplate tilts blade pitch to direct thrust for lateral movement.",
+   "A freewheeling clutch disengages the dead engine so upward rushing airflow keeps the rotor spinning via autorotation."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "Jc_E_eyLqzA": {
+  "language": "Hindi",
+  "duration_s": 76,
+  "voice": {
+   "kind": "human",
+   "style": "Energetic, dramatic documentary explainer narration",
+   "words_per_minute": 155
+  },
+  "first_3_seconds": "A high-speed train roars through a blizzard at -20°C with sparkling overhead wires, as the narrator explains that highways close during snowstorms.",
+  "hook_promise": "How a train can operate continuously at -20°C when highways close and flights are canceled.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 10,
+    "what_happens": "Establishes extreme cold conditions (-20°C) shutting down roads and flights, while this specific train keeps running.",
+    "new_question_or_twist": "Why can this train run when everything else fails?",
+    "visual": "3D scene",
+    "place_and_people": "Snowy Kashmir landscape, road with snowy cars, grounded airplane; no people visible"
+   },
+   {
+    "from_s": 10,
+    "to_s": 22,
+    "what_happens": "Shows why standard trains fail: freezing brake pipes, locked wheels, and frozen water pipes.",
+    "new_question_or_twist": "How does the Vande Bharat solve these mechanical freezing problems?",
+    "visual": "3D scene and cutaway cross-section",
+    "place_and_people": "Underbody of a standard blue train carriage"
+   },
+   {
+    "from_s": 22,
+    "to_s": 42,
+    "what_happens": "Reveals onboard tech: heated windshield elements, heated air dryers in brake lines, and 1800W silicone tank heaters.",
+    "new_question_or_twist": "Is the train's internal technology the only reason it survives?",
+    "visual": "3D scene and cutaway animation",
+    "place_and_people": "Orange Vande Bharat locomotive and interior mechanics"
+   },
+   {
+    "from_s": 42,
+    "to_s": 56,
+    "what_happens": "Introduces the route advantage: NH-44 highway gets blocked, while the railway runs mainly through mountain tunnels.",
+    "new_question_or_twist": "What makes the track infrastructure itself blizzard-proof?",
+    "visual": "3D aerial scene and terrain map animation",
+    "place_and_people": "Kashmir mountain pass and railway alignment"
+   },
+   {
+    "from_s": 56,
+    "to_s": 70,
+    "what_happens": "Details 36 tunnels, the 359m-high Chenab Bridge compared to Eiffel Tower (+35m higher), and Katra to Srinagar journey in 3 hours.",
+    "new_question_or_twist": "Would travelers prefer this train over flying?",
+    "visual": "3D scene and technical graphic overlay",
+    "place_and_people": "Railway tunnels, Chenab Arch Bridge, route map"
+   },
+   {
+    "from_s": 70,
+    "to_s": 76,
+    "what_happens": "Call to action asking viewers to comment whether they would choose flight or train in winter.",
+    "new_question_or_twist": "Audience engagement choice.",
+    "visual": "3D split-screen",
+    "place_and_people": "Airplane on snowy tarmac vs. Vande Bharat train"
+   }
+  ],
+  "open_loops": "At 0:10 reveals normal trains freeze, resolving at 0:26 by introducing winter-proof tech. At 0:43 hints at a bigger secret ('Sabse Bada Raaz'), resolving at 0:53 with underground tunnels and the Chenab Bridge.",
+  "average_shot_seconds": 3.8,
+  "distinct_scenes": 12,
+  "camera": "Dynamic sweeps, fly-throughs, zoom-ins to internal mechanical components, and wide aerial landscape shots.",
+  "people_or_characters": "None; completely vehicle and infrastructure focused.",
+  "callouts_and_captions": "Large bold text tags (e.g., '-20°C', 'HIGHWAY BAND', 'AAM TRAIN', 'HEATING ELEMENTS', '359 M', 'EIFFEL TOWER', '3 GHANTE') plus animated Hindi-English subtitles.",
+  "music_and_sfx": "Dramatic sub-bass, whooshes, train chugging, blizzard wind, ice crackling, electrical hums, and rhythmic cinematic percussion.",
+  "look": "Stylized 3D CGI rendering with atmospheric fog and volumetric blizzard snow. Surfaces use high-contrast metallic and icy shaders with warm internal lighting accents.",
+  "how_made": "3D animation built in Blender or Unreal Engine with custom assets, procedural snow/particles, and composited in After Effects/Premiere Pro.",
+  "ending": "Direct call-to-action prompt comparing flight vs. train, ending on a frontal shot of the speeding train with comment buttons.",
+  "share_reason": "National pride in Indian engineering (Chenab Bridge & Vande Bharat) paired with educational curiosity about extreme cold transport.",
+  "hardest_thing_to_match": "High-fidelity 3D modeling and animation depicting accurate mechanical cutaways (heated dryer, silicone pads) synchronized tightly with terrain flyovers.",
+  "weaknesses": "CGI vehicles have slightly simplified cartoon-like physics and lighting rather than photorealistic textures.",
+  "science_claims": [
+   "Temperatures drop to -20°C in Kashmir winters.",
+   "Moisture in train brake pipes freezes, locking wheels on standard rolling stock.",
+   "Specialized Vande Bharat features heated windshield glass, heated brake air dryers, and 1800W silicone heating pads on water tanks.",
+   "88% of the USBRL rail section runs through tunnels (36 tunnels total).",
+   "Chenab Bridge stands at 359 meters height, 35 meters taller than the Eiffel Tower."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "eSwvaD0e8eo": {
+  "language": "en",
+  "duration_s": 66,
+  "voice": {
+   "kind": "AI",
+   "style": "instructional, confident",
+   "words_per_minute": 140
+  },
+  "first_3_seconds": "A rescuer wraps blue rope around a bar with a kettlebell weight while the narrator notes wrapping alone will not secure it.",
+  "hook_promise": "Mastering essential, practical knots for high-strength tasks, outdoor utility, and escapes.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 5,
+    "what_happens": "Rescuer shows rope slippage on a pipe versus locking the end.",
+    "new_question_or_twist": "How do proper knots physically lock loads?",
+    "visual": "filmed",
+    "place_and_people": "Indoors/garage, male rescuer in uniform"
+   },
+   {
+    "from_s": 5,
+    "to_s": 8,
+    "what_happens": "Man stands on suspended stump supported by a single knotted rope.",
+    "new_question_or_twist": "Which common knots provide such high reliability?",
+    "visual": "filmed",
+    "place_and_people": "Backyard, man on stump"
+   },
+   {
+    "from_s": 8,
+    "to_s": 19,
+    "what_happens": "Demonstration of the Miller's / Sack knot closing heavy bags tightly.",
+    "new_question_or_twist": "What knot handles variable tension on poles?",
+    "visual": "filmed",
+    "place_and_people": "Outdoor ground, hands tying plastic bags"
+   },
+   {
+    "from_s": 19,
+    "to_s": 30,
+    "what_happens": "Step-by-step tying of the Bowline knot around a wooden handle.",
+    "new_question_or_twist": "What is the simplest hitch for vertical poles?",
+    "visual": "filmed",
+    "place_and_people": "Workshop/outdoor bench, hands tying rope"
+   },
+   {
+    "from_s": 30,
+    "to_s": 40,
+    "what_happens": "Demonstration of the Clove Hitch on a metal pole and its limitation.",
+    "new_question_or_twist": "How do you securely bundle loose items?",
+    "visual": "filmed",
+    "place_and_people": "Outdoor fence line, hands tying pole"
+   },
+   {
+    "from_s": 40,
+    "to_s": 50,
+    "what_happens": "Tying a bundle knot around loose wood sticks.",
+    "new_question_or_twist": "How do you secure a tarp without grommets?",
+    "visual": "filmed",
+    "place_and_people": "Ground with dirt/leaves, hands bundling sticks"
+   },
+   {
+    "from_s": 50,
+    "to_s": 56,
+    "what_happens": "Corner knot tied directly into tarp fabric.",
+    "new_question_or_twist": "Can you escape hands bound to a post?",
+    "visual": "filmed",
+    "place_and_people": "Lawn, hands gripping tarp corner"
+   },
+   {
+    "from_s": 56,
+    "to_s": 66,
+    "what_happens": "Escape knot demonstration showing quick hand release from tied ropes.",
+    "new_question_or_twist": "Will the hand easily slip free?",
+    "visual": "filmed",
+    "place_and_people": "Outdoor wooded ground, person freeing hands"
+   }
+  ],
+  "open_loops": "Introduces general topology/knot security at 0:05 before transitioning into five rapid, distinct practical knots, ending with a magic-like escape knot at 0:56.",
+  "average_shot_seconds": 8.2,
+  "distinct_scenes": 8,
+  "camera": "Mix of static tripod shots and handheld first-person close-ups.",
+  "people_or_characters": "Multiple anonymous demonstrators showing hands tying knots; uniform rescuer in first clip.",
+  "callouts_and_captions": "Synchronized animated center subtitles highlighting key words in green.",
+  "music_and_sfx": "Upbeat subtle background music mixed below AI narration; no prominent foley.",
+  "look": "Natural daylight outdoors and bright fluorescent indoor lighting. Highly realistic, varied user-generated instructional video clips stitched together.",
+  "how_made": "Curated compilation of viral knot-tying video clips edited together in CapCut or Premiere with an AI voiceover and auto-generated captions.",
+  "ending": "Demonstrator slips hand effortlessly out of the escape knot, concluding abruptly.",
+  "share_reason": "High practical utility and survival/camping lifehack appeal.",
+  "hardest_thing_to_match": "Gathering diverse, clean first-person footage demonstrating each knot clearly with high visual clarity.",
+  "weaknesses": "Clips are stitched third-party footage without consistent aesthetic or original branding.",
+  "science_claims": [
+   "Knots are part of mathematical topology (accurate).",
+   "The heavier the bag, the tighter the Miller's knot grips (accurate friction mechanics).",
+   "Clove hitch may loosen if pull changes direction (accurate limitation)."
+  ],
+  "_model": "gemini-3.8-flash"
+ },
+ "RjQTTvJLoKQ": {
+  "language": "English",
+  "duration_s": 36,
+  "voice": {
+   "kind": "human",
+   "style": "Authoritative, educational, and engaging narrator",
+   "words_per_minute": 173
+  },
+  "first_3_seconds": "3D hand submerges into water while narrator states fingers don't wrinkle due to absorbing water.",
+  "hook_promise": "Reveals the true, counterintuitive mechanism behind finger wrinkling in water.",
+  "beats": [
+   {
+    "from_s": 0,
+    "to_s": 8,
+    "what_happens": "Hand enters water tank; finger develops wrinkles with floating water droplets.",
+    "new_question_or_twist": "If water absorption is not the cause, what is?",
+    "visual": "3D animation",
+    "place_and_people": "Studio-lit water container, stylized 3D hand"
+   },
+   {
+    "from_s": 9,
+    "to_s": 13,
+    "what_happens": "Nerve signal fires up the arm into the brain cutaway.",
+    "new_question_or_twist": "How does the nervous system trigger physical wrinkling?",
+    "visual": "3D anatomical cutaway",
+    "place_and_people": "Anatomical model showing arm nerves, skull, and brain"
+   },
+   {
+    "from_s": 14,
+    "to_s": 21,
+    "what_happens": "Blood vessels constrict inside a tissue cross-section, pulling skin inward.",
+    "new_question_or_twist": "Why would the body intentionally evolve this reaction?",
+    "visual": "3D cross-section block",
+    "place_and_people": "Subdermal cross-section block with vessels and skin"
+   },
+   {
+    "from_s": 22,
+    "to_s": 30,
+    "what_happens": "Wrinkled hand grips a wet rubber ball, squeezing water out through creases.",
+    "new_question_or_twist": "What happens if this nerve pathway is broken?",
+    "visual": "3D animation",
+    "place_and_people": "Neutral grey background, wet rubber ball and hand"
+   },
+   {
+    "from_s": 31,
+    "to_s": 36,
+    "what_happens": "Comparison of active vs. severed nerve models inside finger sections.",
+    "new_question_or_twist": "Final proof that wrinkling is an active neural process.",
+    "visual": "3D comparison model",
+    "place_and_people": "Side-by-side transparent resin display blocks"
+   }
+  ],
+  "open_loops": "Debunks sponge theory (0:05), immediately opens neural explanation (0:09); reveals vasoconstriction (0:15), pivots to evolutionary purpose (0:22); reveals grip function, then tests nerve damage condition (0:30).",
+  "average_shot_seconds": 7.2,
+  "distinct_scenes": 5,
+  "camera": "Smooth close-ups with slight push-ins and fixed cutaways.",
+  "people_or_characters": "Stylized 3D human hand, arm, and anatomical cross-sections.",
+  "callouts_and_captions": "High-contrast dynamic one-word/two-word captions with yellow highlight and black outline.",
+  "music_and_sfx": "Subtle low ambient drone with crisp underwater bubbling, whoosh, squeeze, and water splash SFX.",
+  "look": "Polished 3D CGI with soft studio lighting and clean translucent materials. Semi-realistic stylized anatomical textures emphasizing clarity over biological gore.",
+  "how_made": "3D software like Blender, Maya, or Cinema 4D with anatomical rigging and fluid dynamics, rendered in Cycles or Octane.",
+  "ending": "Cliffhanger cut ending abruptly on 'Proving...'",
+  "share_reason": "Dispels a universal common myth and delivers a surprising evolutionary fact.",
+  "hardest_thing_to_match": "High-fidelity 3D medical animation tailored with appealing stylization and seamless cross-sections.",
+  "weaknesses": "Abrupt ending mid-sentence cuts off conclusion.",
+  "science_claims": [
+   "Fingers do not wrinkle from water absorption like a sponge.",
+   "Nerves send signals prompting blood vessels under skin to constrict (vasoconstriction).",
+   "Wrinkles improve underwater grip by channeling water away like tire treads.",
+   "Fingers with severed or damaged nerves do not wrinkle in water."
+  ],
+  "_model": "gemini-3.7-flash"
  }
 }

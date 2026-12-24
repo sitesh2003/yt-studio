@@ -1,0 +1,91 @@
+"""Record a story Short where every character speaks their own lines (17 Dec 2026, owner: "no mouth movement").
+
+    STUDIO_CHANNEL=hi python tools/story_voice.py <name>      # needs script.json scenes with "lines": [{who, text}]
+
+Each line uses that person's voice, pitch and pace (CAST). words.json carries "who" on every word, and toon.py moves
+that character's lips from it. One free Edge voice per sex exists in Hindi, so pitch and pace make the different people.
+"""
+import asyncio
+import json
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+import edge_tts   # noqa: E402
+from agents import voice as V   # noqa: E402
+
+F, M = "hi-IN-SwaraNeural", "hi-IN-MadhurNeural"
+CAST = {"sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
+BASE = 20     # percent quicker than the engine's own pace; the voice gate holds the final speed
+
+
+async def speak(text, who, rate, path):
+    v, pitch, _ = CAST[who]
+    words = []
+    with open(path, "wb") as f:
+        async for c in edge_tts.Communicate(text, v, rate=f"{rate:+d}%", pitch=pitch, boundary="WordBoundary").stream():
+            if c["type"] == "audio":
+                f.write(c["data"])
+            elif c["type"] == "WordBoundary":
+                words.append({"start": c["offset"] / 1e7, "end": (c["offset"] + c["duration"]) / 1e7, "text": c["text"], "who": who})
+    return words
+
+
+def main():
+    d = ROOT / "research" / "hero" / sys.argv[1]
+    script = json.loads((d / "script.json").read_text(encoding="utf-8"))
+    job = ROOT / "jobs" / f"_story_{sys.argv[1]}"
+    shutil.rmtree(job, ignore_errors=True)
+    job.mkdir(parents=True)
+    flat = [(k, ln["who"], s) for k, sc in enumerate(script["scenes"]) for ln in sc["lines"] for s in V.sentences(ln["text"])]
+    words, parts, t, starts = [], [], 0.0, {}
+    for i, (k, who, s) in enumerate(flat):
+        rate = BASE + CAST[who][2] - (4 if s.endswith("?") else 0)
+        for a in range(6):
+            p = job / f"v{i:02d}.mp3"
+            try:
+                w = asyncio.run(speak(s, who, rate, p))
+                if w:
+                    break
+            except Exception as e:  # noqa: BLE001  the free service drops a request now and then
+                print("retry", i, type(e).__name__, flush=True)
+            time.sleep(3 * (a + 1))
+        else:
+            sys.exit(f"no audio for: {s}")
+        p, lead, cuts = V._shape_clip(p, w, 0.045 if s.endswith("?") else 0.0)
+        starts.setdefault(k, t)
+
+        def at(x):
+            x -= lead
+            return x - sum(n for pos, n in cuts if pos + n <= x + 1e-6) + t
+        words += [x | {"start": at(x["start"]), "end": at(x["end"])} for x in w]
+        nxt = flat[i + 1] if i + 1 < len(flat) else None
+        gap = 0.0 if not nxt else V._gap_after(s, nxt[2], nxt[0] != k) + (0.08 if nxt[1] != who else 0)
+        parts.append((p, gap))
+        t += V._exact_dur(p) + gap
+    inp, ch = [], []
+    for k, (p, g) in enumerate(parts):
+        inp += ["-i", str(p)]
+        ch.append(f"[{k}:a]aresample=24000,aformat=channel_layouts=mono,loudnorm=I=-17:TP=-2:LRA=7,aresample=24000,apad=pad_dur={g:.4f}[a{k}]")
+    cat = "".join(f"[a{k}]" for k in range(len(parts))) + f"concat=n={len(parts)}:v=0:a=1[o]"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inp, "-filter_complex", ";".join(ch) + ";" + cat, "-map", "[o]",
+                    "-c:a", "libmp3lame", "-b:a", "128k", str(d / "voice.mp3")], check=True)
+    n = len(script["scenes"])
+    first = {}
+    i = 0
+    for k in range(n):                                              # a scene starts on its first spoken word
+        cnt = sum(1 for q in flat if q[0] == k)
+        first[k] = starts[k]
+        i += cnt
+    sc = [(0.0 if k == 0 else first[k], first[k + 1] if k + 1 < n else words[-1]["end"] + 0.6) for k in range(n)]
+    (d / "words.json").write_text(json.dumps(words, indent=1, ensure_ascii=False), encoding="utf-8")
+    (d / "scenes.json").write_text(json.dumps(sc, indent=1), encoding="utf-8")
+    (d / "voice_meta.json").write_text(json.dumps({"engine": "edge-tts", "cast": {w: list(CAST[w]) for w in {q[1] for q in flat}}}, indent=1), encoding="utf-8")
+    print(f"{len(words)} words, {words[-1]['end']:.1f} s, {len(words) / words[-1]['end'] * 60:.0f} words a minute; file {V._exact_dur(d / 'voice.mp3'):.1f} s")
+
+
+main()

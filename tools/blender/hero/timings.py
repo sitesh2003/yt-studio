@@ -38,7 +38,8 @@ def _first_word_starts(script, words):
         expect = int(sum(written[:k]) * len(heard) / max(1, sum(written)))
         for i in range(max(j, expect - 4), len(heard)):
             got = heard[i:i + len(want)]
-            if got == want:                    # all three opening words, in order
+            # 17 Dec 2026: a spoken number can come back as ONE heard word ("एक नौ तीन शून्य"), so compare the text
+            if (" ".join(got) + " ").startswith(" ".join(want) + " "):      # the opening words, in order
                 found = i
                 break
         if found is None:

@@ -1,0 +1,173 @@
+{
+  "title_options": [
+    "OTP Bata Diya? 5 Din Mein Ye Karo, Paisa Wapas Mil Sakta Hai 😨",
+    "₹20,000 ठग ले गए, ₹17,000 वापस आए 📞"
+  ],
+  "share": {
+    "myth": "Once you have told a fraudster your OTP, the money is gone and it is your own fault, so stay quiet.",
+    "truth": "From 01 Jan 2027 RBI makes banks pay 85% of the net loss (up to Rs 25,000, once in a lifetime) when a small fraud of up to Rs 50,000 is reported to 1930 and to the bank within five calendar days and the bank finds it genuine.",
+    "line": "ठगी हो जाए, तो पाँच दिन के अंदर एक नौ तीन शून्य और बैंक, दोनों को बताइए।"
+  },
+  "facts": [
+    "4(20C)(i), 76N: sharing an OTP or PIN counts as customer negligence; that is the case para 76T compensates.",
+    "76T(1): gross loss up to Rs 50,000; 85 per cent of the NET loss or Rs 25,000, whichever is less; once in a lifetime.",
+    "76T(1)(b): reported to the portal or 1930 AND to the bank within five calendar days of its occurrence.",
+    "76T(1)(a), 76T(4): only when the bank is satisfied the complaint is bona fide.",
+    "76U: for frauds occurring up to one year from 01 Jan 2027.",
+    "Rs 20,000 lost, nothing recovered: 85% = Rs 17,000.",
+    "I4C (i4c.mha.gov.in): 1930 is the national helpline; quick reporting helps stop the money moving on."
+  ],
+  "sources": "RBI (Commercial Banks, Responsible Business Conduct) Third Amendment Directions, 2026: RBI/2026-27/167; I4C, Ministry of Home Affairs: 1930 helpline",
+  "length_test": {
+    "cap_s": 82,
+    "why": "owner, 16 Dec 2026: one test of a longer story Short; 35 s+ watched = make more"
+  },
+  "description": "ठगी हो जाए, तो पाँच दिन के अंदर एक नौ तीन शून्य और बैंक, दोनों को बताइए।\n\nकहानी काल्पनिक है, नियम असली हैं।\n• नियम 1 जनवरी 2027 से एक साल तक हुई ठगी पर लागू है।\n• नुकसान ₹50,000 तक: शुद्ध नुकसान का 85% या ₹25,000, जो कम हो। ज़िंदगी में एक बार।\n• ठगी के 5 दिन के अंदर 1930 (या cybercrime.gov.in) और बैंक, दोनों को बताना ज़रूरी है।\n• बैंक पहले जाँचता है कि शिकायत सच्ची है। यहाँ commercial banks का नियम बताया गया है; दूसरे बैंकों के लिए अपने बैंक से पूछिए।\n\nSource: RBI/2026-27/167, 24 Jun 2026 (para 76N, 76T, 76U); I4C, गृह मंत्रालय\n\n#shorts #hindi #1930 #cyberfraud",
+  "tags": [
+    "1930",
+    "cyber fraud",
+    "OTP fraud",
+    "RBI rule 2027",
+    "साइबर ठगी",
+    "बैंक",
+    "hindi story",
+    "shorts",
+    "hindi"
+  ],
+  "scenes": [
+    {
+      "narration": "ठग मेरे खाते से बीस हज़ार रुपये ले गए। पर सत्रह हज़ार वापस आ गए। कैसे?",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "ठग मेरे खाते से बीस हज़ार रुपये ले गए। पर सत्रह हज़ार वापस आ गए। कैसे?"
+        }
+      ]
+    },
+    {
+      "narration": "बिजली विभाग से बोल रहा हूँ। आज रात आपकी बिजली कट जाएगी। बचना है, तो ओटीपी बताइए।",
+      "lines": [
+        {
+          "who": "thug",
+          "text": "बिजली विभाग से बोल रहा हूँ। आज रात आपकी बिजली कट जाएगी। बचना है, तो ओटीपी बताइए।"
+        }
+      ]
+    },
+    {
+      "narration": "घबराकर मैंने ओटीपी बता दिया। और पल भर में, बीस हज़ार साफ़।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "घबराकर मैंने ओटीपी बता दिया। और पल भर में, बीस हज़ार साफ़।"
+        }
+      ]
+    },
+    {
+      "narration": "माँ, अब कुछ नहीं हो सकता। चुप रहिए, लोग हँसेंगे।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "माँ, अब कुछ नहीं हो सकता।"
+        },
+        {
+          "who": "padosi",
+          "text": "चुप रहिए, लोग हँसेंगे।"
+        }
+      ]
+    },
+    {
+      "narration": "पर मैं चुप नहीं रही। मैंने उसी शाम दो काम किए।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "पर मैं चुप नहीं रही। मैंने उसी शाम दो काम किए।"
+        }
+      ]
+    },
+    {
+      "narration": "पहला काम। एक नौ तीन शून्य पर फ़ोन। ये साइबर ठगी की सरकारी हेल्पलाइन है।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "पहला काम। एक नौ तीन शून्य पर फ़ोन। ये साइबर ठगी की सरकारी हेल्पलाइन है।"
+        }
+      ]
+    },
+    {
+      "narration": "दूसरा काम। अपने बैंक में शिकायत। ये लीजिए शिकायत का नंबर। इसे संभालकर रखिए।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "दूसरा काम। अपने बैंक में शिकायत।"
+        },
+        {
+          "who": "officer",
+          "text": "ये लीजिए शिकायत का नंबर। इसे संभालकर रखिए।"
+        }
+      ]
+    },
+    {
+      "narration": "यही दो काम मेरे काम आए। क्योंकि एक जनवरी से रिज़र्व बैंक का नया नियम लागू है।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "यही दो काम मेरे काम आए। क्योंकि एक जनवरी से रिज़र्व बैंक का नया नियम लागू है।"
+        }
+      ]
+    },
+    {
+      "narration": "नुकसान पचास हज़ार तक का हो, और पाँच दिन के अंदर दोनों जगह बताया हो, तो बैंक पचासी प्रतिशत लौटाता है।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "नुकसान पचास हज़ार तक का हो, और पाँच दिन के अंदर दोनों जगह बताया हो, तो बैंक पचासी प्रतिशत लौटाता है।"
+        }
+      ]
+    },
+    {
+      "narration": "पर याद रहे, ज़्यादा से ज़्यादा पच्चीस हज़ार, और ज़िंदगी में सिर्फ़ एक बार। बैंक पहले जाँचेगा कि शिकायत सच्ची है।",
+      "lines": [
+        {
+          "who": "officer",
+          "text": "पर याद रहे, ज़्यादा से ज़्यादा पच्चीस हज़ार, और ज़िंदगी में सिर्फ़ एक बार। बैंक पहले जाँचेगा कि शिकायत सच्ची है।"
+        }
+      ]
+    },
+    {
+      "narration": "आपके बीस हज़ार का पचासी प्रतिशत, यानी सत्रह हज़ार। ये लीजिए। धन्यवाद!",
+      "lines": [
+        {
+          "who": "officer",
+          "text": "आपके बीस हज़ार का पचासी प्रतिशत, यानी सत्रह हज़ार। ये लीजिए।"
+        },
+        {
+          "who": "sudha",
+          "text": "धन्यवाद!"
+        }
+      ]
+    },
+    {
+      "narration": "तो ओटीपी किसी को मत बताइए। और ठगी हो जाए, तो पाँच दिन के अंदर एक नौ तीन शून्य और बैंक, दोनों को बताइए।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "तो ओटीपी किसी को मत बताइए। और ठगी हो जाए, तो पाँच दिन के अंदर एक नौ तीन शून्य और बैंक, दोनों को बताइए।"
+        }
+      ]
+    }
+  ],
+  "reach": {
+    "stake": "Your own bank account: what to do in the first 5 days after an OTP fraud to get 85% back (up to ₹25,000)",
+    "case": "RBI direction RBI/2026-27/167, in force from 01 Jan 2027 (date on screen)",
+    "case_at_s": 38.1,
+    "title": "OTP Bata Diya? 5 Din Mein Ye Karo, Paisa Wapas Mil Sakta Hai 😨",
+    "steps": [
+      "ठगी",
+      "1930",
+      "बैंक",
+      "85% वापस"
+    ],
+    "known_gap": "Made before the 24 Dec rules: the rule date is first spoken at 38 s. Owner chose to keep the film (24 Dec); the next Shorts put the case inside 10 s."
+  },
+  "pinned_comment": "ठगी हो जाए तो: 1) तुरंत 1930 पर फ़ोन या cybercrime.gov.in पर शिकायत, 2) उसी दिन बैंक को लिखित शिकायत, शिकायत नंबर सँभालकर रखें। 5 दिन के अंदर दोनों। नियम: RBI/2026-27/167, 1 जनवरी 2027 से। इसे अपने माता-पिता और परिवार को भेजिए।"
+}

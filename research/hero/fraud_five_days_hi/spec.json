@@ -1,0 +1,165 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_hook",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.732,
+      "note": "काल्पनिक कहानी, असली नियम",
+      "label": [
+        "₹20,000 GONE",
+        "₹17,000 BACK"
+      ]
+    },
+    {
+      "kind": "st_thug",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.17,
+      "label": [
+        "FAKE CALL",
+        "tell me the OTP"
+      ]
+    },
+    {
+      "kind": "st_otp",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 4.629,
+      "label": [
+        "OTP GIVEN",
+        "−₹20,000"
+      ]
+    },
+    {
+      "kind": "st_advice",
+      "overlay": "none",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 3.711
+    },
+    {
+      "kind": "st_decide",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 3.716,
+      "label": [
+        "TWO STEPS",
+        "the same evening"
+      ]
+    },
+    {
+      "kind": "st_1930",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.576,
+      "source": "I4C, Ministry of Home Affairs",
+      "label": [
+        "STEP 1",
+        "call 1930"
+      ]
+    },
+    {
+      "kind": "st_bank",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.07,
+      "label": [
+        "STEP 2",
+        "tell your bank"
+      ]
+    },
+    {
+      "kind": "st_rule",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.155,
+      "source": "RBI/2026-27/167",
+      "label": [
+        "NEW RULE",
+        "from 1 January 2027"
+      ]
+    },
+    {
+      "kind": "st_five",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.971,
+      "source": "RBI/2026-27/167, para 76T",
+      "label": [
+        "WITHIN 5 DAYS",
+        "85% comes back"
+      ]
+    },
+    {
+      "kind": "st_check",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 7.418,
+      "source": "RBI/2026-27/167, para 76T",
+      "label": [
+        "UP TO ₹25,000",
+        "only once in a lifetime"
+      ]
+    },
+    {
+      "kind": "st_math",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.606,
+      "source": "RBI/2026-27/167, para 76T",
+      "label": [
+        "85% OF ₹20,000",
+        "= ₹17,000"
+      ]
+    },
+    {
+      "kind": "st_end",
+      "overlay": "label",
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 8.711,
+      "label": [
+        "5 DAYS",
+        "1930 + your bank"
+      ]
+    }
+  ],
+  "hi_labels": {
+    "₹20,000 GONE": "₹20,000 गए",
+    "₹17,000 BACK": "₹17,000 वापस",
+    "FAKE CALL": "नकली फ़ोन",
+    "tell me the OTP": "“OTP बताइए”",
+    "OTP GIVEN": "OTP बता दिया",
+    "−₹20,000": "₹20,000 कटे",
+    "TWO STEPS": "दो काम",
+    "the same evening": "उसी शाम",
+    "STEP 1": "पहला काम",
+    "call 1930": "1930 पर फ़ोन",
+    "STEP 2": "दूसरा काम",
+    "tell your bank": "बैंक में शिकायत",
+    "NEW RULE": "नया नियम",
+    "from 1 January 2027": "1 जनवरी 2027 से",
+    "WITHIN 5 DAYS": "5 दिन के अंदर",
+    "85% comes back": "85% वापस",
+    "UP TO ₹25,000": "₹25,000 तक",
+    "only once in a lifetime": "ज़िंदगी में एक बार",
+    "85% OF ₹20,000": "₹20,000 का 85%",
+    "= ₹17,000": "यानी ₹17,000",
+    "5 DAYS": "5 दिन",
+    "1930 + your bank": "1930 + आपका बैंक"
+  }
+}
