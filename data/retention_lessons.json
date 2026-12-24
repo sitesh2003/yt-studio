@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "State a shocking, counter-intuitive metric or myth-debunking fact immediately in the first sentence (e.g. 'This shark is older than the United States' achieved 185% retention at 10%).",
-    "Never repeat the video title verbatim as the opening script line; repeating title questions causes major drop-offs of 30%+ in the first 5 seconds.",
-    "Eliminate mid-video countdowns or 'pause and guess' gimmicks, as asking viewers to wait directly causes immediate drops of 8-15%.",
-    "Avoid generic filler lines ('They look like similar fruits', 'They are not just there to look cool') which fail to deliver new information and lose up to 31% of audience.",
-    "Delay complex jargon (like 'ATP synthase in the inner membrane of mitochondria') until after establishing the core visual metaphor to prevent drop-offs above 35%."
+    "Lead with direct myth-debunking or shocking counter-intuitive facts rather than general statements (e.g., 'This shark is older than the United States' hit 1.85 retained at 10% and 0.56 vs similar).",
+    "Never repeat the video title verbatim as the first line of the script; repeating title questions caused immediate drop-offs of over 30% (e.g., Potato Sprouts lost 31.9% and Garlic lost 34.0% at start).",
+    "Eliminate mid-video 'pause and guess' prompts and countdowns, which consistently trigger viewer exits (e.g., 'Pause and guess...' lost 8.3% to 15.2% of viewers).",
+    "Skip generic setup lines and dry research study intros to jump straight into the mechanism (e.g., filler like 'They look like similar fruits' lost 30.0% instantly).",
+    "Framing scientific concepts around extreme human body metrics or sharp visual contrasts drives strong start retention above 0.54 (e.g., 'You use 40 kg of ATP' and Tuna vs. Cod contrast)."
   ],
   "worst_moment_types": [
     "Verbatim repetition of the title in the opening line",
-    "Interactive pauses and countdowns ('Pause and guess... three, two, one')",
-    "Non-informative teaser filler ('They are not just there to look cool')",
-    "Early technical jargon dumps before intuitive framing"
+    "Interactive pauses, guess prompts, and countdown interruptions",
+    "Vague transitionary filler lines before delivering real scientific details",
+    "Detailed descriptions of study methodology or setup details before giving the payoff"
   ],
   "best_hook_types": [
-    "Extreme scale comparisons anchored in relatable concepts ('older than the United States')",
-    "Direct debunking of famous pop-culture or common myths ('Standing still probably wouldn't hide you from a T. rex')",
-    "Shocking personal statistics about the human body ('You use 40 kg of this molecule every day')"
+    "Direct debunking of widespread myths or common misconceptions",
+    "Extreme, mind-bending comparative metrics (e.g., 40kg of ATP, shark older than the USA)",
+    "Striking visual contrasts that pose immediate scientific puzzles (e.g., red tuna vs white cod meat)"
   ],
   "studied": "2026-12-24",
-  "videos": 50
+  "videos": 51
 }

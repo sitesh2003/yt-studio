@@ -669,20 +669,20 @@
   "mh20wPX9tck": {
     "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
     "hook_line": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "kept_at_10pct": 1.0356999999999998,
-    "kept_at_50pct": 0.5119,
-    "kept_at_end": 0.2143,
-    "vs_similar_start": 0.32,
-    "vs_similar_end": 0.39,
+    "kept_at_10pct": 1.0471,
+    "kept_at_50pct": 0.5176,
+    "kept_at_end": 0.2235,
+    "vs_similar_start": 0.34,
+    "vs_similar_end": 0.4,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.179,
+        "lost": 0.188,
         "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
       },
       {
         "at": 0.94,
-        "lost": 0.107,
+        "lost": 0.106,
         "line": "Would you stand behind it?"
       }
     ],
@@ -968,20 +968,20 @@
   "qclvW6roFGw": {
     "title": "How A Spinning Motor In You Makes Energy ⚙️",
     "hook_line": "Every turn of this tiny turbine makes three molecules of ATP.",
-    "kept_at_10pct": 1.0952,
-    "kept_at_50pct": 0.3333,
-    "kept_at_end": 0.2,
+    "kept_at_10pct": 1.0935,
+    "kept_at_50pct": 0.33640000000000003,
+    "kept_at_end": 0.20559999999999998,
     "vs_similar_start": 0.39,
     "vs_similar_end": 0.77,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.305,
+        "lost": 0.299,
         "line": "The spinning ring turns a crooked shaft, inside a head of three working parts."
       },
       {
         "at": 0.37,
-        "lost": 0.076,
+        "lost": 0.075,
         "line": "Open, to grab the pieces."
       }
     ],
@@ -1083,21 +1083,21 @@
   "GzzVoQuk52w": {
     "title": "Elephants Run Without Ever Leaving The Ground 🐘",
     "hook_line": "An elephant hits twenty-five kilometres an hour without ever leaving the ground.",
-    "kept_at_10pct": 1.0,
-    "kept_at_50pct": 0.5,
-    "kept_at_end": 0.2143,
-    "vs_similar_start": 0.26,
-    "vs_similar_end": 0.27,
+    "kept_at_10pct": 1.0588,
+    "kept_at_50pct": 0.5882000000000001,
+    "kept_at_end": 0.29410000000000003,
+    "vs_similar_start": 0.36,
+    "vs_similar_end": 0.63,
     "biggest_drops": [
       {
-        "at": 0.15,
-        "lost": 0.214,
+        "at": 0.16,
+        "lost": 0.177,
         "line": "When you run, there's a moment with both feet in the air."
       },
       {
-        "at": 0.53,
-        "lost": 0.143,
-        "line": "But its body bounces up and down like a runner's."
+        "at": 0.93,
+        "lost": 0.118,
+        "line": "Elephants run their own way."
       }
     ],
     "countdown": false,
@@ -1106,20 +1106,20 @@
   "S28JenRBDow": {
     "title": "Your Dog Doesn't Scoop Water 🐶",
     "hook_line": "Your dog doesn't scoop water.",
-    "kept_at_10pct": 1.0315,
-    "kept_at_50pct": 0.315,
-    "kept_at_end": 0.09449999999999999,
+    "kept_at_10pct": 1.0234,
+    "kept_at_50pct": 0.3125,
+    "kept_at_end": 0.09380000000000001,
     "vs_similar_start": 0.25,
     "vs_similar_end": 0.12,
     "biggest_drops": [
       {
         "at": 0.26,
-        "lost": 0.236,
+        "lost": 0.234,
         "line": "The tongue curls back and slaps into the water."
       },
       {
         "at": 0.41,
-        "lost": 0.11,
+        "lost": 0.109,
         "line": "Then it whips up so fast, a column of water follows it."
       }
     ],
@@ -1129,21 +1129,44 @@
   "t5RLjoRwOIE": {
     "title": "A Magnet Takes 23 Seconds To Fall Through Copper 🧲",
     "hook_line": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds.",
-    "kept_at_10pct": 1.1081,
-    "kept_at_50pct": 0.5676,
-    "kept_at_end": 0.2162,
+    "kept_at_10pct": 1.119,
+    "kept_at_50pct": 0.5714,
+    "kept_at_end": 0.2143,
     "vs_similar_start": 0.44,
-    "vs_similar_end": 0.44,
+    "vs_similar_end": 0.52,
     "biggest_drops": [
       {
         "at": 0.18,
-        "lost": 0.216,
+        "lost": 0.19,
         "line": "In a plastic pipe, the magnet drops in under a second."
       },
       {
         "at": 0.04,
-        "lost": 0.162,
+        "lost": 0.143,
         "line": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-24"
+  },
+  "bJ8B8S02rWA": {
+    "title": "Wrinkly Fingers Aren't Waterlogged. Your Nerves Did It 🖐️",
+    "hook_line": "Wrinkly bath fingers aren't waterlogged.",
+    "kept_at_10pct": 1.1006,
+    "kept_at_50pct": 0.4763,
+    "kept_at_end": 0.2125,
+    "vs_similar_start": 0.39,
+    "vs_similar_end": 0.51,
+    "biggest_drops": [
+      {
+        "at": 0.16,
+        "lost": 0.283,
+        "line": "Tiny blood vessels keep your fingertip pads plump."
+      },
+      {
+        "at": 0.29,
+        "lost": 0.063,
+        "line": "In warm water, nerves tell them to tighten."
       }
     ],
     "countdown": false,

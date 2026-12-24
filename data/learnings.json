@@ -1,14 +1,18 @@
 {
-  "summary": "1. High-stayed videos (>55% retention) focus heavily on high-impact physical dynamics (dinosaurs, car crashes, speed/braking) rather than passive biological or astronomical facts. 2. Winning titles pose direct physical questions ('Could an Apatosaurus Tail...') or state jarring scale comparisons ('How Many Cars Does One Apatosaurus Weigh?'). 3. High-stayed hooks state the counter-intuitive metric or action in the very first sentence without setup (e.g., 'Drive twice as fast, and your car needs four times as far to stop'). 4. Low-stayed videos (<35% retention) fail due to narrative preambles ('Pluto seemed like...', 'Fossilized bones can last...') or abstract molecular topics without concrete real-world anchors. 5. Optimal video duration sits tightly between 15–21 seconds; videos stretching past 30 seconds lose viewer momentum rapidly.",
+  "summary": "1. Replace abstract science news ('Scientists just found...') with relatable, visceral scale matchups (dinosaurs vs. cars, stopping distance, bodily weight). 2. Hook in sentence one with a specific quantitative paradox (e.g., 'Drive twice as fast, and your car needs four times as far to stop') rather than repeating the title verbatim. 3. Frame titles as high-stakes questions or concrete counter-intuitive claims pairing everyday objects with extreme forces. 4. Never use scene-setting or vague openers like 'Your car swerves' or 'Most images hold secrets'; state the jarring physical mechanism immediately. 5. Lock total script length to 15–20 seconds (under 50 words) to prevent the steep drop-off seen in 30+ second videos.",
   "winning_hooks": [
-    "Start with an immediate numerical scale or physical dynamic in under 10 words (e.g., 'Drive twice as fast...', 'Even sitting perfectly still, your cells burn 40kg...').",
-    "Use direct action statements over passive explanations (e.g., 'A car that folds up in a crash keeps you safer' vs 'Why highway guardrails feature steel boxes').",
-    "Pair dinosaur subjects with familiar everyday reference objects (e.g., cars, bicycles, sound barrier)."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Academic or narrative setup sentences before getting to the main point ('Pluto seemed like our solar system's edge...', 'Fossilized bones can last millions of years...').",
-    "Abstract cellular topics without extreme physical scale comparisons (e.g., DNA length, red blood cell counts).",
-    "Video durations over 30 seconds for single-fact scientific premises."
+    "Verbatim title repetition as the hook line (e.g., 'One tiny nucleus holds two metres of DNA.')",
+    "Third-person science news and astronomy topics ('Scientists Just Found a Giant Hidden World...')",
+    "Vague atmospheric scene-setting ('Your car swerves off the highway right toward a steel guardrail.')",
+    "Blunt, low-curiosity statements with zero context ('Your blood is never blue.')",
+    "Scripts formatted for 30+ seconds duration (which systematically plunged stayed_pct down to 24–36%)."
   ],
-  "next_experiment": "A/B test the first sentence frame on the same topic: Test 'Direct Scale Metric' ('A T. rex bite pressed down like three stacked cars') vs 'Abstract Question' ('How hard could a dinosaur actually bite?') while keeping visual length at 16 seconds."
+  "next_experiment": "A/B test a Car vs. Animal physics short: Version A title/hook using an action-scale question ('Could A Gorilla Stop A Moving Car?') vs. Version B using a debunk statement ('A Gorilla's Muscle Is Built To Absorb Car Crashes'), keeping visual pacing and duration strictly identical at 16 seconds."
 }
