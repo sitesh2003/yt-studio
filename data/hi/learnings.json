@@ -1,16 +1,16 @@
 {
-  "summary": "1. High-performing videos focus on concrete physical phenomena (dinosaurs, car dynamics, magnets) while micro-biology topics (DNA, ATP, blood cells) consistently flop under 350 views and <38% stayed rate.\n2. Writing titles and hooks entirely in Hindi (Devanagari script) delivers high stayed rates (>65%), whereas English or Hinglish titles stall under 100 views.\n3. Top hooks immediately present vivid visual scenarios or counter-intuitive comparisons using everyday objects (e.g., '3 small cars stacked on your teeth') rather than abstract facts.\n4. Videos with average view duration under 17 seconds achieve better algorithmic distribution and higher stayed percentages than longer 40+ second scripts.\n5. Question-based titles asking 'Why' or 'Can' (क्या/क्यों) paired with dinosaur/vehicle keywords trigger the highest initial viewer retention.",
+  "summary": "1. Macro-scale visceral physics (car crashes, stopping distances, dinosaur bite/tail mechanics) massively outperform microscopic or biochemical topics (DNA, ATP, cellular turbines), which consistently stall under 350 views with sub-35% stayed rates. 2. The highest-retaining hooks (65–68% stayed) open with an immediate sensory thought-experiment ('सोचो, तुम्हारे...') or a personal paradox ('जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') rather than a dry factual statement. 3. Top-performing titles frame a physical puzzle using high-stakes, tangible benchmarks (cars, speed of sound, crushing force) paired with a single relevant emoji. 4. Video duration must target a punchy 12–18 second window; longer scripted shorts (>40s) suffer catastrophic swipe-away rates (<35% stayed) and single-digit completion. 5. Pure English phrasing and formal Hindi biology jargon both kill reach; use natural spoken Hindustani with familiar loan words ('Car', 'Crash', 'Bite', 'Speed').",
   "winning_hooks": [
     "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.6% stayed)",
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed)",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.6% stayed)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed)"
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed)",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.6% stayed)"
   ],
   "avoid": [
-    "Hinglish or English script text in titles/hooks (e.g., 'Kuch everyday objects mein secretly...').",
-    "Abstract internal biology topics like ATP molecules, cellular turbines, and DNA length.",
-    "Long intro sentences with complex technical stats over 20 seconds duration.",
-    "Overly academic question titles without clear visual stakes."
+    "Abstract microscopic topics like ATP molecules, cellular turbines, and DNA winding that lack tangible real-world scale.",
+    "Flat, textbook statements that lack tension or second-person stakes (e.g., 'एक नन्हे nucleus में दो मीटर DNA है' or 'एक चोट, दर्द के दो संदेश').",
+    "English-heavy titles or technical jargon (e.g., 'grooved runway hydroplaning', 'Radioactive Materials') which crater stayed rates below 38%.",
+    "Overly long scripts stretching beyond 40 seconds that drag down average view percentage."
   ],
-  "next_experiment": "A/B test a Devanagari Hindi dinosaur-vs-vehicle scenario Short vs a everyday physics breakdown Short, keeping both scripts strictly under 15 seconds and opening with a 'सोचो' (Imagine) visualization hook."
+  "next_experiment": "A/B test two hook angles on the same physical topic ('Bulletproof Glass Physics'): Hook A tests visceral direct address ('सोचो, अगर AK-47 की गोली सीधे शीशे पर लगे...') vs Hook B tests the counter-intuitive myth-bust ('बुलेटप्रूफ शीशा गोली को रोकता नहीं, उसे चपटा कर देता है'), keeping both under 14 words and video length capped at 16 seconds."
 }
