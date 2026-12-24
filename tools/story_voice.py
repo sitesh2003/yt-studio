@@ -1,12 +1,13 @@
 """Record a story Short where every character speaks their own lines (17 Dec 2026, owner: "no mouth movement").
 
-    STUDIO_CHANNEL=hi python tools/story_voice.py <name>      # needs script.json scenes with "lines": [{who, text}]
+    STUDIO_CHANNEL=hi python tools/story_voice.py <name>      # (STUDIO_CHANNEL=main: English storyteller) needs script.json scenes with "lines": [{who, text}]
 
 Each line uses that person's voice, pitch and pace (CAST). words.json carries "who" on every word, and toon.py moves
 that character's lips from it. One free Edge voice per sex exists in Hindi, so pitch and pace make the different people.
 """
 import asyncio
 import json
+import os
 import shutil
 import subprocess
 import sys
@@ -19,7 +20,10 @@ import edge_tts   # noqa: E402
 from agents import voice as V   # noqa: E402
 
 F, M = "hi-IN-SwaraNeural", "hi-IN-MadhurNeural"
-CAST = {"sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
+# "nar" (24 Dec 2026): one storyteller, like the hits (male, ~240 words a minute, no dead air)
+CAST = {"nar": (M, "+0Hz", 30), "sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
+if os.environ.get("STUDIO_CHANNEL", "hi") != "hi":                 # English cut: one warm male storyteller
+    CAST["nar"] = ("en-US-AndrewMultilingualNeural", "+0Hz", 12)
 BASE = 20     # percent quicker than the engine's own pace; the voice gate holds the final speed
 
 

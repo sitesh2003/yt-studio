@@ -1,0 +1,89 @@
+{
+  "made": "2026-12-24",
+  "title_options": [
+    "Do You Sleep Near a Coal Fire? 😨"
+  ],
+  "share": {
+    "myth": "A coal fire or angithi in the bedroom is fine on a cold night; you would smell it or wake up if it were dangerous.",
+    "truth": "Burning coal makes carbon monoxide, which has no colour or smell; CDC says people who are asleep can die before they have symptoms, and never to burn charcoal indoors.",
+    "line": "Never a coal fire in a closed room. Put it out and take it outside before you sleep."
+  },
+  "reach": {
+    "stake": "Your own family on a cold night: a coal fire in a shut bedroom can kill silently",
+    "case": "PTI, 23 Dec 2025: police suspect brazier fumes (Kurukshetra, Haryana), said in the first sentence with its date",
+    "case_at_s": 0.0,
+    "title": "Do You Sleep Near a Coal Fire? 😨",
+    "steps": []
+  },
+  "facts": [
+    "CDC, \"Carbon Monoxide Poisoning Basics\" (updated 26 Oct 2026, cdc.gov/carbon-monoxide/about): CO has no colour and no smell;",
+    "PTI via The Week, 23 Dec 2025: Kurukshetra, Haryana, five men found dead in a closed room with a coal brazier burning;",
+    "112 is India's single emergency number (ERSS). CDC: move to fresh air at once and call emergency help."
+  ],
+  "sources": "CDC, Carbon Monoxide Poisoning Basics (updated 26 Oct 2026): cdc.gov/carbon-monoxide/about; PTI via The Week, 23 Dec 2025: Five die due to suspected asphyxia caused by burning coal brazier in Haryana",
+  "description": "Never a coal fire in a closed room. Put it out and take it outside before you sleep.\n\n• Burning coal or charcoal makes carbon monoxide: no colour, no smell.\n• CDC: people who are asleep can die before they have symptoms. Never burn charcoal indoors.\n• Dizzy, headache, feeling sick: fresh air at once and call emergency help (112 in India).\n\nSources: CDC, Carbon Monoxide Poisoning Basics, 2026; PTI, 23 Dec 2025 (Kurukshetra, India; police suspect brazier fumes)\n\n#shorts #safety #winter #science",
+  "tags": [
+    "carbon monoxide",
+    "coal fire",
+    "winter safety",
+    "charcoal",
+    "shorts",
+    "science"
+  ],
+  "scenes": [
+    {
+      "narration": "December 2025, India. Five people slept in a closed room with a coal fire to keep warm. In the morning, none of them woke up.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "December 2025, India. Five people slept in a closed room with a coal fire to keep warm. In the morning, none of them woke up."
+        }
+      ]
+    },
+    {
+      "narration": "Police suspect the fumes. Burning coal makes a gas called carbon monoxide. It has no colour and no smell.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Police suspect the fumes. Burning coal makes a gas called carbon monoxide. It has no colour and no smell."
+        }
+      ]
+    },
+    {
+      "narration": "In a closed room it keeps building up. And a sleeping person never notices. They can die before they feel anything.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "In a closed room it keeps building up. And a sleeping person never notices. They can die before they feel anything."
+        }
+      ]
+    },
+    {
+      "narration": "Awake, it starts as a headache, dizziness and feeling sick.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Awake, it starts as a headache, dizziness and feeling sick."
+        }
+      ]
+    },
+    {
+      "narration": "So remember. Never a coal fire in a closed room. Put it out and take it outside before you sleep.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "So remember. Never a coal fire in a closed room. Put it out and take it outside before you sleep."
+        }
+      ]
+    },
+    {
+      "narration": "If someone feels dizzy, get them into fresh air at once and call emergency help. Send this to your family.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "If someone feels dizzy, get them into fresh air at once and call emergency help. Send this to your family."
+        }
+      ]
+    }
+  ]
+}

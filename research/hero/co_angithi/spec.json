@@ -1,0 +1,80 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_co_case",
+      "overlay": "label",
+      "label": [
+        "23 DEC 2025",
+        "5 dead, room shut"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.308,
+      "source": "PTI, 23 Dec 2025: police suspect brazier fumes",
+      "note": "police suspect the fumes"
+    },
+    {
+      "kind": "st_co_gas",
+      "overlay": "label",
+      "label": [
+        "CARBON MONOXIDE",
+        "no colour, no smell"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.302,
+      "source": "CDC, Carbon Monoxide Poisoning Basics, 2026"
+    },
+    {
+      "kind": "st_co_sleep",
+      "overlay": "label",
+      "label": [
+        "ASLEEP",
+        "no warning"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.242,
+      "source": "CDC, Carbon Monoxide Poisoning Basics, 2026"
+    },
+    {
+      "kind": "st_co_signs",
+      "overlay": "label",
+      "label": [
+        "WARNING SIGNS",
+        "headache, dizzy, sick"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 2.845,
+      "source": "CDC, Carbon Monoxide Poisoning Basics, 2026"
+    },
+    {
+      "kind": "st_co_rule",
+      "overlay": "label",
+      "label": [
+        "NEVER INDOORS",
+        "put it out, take it outside"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 4.277,
+      "source": "CDC, Carbon Monoxide Poisoning Basics, 2026"
+    },
+    {
+      "kind": "st_co_help",
+      "overlay": "label",
+      "label": [
+        "FRESH AIR",
+        "call emergency help"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.609,
+      "source": "CDC, Carbon Monoxide Poisoning Basics, 2026"
+    }
+  ]
+}

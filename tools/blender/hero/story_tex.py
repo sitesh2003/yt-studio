@@ -55,6 +55,36 @@ def _note():
 
 NOTE = _note()
 T = {
+    # best before vs use by (24 Dec 2026): no brand, no logo; the words on the packs are the ones printed on real Indian packs
+    "pk_bisc": (800, 520, '<div class="c" style="background:linear-gradient(160deg,#e8a33b,#c4661c);color:#fff8e6;gap:10px">'
+                '<div style="display:flex;gap:26px">' + "".join('<div style="width:150px;height:150px;border-radius:50%;background:#d9a35a;'
+                'box-shadow:inset 0 0 0 10px #c98c43,0 8px 0 #8a4f14;display:grid;place-items:center;font-size:30px;color:#a06a2c">● ●<br>● ●</div>' for _ in range(3))
+                + '</div><div style="font-family:Arial Black,Arial;font-size:96px;letter-spacing:6px">BISCUITS</div></div>'),
+    "pk_paneer": (800, 600, '<div class="c" style="background:linear-gradient(#ffffff,#e8eef5);color:#1b4f9c;gap:8px">'
+                  '<div style="width:520px;height:250px;border-radius:30px;background:#fbf6e8;box-shadow:inset 0 -14px 0 #efe4c8,0 6px 0 #c9bfa5"></div>'
+                  '<div style="font-family:Arial Black,Arial;font-size:110px;letter-spacing:4px">PANEER</div>'
+                  '<div style="font-family:Arial;font-size:44px;color:#4a5a70">KEEP REFRIGERATED</div></div>'),
+    "lbl_bb": (700, 300, '<div class="c" style="background:#fff;color:#222;border:12px solid #222;font-family:Arial Black,Arial;white-space:nowrap;line-height:1.1">'
+               '<div style="font-size:70px">BEST BEFORE</div><div style="font-size:76px;color:#8a5a2b">10 DEC 2026</div></div>'),
+    "lbl_ub": (700, 300, '<div class="c" style="background:#fff;color:#c2261f;border:12px solid #c2261f;font-family:Arial Black,Arial;white-space:nowrap;line-height:1.1">'
+               '<div style="font-size:96px">USE BY</div><div style="font-size:76px">22 DEC 2026</div></div>'),
+    "cal_today": (700, 820, '<div style="height:100%;background:#fbf7ee;text-align:center;color:#2b2320;font-family:Arial Black,Arial">'
+                  '<div style="background:#c2261f;color:#fff;font-size:120px;padding:26px 0 14px">DEC</div>'
+                  '<div style="font-size:430px;line-height:1.05;color:#c2261f">24</div><div style="font-size:80px;margin-top:-10px">2026</div></div>'),
+    "senses": (900, 420, sign('<span style="white-space:nowrap">👀 👃 👅</span>', "#fde68a", size=170)),
+    "cold": (600, 600, sign("❄", "#2563eb", size=380)),
+    "day1": (600, 600, sign("⏱ 24h", "#7a3aa8", size=150)),
+    "tiles": (800, 800, '<div style="height:100%;background:#e9eef0;background-image:linear-gradient(#b9c3c7 6px,transparent 6px),'
+              'linear-gradient(90deg,#b9c3c7 6px,transparent 6px);background-size:200px 200px"></div>'),
+    # angithi Short (24 Dec 2026): no words on these, so one render serves the Hindi and the English video
+    "call112": (540, 1080, '<div class="c" style="background:linear-gradient(#0f5132,#06281a);color:#fff;gap:40px">'
+                '<div style="font-size:250px;line-height:1">112</div><div style="width:200px;height:200px;border-radius:50%;'
+                'background:#22c55e;font-size:120px;line-height:200px">📞</div></div>'),
+    "ache": (600, 600, sign("🤕", "#fde68a", size=330)),
+    "dizzy": (600, 600, sign("😵‍💫", "#fecaca", size=330)),
+    "sick": (600, 600, sign("🤢", "#bbf7d0", size=330)),
+    "nox": (600, 600, sign("✕", "#c2261f", size=420)),
+    "yes": (600, 600, sign("✓", "#1f9d57", size=420)),
     "call": (540, 1080, '<div class="c" style="background:linear-gradient(#26324a,#0c1220);color:#fff;gap:34px">'
              '<div style="font-size:54px;opacity:.85">फ़ोन आ रहा है</div><div style="width:230px;height:230px;border-radius:50%;background:#5b6b8c;'
              'font-size:170px;line-height:250px">?</div><div style="font-size:72px">अनजान नंबर</div></div>'),
@@ -89,7 +119,11 @@ for n_ in range(1, 6):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
+        import sys
+        only = sys.argv[1:]
         for name, (w, h, body) in T.items():
+            if only and name not in only:
+                continue
             page = Path(tmp) / f"{name}.html"
             page.write_text(f"<!doctype html><meta charset=utf-8><style>{CSS}</style><body><div style='width:{w}px;height:{h}px;overflow:hidden'>{body}</div>", encoding="utf-8")
             # a tall window, then cut: headless Chrome keeps part of the window height for itself

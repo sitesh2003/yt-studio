@@ -1,0 +1,90 @@
+{
+  "made": "2026-12-24",
+  "title_options": [
+    "Band Kamre Mein Angithi Jalakar Sote Ho? 😨"
+  ],
+  "share": {
+    "myth": "A coal fire or angithi in the bedroom is fine on a cold night; you would smell it or wake up if it were dangerous.",
+    "truth": "Burning coal makes carbon monoxide, which has no colour or smell; CDC says people who are asleep can die before they have symptoms, and never to burn charcoal indoors.",
+    "line": "बंद कमरे में अंगीठी, कभी नहीं। सोने से पहले बुझाकर बाहर।"
+  },
+  "reach": {
+    "stake": "Your own family on a cold night: a coal fire in a shut bedroom can kill silently",
+    "case": "PTI, 23 Dec 2025: police suspect brazier fumes (Kurukshetra, Haryana), said in the first sentence with its date",
+    "case_at_s": 0.0,
+    "title": "Band Kamre Mein Angithi Jalakar Sote Ho? 😨",
+    "steps": []
+  },
+  "facts": [
+    "CDC, \"Carbon Monoxide Poisoning Basics\" (updated 26 Oct 2026, cdc.gov/carbon-monoxide/about): CO has no colour and no smell;",
+    "PTI via The Week, 23 Dec 2025: Kurukshetra, Haryana, five men found dead in a closed room with a coal brazier burning;",
+    "112 is India's single emergency number (ERSS). CDC: move to fresh air at once and call emergency help."
+  ],
+  "sources": "CDC, Carbon Monoxide Poisoning Basics (updated 26 Oct 2026): cdc.gov/carbon-monoxide/about; PTI via The Week, 23 Dec 2025: Five die due to suspected asphyxia caused by burning coal brazier in Haryana",
+  "description": "बंद कमरे में अंगीठी, कभी नहीं। सोने से पहले बुझाकर बाहर।\n\n• जलते कोयले से कार्बन मोनोऑक्साइड बनती है: न रंग, न गंध।\n• सोते हुए इंसान को लक्षण आने से पहले ही खतरा हो सकता है (CDC)।\n• चक्कर, सिर दर्द, उल्टी: तुरंत खुली हवा, और 112।\n\nSources: CDC, Carbon Monoxide Poisoning Basics, 2026; PTI, 23 Dec 2025 (Kurukshetra; police suspect brazier fumes)\n\n#shorts #hindi #safety #winter",
+  "tags": [
+    "angithi",
+    "carbon monoxide",
+    "winter safety",
+    "अंगीठी",
+    "सर्दी",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "दिसंबर 2025, कुरुक्षेत्र। ठंड से बचने के लिए, पाँच लोग बंद कमरे में अंगीठी जलाकर सोए। सुबह, कोई नहीं उठा।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "दिसंबर 2025, कुरुक्षेत्र। ठंड से बचने के लिए, पाँच लोग बंद कमरे में अंगीठी जलाकर सोए। सुबह, कोई नहीं उठा।"
+        }
+      ]
+    },
+    {
+      "narration": "पुलिस को शक है, अंगीठी का धुआँ। जलते कोयले से एक गैस बनती है, कार्बन मोनोऑक्साइड। न रंग, न गंध।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "पुलिस को शक है, अंगीठी का धुआँ। जलते कोयले से एक गैस बनती है, कार्बन मोनोऑक्साइड। न रंग, न गंध।"
+        }
+      ]
+    },
+    {
+      "narration": "बंद कमरे में ये भरती जाती है। और सोते हुए इंसान को पता ही नहीं चलता। लक्षण आने से पहले ही जान जा सकती है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "बंद कमरे में ये भरती जाती है। और सोते हुए इंसान को पता ही नहीं चलता। लक्षण आने से पहले ही जान जा सकती है।"
+        }
+      ]
+    },
+    {
+      "narration": "जागते हुए पहले सिर दर्द, चक्कर और उल्टी जैसा लगता है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "जागते हुए पहले सिर दर्द, चक्कर और उल्टी जैसा लगता है।"
+        }
+      ]
+    },
+    {
+      "narration": "इसलिए याद रखो। बंद कमरे में अंगीठी, कभी नहीं। सोने से पहले, बुझाकर बाहर।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "इसलिए याद रखो। बंद कमरे में अंगीठी, कभी नहीं। सोने से पहले, बुझाकर बाहर।"
+        }
+      ]
+    },
+    {
+      "narration": "किसी को चक्कर आए, तो तुरंत खुली हवा में ले जाओ, और एक सौ बारह पर फ़ोन करो। ये बात अपने घरवालों को ज़रूर भेजो।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "किसी को चक्कर आए, तो तुरंत खुली हवा में ले जाओ, और एक सौ बारह पर फ़ोन करो। ये बात अपने घरवालों को ज़रूर भेजो।"
+        }
+      ]
+    }
+  ]
+}

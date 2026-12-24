@@ -7415,5 +7415,80 @@
     "video_id": "FGvcEnn7pm8",
     "publish_at": "2026-12-22T19:00:00-05:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_petrichor",
+    "topic": "Rain Has No Smell. Dry Soil Does 🌧️",
+    "title": "Rain Has No Smell. Dry Soil Does 🌧️",
+    "description": "Rain has no smell. One drop on dry soil throws out hundreds of tiny droplets that carry it. #shorts #science\n\nSources: Gerber & Lechevalier 1965, Appl Microbiol 13:935; Joung & Buie 2015, Nat Commun 6:6083\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.\n\nAI footage: the realistic live-action shots (scene 1) were generated with Google Veo and checked against the sources; every science diagram is 3D built in Blender.",
+    "tags": [
+      "petrichor",
+      "smell of rain",
+      "geosmin",
+      "monsoon",
+      "rain",
+      "science",
+      "shorts"
+    ],
+    "hook": "One raindrop on dry soil throws out hundreds of tiny droplets.",
+    "status": "scheduled",
+    "narration": "One raindrop on dry soil throws out hundreds of tiny droplets. It traps air in the gaps of the soil, and bubbles rise through the drop. They burst within microseconds, flinging a fine mist into the air. That mist carries geosmin, the earthy smell made by soil bacteria. Rain has no smell. One drop on dry soil throws out hundreds of tiny droplets that carry it.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "Rain has no smell. One drop on dry soil throws out hundreds of tiny droplets that carry it.",
+    "video_id": "8kiyxNQcguk",
+    "publish_at": "2026-12-23T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_pressure_cooker",
+    "topic": "Your Pressure Cooker Boils Water At 120 °C, Not 100 🍲",
+    "title": "Your Pressure Cooker Boils Water At 120 °C, Not 100 🍲",
+    "description": "A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100. #shorts #science\n\nSources: NIST Chemistry WebBook, water saturation table\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.\n\nAI footage: the realistic live-action shots (scene 1) were generated with Google Veo and checked against the sources; every science diagram is 3D built in Blender.",
+    "tags": [
+      "pressure cooker",
+      "boiling point",
+      "steam",
+      "kitchen science",
+      "physics",
+      "science",
+      "shorts"
+    ],
+    "hook": "Inside your pressure cooker, water boils at about 120 degrees.",
+    "status": "scheduled",
+    "narration": "Inside your pressure cooker, water boils at about 120 degrees. In an open pot, steam escapes, and the water gets stuck at 100. Lock the lid, and the trapped steam adds about one more atmosphere of pressure. That pressure pushes down on the water, so it needs more heat to boil. A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100.",
+    "video_id": "-bfrbWnICfA",
+    "publish_at": "2026-12-24T19:00:00-05:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_rbc_trip",
+    "topic": "One Red Blood Cell Travels 480 km In Its Life 🩸",
+    "title": "One Red Blood Cell Travels 480 km In Its Life 🩸",
+    "description": "One red blood cell travels about 480 kilometres in its 120-day life. #shorts #science\n\nSources: BioNumbers 108239 & 100795; Bray 2001; BioNumbers 101803; Klei et al. 2017, Front Immunol 8:73; Thiagarajan et al. 2021, Front Physiol; Univ. of Minnesota, Atlas of Cardiac Anatomy\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), narrated by an AI voice, and animated and edited with open-source software.\n\nAI footage: the realistic live-action shots (scene 1) were generated with Google Veo and checked against the sources; every science diagram is 3D built in Blender.",
+    "tags": [
+      "red blood cell",
+      "blood",
+      "circulation",
+      "human body",
+      "biology",
+      "science",
+      "shorts"
+    ],
+    "hook": "Every red cell in this drop will travel about 480 kilometres.",
+    "status": "scheduled",
+    "narration": "Every red cell in this drop will travel about 480 kilometres. At rest, your heart pumps your whole blood round about once a minute. Each cell is about eight micrometres wide, yet folds through capillaries only three wide. Lap after lap for about 120 days, until the spleen retires it. One red blood cell travels about 480 kilometres in its 120-day life.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "One red blood cell travels about 480 kilometres in its 120-day life.",
+    "video_id": "B1sQZM7NrGE",
+    "publish_at": "2026-12-25T19:00:00-05:00",
+    "thumbnail_set": true
   }
 ]

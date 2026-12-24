@@ -35,12 +35,20 @@ def install(g):
 
 
 # ------------------------------------------------------------------ time
+# Hindi cue word -> the English word that carries the same beat (angithi Short, 24 Dec 2026)
+SAID_EN = {"पाँच": "five", "सुबह": "morning", "बंद": "closed", "कार्बन": "carbon", "रंग": "colour", "सोते": "sleeping",
+           "लक्षण": "die", "चक्कर": "dizz", "उल्टी": "sick", "कभी": "never", "सोने": "put", "बाहर": "outside",
+           "एक": "once", "फ़ोन": "help", "घरवालों": "family"}
+
+
 def said(word, nth=1, default=0.5):
     """The frame on which a word of this shot is spoken."""
     d = pathlib.Path(args.spec).parent
     ws = json.loads((d / "words.json").read_text(encoding="utf-8"))
     a, b = json.loads((d / "scenes.json").read_text(encoding="utf-8"))[args.shot]
     hit = [w for w in ws if a - 0.01 <= w["start"] < b and w["text"].strip("।,.?!").startswith(word)]
+    if not hit and word in SAID_EN:                                  # the English cut of a Hindi-timed scene
+        hit = [w for w in ws if a - 0.01 <= w["start"] < b and w["text"].strip("।,.?!").lower().startswith(SAID_EN[word])]
     return max(1, int((hit[nth - 1]["start"] - a) * FPS) + 1) if len(hit) >= nth else int(N * default)
 
 
@@ -1077,3 +1085,449 @@ def build(cam, tgt):
         o.hide_viewport = False
     SC.frame_set(1)
     return out
+
+
+# ------------------------------------------------------------------ angithi in a closed room (24 Dec 2026, make_story_co.py)
+# Objects tell this one (a shut room, the glowing brazier, the gas, the quilts); no one is shown lying still.
+# The signs have no words, so one render serves the Hindi and the English video. Facts: CDC + PTI 23 Dec 2025.
+ROOM_Y = 1.55
+
+
+def angithi(loc, glow=1.0, name="Ang"):
+    """An iron bucket brazier on three short legs, heaped with glowing coal; returns (root, coal material, light)."""
+    r = empty(name, None, loc)
+    iron = mat("AngIron", (0.05, 0.045, 0.04), 0.55, 0.85)
+    tube(name + "Body", [(0, 0, 0.10), (0, 0, 0.30)], 0.17, iron, r, res=2)
+    torus(name + "Rim", 0.172, 0.012, (0, 0, 0.30), (0, 0, 0), iron, r)
+    for k in range(3):
+        t = k * 2.094
+        box(name + "Leg", (0.03, 0.03, 0.12), (0.12 * math.cos(t), 0.12 * math.sin(t), 0.05), iron, r, 0.005)
+    hot = bpy.data.materials.get("CoalHot") or bpy.data.materials.new("CoalHot")
+    hot.use_nodes = True
+    nt = hot.node_tree
+    b = nt.nodes["Principled BSDF"]
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 38.0
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.elements[0].position = 0.50
+    ramp.color_ramp.elements[0].color = (0.012, 0.009, 0.008, 1)
+    ramp.color_ramp.elements[1].position = 0.66
+    ramp.color_ramp.elements[1].color = (1.0, 0.20, 0.02, 1)
+    nz.inputs["Scale"].default_value = 5.0
+    nz.inputs["Detail"].default_value = 6.0
+    oi = nt.nodes.new("ShaderNodeObjectInfo")
+    add = nt.nodes.new("ShaderNodeMath"); add.operation = "MULTIPLY_ADD"     # each lump hotter or colder
+    add.inputs[1].default_value = 0.35
+    nt.links.new(oi.outputs["Random"], add.inputs[0])
+    nt.links.new(nz.outputs["Fac"], add.inputs[2])
+    ramp.color_ramp.elements[0].position = 0.62
+    ramp.color_ramp.elements[1].position = 0.80
+    ramp.color_ramp.elements[1].color = (1.0, 0.13, 0.005, 1)
+    nt.links.new(add.outputs[0], ramp.inputs["Fac"])
+    b.inputs["Base Color"].default_value = (0.018, 0.016, 0.015, 1)
+    nt.links.new(ramp.outputs["Color"], b.inputs["Emission Color"])
+    b.inputs["Emission Strength"].default_value = 1.6 * glow
+    b.inputs["Roughness"].default_value = 0.8
+    random.seed(7)
+    for k in range(52):
+        a_, rr = random.uniform(0, 6.28), 0.15 * math.sqrt(random.random())
+        u = random.uniform(0.7, 1.3)
+        ball(name + "Coal", (0.027 * u, 0.021 * random.uniform(0.7, 1.3), 0.018 * u), (rr * math.cos(a_), rr * math.sin(a_), 0.30 + 0.03 * random.random()), hot, r, seg=7,
+             rot=(random.random(), random.random(), random.random()))
+    ld = bpy.data.lights.new(name + "Glow", "POINT")
+    ld.energy, ld.color, ld.shadow_soft_size = 30 * glow, (1.0, 0.42, 0.12), 0.12
+    lo = bpy.data.objects.new(name + "Glow", ld)
+    bpy.context.scene.collection.objects.link(lo)
+    lo.parent, lo.location = r, (0, 0, 0.42)
+    for f in range(1, N + 3, 6):                                     # the coals breathe a little
+        ld.energy = 30 * glow * (0.86 + 0.14 * math.sin(f * 0.7) * math.sin(f * 0.23))
+        ld.keyframe_insert("energy", frame=f)
+    return r, b, ld
+
+
+def night_room(morning=False, door_open=False):
+    """A small bare room at night: lime-washed walls, a bolted door, a shuttered window, three floor beds with quilts."""
+    SC.render.film_transparent = False
+    ambient((0.10, 0.12, 0.22), 0.18)
+    box("FloorC", (6, 5, 0.1), (0, 0.4, -0.05), mat("Cement", (0.30, 0.28, 0.26), 0.9), None, 0)
+    wall = mat("Lime", (0.42, 0.50, 0.58), 0.95)
+    box("WallB", (3.62, 0.1, 3.2), (-1.19, ROOM_Y, 1.6), wall, None, 0)              # left of the doorway
+    box("WallB2", (1.54, 0.1, 3.2), (2.23, ROOM_Y, 1.6), wall, None, 0)              # right of it
+    box("WallB3", (0.84, 0.1, 1.2), (1.04, ROOM_Y, 2.6), wall, None, 0)              # above it
+    box("OutSky", (6, 0.1, 4), (1.0, ROOM_Y + 3.0, 1.6), mat("NightSky", (0.10, 0.16, 0.32), 0.5, emit=0.9), None, 0)
+    box("Yard", (6, 3.0, 0.1), (1.0, ROOM_Y + 1.5, -0.06), mat("Yard", (0.16, 0.15, 0.14), 0.9), None, 0)
+    box("WallL", (0.1, 4, 3.2), (-1.75, -0.4, 1.6), wall, None, 0)
+    box("WallR", (0.1, 4, 3.2), (1.75, -0.4, 1.6), wall, None, 0)
+    box("Band", (3.62, 0.12, 0.5), (-1.19, ROOM_Y - 0.01, 0.25), mat("LimeLow", (0.20, 0.26, 0.34), 0.9), None, 0)
+    wd = mat("DoorWood", (0.20, 0.09, 0.04), 0.6)
+    piv = empty("DoorPiv", None, (0.62, ROOM_Y - 0.06, 0))
+    box("Door", (0.84, 0.06, 1.98), (0.42, 0, 0.99), wd, piv, 0.01)
+    for z in (0.5, 1.0, 1.5):
+        box("DoorRib", (0.80, 0.075, 0.05), (0.42, 0, z), mat("DoorRibM", (0.14, 0.06, 0.03), 0.6), piv, 0.005)
+    tube("Bolt", [(0.10, -0.05, 1.05), (0.26, -0.05, 1.05)], 0.012, mat("Iron", (0.03, 0.03, 0.03), 0.4, 0.8), piv)
+    if door_open:
+        piv.rotation_euler.z = -1.75
+    # the window: two wooden shutters, shut; a thin crack of light between them
+    for s in (-1, 1):
+        box("Shutter", (0.34, 0.05, 0.80), (-0.95 + s * 0.175, ROOM_Y - 0.07, 1.60), wd, None, 0.01)
+    crack = box("Crack", (0.012, 0.02, 0.76), (-0.95, ROOM_Y - 0.09, 1.60), mat("CrackM", (0.55, 0.70, 1.0), 0.5, emit=3.0 if not morning else 14.0), None, 0)
+    # three floor beds, quilts heaped over sleepers (shapes only)
+    quilt = [mat("Quilt0", (0.50, 0.06, 0.08), 0.85, fabric=0.6), mat("Quilt1", (0.10, 0.20, 0.42), 0.85, fabric=0.6),
+             mat("Quilt2", (0.45, 0.30, 0.05), 0.85, fabric=0.6)]
+    beds = []
+    for k, x in enumerate((-1.05, -0.10, 0.85)):
+        y = 0.62 if k != 1 else 0.82
+        box("Mattress", (0.82, 1.75, 0.10), (x, y, 0.05), mat("Mat", (0.78, 0.74, 0.66), 0.9, fabric=0.5), None, 0.04)
+        box("Pillow", (0.50, 0.26, 0.10), (x, y + 0.70, 0.15), mat("Pillow", (0.86, 0.84, 0.80), 0.9, fabric=0.5), None, 0.05)
+        q = box("Quilt", (0.78, 1.32, 0.20), (x, y - 0.12, 0.17), quilt[k], None, 0.09)
+        beds.append(q)
+    light("Moon", (-0.95, ROOM_Y - 0.4, 2.6), (0, 0.2, 0.3), 30 if not morning else 110, 1.0, (0.55, 0.70, 1.0))
+    light("Fill", (0.6, -2.6, 2.2), (0, 0.5, 0.6), 18, 1.6, (0.55, 0.62, 0.85))
+    return piv, crack, beds
+
+
+def gas_mat(name="Gas", dens=0.25, col=(0.60, 0.62, 0.66)):
+    m = bpy.data.materials.get(name)
+    if m:
+        return m
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for n_ in list(nt.nodes):
+        if n_.type == "BSDF_PRINCIPLED":
+            nt.nodes.remove(n_)
+    out = next(n_ for n_ in nt.nodes if n_.type == "OUTPUT_MATERIAL")
+    vol = nt.nodes.new("ShaderNodeVolumePrincipled")
+    vol.inputs["Color"].default_value = (*col, 1)
+    nz = nt.nodes.new("ShaderNodeTexNoise")
+    nz.inputs["Scale"].default_value = 3.2
+    nz.inputs["Detail"].default_value = 6
+    mth = nt.nodes.new("ShaderNodeMath")
+    mth.operation = "MULTIPLY"
+    mth.inputs[1].default_value = dens
+    nt.links.new(nz.outputs["Fac"], mth.inputs[0])
+    nt.links.new(mth.outputs[0], vol.inputs["Density"])
+    nt.links.new(vol.outputs[0], out.inputs["Volume"])
+    m["dens"] = dens
+    return m
+
+
+def gas_fade(m, keys):
+    """keys = [(frame, multiplier)] on the gas density."""
+    node = next(n_ for n_ in m.node_tree.nodes if n_.type == "MATH")
+    for f, v in keys:
+        node.inputs[1].default_value = m["dens"] * v
+        node.inputs[1].keyframe_insert("default_value", frame=max(1, int(f)))
+
+
+def co_letters(base, f0, n=5, rise=1.1, seed=3):
+    """Little 'CO' tags drifting up from the coals."""
+    font = bpy.data.fonts.load(str(pathlib.Path(__file__).resolve().parents[3] / "assets" / "fonts" / "ArchivoBlack-Regular.ttf"))
+    m = mat("COTag", (0.82, 0.86, 0.92), 0.5, emit=1.4)
+    random.seed(seed)
+    out = []
+    for k in range(n):
+        x, y = base[0] + random.uniform(-0.22, 0.22), base[1] + random.uniform(-0.1, 0.1)
+        o = digit("CO", x, y, base[2], 0.075, m, font)
+        fk = f0 + k * 7
+        pop_in(o, fk, 8)
+        move(o, [(fk, (x, y, base[2])), (N + 2, (x + random.uniform(-0.15, 0.15), y, base[2] + rise * (1 - k * 0.08)))])
+        out.append(o)
+    return out
+
+
+def st_co_case(cam, tgt):
+    piv, crack, beds = night_room()
+    ang, coal, glow = angithi((0.10, -0.62, 0))
+    five, morn = said("पाँच"), said("सुबह")
+    for f, s in ((1, 1.0), (morn - 6, 1.0), (morn + 10, 0.08)):      # by morning the coals are cold
+        coal.inputs["Emission Strength"].default_value = 1.6 * s
+        coal.inputs["Emission Strength"].keyframe_insert("default_value", frame=f)
+    cm = crack.active_material.node_tree.nodes["Principled BSDF"]
+    for f, e in ((1, 3.0), (morn - 4, 3.0), (morn + 12, 26.0)):      # day light at the crack
+        cm.inputs["Emission Strength"].default_value = e
+        cm.inputs["Emission Strength"].keyframe_insert("default_value", frame=f)
+    for k, q in enumerate(beds):                                     # slow breathing under the quilts, until morning
+        for f in range(1, N + 3, 8):
+            q.scale.z = 1.0 + (0.035 * math.sin(f * 0.11 + k) if f < morn else 0.0)
+            q.keyframe_insert("scale", frame=f)
+    cuts(cam, tgt, [(1, view((0.10, -0.62, 0.36), 0.52, 6, 0.30, 0.0), view((0.10, -0.62, 0.34), 0.42, 3, 0.30, 0.0), 2.8),
+                    (five - 3, view((-0.05, 0.6, 0.65), 2.3, 4, 0.35), view((0.0, 0.6, 0.65), 2.1, 2, 0.35), 8),
+                    (said("बंद") - 2, view((0.95, 1.3, 1.05), 1.5, -6, 0.1), view((0.95, 1.3, 1.05), 1.35, -4, 0.1), 5.6),
+                    (morn - 2, view((-0.05, 0.6, 0.55), 2.2, 2, 0.4), view((-0.05, 0.6, 0.55), 2.15, 1, 0.4), 8)])
+
+
+def st_co_gas(cam, tgt):
+    night_room()
+    angithi((0.10, -0.62, 0))
+    sm = box("Smoke", (0.40, 0.40, 1.4), (0.10, -0.62, 1.05), gas_mat("Smoke", 1.6, (0.55, 0.56, 0.58)), None, 0)
+    co = said("कार्बन")
+    clear = said("रंग")
+    gas_fade(sm.active_material, [(1, 0.25), (co - 20, 1.0), (clear - 4, 1.0), (clear + 14, 0.0)])
+    co_letters((0.10, -0.65, 0.50), co - 4, 6, 1.0)
+    cuts(cam, tgt, [(1, view((0.10, -0.62, 0.42), 0.55, -8, 0.25, 0.0), view((0.10, -0.62, 0.52), 0.62, -4, 0.2, 0.0), 2.8),
+                    (co - 6, view((0.10, -0.62, 0.85), 1.2, 3, 0.1), view((0.10, -0.62, 0.95), 1.25, 0, 0.1), 5.6)])
+
+
+def st_co_sleep(cam, tgt):
+    _, _, beds = night_room()
+    angithi((0.10, -0.62, 0))
+    haze = box("Haze", (3.4, 2.8, 1.0), (0, 0.1, 0.5), gas_mat("Haze", 0.09, (0.58, 0.60, 0.64)), None, 0)
+    for f, h in ((1, 0.25), (N + 2, 1.0)):                           # faint: CO has no colour; never hide the sleepers
+        haze.scale.z, haze.location.z = h, h / 2
+        haze.keyframe_insert("scale", frame=f)
+        haze.keyframe_insert("location", frame=f)
+    for k, q in enumerate(beds):
+        for f in range(1, N + 3, 8):
+            q.scale.z = 1.0 + 0.035 * math.sin(f * 0.11 + k)
+            q.keyframe_insert("scale", frame=f)
+    sy = said("लक्षण")
+    cuts(cam, tgt, [(1, view((0.0, 0.5, 0.75), 2.4, 10, 0.4), view((0.0, 0.5, 0.75), 2.2, 6, 0.4), 8),
+                    (said("सोते") - 3, view((0.0, 0.05, 0.40), 1.35, -14, 0.18), view((0.02, 0.0, 0.38), 1.2, -10, 0.18), 5),
+                    (sy - 3, view((-0.05, 0.30, 0.45), 2.3, 4, 0.55), view((-0.05, 0.30, 0.45), 2.1, 2, 0.55), 8)])
+
+
+def st_co_signs(cam, tgt):
+    night_room()
+    angithi((-0.55, -0.20, 0))
+    box("Haze", (3.4, 2.8, 1.6), (0, 0.1, 0.8), gas_mat("Haze", 0.16, (0.58, 0.60, 0.64)), None, 0)
+    a = toon("beta", T.BETA, (0.15, 0.10, 0), -0.10)
+    breathe(a, N)
+    blink(a, N, first=10)
+    mood(a, [(1, "worry")])
+    ear, pt, pal = at_ear(a, "R")
+    arm(a, "R", [(1, ear), (N + 2, ear)], point=[(1, pt)], palm=[(1, pal)])
+    grip(a, "R", [(1, "relax")])
+    nod(a, [(1, 6, -4, 4), (said("चक्कर"), -6, 6, 10), (said("उल्टी"), 8, -6, 2), (N, 6, -4, 8)])
+    for k, (tex, w) in enumerate((("ache", "सिर"), ("dizzy", "चक्कर"), ("sick", "उल्टी"))):
+        bd = board("Sign" + tex, tex, 0.24, 0.24, (-0.17 + 0.32 * k, -0.25, 1.74), parent=None, emit=0.5)
+        pop_in(bd, said(w) - 2, 8)
+    fa = face_at(a, 4)
+    cuts(cam, tgt, [(1, view((0.15, -0.1, 1.40), 1.45, 2, 0.05), view((0.15, -0.1, 1.40), 1.35, 0, 0.05), 5.6)])
+
+
+def st_co_rule(cam, tgt):
+    out = said("सोने")
+    if True:
+        night_room(door_open=False)
+        a1, _, _ = angithi((0.10, -0.62, 0))
+        no = board("No", "nox", 0.30, 0.30, (0.10, -0.80, 0.80), emit=0.6)
+        pop_in(no, said("कभी") - 3, 8)
+        gone_at(no, out - 2)
+        gone_at(a1, out - 2)
+    # outside: the brazier on the step beyond the open door, the room behind it safe
+    step = empty("Step", None, (1.04, ROOM_Y + 0.9, 0))
+    box("Verandah", (2.4, 1.6, 0.1), (1.04, ROOM_Y + 0.95, -0.02), mat("Cement", (0.30, 0.28, 0.26), 0.9), None, 0)
+    a2, _, _ = angithi((1.04, ROOM_Y + 0.85, 0.03), 0.8, "AngOut")
+    yes = board("Yes", "yes", 0.36, 0.36, (1.04, ROOM_Y + 0.62, 0.95), emit=0.6)
+    pop_in(yes, said("बाहर") - 3, 8)
+    for o in (a2, yes):
+        for g, h in ((1, True), (out - 3, True), (out - 2, False)):
+            for q in [o] + list(o.children_recursive):
+                q.hide_render = h
+                q.keyframe_insert("hide_render", frame=g)
+    piv = bpy.data.objects["DoorPiv"]
+    move(piv, [(1, (0, 0, 0)), (out - 3, (0, 0, 0)), (out - 2, (0, 0, -1.75))], "rotation_euler")
+    light("Night", (1.04, ROOM_Y + 2.6, 2.0), (1.04, ROOM_Y + 0.8, 0.2), 60, 1.0, (0.55, 0.68, 1.0))
+    cuts(cam, tgt, [(1, view((0.10, -0.62, 0.55), 1.05, 4, 0.2), view((0.10, -0.62, 0.55), 0.95, 2, 0.2), 4),
+                    (out - 2, view((1.04, ROOM_Y + 0.6, 0.75), 1.7, 0, 0.12), view((1.04, ROOM_Y + 0.6, 0.72), 1.55, 0, 0.12), 8)])
+
+
+def st_co_help(cam, tgt):
+    piv, crack, _ = night_room(morning=True)
+    move(piv, [(1, (0, 0, 0)), (10, (0, 0, -0.2)), (22, (0, 0, -1.75))], "rotation_euler")
+    light("Air", (1.04, ROOM_Y + 2.2, 1.6), (0.6, 0.6, 1.0), 170, 1.4, (0.70, 0.82, 1.0))
+    light("Face", (0.2, -2.2, 1.8), (0.95, 0.95, 1.3), 40, 0.8, (0.95, 0.90, 0.85))
+    a = toon("beta", T.BETA, (0.62, -0.55, 0), 0.15)
+    breathe(a, N, amp=0.010, period=50)
+    blink(a, N, first=20)
+    mood(a, [(1, "worry"), (said("फ़ोन") + 6, "firm"), (said("घरवालों") - 4, "calm")])
+    ph = said("एक", 1)
+    hold_phone(a, "L", "call112")
+    ear, pt, pal = at_ear(a, "L")
+    show = (0.10, -0.32, 1.05)
+    arm(a, "L", [(1, (0.26, -0.06, 0.62)), (ph - 12, (0.26, -0.10, 0.70)), (ph, show), (said("फ़ोन") + 4, show), (said("फ़ोन") + 16, ear), (N + 2, ear)],
+        point=[(1, (0, 0, -1)), (ph, (0, 0.2, 1)), (said("फ़ोन") + 16, pt)], palm=[(1, (-1, 0, 0)), (ph, (0, -1, 0)), (said("फ़ोन") + 16, pal)])
+    nod(a, [(1, 2, 0, 4), (ph, -6, 0, -2), (said("घरवालों"), 2, 3, -6), (N, 0, 2, -4)])
+    gaze(a, [(1, 0.4, 0), (ph, 0.0, -0.4), (said("घरवालों"), 0, 0.05)])
+    fa = face_at(a, ph + 4)
+    cuts(cam, tgt, [(1, view((0.7, -0.3, 1.0), 2.2, -6, 0.2), view((0.75, -0.3, 1.0), 2.0, -3, 0.2), 8),
+                    (ph - 3, view(fa, 0.78, -4), view(fa, 0.70, -2), 4),
+                    (said("घरवालों") - 3, view((0.62, -0.55, 1.30), 1.4, 2, 0.08), view((0.62, -0.55, 1.30), 1.30, 0, 0.08), 5.6)])
+
+
+# ------------------------------------------------------------------ best before vs use by (24 Dec 2026, make_story_bb.py)
+# A home kitchen counter; the packs carry the English words printed on real Indian packs, the signs carry no words, so
+# one render serves the English and the Hindi video. Facts: UK Food Standards Agency (GOV.UK). No brand, no logo.
+KIT_Y = 0.65                                                         # the back wall
+TOP = 0.90                                                           # the counter top
+
+
+def cue(en, hi, nth=1, default=0.5):
+    """The frame of this shot's English or Hindi cue word, whichever the voice holds."""
+    d = pathlib.Path(args.spec).parent
+    ws = json.loads((d / "words.json").read_text(encoding="utf-8"))
+    a, b = json.loads((d / "scenes.json").read_text(encoding="utf-8"))[args.shot]
+    for w in (en, hi):
+        hit = [x for x in ws if a - 0.01 <= x["start"] < b and x["text"].strip("।,.?!").lower().startswith(w.lower())]
+        if len(hit) >= nth:
+            return max(1, int((hit[nth - 1]["start"] - a) * FPS) + 1)
+    return int(N * default)
+
+
+def kitchen_set(fridge=True):
+    SC.render.film_transparent = False
+    ambient((0.85, 0.82, 0.78), 0.12)
+    box("FloorK", (6, 5, 0.1), (0, -0.6, -0.05), mat("KitFloor", (0.55, 0.50, 0.44), 0.6), None, 0)
+    box("WallK", (6, 0.1, 3.2), (0, KIT_Y + 0.05, 1.6), mat("KitWall", (0.62, 0.50, 0.36), 0.85), None, 0)
+    for k in range(6):                                               # tiled splash-back between counter and shelf
+        picture("Tile%d" % k, "tiles", 0.62, 0.62, (-1.55 + 0.62 * k, KIT_Y - 0.001, TOP + 0.31))
+    box("Top", (2.7, 0.66, 0.05), (-0.1, KIT_Y - 0.33, TOP - 0.025), mat("Granite", (0.06, 0.06, 0.07), 0.25), None, 0.01)
+    box("Cab", (2.66, 0.60, TOP - 0.05), (-0.1, KIT_Y - 0.33, (TOP - 0.05) / 2), mat("CabTeal", (0.10, 0.30, 0.33), 0.55), None, 0.01)
+    for k in range(5):
+        box("Seam%d" % k, (0.006, 0.005, TOP - 0.12), (-1.33 + 0.53 * k + 0.265, KIT_Y - 0.632, (TOP - 0.05) / 2),
+            mat("Seam", (0.04, 0.12, 0.13), 0.6), None, 0)
+        box("Knob%d" % k, (0.10, 0.02, 0.018), (-1.33 + 0.53 * k + 0.16, KIT_Y - 0.64, TOP - 0.14), mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0), None, 0.006)
+    box("Shelf", (1.1, 0.26, 0.03), (-0.75, KIT_Y - 0.13, 1.78), mat("ShelfWood", (0.40, 0.22, 0.10), 0.5), None, 0.006)
+    for k, c in enumerate(((0.80, 0.55, 0.15), (0.55, 0.12, 0.05), (0.85, 0.80, 0.70), (0.20, 0.45, 0.15))):
+        tube("Jar%d" % k, [(-1.15 + 0.26 * k, KIT_Y - 0.13, 1.80), (-1.15 + 0.26 * k, KIT_Y - 0.13, 1.98)], 0.06,
+             mat("JarFill%d" % k, c, 0.35, coat=0.8), None)
+    board("Cal", "cal_today", 0.17, 0.20, (0.02, KIT_Y - 0.02, TOP + 0.42), rim=(0.95, 0.94, 0.90), emit=0.08, thick=0.01)
+    fd = None
+    if fridge:
+        white = mat("FridgeW", (0.86, 0.87, 0.88), 0.28, coat=0.5)
+        box("Fridge", (0.72, 0.66, 1.27), (1.66, KIT_Y - 0.36, 0.635), white, None, 0.03)          # the fridge, below
+        for x in (-0.34, 0.34):                                      # the freezer: an open shell, so the door shows inside
+            box("FzSide", (0.04, 0.66, 0.60), (1.66 + x, KIT_Y - 0.36, 1.55), white, None, 0.01)
+        box("FzTop", (0.72, 0.66, 0.04), (1.66, KIT_Y - 0.36, 1.83), white, None, 0.02)
+        icy = mat("FreezerIn", (0.62, 0.76, 0.90), 0.5, emit=0.35)
+        box("FzBack", (0.64, 0.03, 0.56), (1.66, KIT_Y - 0.05, 1.55), icy, None, 0)
+        box("FzFloor", (0.64, 0.60, 0.02), (1.66, KIT_Y - 0.36, 1.28), icy, None, 0)
+        box("FzShelf", (0.64, 0.50, 0.012), (1.66, KIT_Y - 0.33, 1.56), mat("FzWire", (0.85, 0.90, 0.95), 0.3, 0.6), None, 0)
+        fd = empty("FzPiv", None, (1.30, KIT_Y - 0.70, 1.52))          # the freezer door, hinged on its left edge
+        box("FzDoor", (0.70, 0.04, 0.50), (0.36, 0, 0), white, fd, 0.02)
+        box("FzHandle", (0.03, 0.03, 0.30), (0.64, -0.04, 0), mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0), fd, 0.01)
+        box("FdDoor", (0.70, 0.04, 1.20), (1.66, KIT_Y - 0.71, 0.66), white, None, 0.02)
+        box("FdHandle", (0.03, 0.03, 0.40), (1.96, KIT_Y - 0.75, 1.0), mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0), None, 0.01)
+    light("Key", (-1.4, -2.2, 2.6), (0, 0.3, TOP), 70, 1.6, (1.0, 0.92, 0.80))
+    light("Fill", (1.6, -2.0, 1.8), (0, 0.3, TOP), 22, 1.4, (0.80, 0.88, 1.0))
+    light("Under", (0, 0.40, 1.70), (0, 0.40, TOP), 14, 1.2, (1.0, 0.90, 0.75))        # the light under the shelf
+    return fd
+
+
+def bisc_pack(loc, name="Bisc"):
+    r = empty(name, None, loc)
+    box(name + "B", (0.22, 0.06, 0.15), (0, 0, 0.075), mat("BiscWrap", (0.80, 0.42, 0.12), 0.45, coat=0.6), r, 0.008)
+    picture(name + "Art", "pk_bisc", 0.21, 0.137, (0, -0.0312, 0.075), parent=r)
+    picture(name + "Lbl", "lbl_bb", 0.10, 0.043, (0.045, -0.0318, 0.030), parent=r, emit=0.05)
+    return r
+
+
+def paneer_pack(loc, name="Pan"):
+    r = empty(name, None, loc)
+    box(name + "B", (0.17, 0.05, 0.13), (0, 0, 0.065), mat("PanWrap", (0.92, 0.94, 0.97), 0.35, coat=0.6), r, 0.008)
+    picture(name + "Art", "pk_paneer", 0.16, 0.12, (0, -0.0262, 0.068), parent=r)
+    picture(name + "Lbl", "lbl_ub", 0.10, 0.043, (0.025, -0.0268, 0.026), parent=r, emit=0.05)
+    return r
+
+
+def biscuit(loc, parent=None, name="Bis"):
+    r = empty(name, parent, loc)
+    tube(name + "D", [(0, -0.004, 0), (0, 0.004, 0)], 0.036, mat("BiscDough", (0.78, 0.52, 0.24), 0.75), r, res=24)
+    for k, (x, z) in enumerate(((-0.012, 0.012), (0.012, 0.012), (-0.012, -0.012), (0.012, -0.012))):
+        ball(name + "H%d" % k, (0.004, 0.002, 0.004), (x, -0.005, z), mat("BiscHole", (0.55, 0.32, 0.12), 0.8), r, seg=8)
+    return r
+
+
+def germs(base, f0, f1, n=40, spread=(0.07, 0.05), seed=5):
+    """Green dots that keep multiplying on a surface facing -y, from f0 to f1 (a picture of growth, not a count)."""
+    random.seed(seed)
+    m = mat("Germ", (0.10, 0.55, 0.12), 0.4, emit=0.3)
+    for k in range(n):
+        f = int(f0 + (f1 - f0) * math.log2(1 + k) / math.log2(n))   # doubling: each wave twice the last
+        g = ball("Germ%d" % k, 0.007 + 0.004 * random.random(), (base[0] + random.uniform(-spread[0], spread[0]), base[1],
+                 base[2] + random.uniform(-spread[1], spread[1])), m, None, seg=10)
+        pop_in(g, max(2, f), 6)
+
+
+def st_bb_hook(cam, tgt):
+    kitchen_set()
+    b, p = bisc_pack((-0.13, 0.28, TOP)), paneer_pack((0.11, 0.26, TOP))
+    ok, bad = cue("fine", "खा"), cue("ill", "बीमार")
+    yes = board("Yes", "yes", 0.09, 0.09, (-0.13, 0.22, TOP + 0.23), emit=0.6)
+    no = board("No", "nox", 0.09, 0.09, (0.11, 0.20, TOP + 0.21), emit=0.6)
+    pop_in(yes, ok, 8)
+    pop_in(no, bad, 8)
+    cuts(cam, tgt, [(1, view((-0.01, 0.30, TOP + 0.26), 0.85, 4, 0.18), view((-0.01, 0.30, TOP + 0.24), 0.72, 2, 0.18), 4)])
+
+
+def st_bb_best(cam, tgt):
+    kitchen_set()
+    bisc_pack((-0.10, 0.28, TOP))
+    q, safe = cue("quality", "क्वालिटी"), cue("safe", "सुरक्षित")
+    bi = biscuit((-0.10, 0.27, TOP + 0.10))
+    move(bi, [(1, (-0.10, 0.27, TOP + 0.08)), (q - 2, (-0.10, 0.27, TOP + 0.08)), (q + 14, (0.08, 0.16, TOP + 0.22))])
+    move(bi, [(1, (0, 0, 0)), (q + 14, (0, 0, 0.35)), (N + 2, (0.10, 0, 0.55))], "rotation_euler")
+    yes = board("Yes", "yes", 0.10, 0.10, (0.20, 0.14, TOP + 0.33), emit=0.6)
+    pop_in(yes, safe, 8)
+    cuts(cam, tgt, [(1, view((-0.055, 0.24, TOP + 0.03), 0.12, 0, 0.15), view((-0.055, 0.24, TOP + 0.03), 0.10, 0, 0.15), 4),
+                    (q - 3, view((0.02, 0.22, TOP + 0.20), 0.42, 4, 0.15), view((0.04, 0.20, TOP + 0.22), 0.36, 2, 0.15), 4)])
+
+
+def st_bb_check(cam, tgt):
+    kitchen_set()
+    r = empty("Bread", None, (-0.05, 0.28, TOP))
+    box("Loaf", (0.30, 0.14, 0.12), (0, 0, 0.065), mat("Crust", (0.50, 0.26, 0.08), 0.7), r, 0.05)
+    box("LoafTop", (0.29, 0.13, 0.03), (0, 0, 0.12), mat("CrustTop", (0.48, 0.25, 0.08), 0.6), r, 0.03)
+    mould, sm = cue("mould", "फफूँद"), cue("smell", "सूँघो")
+    random.seed(11)
+    for k in range(16):                                              # mould spots spread over the crust
+        s = ball("Mould%d" % k, (0.014 + 0.012 * random.random(), 0.006, 0.012 + 0.010 * random.random()),
+                 (-0.05 + random.uniform(-0.12, 0.12), 0.28 - 0.071, TOP + 0.04 + random.uniform(0, 0.08)),
+                 mat("Mould", (0.32, 0.42, 0.30), 0.9, fabric=0.6), None, seg=12)
+        pop_in(s, max(2, mould - 14 + 2 * k), 6)
+    se = board("Senses", "senses", 0.36, 0.17, (-0.05, 0.20, TOP + 0.36), emit=0.4)
+    pop_in(se, sm - 2, 8)
+    cuts(cam, tgt, [(1, view((-0.05, 0.25, TOP + 0.14), 0.62, -4, 0.25), view((-0.05, 0.25, TOP + 0.14), 0.55, -2, 0.25), 4),
+                    (sm - 4, view((-0.05, 0.25, TOP + 0.24), 0.80, 3, 0.20), view((-0.05, 0.25, TOP + 0.24), 0.72, 1, 0.20), 4)])
+
+
+def st_bb_use(cam, tgt):
+    kitchen_set()
+    paneer_pack((0.05, 0.28, TOP))
+    s, ill = cue("safety", "सुरक्षा"), cue("ill", "बीमार")
+    germs((0.05, 0.28 - 0.028, TOP + 0.075), s, ill + 10, 42)
+    no = board("No", "nox", 0.10, 0.10, (0.05, 0.22, TOP + 0.24), emit=0.6)
+    pop_in(no, ill, 8)
+    cuts(cam, tgt, [(1, view((0.075, 0.25, TOP + 0.026), 0.12, 0, 0.15), view((0.075, 0.25, TOP + 0.026), 0.10, 0, 0.15), 4),
+                    (s - 3, view((0.05, 0.25, TOP + 0.12), 0.34, -4, 0.2), view((0.05, 0.25, TOP + 0.12), 0.30, -2, 0.2), 4)])
+
+
+def st_bb_freeze(cam, tgt):
+    fd = kitchen_set()
+    p = paneer_pack((1.12, 0.28, TOP))
+    fz, out, day = cue("freeze", "फ्रीज़र"), cue("thaws", "निकालने"), cue("day", "दिन")
+    inside = (1.60, KIT_Y - 0.40, 1.29)
+    move(fd, [(1, (0, 0, 0)), (max(2, fz - 10), (0, 0, 0)), (fz + 2, (0, 0, -1.9)), (fz + 22, (0, 0, -1.9)), (fz + 32, (0, 0, 0)),
+              (out - 10, (0, 0, 0)), (out, (0, 0, -1.9))], "rotation_euler")
+    move(p, [(1, (1.12, 0.28, TOP)), (fz + 2, (1.12, 0.28, TOP)), (fz + 18, inside), (out, inside), (out + 16, (1.12, 0.20, TOP))])
+    cold = board("Cold", "cold", 0.15, 0.15, (1.18, KIT_Y - 0.10, 1.62), emit=0.6)
+    pop_in(cold, fz + 6, 8)
+    gone_at(cold, out)
+    d1 = board("Day1", "day1", 0.14, 0.14, (1.12, 0.12, TOP + 0.30), emit=0.6)
+    pop_in(d1, day - 2, 8)
+    cuts(cam, tgt, [(1, view((1.32, 0.20, 1.35), 1.70, 22, 0.12), view((1.34, 0.20, 1.35), 1.55, 17, 0.12), 5.6),
+                    (out + 4, view((1.12, 0.20, TOP + 0.18), 0.60, 4, 0.2), view((1.12, 0.20, TOP + 0.18), 0.52, 2, 0.2), 4)])
+
+
+def st_bb_rule(cam, tgt):
+    kitchen_set()
+    bisc_pack((-0.13, 0.28, TOP))
+    paneer_pack((0.11, 0.26, TOP))
+    q, s, send = cue("quality", "क्वालिटी"), cue("safety", "सुरक्षा"), cue("send", "भेजो")
+    se = board("Senses", "senses", 0.17, 0.08, (-0.13, 0.22, TOP + 0.22), emit=0.4)
+    no = board("No", "nox", 0.08, 0.08, (0.11, 0.20, TOP + 0.21), emit=0.6)
+    pop_in(se, q - 2, 8)
+    pop_in(no, s - 2, 8)
+    cuts(cam, tgt, [(1, view((-0.01, 0.30, TOP + 0.22), 0.82, 3, 0.18), view((-0.01, 0.30, TOP + 0.22), 0.74, 0, 0.18), 4),
+                    (send - 3, view((0.1, 0.27, TOP + 0.45), 1.6, -4, 0.15), view((0.1, 0.27, TOP + 0.45), 1.45, -2, 0.15), 5.6)])

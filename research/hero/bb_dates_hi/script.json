@@ -1,0 +1,92 @@
+{
+  "made": "2026-12-24",
+  "title_options": [
+    "Expiry Nikal Gayi? Ek Tareekh Bimaar Kar Sakti Hai 😨"
+  ],
+  "share": {
+    "myth": "Any date on a food pack means the food turns unsafe that day, so both kinds of date mean the same.",
+    "truth": "Use-by dates are about safety and eating food after them could make you ill; best before dates are about quality and the food is usually safe after them (UK Food Standards Agency).",
+    "line": "Best Before मतलब क्वालिटी। Use By मतलब सुरक्षा।"
+  },
+  "reach": {
+    "stake": "Your own kitchen today: one pack past its date is fine, the other could make your family ill",
+    "case": "both packs on the viewer's own counter, already past their dates, with today's calendar (24 DEC) on the wall",
+    "case_at_s": 0.0,
+    "title": "Expiry Nikal Gayi? Ek Tareekh Bimaar Kar Sakti Hai 😨",
+    "steps": [],
+    "known_gap": "no news case: the dated moment is the viewer's own kitchen today, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Use-by dates relate to the safety of food, best before dates relate to quality.",
+    "Eating food after the use-by date could make you ill. Use-by goes on foods that go off quickly (meat products, ready salads).",
+    "After the best before date the food is usually safe to eat but may not be of the same quality; use sight, taste or smell",
+    "Food frozen on or before the use-by date can be eaten later; once defrosted, use it within 24 hours."
+  ],
+  "sources": "GOV.UK / UK Food Standards Agency, Understanding food labelling: Best before and use-by dates (gov.uk/understanding-food-labelling/best-before-and-use-by-dates), read 24 Dec 2026",
+  "description": "Best Before मतलब क्वालिटी। Use By मतलब सुरक्षा।\n\n• Best Before: क्वालिटी की तारीख। इसके बाद खाना अक्सर सुरक्षित, बस स्वाद कम। देखो, सूँघो, चखो।\n• Use By: सुरक्षा की तारीख। इसके बाद खाया तो बीमार पड़ सकते हो।\n• Use By से पहले फ्रीज़ किया? निकालने के बाद 24 घंटे में खाओ।\nपैकेट पर लिखे रखने के निर्देश भी मानो।\n\nSource: UK Food Standards Agency (GOV.UK), Best before and use-by dates\n\n#shorts #hindi #food #kitchen",
+  "tags": [
+    "best before",
+    "use by",
+    "expiry date",
+    "एक्सपायरी",
+    "खाना",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "दोनों पैकेट की तारीख निकल चुकी है। एक खा सकते हो। दूसरा बीमार कर सकता है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "दोनों पैकेट की तारीख निकल चुकी है। एक खा सकते हो। दूसरा बीमार कर सकता है।"
+        }
+      ]
+    },
+    {
+      "narration": "बिस्किट पर लिखा है Best Before। ये क्वालिटी की तारीख है। इसके बाद खाना अक्सर सुरक्षित होता है, बस उतना कुरकुरा नहीं।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "बिस्किट पर लिखा है Best Before। ये क्वालिटी की तारीख है। इसके बाद खाना अक्सर सुरक्षित होता है, बस उतना कुरकुरा नहीं।"
+        }
+      ]
+    },
+    {
+      "narration": "तो जाँच लो। ब्रेड पर फफूँद देखो, सूँघो, थोड़ा चखो।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "तो जाँच लो। ब्रेड पर फफूँद देखो, सूँघो, थोड़ा चखो।"
+        }
+      ]
+    },
+    {
+      "narration": "पनीर पर लिखा है Use By। ये सुरक्षा की तारीख है। इसके बाद खाया, तो बीमार पड़ सकते हो।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "पनीर पर लिखा है Use By। ये सुरक्षा की तारीख है। इसके बाद खाया, तो बीमार पड़ सकते हो।"
+        }
+      ]
+    },
+    {
+      "narration": "तारीख से पहले फ्रीज़र में रख दो, तो चल जाएगा। निकालने के बाद, एक दिन में खा लो।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "तारीख से पहले फ्रीज़र में रख दो, तो चल जाएगा। निकालने के बाद, एक दिन में खा लो।"
+        }
+      ]
+    },
+    {
+      "narration": "Best Before मतलब क्वालिटी। Use By मतलब सुरक्षा। ये बात घर का सामान लाने वाले को भेजो।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Best Before मतलब क्वालिटी। Use By मतलब सुरक्षा। ये बात घर का सामान लाने वाले को भेजो।"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "made": "2026-12-24",
+  "title_options": [
+    "Best Before vs Use By: One Can Make You Ill 😨"
+  ],
+  "share": {
+    "myth": "Any date on a food pack means the food turns unsafe that day, so both kinds of date mean the same.",
+    "truth": "Use-by dates are about safety and eating food after them could make you ill; best before dates are about quality and the food is usually safe after them (UK Food Standards Agency).",
+    "line": "Best before is about quality. Use by is about safety."
+  },
+  "reach": {
+    "stake": "Your own kitchen today: one pack past its date is fine, the other could make your family ill",
+    "case": "both packs on the viewer's own counter, already past their dates, with today's calendar (24 DEC) on the wall",
+    "case_at_s": 0.0,
+    "title": "Best Before vs Use By: One Can Make You Ill 😨",
+    "steps": [],
+    "known_gap": "no news case: the dated moment is the viewer's own kitchen today, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Use-by dates relate to the safety of food, best before dates relate to quality.",
+    "Eating food after the use-by date could make you ill. Use-by goes on foods that go off quickly (meat products, ready salads).",
+    "After the best before date the food is usually safe to eat but may not be of the same quality; use sight, taste or smell",
+    "Food frozen on or before the use-by date can be eaten later; once defrosted, use it within 24 hours."
+  ],
+  "sources": "GOV.UK / UK Food Standards Agency, Understanding food labelling: Best before and use-by dates (gov.uk/understanding-food-labelling/best-before-and-use-by-dates), read 24 Dec 2026",
+  "description": "Best before is about quality. Use by is about safety.\n\n• Best before: a quality date. After it food is usually safe, just not as good. Look, smell, taste.\n• Use by: a safety date. Eating food after it could make you ill.\n• Frozen on or before the use-by date? Once defrosted, use it within 24 hours.\nAlways follow the storage instructions on the pack.\n\nSource: UK Food Standards Agency (GOV.UK), Best before and use-by dates\n\n#shorts #food #kitchen #science",
+  "tags": [
+    "best before",
+    "use by",
+    "expiry date",
+    "food safety",
+    "kitchen",
+    "shorts",
+    "science"
+  ],
+  "scenes": [
+    {
+      "narration": "Both packs are past their date. One is fine to eat. The other could make you ill.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Both packs are past their date. One is fine to eat. The other could make you ill."
+        }
+      ]
+    },
+    {
+      "narration": "The biscuits say best before. That date is about quality. After it, food is usually safe, just not as crisp.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "The biscuits say best before. That date is about quality. After it, food is usually safe, just not as crisp."
+        }
+      ]
+    },
+    {
+      "narration": "So check it. Look for mould on bread, smell it, taste a little.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "So check it. Look for mould on bread, smell it, taste a little."
+        }
+      ]
+    },
+    {
+      "narration": "The paneer says use by. That date is about safety. Eat it after that date and it could make you ill.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "The paneer says use by. That date is about safety. Eat it after that date and it could make you ill."
+        }
+      ]
+    },
+    {
+      "narration": "Freeze it before that date and it keeps. Once it thaws, eat it within a day.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Freeze it before that date and it keeps. Once it thaws, eat it within a day."
+        }
+      ]
+    },
+    {
+      "narration": "Best before is about quality. Use by is about safety. Send this to whoever shops for your home.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Best before is about quality. Use by is about safety. Send this to whoever shops for your home."
+        }
+      ]
+    }
+  ]
+}

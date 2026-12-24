@@ -24,7 +24,8 @@ words = json.loads((d / "words.json").read_text(encoding="utf-8")) if (d / "word
 fails, notes = [], []
 
 # speed bands (owner: "not telling very fast"); Hindi carries more syllables per word, so fewer words a minute
-BAND = (160, 195) if hindi else (170, 200)
+# 24 Dec 2026: measured hits speak 239-252 words a minute with no pauses (cats 1.8 crore, pipe 9 lakh); ours 154-188.
+BAND = (195, 245) if hindi else (205, 255)
 
 
 HI_NUM = {"एक": "1", "दो": "2", "तीन": "3", "चार": "4", "पांच": "5", "पाँच": "5", "छह": "6", "छः": "6", "सात": "7",
@@ -126,12 +127,16 @@ if stage == "script":
             print("  -", r_)
     if not long_film:
         n_words = sum(len(sc["narration"].split()) for sc in script["scenes"])
-        secs = words[-1]["end"] if words else n_words / (3.0 if hindi else 3.6)
+        secs = words[-1]["end"] if words else n_words / (3.7 if hindi else 3.9)   # 24 Dec: the faster band
         # 30 Nov council (ChatGPT + Gemini, research/council/2026-11-30.md): 22-28 s main and Hindi, 18-25 s Why It
         # Works; the biggest drop is at ~13-15% of runtime and Hindi ran 38-40 s at 34-42% watched
         cap = 25 if name.startswith("wiw_") else 28
         # 17 Dec 2026: a declared test of a longer Short (owner, 16 Dec) states its own cap and why, in script.json
         lt = script.get("length_test") or {}
+        if script.get("reach", {}).get("stake"):
+            # 24 Dec 2026: a Short with a real stake (home, money, health, safety) may run to 45 s; the hits on such topics
+            # run 38-90 s, and the 23-28 s Hindi experiment FAILED (growth check). Story Shorts use length_test above 45.
+            cap = 45
         if lt.get("cap_s") and lt.get("why"):
             cap = float(lt["cap_s"])
             notes.append(f"length test: cap {cap:.0f} s ({lt['why']})")

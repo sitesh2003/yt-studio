@@ -1,0 +1,79 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_bb_hook",
+      "overlay": "label",
+      "label": [
+        "TWO DATES",
+        "only one is about safety"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 3.28,
+      "source": "UK Food Standards Agency (GOV.UK), Best before and use-by dates"
+    },
+    {
+      "kind": "st_bb_best",
+      "overlay": "label",
+      "label": [
+        "BEST BEFORE",
+        "quality, not safety"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.206,
+      "source": "UK Food Standards Agency (GOV.UK), Best before and use-by dates"
+    },
+    {
+      "kind": "st_bb_check",
+      "overlay": "label",
+      "label": [
+        "CHECK IT",
+        "look, smell, taste"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 2.837,
+      "source": "UK Food Standards Agency (GOV.UK), Best before and use-by dates"
+    },
+    {
+      "kind": "st_bb_use",
+      "overlay": "label",
+      "label": [
+        "USE BY",
+        "safety date"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 4.52,
+      "source": "UK Food Standards Agency (GOV.UK), Best before and use-by dates"
+    },
+    {
+      "kind": "st_bb_freeze",
+      "overlay": "label",
+      "label": [
+        "FREEZE IT IN TIME",
+        "then eat within 24 h"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 3.857,
+      "source": "UK Food Standards Agency (GOV.UK), Best before and use-by dates"
+    },
+    {
+      "kind": "st_bb_rule",
+      "overlay": "label",
+      "label": [
+        "BEST BEFORE: CHECK",
+        "USE BY: NEVER AFTER"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 5.931,
+      "source": "UK Food Standards Agency (GOV.UK), Best before and use-by dates"
+    }
+  ]
+}
