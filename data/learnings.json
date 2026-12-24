@@ -1,18 +1,23 @@
 {
-  "summary": "1. Prioritize high-relatability topics anchored in dinosaurs (T. rex/Apatosaurus) or everyday driving/body physics over abstract astronomy or niche biology. 2. Front-load immediate numerical contrasts or vivid scale comparisons in sentence one (e.g., comparing a dinosaur's weight/bite to everyday cars or resting energy to 40 kg of ATP). 3. Keep video runtime short and punchy so average view duration sits between 15-21 seconds, avoiding 30+ second multi-sentence setups. 4. Structure titles as direct questions or punchy statements with a single relevant emoji at the end to match top performers. 5. Avoid ultra-short flat declarative hooks like 'Your blood is never blue' or vague teasers like 'Most James Webb images hold secrets' which cause 55-75% swipe-away rates in the first seconds.",
+  "summary": [
+    "Start every video with a direct, counter-intuitive statement that dismantles common knowledge within the first seven words.",
+    "Keep titles punchy and curiosity-driven by highlighting misconceptions rather than broad topic descriptions.",
+    "Focus topics heavily on high-interest creature mechanics (dinosaurs, dogs, geckos) and everyday physical phenomena.",
+    "Maintain concise pacing to keep audience retention high and prevent viewers from swiping away early.",
+    "Avoid generic introductions and multi-topic compilations that confuse the initial Shorts feed test audience."
+  ],
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
     "The real T. rex probably couldn't run. Not even a jog.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "Your dog doesn't scoop water. It yanks a column up and bites it.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "One injury, two pain signals."
   ],
   "avoid": [
-    "Your blood is never blue.",
-    "One tiny nucleus holds two metres of DNA.",
-    "Most James Webb images hold secrets.",
-    "Your frozen pond is secretly keeping fish alive.",
-    "That fresh farm salmon you bought is actually completely gray under its skin."
+    "Starting hooks with vague questions like 'Did you know' or 'Have you ever wondered'.",
+    "Using compilation videos or mixing multiple distinct topics into a single short.",
+    "Overcomplicating titles with overly scientific jargon that lowers click-through appeal.",
+    "Writing long, winding introductory sentences that delay the core surprise."
   ],
-  "next_experiment": "A/B test the first sentence format on the same topic (e.g., T. rex speed): Test a flat statement ('A T. rex couldn't run fast') vs. a concrete everyday scale comparison ('A T. rex couldn't outrun a standard bicycle'). Track stayed_pct over the first 1,000 views to confirm if immediate human-scale comparisons reduce early swiping."
+  "next_experiment": "A/B test two videos on the same dinosaur topic: one starting with a shocking direct statement about speed ('A T. rex was slower than a toddler') versus one starting with a question ('Could you outrun a T. rex?'), measuring differences in stayed_pct."
 }

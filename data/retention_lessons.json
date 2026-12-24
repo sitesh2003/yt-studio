@@ -1,23 +1,24 @@
 {
   "lessons": [
-    "Prioritize immediate contrast or counter-intuitive facts in the first 10% (e.g., 'Greenland shark' or 'Tuna vs. Cod' hooks) to drive rewatches > 1.0.",
-    "Eliminate long, multi-sentence setups in the hook; videos with high drop-offs at ~0.10s often feature dense, explanatory intros rather than direct, punchy statements.",
-    "Avoid meta-commentary or filler pauses like 'Pause and guess' as these correlate with immediate viewer attrition across multiple topics.",
-    "Ensure technical explanations are concise; long sentences describing mechanisms (like the woodpecker skull or straw mechanics) consistently trigger the largest audience exits.",
-    "Maintain high pacing in the transition to the 50% mark; videos that sustain higher retention at 50% focus on active descriptions rather than abstract reasoning."
+    "Start immediately with a mind-bending fact, myth-debunking claim, or extreme stat rather than a setup scenario (e.g., 'This shark is older than the United States' held 1.85x viewers at 10% vs 0.21 vs_similar_start for setup scenarios like 'You just smashed your elbow').",
+    "Never repeat the hook or title as the first sentence after the hook; exact repetitions or rephrasings (e.g., in Potato Sprouting and Garlic videos) caused instant drops of over 31-34% of viewers at ~10% into the video.",
+    "Avoid interactive delays like 'Pause and guess...' or artificial countdowns, which consistently triggered sharp drops in viewer retention (e.g., a 15.2% drop in the aluminum foil video).",
+    "Avoid launching into heavy technical jargon or background history immediately after the hook (e.g., 'ATP synthase... inner membrane of your mitochondria' lost 35.3% at 14%), but rather build up to technical details gradually.",
+    "Cut filler transition phrases that provide zero new information (e.g., 'They look like similar fruits' lost 30% at 13%, and 'They are not just there to look cool' lost 31.5% at 11%)."
   ],
   "worst_moment_types": [
-    "Meta-instructions or audience interaction requests (e.g., 'Pause and guess', 'Wait, doesn't all glass...').",
-    "Over-explained scientific mechanisms that use multiple dense sentences before providing a clear result.",
-    "Redundant narration that repeats a concept already established in the hook.",
-    "Transition points where the script switches from the primary hook to a complex, descriptive setup."
+    "Interactive pauses and countdown calls ('Pause and guess...', 'three, two, one')",
+    "Literal repetition of the video title or hook question right after the opening",
+    "Vague filler statements and non-answers ('They are not just there to look cool')",
+    "Early technical jargon dumps before context is established",
+    "Meta-commentary about scientific debate or research methodology ('Scientists have argued for over 60 years...')"
   ],
   "best_hook_types": [
-    "Direct challenges to common intuition (e.g., 'Your blood is never blue', 'Popcorn doesn't just explode').",
-    "High-stakes comparisons (e.g., 'Tuna vs. Cod', 'T. rex speed vs. cars').",
-    "Extreme, curiosity-piquing scenarios (e.g., 'This shark is older than the United States').",
-    "Fact-based startling reveals (e.g., 'Fresh pineapple is literally eating you back')."
+    "Shocking human-scale or time-scale comparisons ('older than the United States', 'use 40kg of this molecule every day')",
+    "Direct myth-busting of common misconceptions ('Old window glass isn't slowly flowing', 'Pluto seemed like our solar system's edge...')",
+    "Striking physical visual contrasts ('Tuna meat is red meat while cod is pure white')",
+    "Immediate counter-intuitive statements of fact ('This shark can live for centuries', 'A hotter pan makes water drops last longer')"
   ],
-  "studied": "2026-12-23",
-  "videos": 48
+  "studied": "2026-12-24",
+  "videos": 50
 }
