@@ -1,16 +1,17 @@
 {
-  "summary": "1. High-stayed videos (>54% stayed_pct) open immediately with a concrete, physical unit of comparison (e.g., family cars, 40kg of ATP, braking distance multipliers) in under 10 words. 2. Low-stayed videos (<42% stayed_pct) waste the first 3 seconds setting up a scenario or backstory (e.g., 'Your car swerves off...', 'Pluto seemed like...', 'Fossilized bones can last...'). 3. High-performing topics combine prehistoric creatures or real-world driving/physics with direct human comparisons, while micro-cellular biology without everyday visual anchors consistently tanks stay-rate. 4. Top-performing titles frame the video as a direct question or action-oriented paradox ('Could A T. rex Outrun Your Car?') featuring relevant emojis. 5. Ideal video duration is locked between 15 and 20 seconds; extending videos beyond 30 seconds causes stayed_pct to collapse as low as 24-44%.",
+  "summary": "1. Replace abstract science news with visceral physics or paleontology comparisons matching modern objects to massive scales (e.g., cars vs. T. rex, stopping distances). 2. Never repeat the title verbatim in the hook; high-retention hooks immediately drop a specific, counter-intuitive metric or mechanical contradiction in under 12 words. 3. Eliminate all slow scene-setting, hypothetical narrative windups, and vague mystery setups ('secrets', 'evidence', 'swerves toward') in the opening two seconds. 4. Keep total video duration strictly between 15 and 20 seconds, as Shorts exceeding 30 seconds suffered a sub-35% stayed rate on this channel. 5. Structure titles as direct mechanical questions ('Could X do Y?') or quantified everyday rules rather than journalistic third-person reports.",
   "winning_hooks": [
-    "Direct numerical comparison: 'How many family cars would it take to balance one Apatosaurus?' (60.5% stayed)",
-    "Everyday paradox: 'A car that folds up in a crash keeps you safer than one that doesn't.' (59.5% stayed)",
-    "Extreme body metric: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.' (58.8% stayed)",
-    "Second-person roleplay grounding: 'You're a baby tyrannosaur, no bigger than a small dog.' (53.1% stayed)"
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Narrative scene-setting intros that delay the premise: 'Your car swerves off the highway right toward a steel guardrail.' (30.6% stayed)",
-    "Broad textbook statements lacking visual metrics: 'One tiny nucleus holds two metres of DNA.' (26.5% stayed)",
-    "Vague news-style preamble: 'Pluto seemed like our solar system's edge, yet astronomers are investigating...' (44.2% stayed, low view scaling)",
-    "Durations over 30 seconds for single-fact physics questions."
+    "Vague narrative throat-clearing ('Most James Webb images hold secrets.', 'Pluto seemed like our solar system's edge...')",
+    "Tautological hooks that merely duplicate the title word-for-word ('One tiny nucleus holds two metres of DNA.')",
+    "Overly broad trivia that lacks immediate scale or tension ('Your blood is never blue.')",
+    "Durations over 30 seconds that dilute pacing and tank completion below 50%"
   ],
-  "next_experiment": "Test an 18-second video pairing Dinosaur vs. Modern Object using the highest-performing hook formula: A/B test Title 'Could A T. rex Crush A Car?' with Hook A: 'A T. rex bite pressed down with the weight of three family cars.' vs Hook B: 'If a T. rex stepped on your car, here is what would happen.'"
+  "next_experiment": "A/B test a question title with a concrete physical anchor ('Could a T. rex Crush an SUV?') against an assertive counter-intuitive statement title ('Why a T. rex Jaw Beats a Hydraulic Press') on an identical 16-second dinosaur script."
 }

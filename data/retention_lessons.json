@@ -1,22 +1,23 @@
 {
   "lessons": [
-    "Never repeat the title or re-ask the premise verbatim in the opening seconds; re-stating the hook caused huge viewer drop-offs (up to 34% lost on Garlic and 32.7% on Ponds).",
-    "Eliminate 'pause and guess' gimmicks and countdowns; stopping the pacing for viewer interaction consistently triggered drops (e.g., 15.2% lost on Foil and 8.3% on Maple Syrup).",
-    "Hook viewers with mind-bending extreme stats or myth-busting claims; videos stating shocking facts upfront (e.g., Greenland Shark older than the US, 40 kg of ATP used daily) held over 140%-185% retention at 10%.",
-    "Cut filler setup lines that restate the obvious; passive transition phrases like 'They look like similar fruits' immediately lost 30% of viewers.",
-    "Deliver the core mechanism immediately instead of giving dry, chemical background definitions at the start."
+    "Open with a startling factual comparison or direct myth-bust rather than an open question; videos with comparative hooks ('shark older than the US', 'use 40kg of ATP') averaged >1.40 retention at 10%, whereas question hooks ('Why do potatoes sprout...', 'Why highway guardrails...') consistently ranked below 0.30 vs similar starts.",
+    "Never use interactive pauses or countdowns ('Pause and guess...', 'three, two, one'); these prompts consistently triggered peak mid-video drop-offs (e.g. losing 15.2% on Foil at 37% and 8.3% on Maple Syrup at 52%).",
+    "Avoid academic methodology and research setup lines right after the hook; citing studies and equipment ('volunteers wore nylon sleeves', 'scientists filmed with high-speed cameras', 'scientists rebuilt jaw muscles') drove major viewer losses between 10% and 35% into the video.",
+    "Cut conversational filler and slow background exposition; lines like 'They look like similar fruits' (30.0% drop) and sap water explanations (33.3% drop) produced the steepest early cliffs.",
+    "Drop technical jargon dumps before payoff; introducing terms like 'intracellular gas spaces' (Fruit) and 'ATP synthase in the inner membrane' (Turbines, -35.3% drop) caused heavy audience attrition."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the title question or hook premise",
-    "Artificial pauses, 'pause and guess' prompts, or interactive countdowns",
-    "Dry background exposition and passive setup/filler lines",
-    "Generic rhetorical questions that delay the explanation"
+    "Interactive guessing prompts and countdowns ('Pause and guess...', 'three, two, one')",
+    "Scientific methodology or setup explanations ('Scientists filmed three kinds of...', 'In one study, volunteers wore...')",
+    "Heavy technical jargon dumps before context is established ('intracellular gas spaces', 'ATP synthase folded inner membrane')",
+    "Slow narrative filler lines that delay the answer ('They look like similar fruits', 'Scientists have argued for 60 years')",
+    "Repeated concepts or verbatim lines within the same short"
   ],
   "best_hook_types": [
-    "Surprising comparisons or extreme historical/scale facts ('older than the US')",
-    "Direct, aggressive myth-busting statements ('Old window glass isn't slowly flowing')",
-    "Mind-bending stats directly related to the viewer's body ('40 kg of this molecule every day')",
-    "Counter-intuitive practical hazard facts ('Rain doubles your braking distance')"
+    "Extreme comparative scale or vivid numbers ('This shark is older than the United States', 'You use 40 kg of ATP every day')",
+    "Direct, confident myth-busting statements ('Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you from a T. rex')",
+    "High-contrast physical juxtapositions ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')",
+    "Counterintuitive counter-rules ('On a wet road, your car can need at least twice as far to stop')"
   ],
   "studied": "2026-12-24",
   "videos": 50
