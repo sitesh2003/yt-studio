@@ -1,23 +1,21 @@
 {
   "lessons": [
-    "Lead immediately with a concrete, highly visual physical stat or mechanical shock (e.g., 'Magnet in copper pipe' achieved 1.16 retention at 10% and 'T. rex arms' achieved 1.11 at 10%).",
-    "Avoid academic metadata, paper dates, or research methodology early in the script (e.g., citing '1997 computer model' caused a 36.0% drop at 12% in the Apatosaurus tail video; 6-hour nylon sleeve research lost 31.0% at 10% in Mosquitoes).",
-    "Cut heavy biological/technical jargon mid-video (e.g., introducing 'histone proteins' and 'base pairs' caused a 37.2% drop at 14% in the DNA video; 'van der Waals force' lost 32.8% at 8% in Gecko).",
-    "Frame complex internal science using active mechanical analogies (e.g., cellular turbines spinning 100x/sec held 0.74 vs similar at the end; magnet eddy currents held 0.73 vs similar at the end).",
-    "Ensure hook lines are concise single-statement setups rather than long run-on text blocks (videos with wall-of-text hooks like Woodpecker and Gecko dropped 32-40% of total audience in the first 10%)."
+    "Start with high-retention phrasing (e.g., specific anomalies or counterintuitive claims like copper tube magnetism or Gecko grip) to consistently exceed 1.1 at the 10% mark.",
+    "Avoid dense physical breakdowns early; hooks or drops occurring around 9-14% show severe friction when heavy scientific definitions or multi-clause descriptions are introduced too fast.",
+    "Eliminate slow explanations and redundant structural summaries—mid-video drop-offs spike when scripts re-explain previously stated premises rather than advancing new evidence.",
+    "Prioritize short, visceral mechanics (like the physics of a single striking event or sudden scale comparisons) which heavily correlate with top-tier ending retentions above 0.30.",
+    "Do not rely on countdowns or abstract pacing devices; top-performing retention is driven strictly by rapid, empirical cause-and-effect reveals.",
+    "Keep initial conceptual leaps under a strict word count threshold; hooks with cumbersome introductory setups experience immediate audience loss within the first 10% of playback."
   ],
   "worst_moment_types": [
-    "Dense terminology dumps (e.g., base pairs, histone proteins, van der Waals force, amorphous solids).",
-    "Diving into research study methods or historical publication dates instead of the core fact.",
-    "Wall-of-text hooks that overexplain the premise before showing the visual payoff.",
-    "Abrupt early transitions (between 8% and 18%) moving from hook to background context."
+    "Dense anatomical or physical explanations packed into a single continuous sentence",
+    "Redundant reiterations of the main premise just after the hook",
+    "Slow narrative pauses where the pacing drops before the core proof is delivered"
   ],
   "best_hook_types": [
-    "Concrete physical counter-intuitive metrics (e.g., magnet taking 23 seconds to fall down a pipe).",
-    "Action-driven physical feats (e.g., a shrimp striking twice per punch with 1500N force).",
-    "Human body mechanical analogies (e.g., real turbines spinning inside your cells).",
-    "Second-person roleplay/hypothetical scenarios (e.g., 'You are a baby T. rex, how do you survive?')."
+    "Direct counterintuitive statements challenging common assumptions (e.g., 'copper tube slows magnets', 'straws don't pull water')",
+    "Astonishing scale contrasts and physical extremes (e.g., high-speed mechanical impacts, microscopic hairs acting as massive adhesive forces)"
   ],
-  "studied": "2026-12-23",
+  "studied": "2026-12-24",
   "videos": 22
 }
