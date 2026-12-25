@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "State surprising, myth-debunking facts or shocking numbers directly in the hook (e.g., 'older than the United States', '40 kg of ATP', 'glass isn't slowly flowing') to drive early rewatches and high retention above 1.3 at 10%.",
-    "Avoid artificial delays like explicit pauses, 'pause and guess', or countdowns, as seen in videos like 400 Degree Foil and Maple Syrup where drop-offs spike around prompt lines.",
-    "Do not repeat generic setup statements immediately after the hook (e.g., 'They look like similar fruits' or 'They are not just there to look cool'), which consistently trigger drops over 25-30% at the start.",
-    "Deliver the core scientific mechanism quickly rather than spending time on long background context or slow setup lines before explaining the cause.",
-    "Avoid ending with rhetorical questions or trailing off (e.g., 'Ever thought why...'), as seen in Cold Water vs Spicy Food where drop-off hits 11.7% near the final seconds."
+    "Never repeat the video title or hook line verbatim right after the start, as exact repetition causes immediate viewer drops of 25% to 34%.",
+    "Avoid forced pauses, interactive cues, or countdowns (e.g., 'Pause and guess... three, two, one'), which lead to noticeable drop-offs.",
+    "Cut filler transition lines that convey no new information (e.g., 'They are not just there to look cool' or 'They look like similar fruits').",
+    "Lead with extreme, surprising statistics, personal framing, or direct myth-busting to push initial retention above 1.20 and maintain benchmark performance.",
+    "Use visual comparisons and clear physical consequences rather than dense anatomical definitions to sustain high late-video retention."
   ],
   "worst_moment_types": [
-    "Artificial pauses, countdowns, and 'pause and guess' viewer interaction prompts",
-    "Generic filler or slow background setup lines immediately following the hook",
-    "Verbatim repetition of the hook question without adding new information",
-    "Rhetorical outtro questions that stall the conclusion"
+    "Verbatim repetition of the title or hook line right at the start of the video",
+    "Filler phrases and vague setup sentences that add no new facts",
+    "Explicit interactive pauses and call-to-action countdowns (e.g., 'Pause and guess')",
+    "Repeated explanatory lines delivered back-to-back"
   ],
   "best_hook_types": [
-    "Direct myth-busting and counter-intuitive statements refuting common knowledge",
-    "Surprising scale or numerical stat anchors (e.g., extreme age, weight, or daily molecular usage)",
-    "Contrasting two familiar objects/concepts that seem identical or completely opposite"
+    "Shocking human-scale or numeric facts linked directly to the viewer (e.g., 'You use 40 kg of this molecule every day')",
+    "Direct debunking of popular myths or common misconceptions (e.g., 'Old window glass isn't slowly flowing')",
+    "Vivid comparative paradoxes contrasting two everyday items (e.g., 'Why Tuna Meat Is Red Meat While Cod Is Pure White')",
+    "Extreme historical or biological scale comparisons (e.g., 'This shark is older than the United States')"
   ],
   "studied": "2026-12-25",
   "videos": 51
