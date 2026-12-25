@@ -1,0 +1,79 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_sb_hook",
+      "overlay": "label",
+      "label": [
+        "BACK SEAT",
+        "the hidden danger"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 0,
+      "source": "Bose et al., Accident Analysis & Prevention, 2013"
+    },
+    {
+      "kind": "st_sb_newton",
+      "overlay": "label",
+      "label": [
+        "THE CAR STOPS",
+        "the body keeps going"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 0,
+      "source": "NCERT Class 9 Science, Force and Laws of Motion"
+    },
+    {
+      "kind": "st_sb_hit",
+      "overlay": "label",
+      "label": [
+        "DRIVER'S RISK",
+        "more than double"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 0,
+      "source": "Bose et al., Accident Analysis & Prevention, 2013"
+    },
+    {
+      "kind": "st_sb_self",
+      "overlay": "label",
+      "label": [
+        "REAR BELT",
+        "about 25% safer"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 0,
+      "source": "WHO, Global Status Report on Road Safety, 2015"
+    },
+    {
+      "kind": "st_sb_law",
+      "overlay": "label",
+      "label": [
+        "SECTION 194B",
+        "₹1,000, driver pays"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 0,
+      "source": "Motor Vehicles Act 1988, s. 194B (India Code)"
+    },
+    {
+      "kind": "st_sb_joke",
+      "overlay": "label",
+      "label": [
+        "BUCKLE UP",
+        "front and back"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 0,
+      "source": "Bose et al., Accident Analysis & Prevention, 2013"
+    }
+  ]
+}

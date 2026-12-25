@@ -1531,3 +1531,254 @@ def st_bb_rule(cam, tgt):
     pop_in(no, s - 2, 8)
     cuts(cam, tgt, [(1, view((-0.01, 0.30, TOP + 0.22), 0.82, 3, 0.18), view((-0.01, 0.30, TOP + 0.22), 0.74, 0, 0.18), 4),
                     (send - 3, view((0.1, 0.27, TOP + 0.45), 1.6, -4, 0.15), view((0.1, 0.27, TOP + 0.45), 1.45, -2, 0.15), 5.6)])
+
+
+# ------------------------------------------------------------------ back seat, no belt (25 Dec 2026, make_story_sb.py)
+# A cut-away family car seen from its left side (the near wall removed), driving +x on a road that slides past. Crash-test
+# dummies, not people: they sit, fly and hit without anyone being shown hurt. Right-hand drive: the driver is on the near
+# side (-y) and the back passenger sits right behind him, the case the 2013 study measured. Signs carry numbers only.
+SB_FRONT, SB_REAR = 0.30, -0.62                                      # seat x (front row, back row)
+SB_NEAR, SB_FAR = -0.36, 0.36                                        # seat y (driver side, passenger side)
+SB_SEAT = 0.58                                                       # the seat cushion top
+
+
+def sb_car(brake=None):
+    """The cabin, the road and the light. brake = the frame the car stops (the road stops sliding)."""
+    ambient((0.62, 0.74, 0.92), 0.55)
+    paint = mat("SbPaint", (0.55, 0.035, 0.03), 0.28, coat=0.8)
+    trim = mat("SbTrim", (0.05, 0.05, 0.055), 0.6)
+    seatm = mat("SbSeat", (0.10, 0.11, 0.13), 0.85, fabric=0.6)
+    glass = mat("SbGlass", (0.75, 0.85, 0.92), 0.05)
+    glass.node_tree.nodes["Principled BSDF"].inputs["Transmission Weight"].default_value = 0.92
+    car = empty("Car", None, (0, 0, 0))
+    box("Floor", (2.7, 1.5, 0.06), (-0.10, 0, 0.36), trim, car, 0.02)
+    box("FarWallLow", (2.7, 0.05, 0.42), (-0.10, 0.76, 0.58), paint, car, 0.02)
+    for x, w in ((1.12, 0.10), (-0.17, 0.08), (-1.36, 0.14)):          # A, B and C pillars on the far side
+        box("Pillar%.2f" % x, (w, 0.05, 0.78), (x, 0.76, 1.17), paint, car, 0.01)
+    box("FarGlassF", (1.20, 0.012, 0.70), (0.47, 0.765, 1.16), glass, car, 0)
+    box("FarGlassR", (1.10, 0.012, 0.70), (-0.77, 0.765, 1.16), glass, car, 0)
+    box("Roof", (2.55, 0.80, 0.05), (-0.12, 0.38, 1.56), paint, car, 0.02)   # cut away over the near seats: faces stay clear
+    box("Bonnet", (0.95, 1.52, 0.30), (1.62, 0, 0.62), paint, car, 0.03)
+    box("Boot", (0.60, 1.52, 0.34), (-1.68, 0, 0.64), paint, car, 0.03)
+    box("Dash", (0.30, 1.40, 0.22), (1.00, 0, 0.84), trim, car, 0.03)
+    box("Windscreen", (0.02, 1.40, 0.80), (1.18, 0, 1.18), glass, car, 0, rot=(0, -0.55, 0))
+    for x in (1.45, -1.25):
+        for y in (-0.70, 0.70):
+            bpy.ops.mesh.primitive_cylinder_add(radius=0.30, depth=0.20, location=(x, y, 0.30), rotation=(math.pi / 2, 0, 0))
+            T.link(bpy.context.object, car, mat("SbTyre", (0.02, 0.02, 0.02), 0.8))
+    wheel = empty("Wheel", car, (0.84, SB_NEAR, 0.98))
+    wheel.rotation_euler = (0, -1.05, 0)
+    torus("WheelRim", 0.17, 0.018, (0, 0, 0), (0, 0, 0), trim, wheel)
+    seats = {}
+    for x in (SB_FRONT,):
+        for y in (SB_NEAR, SB_FAR):
+            seats[(x, y)] = sb_seat("Seat%.1f%.1f" % (x, y), (x, y), seatm, car)
+    box("Bench", (0.52, 1.30, 0.14), (SB_REAR, 0, SB_SEAT - 0.07), seatm, car, 0.04)
+    bb = box("BenchBack", (0.12, 1.30, 0.62), (SB_REAR - 0.30, 0, SB_SEAT + 0.30), seatm, car, 0.04, rot=(0, -0.18, 0))
+    # the road, the kerb, the verge; the stripes slide -x until the car stops
+    box("Road", (60, 7.0, 0.02), (0, 1.2, -0.01), mat("SbRoad", (0.09, 0.09, 0.10), 0.9), None, 0)
+    box("Verge", (60, 20, 0.02), (0, 14.5, -0.02), mat("SbGrass", (0.10, 0.28, 0.07), 0.95), None, 0)
+    stripes = empty("Stripes", None, (0, 0, 0))
+    for k in range(-12, 13):
+        box("Str%d" % k, (1.4, 0.12, 0.012), (k * 3.0, 2.2, 0.005), mat("SbWhite", (0.85, 0.85, 0.80), 0.6), stripes, 0)
+    trees = empty("Trees", None, (0, 0, 0))
+    rng = random.Random(4)
+    for k in range(-10, 11):
+        x = k * 4.2 + rng.uniform(-0.8, 0.8)
+        box("Trunk%d" % k, (0.18, 0.18, 1.6), (x, 6.5, 0.8), mat("SbBark", (0.18, 0.10, 0.05), 0.9), trees, 0.02)
+        ball("Crown%d" % k, rng.uniform(0.9, 1.3), (x, 6.5, 2.2), mat("SbLeaf", (0.09, 0.32, 0.07), 0.8), trees)
+    stop = brake if brake else N + 400
+    for o, speed in ((stripes, 0.46), (trees, 0.46)):                 # ~50 km/h at 30 fps, eased to a stop
+        o.location.x = 0
+        o.keyframe_insert("location", frame=1)
+        o.location.x = -speed * (stop - 1)
+        o.keyframe_insert("location", frame=stop)
+        o.location.x -= speed * 5
+        o.keyframe_insert("location", frame=stop + 9)
+        for fc in curves(o.animation_data):
+            for kp in fc.keyframe_points:
+                kp.interpolation = "LINEAR"
+            fc.keyframe_points[-1].interpolation = "LINEAR"
+            fc.keyframe_points[1].interpolation = "SINE"
+            fc.keyframe_points[1].easing = "EASE_OUT"
+    light("Sun", (-2.0, -4.0, 5.0), (0, 0, 0.8), 900, 3.0, (1.0, 0.95, 0.86))
+    light("Fill", (1.5, -3.2, 1.4), (-0.2, 0, 0.9), 160, 2.0, (0.80, 0.88, 1.0))
+    light("Rim", (-0.4, 2.6, 2.0), (-0.2, 0, 0.9), 120, 1.5)
+    return car, seats, bb
+
+
+def sb_seat(name, xy, m, parent):
+    r = empty(name, parent, (xy[0], xy[1], SB_SEAT))
+    box(name + "C", (0.50, 0.50, 0.13), (0, 0, -0.06), m, r, 0.04)
+    back = empty(name + "Piv", r, (-0.24, 0, 0.0))                   # the backrest hinge, so a hit can bend it
+    box(name + "B", (0.12, 0.50, 0.66), (-0.04, 0, 0.36), m, back, 0.04, rot=(0, -0.16, 0))
+    box(name + "H", (0.10, 0.28, 0.16), (-0.10, 0, 0.78), m, back, 0.04)
+    return back
+
+
+def dummy(name, xy, arms="lap", belt=False, parent=None):
+    """A seated crash-test dummy. Returns its parts; pelvis at the seat, torso pivots at the hip (rotation y > 0 leans forward)."""
+    y_ = mat("DumYel", (1.0, 0.48, 0.0), 0.4, coat=0.3)
+    k_ = mat("DumBlk", (0.03, 0.03, 0.035), 0.5)
+    g_ = mat("DumGrey", (0.55, 0.56, 0.58), 0.5)
+    root = empty(name, parent, (xy[0] - 0.02, xy[1], SB_SEAT + 0.02))
+    torso = empty(name + "T", root, (0, 0, 0.05))
+    torso.rotation_euler.y = -0.14
+    tube(name + "Body", [(0, 0, 0.02), (0, 0, 0.50)], 0.135, y_, torso)
+    ball(name + "Chest", 0.15, (0, 0, 0.36), y_, torso)
+    head = empty(name + "Hd", torso, (0, 0, 0.66))
+    ball(name + "Head", 0.115, (0, 0, 0), y_, head)
+    for s in (-1, 1):                                                 # the black-and-yellow target marks on the head
+        bpy.ops.mesh.primitive_circle_add(vertices=24, radius=0.045, fill_type="NGON", location=(0, s * 0.112, 0.0),
+                                          rotation=(math.pi / 2, 0, 0))
+        T.link(bpy.context.object, head, k_)
+    tube(name + "Neck", [(0, 0, 0.50), (0, 0, 0.60)], 0.05, g_, torso)
+    for s in (-1, 1):
+        sh = empty(name + "Sh%d" % s, torso, (0.02, s * 0.19, 0.44))
+        if arms == "wheel":
+            pts = [(0, 0, 0), (0.24, 0, -0.10), (0.46, 0, 0.02)]
+        elif arms == "phone":
+            pts = [(0, 0, 0), (0.10, 0, -0.26), (0.32, -s * 0.10, -0.12)]
+        else:
+            pts = [(0, 0, 0), (0.06, 0, -0.27), (0.30, 0, -0.34)]
+        tube(name + "Arm%d" % s, pts, 0.045, y_, sh)
+        ball(name + "Hand%d" % s, 0.05, pts[-1], k_, sh)
+        tube(name + "Thigh%d" % s, [(0, s * 0.10, 0.0), (0.42, s * 0.10, 0.02)], 0.07, y_, root)
+        tube(name + "Shin%d" % s, [(0.42, s * 0.10, 0.02), (0.46, s * 0.10, -0.40)], 0.055, y_, root)
+        box(name + "Foot%d" % s, (0.20, 0.09, 0.06), (0.52, s * 0.10, -0.42), k_, root, 0.02)
+    strap = None
+    if belt:
+        strap = tube(name + "Belt", [(0.17, -0.19 if xy[1] < 0 else 0.19, 0.46), (0.17, 0, 0.22), (0.15, 0.19 if xy[1] < 0 else -0.19, 0.04)],
+                     0.022, mat("SbBelt", (0.04, 0.05, 0.08), 0.7), torso)
+    return {"root": root, "torso": torso, "head": head, "belt": strap}
+
+
+def sb_phone(d):
+    """A phone in the back passenger's hands, screen up to his face."""
+    p = empty(d["root"].name + "Ph", d["torso"], (0.33, 0.0, 0.34))
+    box(p.name + "B", (0.15, 0.08, 0.012), (0, 0, 0), mat("PhoneBody", (0.02, 0.02, 0.025), 0.25, coat=0.6), p, 0.004)
+    box(p.name + "S", (0.135, 0.068, 0.002), (0, 0, 0.007), mat("SbScreen", (0.25, 0.55, 1.0), 0.2, emit=2.0), p, 0)
+    p.rotation_euler.y = -0.5
+    return p
+
+
+def sb_fly(d, f0, f_hit, x_hit=0.34, lean=1.05):
+    """An unbelted body keeps going: slides forward from f0, its chest folds over and meets what is ahead at f_hit."""
+    r, t = d["root"], d["torso"]
+    x0 = r.location.x
+    move(r, [(f0, (x0, r.location.y, r.location.z)), (f_hit, (x0 + x_hit, r.location.y, r.location.z + 0.05)),
+             (f_hit + 6, (x0 + x_hit - 0.05, r.location.y, r.location.z + 0.03))])
+    move(t, [(f0, (0, -0.14, 0)), (f_hit, (0, lean, 0)), (f_hit + 6, (0, lean - 0.15, 0))], "rotation_euler")
+
+
+def sb_hold(d, f0, lean=0.42):
+    """A belted body: the chest dips into the belt and comes back."""
+    move(d["torso"], [(f0, (0, -0.14, 0)), (f0 + 7, (0, lean, 0)), (f0 + 18, (0, -0.05, 0))], "rotation_euler")
+
+
+def sb_cast(belt_back=False):
+    car, seats, bb = sb_car(sb_cast.brake)
+    drv = dummy("Drv", (SB_FRONT, SB_NEAR), "wheel", True, car)
+    co = dummy("Co", (SB_FRONT, SB_FAR), "lap", True, car)
+    back = dummy("Bk", (SB_REAR, SB_NEAR), "phone", belt_back, car)
+    return car, seats, drv, co, back
+
+
+sb_cast.brake = None
+
+
+def st_sb_hook(cam, tgt):
+    sb_cast.brake = None
+    car, seats, drv, co, bk = sb_cast()
+    sb_phone(bk)
+    cuts(cam, tgt, [(1, view((-0.15, -0.1, 0.98), 2.2, 38, 0.16), view((-0.12, -0.1, 0.98), 2.0, 34, 0.16), 8),
+                    (cue("danger", "खतरा") - 3, view((SB_REAR + 0.10, SB_NEAR, 1.02), 1.25, 30, 0.12),
+                     view((SB_REAR + 0.10, SB_NEAR, 1.02), 1.12, 26, 0.12), 4),
+                    (cue("kill", "जान") - 3, view((-0.15, SB_NEAR, 1.00), 1.7, 8, 0.12), view((-0.15, SB_NEAR, 1.00), 1.55, 5, 0.12), 5.6)])
+
+
+def st_sb_newton(cam, tgt):
+    stop = cue("stops", "रुकती")
+    sb_cast.brake = stop
+    car, seats, drv, co, bk = sb_cast()
+    sb_phone(bk)
+    keep = cue("keeps", "उड़ता")
+    sb_hold(drv, stop)
+    sb_hold(co, stop)
+    sb_fly(bk, stop + 2, N + 30, 0.18, 0.75)                       # slow motion: the hit lands in the next shot
+    sp = board("Sp50", "sb_50", 0.16, 0.16, (SB_REAR + 0.05, SB_NEAR - 0.30, 1.36), emit=0.5)
+    pop_in(sp, cue("fifty", "पचास") - 2, 8)
+    move(sp, [(cue("fifty", "पचास"), (SB_REAR + 0.05, SB_NEAR - 0.30, 1.36)), (N + 2, (SB_REAR + 0.22, SB_NEAR - 0.30, 1.36))])
+    cuts(cam, tgt, [(1, view((-0.15, -0.1, 0.98), 2.2, 36, 0.16), view((-0.15, -0.1, 0.98), 2.0, 33, 0.16), 8),
+                    (keep - 6, view((SB_REAR + 0.25, SB_NEAR, 1.10), 1.25, 10, 0.1), view((SB_REAR + 0.35, SB_NEAR, 1.10), 1.10, 6, 0.1), 4)])
+
+
+def st_sb_hit(cam, tgt):
+    sb_cast.brake = 2
+    car, seats, drv, co, bk = sb_cast()
+    sb_phone(bk)
+    hit = 14
+    bk["root"].location.x += 0.10
+    bk["torso"].rotation_euler.y = 0.45
+    sb_fly(bk, 1, hit, 0.10, 0.80)
+    piv = seats[(SB_FRONT, SB_NEAR)]
+    move(piv, [(hit - 1, (0, 0, 0)), (hit + 3, (0, 0.50, 0)), (hit + 16, (0, 0.36, 0))], "rotation_euler")
+    move(drv["torso"], [(hit - 1, (0, -0.14, 0)), (hit + 4, (0, 0.62, 0)), (hit + 20, (0, 0.45, 0))], "rotation_euler")
+    flash = ball("Hit", 0.10, (SB_FRONT - 0.30, SB_NEAR, 1.10), mat("SbFlash", (1.0, 0.25, 0.1), 0.3, emit=6.0), None)
+    for f, s in ((hit - 1, 0.001), (hit, 0.6), (hit + 4, 1.6), (hit + 9, 0.001)):
+        flash.scale = (s,) * 3
+        flash.keyframe_insert("scale", frame=f)
+    x2 = board("X2", "sb_x2", 0.18, 0.18, (0.28, SB_NEAR - 0.40, 1.30), emit=0.5)
+    pop_in(x2, cue("double", "दोगुने") - 2, 8)
+    cuts(cam, tgt, [(1, view((-0.05, SB_NEAR, 1.02), 1.45, 12, 0.1), view((-0.02, SB_NEAR, 1.02), 1.35, 9, 0.1), 4),
+                    (cue("study", "स्टडी") - 3, view((-0.10, -0.1, 1.0), 2.1, 36, 0.16), view((-0.10, -0.1, 1.0), 1.9, 33, 0.16), 8)])
+
+
+def st_sb_self(cam, tgt):
+    stop = cue("belt", "बेल्ट") + 6
+    sb_cast.brake = stop
+    car, seats, drv, co, bk = sb_cast(belt_back=True)
+    pop_in(bk["belt"], max(2, stop - 14), 8)
+    sb_hold(drv, stop)
+    sb_hold(co, stop)
+    sb_hold(bk, stop, 0.50)
+    q = board("Q25", "sb_25", 0.18, 0.18, (0.24, SB_NEAR - 0.40, 1.30), emit=0.5)
+    pop_in(q, cue("quarter", "पच्चीस") - 2, 8)
+    cuts(cam, tgt, [(1, view((SB_REAR + 0.15, SB_NEAR, 1.05), 1.10, -8, 0.1), view((SB_REAR + 0.15, SB_NEAR, 1.05), 1.00, -5, 0.1), 4),
+                    (stop - 4, view((-0.15, -0.1, 0.98), 2.1, 36, 0.16), view((-0.15, -0.1, 0.98), 1.95, 33, 0.16), 8)])
+
+
+def st_sb_law(cam, tgt):
+    sb_cast.brake = None
+    car, seats, drv, co, bk = sb_cast()
+    sb_phone(bk)
+    fine = board("Fine", "sb_fine", 0.24, 0.18, (SB_FRONT + 0.02, SB_NEAR - 0.30, 1.46), emit=0.5)
+    pop_in(fine, cue("penalty", "जुर्माना") - 2, 9)
+    arrow = box("Arrow", (0.03, 0.03, 0.16), (SB_FRONT + 0.02, SB_NEAR - 0.30, 1.28), mat("SbArrow", (0.95, 0.55, 0.05), 0.4, emit=1.5), None, 0.01)
+    pop_in(arrow, cue("driver", "ड्राइवर") - 2, 7)
+    cuts(cam, tgt, [(1, view((-0.15, -0.1, 0.98), 2.2, 36, 0.16), view((-0.15, -0.1, 0.98), 2.0, 33, 0.16), 8),
+                    (cue("penalty", "जुर्माना") - 4, view((SB_FRONT, SB_NEAR, 1.20), 1.15, 8, 0.1), view((SB_FRONT, SB_NEAR, 1.20), 1.05, 5, 0.1), 4)])
+
+
+def st_sb_joke(cam, tgt):
+    sb_cast.brake = None
+    car, seats, drv, co, bk = sb_cast()
+    sack_at, send = cue("sack", "बोरा"), cue("send", "भेजो")
+    ph = sb_phone(bk)
+    sack = empty("Sack", car, (SB_REAR - 0.02, SB_NEAR, SB_SEAT + 0.26))
+    bag = mat("SbJute", (0.62, 0.46, 0.25), 0.95, fabric=0.8)
+    ball("SackBody", 0.24, (0, 0, 0), bag, sack).scale = (0.95, 0.95, 1.25)
+    ball("SackTop", 0.10, (0, 0, 0.33), bag, sack)
+    picture("SackTag", "sb_sack", 0.20, 0.14, (0.02, -0.235, 0.02), parent=sack)
+    sp = empty("SackPh", sack, (0.20, 0, 0.12))
+    box("SackPhB", (0.15, 0.08, 0.012), (0, 0, 0), mat("PhoneBody", (0.02, 0.02, 0.025), 0.25, coat=0.6), sp, 0.004).rotation_euler.y = -0.5
+    pop_in(sack, sack_at - 2, 9)
+    gone_at(bk["root"], sack_at - 1)
+    gone_at(sack, send - 3)
+    belted = dummy("Bk2", (SB_REAR, SB_NEAR), "lap", True, car)       # back again, buckled, for the last wide shot
+    for q in [belted["root"]] + list(belted["root"].children_recursive):
+        for g, h in ((1, True), (send - 4, True), (send - 3, False)):
+            q.hide_render = h
+            q.keyframe_insert("hide_render", frame=g)
+    cuts(cam, tgt, [(1, view((SB_REAR + 0.12, SB_NEAR, 1.05), 1.0, -6, 0.1), view((SB_REAR + 0.12, SB_NEAR, 1.05), 0.92, -3, 0.1), 4),
+                    (send - 3, view((-0.15, -0.1, 0.98), 2.2, 36, 0.16), view((-0.15, -0.1, 0.98), 2.0, 33, 0.16), 8)])

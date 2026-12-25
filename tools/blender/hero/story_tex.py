@@ -73,6 +73,12 @@ T = {
                   '<div style="font-size:430px;line-height:1.05;color:#c2261f">24</div><div style="font-size:80px;margin-top:-10px">2026</div></div>'),
     "senses": (900, 420, sign('<span style="white-space:nowrap">👀 👃 👅</span>', "#fde68a", size=170)),
     "cold": (600, 600, sign("❄", "#2563eb", size=380)),
+    # 25 Dec 2026 back-seat belt (make_story_sb.py): numbers only, so one render serves Hindi and English
+    "sb_50": (600, 600, sign("50", "#1d4ed8", size=300, sub="km/h")),
+    "sb_x2": (600, 600, sign("×2+", "#c2261f", size=270)),
+    "sb_25": (600, 600, sign("−25%", "#1f9d57", size=210)),
+    "sb_fine": (800, 600, sign("₹1,000", "#b45309", size=210, sub="194B")),
+    "sb_sack": (600, 420, sign("60 KG", "#f3e3c3", fg="#7a4b12", size=170, sub="🌾")),
     "day1": (600, 600, sign("⏱ 24h", "#7a3aa8", size=150)),
     "tiles": (800, 800, '<div style="height:100%;background:#e9eef0;background-image:linear-gradient(#b9c3c7 6px,transparent 6px),'
               'linear-gradient(90deg,#b9c3c7 6px,transparent 6px);background-size:200px 200px"></div>'),

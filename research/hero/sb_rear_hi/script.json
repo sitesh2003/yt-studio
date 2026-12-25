@@ -1,0 +1,100 @@
+{
+  "made": "2026-12-25",
+  "title_options": [
+    "Peeche Belt Nahi Lagate? Driver Ki Jaan Ko Khatra 😨"
+  ],
+  "flow": true,
+  "length_test": {
+    "cap_s": 75,
+    "why": "owner 25 Dec 2026 'do it like them': the 1-2 min explainers in our benchmark playlist (Saurabh Factz 113 s, 488K views on 2.5K subscribers); several hidden parts need the time"
+  },
+  "share": {
+    "myth": "The back seat is safe enough without a belt, and only the person in the back could get hurt.",
+    "truth": "An unbelted rear passenger flies forward in a crash; in severe frontal crashes the belted driver's odds of dying were 137% higher with an unbelted passenger behind (Bose et al. 2013), and the driver pays the Rs 1,000 penalty under s. 194B.",
+    "line": "पीछे बेल्ट नहीं, तो बड़े हादसे में ड्राइवर के मरने का खतरा दोगुने से ज़्यादा।"
+  },
+  "reach": {
+    "stake": "Your family's car: the person you love most in the back can be the one who kills the driver",
+    "case": "a family car on an Indian road, both front seats belted, the back passenger scrolling a phone, unbelted",
+    "case_at_s": 0.0,
+    "title": "Peeche Belt Nahi Lagate? Driver Ki Jaan Ko Khatra 😨",
+    "steps": [
+      "Buckle up in the back",
+      "Driver: check the back before moving"
+    ],
+    "known_gap": "no news case: the moment is any ordinary drive, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Motor Vehicles Act 1988, s. 194B(1) (India Code, indiacode.gov.in): whoever drives without a safety belt or carries",
+    "Bose D et al., Accident Analysis & Prevention 2013;53:100-4 (PubMed 23411155): in severe frontal crashes (US fatal-crash",
+    "WHO Global Status Report on Road Safety 2015 (summary): rear seat-belts reduce fatal and serious injuries by about 25%",
+    "A body keeps moving at the car's speed when the car stops (Newton's first law, NCERT Class 9 Science, ch. 9)."
+  ],
+  "sources": "Motor Vehicles Act 1988, s. 194B (India Code, indiacode.gov.in); Bose D et al., Accident Analysis & Prevention 2013;53:100-104 (PubMed 23411155); WHO Global Status Report on Road Safety 2015; WHO fact sheet, Road traffic injuries (2026); NCERT Class 9 Science, Force and Laws of Motion. All read 25 Dec 2026.",
+  "description": "पीछे बेल्ट नहीं, तो बड़े हादसे में ड्राइवर के मरने का खतरा दोगुने से ज़्यादा।\n\n• गाड़ी रुकती है, शरीर नहीं: पीछे वाला उसी स्पीड से आगे उड़ता है।\n• बड़े हादसों की स्टडी: पीछे वाले ने बेल्ट नहीं लगाई, तो बेल्ट लगाए ड्राइवर के मरने का खतरा 137% ज़्यादा।\n• पीछे की बेल्ट: मौत या गंभीर चोट का खतरा करीब 25% कम (WHO)।\n• धारा 194B: बिना बेल्ट वाले यात्री पर ₹1,000 का जुर्माना, ड्राइवर पर।\n\nSources: Motor Vehicles Act 1988, s. 194B (India Code, indiacode.gov.in); Bose D et al., Accident Analysis & Prevention 2013;53:100-104 (PubMed 23411155); WHO Global Status Report on Road Safety 2015; WHO fact sheet, Road traffic injuries (2026); NCERT Class 9 Science, Force and Laws of Motion. All read 25 Dec 2026.\n\n#shorts #hindi #roadsafety #seatbelt",
+  "tags": [
+    "seat belt",
+    "rear seat belt",
+    "सीट बेल्ट",
+    "road safety",
+    "194B",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "आगे बैठे दोनों ने बेल्ट लगाई है। पर खतरा पीछे बैठा है। पीछे वाला, आगे वाले की जान ले सकता है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "आगे बैठे दोनों ने बेल्ट लगाई है। पर खतरा पीछे बैठा है। पीछे वाला, आगे वाले की जान ले सकता है।"
+        }
+      ]
+    },
+    {
+      "narration": "गाड़ी अचानक रुकती है, पर शरीर नहीं रुकता। पचास की स्पीड पर गाड़ी रुकी, तो पीछे वाला भी पचास की स्पीड से आगे उड़ता है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "गाड़ी अचानक रुकती है, पर शरीर नहीं रुकता। पचास की स्पीड पर गाड़ी रुकी, तो पीछे वाला भी पचास की स्पीड से आगे उड़ता है।"
+        }
+      ]
+    },
+    {
+      "narration": "और सीधा ड्राइवर की सीट पर टकराता है। अमेरिका के बड़े हादसों की एक स्टडी में, पीछे वाले ने बेल्ट नहीं लगाई थी, तो बेल्ट लगाए ड्राइवर के मरने का खतरा दोगुने से भी ज़्यादा था।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "और सीधा ड्राइवर की सीट पर टकराता है। अमेरिका के बड़े हादसों की एक स्टडी में, पीछे वाले ने बेल्ट नहीं लगाई थी, तो बेल्ट लगाए ड्राइवर के मरने का खतरा दोगुने से भी ज़्यादा था।"
+        }
+      ]
+    },
+    {
+      "narration": "और पीछे वाले का अपना क्या? बेल्ट लगाने से उसकी मौत या गंभीर चोट का खतरा करीब पच्चीस प्रतिशत कम होता है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "और पीछे वाले का अपना क्या? बेल्ट लगाने से उसकी मौत या गंभीर चोट का खतरा करीब पच्चीस प्रतिशत कम होता है।"
+        }
+      ]
+    },
+    {
+      "narration": "और कानून? धारा 194B। बिना बेल्ट वाले यात्री को ले जाने पर एक हज़ार रुपये का जुर्माना। और जुर्माना ड्राइवर पर।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "और कानून? धारा 194B। बिना बेल्ट वाले यात्री को ले जाने पर एक हज़ार रुपये का जुर्माना। और जुर्माना ड्राइवर पर।"
+        }
+      ]
+    },
+    {
+      "narration": "तो पीछे बिना बेल्ट बैठे हो, तो आप सवारी नहीं हो। आप साठ किलो का चावल का बोरा हो, जिसके हाथ में फ़ोन है। ये उस दोस्त को भेजो जो हमेशा पीछे बैठता है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "तो पीछे बिना बेल्ट बैठे हो, तो आप सवारी नहीं हो। आप साठ किलो का चावल का बोरा हो, जिसके हाथ में फ़ोन है। ये उस दोस्त को भेजो जो हमेशा पीछे बैठता है।"
+        }
+      ]
+    }
+  ]
+}

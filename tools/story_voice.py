@@ -69,6 +69,10 @@ def main():
         words += [x | {"start": at(x["start"]), "end": at(x["end"])} for x in w]
         nxt = flat[i + 1] if i + 1 < len(flat) else None
         gap = 0.0 if not nxt else V._gap_after(s, nxt[2], nxt[0] != k) + (0.08 if nxt[1] != who else 0)
+        if nxt and script.get("flow"):
+            # 25 Dec 2026: the explainers that win (PawThoughts, Vigyan Recharge) speak with 0-7 pauses a minute; ours had 26
+            # (a ~0.3 s gap after every full stop). "flow" keeps one breath between thoughts and a short beat between scenes.
+            gap = 0.12 if nxt[0] != k else 0.03
         parts.append((p, gap))
         t += V._exact_dur(p) + gap
     inp, ch = [], []

@@ -101,7 +101,9 @@ def measure(path, model):
             "longest_pause": round(max(gaps), 2) if gaps else 0,
             "pitch_hz": f0, "pitch_range_semitones": moves,
             "loudness_range_db": round(float(np.percentile(loud, 90) - np.percentile(loud, 10)), 1) if len(loud) > 10 else None,
-            "first_3s": " ".join(first), "text": text[:600]}
+            "first_3s": " ".join(first), "text": text[:600],
+            # 25 Dec 2026: the closing lines (owner: how they end on a joke)
+            "last_10s": " ".join(w.word.strip() for w in words if w.start > words[-1].end - 10)}
 
 
 def main():

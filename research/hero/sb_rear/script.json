@@ -1,0 +1,100 @@
+{
+  "made": "2026-12-25",
+  "title_options": [
+    "Your Back-Seat Passenger Can Kill You 😨"
+  ],
+  "flow": true,
+  "length_test": {
+    "cap_s": 75,
+    "why": "owner 25 Dec 2026 'do it like them': the 1-2 min explainers in our benchmark playlist (Saurabh Factz 113 s, 488K views on 2.5K subscribers); several hidden parts need the time"
+  },
+  "share": {
+    "myth": "The back seat is safe enough without a belt, and only the person in the back could get hurt.",
+    "truth": "An unbelted rear passenger flies forward in a crash; in severe frontal crashes the belted driver's odds of dying were 137% higher with an unbelted passenger behind (Bose et al. 2013), and the driver pays the Rs 1,000 penalty under s. 194B.",
+    "line": "No belt in the back more than doubles the driver's odds of dying in a bad crash."
+  },
+  "reach": {
+    "stake": "Your family's car: the person you love most in the back can be the one who kills the driver",
+    "case": "a family car on an Indian road, both front seats belted, the back passenger scrolling a phone, unbelted",
+    "case_at_s": 0.0,
+    "title": "Your Back-Seat Passenger Can Kill You 😨",
+    "steps": [
+      "Buckle up in the back",
+      "Driver: check the back before moving"
+    ],
+    "known_gap": "no news case: the moment is any ordinary drive, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Motor Vehicles Act 1988, s. 194B(1) (India Code, indiacode.gov.in): whoever drives without a safety belt or carries",
+    "Bose D et al., Accident Analysis & Prevention 2013;53:100-4 (PubMed 23411155): in severe frontal crashes (US fatal-crash",
+    "WHO Global Status Report on Road Safety 2015 (summary): rear seat-belts reduce fatal and serious injuries by about 25%",
+    "A body keeps moving at the car's speed when the car stops (Newton's first law, NCERT Class 9 Science, ch. 9)."
+  ],
+  "sources": "Motor Vehicles Act 1988, s. 194B (India Code, indiacode.gov.in); Bose D et al., Accident Analysis & Prevention 2013;53:100-104 (PubMed 23411155); WHO Global Status Report on Road Safety 2015; WHO fact sheet, Road traffic injuries (2026); NCERT Class 9 Science, Force and Laws of Motion. All read 25 Dec 2026.",
+  "description": "No belt in the back more than doubles the driver's odds of dying in a bad crash.\n\n• A car stops, a body doesn't: the back passenger keeps going at the car's speed.\n• Severe-crash study: with an unbelted passenger behind, the belted driver's odds of dying were 137% higher.\n• Rear belt: about 25% lower risk of death or serious injury for the passenger (WHO).\n• India, s. 194B: Rs 1,000 penalty for carrying a passenger without a belt, paid by the driver.\n\nSources: Motor Vehicles Act 1988, s. 194B (India Code, indiacode.gov.in); Bose D et al., Accident Analysis & Prevention 2013;53:100-104 (PubMed 23411155); WHO Global Status Report on Road Safety 2015; WHO fact sheet, Road traffic injuries (2026); NCERT Class 9 Science, Force and Laws of Motion. All read 25 Dec 2026.\n\n#shorts #roadsafety #seatbelt #science",
+  "tags": [
+    "seat belt",
+    "rear seat belt",
+    "back seat",
+    "road safety",
+    "car crash physics",
+    "shorts",
+    "science"
+  ],
+  "scenes": [
+    {
+      "narration": "Both people in front are buckled up. The danger is sitting behind them. The passenger in the back can kill the driver.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Both people in front are buckled up. The danger is sitting behind them. The passenger in the back can kill the driver."
+        }
+      ]
+    },
+    {
+      "narration": "When a car stops suddenly, your body doesn't. Stop at fifty and the person in the back keeps going at fifty.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "When a car stops suddenly, your body doesn't. Stop at fifty and the person in the back keeps going at fifty."
+        }
+      ]
+    },
+    {
+      "narration": "Straight into the driver's seat. A study of severe crashes in the US found it: no belt in the back more than doubles the driver's odds of dying in a bad crash.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "Straight into the driver's seat. A study of severe crashes in the US found it: no belt in the back more than doubles the driver's odds of dying in a bad crash."
+        }
+      ]
+    },
+    {
+      "narration": "And the back-seat passenger? A belt cuts their own risk of death or serious injury by about a quarter.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "And the back-seat passenger? A belt cuts their own risk of death or serious injury by about a quarter."
+        }
+      ]
+    },
+    {
+      "narration": "And the law? Section 194B. Carrying a passenger without a belt means a thousand-rupee penalty. For the driver.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "And the law? Section 194B. Carrying a passenger without a belt means a thousand-rupee penalty. For the driver."
+        }
+      ]
+    },
+    {
+      "narration": "So if you ride in the back without a belt, you're not a passenger. You're a sixty-kilo sack of rice holding a phone. Send this to the friend who always sits in the back.",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "So if you ride in the back without a belt, you're not a passenger. You're a sixty-kilo sack of rice holding a phone. Send this to the friend who always sits in the back."
+        }
+      ]
+    }
+  ]
+}

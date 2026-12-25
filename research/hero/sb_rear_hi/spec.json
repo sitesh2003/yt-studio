@@ -1,0 +1,93 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_sb_hook",
+      "overlay": "label",
+      "label": [
+        "BACK SEAT",
+        "the hidden danger"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 5.187,
+      "source": "Bose et al., Accident Analysis & Prevention, 2013"
+    },
+    {
+      "kind": "st_sb_newton",
+      "overlay": "label",
+      "label": [
+        "THE CAR STOPS",
+        "the body keeps going"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.385,
+      "source": "NCERT Class 9 Science, Force and Laws of Motion"
+    },
+    {
+      "kind": "st_sb_hit",
+      "overlay": "label",
+      "label": [
+        "DRIVER'S RISK",
+        "more than double"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 8.427,
+      "source": "Bose et al., Accident Analysis & Prevention, 2013"
+    },
+    {
+      "kind": "st_sb_self",
+      "overlay": "label",
+      "label": [
+        "REAR BELT",
+        "about 25% safer"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 5.606,
+      "source": "WHO, Global Status Report on Road Safety, 2015"
+    },
+    {
+      "kind": "st_sb_law",
+      "overlay": "label",
+      "label": [
+        "SECTION 194B",
+        "\u20b91,000, driver pays"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.473,
+      "source": "Motor Vehicles Act 1988, s. 194B (India Code)"
+    },
+    {
+      "kind": "st_sb_joke",
+      "overlay": "label",
+      "label": [
+        "BUCKLE UP",
+        "front and back"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.1,
+      "source": "Bose et al., Accident Analysis & Prevention, 2013"
+    }
+  ],
+  "hi_labels": {
+    "BACK SEAT": "\u092a\u0940\u091b\u0947 \u0915\u0940 \u0938\u0940\u091f",
+    "the hidden danger": "\u091b\u093f\u092a\u093e \u0939\u0941\u0906 \u0916\u0924\u0930\u093e",
+    "THE CAR STOPS": "\u0917\u093e\u0921\u093c\u0940 \u0930\u0941\u0915\u0924\u0940 \u0939\u0948",
+    "the body keeps going": "\u0936\u0930\u0940\u0930 \u0928\u0939\u0940\u0902 \u0930\u0941\u0915\u0924\u093e",
+    "DRIVER'S RISK": "\u0921\u094d\u0930\u093e\u0907\u0935\u0930 \u0915\u093e \u0916\u0924\u0930\u093e",
+    "more than double": "\u0926\u094b\u0917\u0941\u0928\u0947 \u0938\u0947 \u091c\u093c\u094d\u092f\u093e\u0926\u093e",
+    "REAR BELT": "\u092a\u0940\u091b\u0947 \u0915\u0940 \u092c\u0947\u0932\u094d\u091f",
+    "about 25% safer": "\u0915\u0930\u0940\u092c 25% \u091c\u093c\u094d\u092f\u093e\u0926\u093e \u0938\u0941\u0930\u0915\u094d\u0937\u093f\u0924",
+    "SECTION 194B": "\u0927\u093e\u0930\u093e 194B",
+    "\u20b91,000, driver pays": "\u20b91,000, \u0921\u094d\u0930\u093e\u0907\u0935\u0930 \u092d\u0930\u0947\u0917\u093e",
+    "BUCKLE UP": "\u092c\u0947\u0932\u094d\u091f \u0932\u0917\u093e\u0913",
+    "front and back": "\u0906\u0917\u0947 \u092d\u0940, \u092a\u0940\u091b\u0947 \u092d\u0940"
+  }
+}

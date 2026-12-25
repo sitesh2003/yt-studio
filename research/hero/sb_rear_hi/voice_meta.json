@@ -1,0 +1,10 @@
+{
+ "engine": "edge-tts",
+ "cast": {
+  "nar": [
+   "hi-IN-MadhurNeural",
+   "+0Hz",
+   30
+  ]
+ }
+}
