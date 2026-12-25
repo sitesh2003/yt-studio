@@ -860,12 +860,17 @@ if LOOK == "cycles":
             _pr.compute_device_type = _t
             _pr.get_devices()
             for _d in _pr.devices:
-                _d.use = True
+                _d.use = _d.type != "CPU"     # 25 Dec 2026: the CPU slowed the GPU (hybrid); GPU only
             break
         except Exception:
             pass
     SC.cycles.samples = 16 if args.preview else int(SHOT.get("samples", 64))
     SC.cycles.use_denoising = True
+    # 25 Dec 2026: measured on the RTX 4050 - the denoiser ran on the CPU and took ~9 of every ~12 s a frame; on the
+    # GPU it is the SAME OpenImageDenoise (frames differ by <0.1/255) and a frame takes ~3 s. Persistent data keeps
+    # the scene on the GPU between frames instead of rebuilding it every frame.
+    SC.cycles.denoising_use_gpu = True
+    SC.render.use_persistent_data = True
     SC.cycles.max_bounces = 12
     SC.cycles.transmission_bounces = 12
     SC.view_settings.view_transform = "AgX"
