@@ -1,14 +1,18 @@
 {
-  "summary": "1. High-stayed Shorts (>55% stayed) use immediate concrete physical scales (e.g., 'forty kilograms of ATP', 'three small cars stacked', 'size of a small dog') in the first 8 words. 2. Top-performing topics center on T. rex speed/mechanics, car physics, and daily human biology, while abstract astronomy and generic biology stall below 35% stayed. 3. High-stayed titles phrase concepts as direct direct-confrontation questions or specific physical ratios ('Why Double Speed Means 4x Braking Distance') rather than passive explanations. 4. Repeating the video title verbatim as the script's first line tanks stayed rate down to 26-31%, whereas adding a dramatic physical twist immediately raises it above 55%. 5. Optimal video length is concentrated in the crisp 15-20 second duration range, as videos exceeding 32 seconds suffer heavily in initial feed retention.",
+  "summary": "High-stayed Shorts (>55% stayed) hook viewers immediately with direct, counterintuitive physical facts or vivid comparisons instead of vague thematic setups. Question titles that pit an iconic subject against everyday scales (e.g., 'T. rex vs Car', 'Braking Distance') consistently break the 1,500-view ceiling, whereas abstract microbiology and space topics bottom out. Opening sentences of high-stayed videos are ultra-concise (10-14 words) and make a single jarring assertion ('A car that folds up keeps you safer', 'One T. rex bite pressed down like three small cars'). Videos under 18 seconds average view duration perform best at driving completion, while scripts drifting beyond 30 seconds suffer severe swipe rates. Low-performing hooks lean on passive scene-setting ('Most James Webb images hold secrets', 'Pluto seemed like our solar system's edge') which prompt immediate swiping.",
   "winning_hooks": [
-    "Ground abstract concepts instantly in dramatic relatable numbers or physical scale (e.g., 'Drive twice as fast, and your car needs four times as far to stop').",
-    "Use direct second-person reframing with vivid spatial contrast (e.g., 'You're a baby tyrannosaur, no bigger than a small dog').",
-    "State a striking counter-intuitive outcome followed by the active mechanism in word 1 (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that')."
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "The real T. rex probably couldn't run. Not even a jog."
   ],
   "avoid": [
-    "Vague cinematic setups or scenario storytelling in sentence one (e.g., 'Your car swerves off the highway right toward...').",
-    "Verbatim title repetition as the first spoken sentence without adding a fresh visual punchline.",
-    "Abstract science broad statements lacking physical scale or numbers (e.g., 'Most James Webb images hold secrets')."
+    "Slow narrative runway or documentary context (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Vague mystery setup without a physical anchor (e.g., 'Most James Webb images hold secrets')",
+    "Literal restatement of the video title as the opening sentence without adding contrast or punch",
+    "Microscopic biology framed with academic terminology ('nucleus holds 2 metres', 'spinning motor ATP') rather than human, relatable scales",
+    "Script runtimes exceeding 25 seconds before proving swipe resistance on the topic"
   ],
-  "next_experiment": "A/B test a question-based visual scale title vs a myth-busting title on the exact same 18-second script format (e.g. Title A: 'Could A Human Outrun A Velociraptor? 🦖' with Hook: 'A Velociraptor could only sprint as fast as a professional athlete' vs Title B: 'Velociraptors Weren't As Fast As You Think 🦖' with verbatim title hook)."
+  "next_experiment": "Run an A/B test on 5 consecutive Shorts comparing 'Direct Myth Busting' hooks (Format: '[Familiar action/thing] isn't [common belief]. It [jarring reality]') against 'Comparative Scale Questions' (Format: 'Could [Creature/Vehicle] actually [extreme feat]?'), keeping total video length locked to 15-18 seconds."
 }

@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Start with a specific, high-stakes quantitative stat or direct myth-busting statement (e.g., 'older than the US', '40 kg of ATP', 'glass isn't slowly flowing') to maximize initial retention above 1.4x.",
-    "Eliminate mid-video engagement prompts like 'Pause and guess' or verbal countdowns ('three, two, one'), which trigger sharp retention drops (up to 15%).",
-    "Do not repeat the title or hook question as the second line; repeating the premise rather than introducing new info loses 30%+ of viewers in the first 15%.",
-    "Cut filler transitions and stating the obvious (e.g., 'They look like similar fruits', 'They are not just there to look cool') which consistently cause the largest early drops.",
-    "Avoid line repetition or redundant phrasing, as repeated lines trigger severe viewer drop-off (up to 26.4%)."
+    "State surprising, myth-debunking facts or shocking numbers directly in the hook (e.g., 'older than the United States', '40 kg of ATP', 'glass isn't slowly flowing') to drive early rewatches and high retention above 1.3 at 10%.",
+    "Avoid artificial delays like explicit pauses, 'pause and guess', or countdowns, as seen in videos like 400 Degree Foil and Maple Syrup where drop-offs spike around prompt lines.",
+    "Do not repeat generic setup statements immediately after the hook (e.g., 'They look like similar fruits' or 'They are not just there to look cool'), which consistently trigger drops over 25-30% at the start.",
+    "Deliver the core scientific mechanism quickly rather than spending time on long background context or slow setup lines before explaining the cause.",
+    "Avoid ending with rhetorical questions or trailing off (e.g., 'Ever thought why...'), as seen in Cold Water vs Spicy Food where drop-off hits 11.7% near the final seconds."
   ],
   "worst_moment_types": [
-    "Explicit pause prompts and verbal countdowns ('Pause and guess... three, two, one')",
-    "Restating the title or hook question directly after the opening",
-    "Generic filler or setup lines that delay the core scientific explanation",
-    "Accidental script repetition of identical lines"
+    "Artificial pauses, countdowns, and 'pause and guess' viewer interaction prompts",
+    "Generic filler or slow background setup lines immediately following the hook",
+    "Verbatim repetition of the hook question without adding new information",
+    "Rhetorical outtro questions that stall the conclusion"
   ],
   "best_hook_types": [
-    "Surprising comparative stats or extreme numbers ('older than the US', '40 kg of a molecule')",
-    "Direct, decisive myth-busting claims ('Old window glass isn't slowly flowing')",
-    "Clear, immediate real-world consequences ('Rain doubles your braking distance')"
+    "Direct myth-busting and counter-intuitive statements refuting common knowledge",
+    "Surprising scale or numerical stat anchors (e.g., extreme age, weight, or daily molecular usage)",
+    "Contrasting two familiar objects/concepts that seem identical or completely opposite"
   ],
   "studied": "2026-12-25",
   "videos": 51
