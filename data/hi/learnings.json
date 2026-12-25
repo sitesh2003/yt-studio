@@ -1,16 +1,16 @@
 {
-  "summary": "1. Stop producing microscopic biology and cellular topics (ATP, DNA, nucleus, RBCs); macro-scale physical force and animal/vehicle comparisons consistently retain 55–68% of viewers while cellular topics collapse below 35%.\n2. Ban Romanized Hinglish script and full-English titles entirely; videos with Devanagari titles paired with select Latin power words ('Car', 'Crash', 'T. rex') hit 1,200+ views, while Latin/Hinglish text stalls under 100 views.\n3. Open immediately with an extreme, relatable physical anchor within the first 6 words ('सोचो, आपके दांतों पर 3 cars...', 'जो car crash में पिचक जाती है...') instead of flat encyclopedic statements.\n4. Frame every title as an active, high-stakes question ('क्यों ज़रूरी है?', 'कितना ताकतवर था?') rather than passive topic labels or myth-busting declarations.\n5. Keep total script length calibrated for a 12–16 second average view duration; complex 40–50+ second educational breakdowns suffer 25–32% stayed rates and get swiped away immediately.",
+  "summary": "Ground abstract scientific principles in familiar macro objects (like cars, seconds, or sound barriers) rather than microscopic terms (ATP, DNA, nucleus). Write titles and hooks in natural Devanagari Hindi mixed with common English nouns; pure English titles/hooks resulted in under 35% stayed_pct. Lead the first sentence with an immediate, high-stakes physical dynamic or direct visual question instead of passive intro setups. Focus on a single counter-intuitive physical fact per video rather than multi-fact list compilations. Keep target script durations concise so viewers reach the core revelation before swiping, driving stayed_pct above 65%.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "Grounding physics in real-world anchors: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (RpDhP4OX8P0 - 66.5% stayed)",
+    "Using hyper-specific numbers and familiar comparisons: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...' (WxMPmmfvdrk - 67.6% stayed)",
+    "Posing extreme physical paradoxes with clear speed/action markers: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (e07heJ_ZKvQ - 68.6% stayed)",
+    "Stating immediate empirical timer/action results: 'ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।' (owNFUNMvjYk - 2,629 views)"
   ],
   "avoid": [
-    "Abstract microscopic claims without physical stakes (e.g., 'एक नन्हे nucleus में दो मीटर DNA है' or 'इस नन्हे turbine का हर चक्कर, ATP के तीन अणु बनाता है').",
-    "Romanized English/Hinglish titles and hooks (e.g., 'Why Your Smoke Detector Is Radioactive', 'Kuch everyday objects mein secretly...').",
-    "Poetic, slow documentary opens (e.g., 'इस वक़्त आपके अंदर लाखों नन्ही लाल तश्तरियाँ लुढ़कती हुई दौड़ रही हैं...').",
-    "Long-form educational scripts that push short duration past 40 seconds."
+    "Abstract cellular or internal body biology topics lacking macro comparisons (DNA in nucleus, ATP turbine, red blood cells), which yielded <35% stayed_pct.",
+    "English-only titles and Romanized Hinglish script hooks ('Common Household Items That Contain Radioactive Materials', 'Hidden engineering of runway hydroplaning').",
+    "Multi-topic compilation hooks (e.g., '6 रोज़मर्रा की बातें...') which overload the first seconds and delay the core visual payoff.",
+    "Passive explanatory setups that state textbook definitions instead of creating immediate physical tension ('आपके अंदर की घूमती मोटर ऊर्जा कैसे बनाती है')."
   ],
-  "next_experiment": "Test Hook Anchor vs Question: Take one heavy mechanical topic ('Hydraulic Press vs Diamond') and publish Variant A starting with an instant sensory unit anchor ('सोचो, एक 10-टन की क्रेन 1 मिलीमीटर के हीरे पर गिरती है...') against Variant B starting with a direct challenge question ('क्या एक हाइड्रोलिक प्रेस असली हीरे का चूरा बना सकती है?'), keeping script duration under 20s and Devanagari titles identical."
+  "next_experiment": "A/B test a microscopic biology topic (e.g., white blood cells destroying bacteria) using a macro-scale visual comparison hook ('आपकी एक सफ़ेद कोशिका एक भूखे शेर की तरह ज़हरीले बैक्टीरिया का पीछा करती है') against a standard textbook hook ('श्वेत रक्त कोशिकाएं शरीर में संक्रमण से कैसे लड़ती हैं') in Hindi Devanagari under 20 seconds, measuring stayed_pct shift."
 }

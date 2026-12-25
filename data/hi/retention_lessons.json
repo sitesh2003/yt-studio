@@ -1,18 +1,21 @@
 {
   "lessons": [
-    "Start with high-stakes paradoxes or counter-intuitive physical claims (e.g., copper tube magnet tests, T. rex bite force, gecko wall climbing) to push 10% retention above 1.05 and outperform similar starts (0.35+ vs typical 0.5).",
-    "Avoid multi-clause historical context or heavy technical definitions early, as dense setup lines cause immediate drop-offs of up to 40% (e.g., woodpecker and mosquito videos).",
-    "Eliminate redundant phrasings and self-repeating explanations mid-video, as these trigger secondary user drop-offs between 30% and 50% retention.",
-    "Structure scripts around active physical mechanisms and measurable comparisons (cars, weight, speed) rather than abstract theory to sustain end retention above 0.20."
+    "Hook with a specific, surprising physical action or visual stat (e.g., 'copper tube magnet takes 23s', 'T. rex arms lift 200kg') to maximize early rewatches and start retention above 1.10.",
+    "Avoid dumping heavy technical jargon or historical study dates (e.g., '1997 computer model', 'histone proteins', '146 base pairs') immediately after the hook, as this causes massive drops of 30-40% around 10-15% into the video.",
+    "Anchor abstract scientific concepts to everyday visual comparisons (e.g., comparing strength to lifting 3 adult humans or weight to 23 cars) to sustain 50% retention above 35-40%.",
+    "Keep the opening statement concise; long, text-dense hook blocks with multiple rapid facts before establishing a central story drop 30%+ of viewers in under 10% of the video length.",
+    "Debunk familiar everyday myths or human/animal behaviors ('your dog doesn't drink like a spoon', 'straws don't pull water') to reliably hold viewers above average vs. similar videos."
   ],
   "worst_moment_types": [
-    "Dense, multi-clause introductory definitions that bog down pacing before the core premise lands.",
-    "Mid-script conceptual repetitions where the same physical principle is re-explained in similar words."
+    "Immediate transition into dense academic terminology, citations, or year mentions (e.g., '1997 computer model', 'histone proteins').",
+    "Overly long, continuous text blocks in the script without a clear visual shift or narrative payoff early on.",
+    "Abstract numerical explanations before establishing a concrete comparison (e.g., explaining molecular physics or raw force numbers without context)."
   ],
   "best_hook_types": [
-    "Direct challenges to everyday assumptions (e.g., straws not pulling water, heavy objects falling slowly through non-magnetic pipes).",
-    "Astonishing scalar contrasts involving familiar objects (e.g., T. rex bite force vs. three cars, two meters of DNA in a microscopic nucleus)."
+    "Concrete, highly specific visual demonstrations with precise numbers (e.g., magnet taking 23 seconds to fall through copper).",
+    "Provocative counter-intuitive questions about iconic subjects (e.g., T. rex arm strength or T. rex vision limits).",
+    "Debunking common everyday assumptions about familiar objects or animals (e.g., how dogs drink water, how straws work)."
   ],
-  "studied": "2026-12-24",
+  "studied": "2026-12-25",
   "videos": 22
 }
