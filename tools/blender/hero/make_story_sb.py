@@ -51,7 +51,7 @@ SCENES = [
     ("st_sb_law",
      "और कानून? धारा 194B। बिना बेल्ट वाले यात्री को ले जाने पर एक हज़ार रुपये का जुर्माना। और जुर्माना ड्राइवर पर।",
      "And the law? Section 194B. Carrying a passenger without a belt means a thousand-rupee penalty. For the driver.",
-     ["SECTION 194B", "₹1,000, driver pays"], {"source": SRC_LAW}),
+     ["SECTION 194B", "Rs 1,000, driver pays"], {"source": SRC_LAW}),
     ("st_sb_joke",
      "तो पीछे बिना बेल्ट बैठे हो, तो आप सवारी नहीं हो। आप साठ किलो का चावल का बोरा हो, जिसके हाथ में फ़ोन है। "
      "ये उस दोस्त को भेजो जो हमेशा पीछे बैठता है।",
@@ -63,7 +63,7 @@ SCENES = [
 HI = {"BACK SEAT": "पीछे की सीट", "the hidden danger": "छिपा हुआ खतरा", "THE CAR STOPS": "गाड़ी रुकती है",
       "the body keeps going": "शरीर नहीं रुकता", "DRIVER'S RISK": "ड्राइवर का खतरा", "more than double": "दोगुने से ज़्यादा",
       "REAR BELT": "पीछे की बेल्ट", "about 25% safer": "करीब 25% ज़्यादा सुरक्षित", "SECTION 194B": "धारा 194B",
-      "₹1,000, driver pays": "₹1,000, ड्राइवर भरेगा", "BUCKLE UP": "बेल्ट लगाओ", "front and back": "आगे भी, पीछे भी"}
+      "Rs 1,000, driver pays": "₹1,000, ड्राइवर भरेगा", "BUCKLE UP": "बेल्ट लगाओ", "front and back": "आगे भी, पीछे भी"}
 
 
 def main():

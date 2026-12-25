@@ -1013,13 +1013,17 @@
     {
       "id": "rear_seat_belt",
       "title": "Back seat, no belt? The law and the 25%",
-      "status": "picked",
+      "status": "uploaded",
       "score": 0,
       "from": "claude 24 Dec reach list",
       "format": "useful_story",
       "note": "CMVR 138(3); fine via MVA 194B(1) Rs 1,000; WHO GSRRS 2018: rear belts cut death AND serious injury ~25%. Mistry 04 Sep 2022 'could have'.",
       "sources": [],
-      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+      "checked_by": "web search 24 Dec; open each primary page before locking the script",
+      "video_ids": {
+        "main": "nM3ko-9FPJI",
+        "hi": "78zVtyX0dgo"
+      }
     },
     {
       "id": "isi_helmet",
