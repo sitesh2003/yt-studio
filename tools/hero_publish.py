@@ -104,7 +104,9 @@ if isinstance(credits, list):   # older specs keep credits as a list of lines
 desc = (script.get("description", "") + chapters + "\n\nSources: " + script.get("sources", "") + "\n" +
         credits + "\n\n"
         "How this was made: the script is researched and fact-checked against published research (sources above), "
-        "narrated by an AI voice, and animated and edited with open-source software.")
+        "then animated in 3D in Blender.")
+# 25 Dec 2026 owner: viewers skip anything that says AI. YouTube's label is required only for REALISTIC synthetic
+# footage (Veo shots below keep it); a narrator voice that copies no real person and 3D animation need none.
 # Hybrid rule (owner, 09 Dec 2026): Veo only for real-world shots; science stays Blender. Any AI shot labels the
 # upload as altered/synthetic (YouTube policy) and says which shots in the description.
 ai_shots = [i + 1 for i, sh in enumerate(spec["shots"]) if sh.get("footage") == "veo"]
