@@ -1,14 +1,16 @@
 {
-  "summary": "High-stayed hooks (>55% stayed) immediately ground concepts using concrete, everyday scale comparisons (e.g., cars, 40 kg, small dogs) rather than vague setup statements. Top titles framed as direct, relatable questions featuring familiar objects ('Your Car', 'Braking Distance') consistently beat news headlines. Script intros must deliver a sharp, counter-intuitive contrast or extreme number in the first 6 words to prevent swiping. Long narrative setups ('Your car swerves off the highway...') trigger instant swipes and drop stayed rates below 35%. Keeping video durations tightly packed (15–20 seconds) paired with 55%+ stayed rates unlocks the feed algorithm beyond the standard 1,200-view ceiling.",
+  "summary": "1. High-stayed hooks (>55%) instantly establish relatable physical stakes or human-scale comparisons (e.g., comparing dinosaur weight to family cars or driving speed to stopping distance) rather than stating static textbook facts. 2. Titles that score high use short, active questions or strong cause-effect claims ending with a single emoji, whereas low-stayed titles resemble academic headlines. 3. Abstract cellular biology (ATP turbines, DNA length, red blood cell counts) consistently fails to hold initial viewer attention (stayed_pct < 42%), while driving physics, T. rex survival, and everyday bodily phenomena thrive. 4. Passive narrative lead-ins (e.g., 'Fossilized bones can last millions of years...') cause immediate swipe-away; high-stayed scripts start mid-action with zero pre-amble. 5. Keep total script length strictly under 25 seconds (15-20s sweet spot), as videos exceeding 30 seconds suffer massive early drop-off unless rewatch percentage is artificially driven above 100%.",
   "winning_hooks": [
-    "State an extreme concrete number or relatable comparison in sentence 1 (e.g., 'pressed down like three small cars' or 'forty kilograms of ATP a day').",
-    "Use direct action counter-statements that challenge immediate assumptions (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.').",
-    "Frame dinosaur scale against modern objects (e.g., 'How many family cars would it take to balance one Apatosaurus?')."
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "How many family cars would it take to balance one Apatosaurus?",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Vague mystery hooks with zero concrete details (e.g., 'Most James Webb images hold secrets').",
-    "Scenario-building storytelling intros that delay the core fact (e.g., 'Your car swerves off the highway right toward...').",
-    "Academic title phrasing or long sentence topics without clear relatable anchors."
+    "Abstract cellular or microscopic biology topics without everyday physical stakes (e.g., ATP turbine motors, DNA packing, red blood cell ratios).",
+    "Long, wordy academic title structures lacking concise phrasing and tailing emojis.",
+    "Passive background framing in the first sentence before getting to the main point.",
+    "Short, blunt fact statements under 5 words that lack punch or curiosity (e.g., 'Your blood is never blue', 'One injury, two pain signals')."
   ],
-  "next_experiment": "Test framing the next 4 biology/physics Shorts using an immediate 'Object vs. Body/Animal' scale comparison hook (e.g., 'A Blue Whale's Heart Is The Size Of A Small Car') under 20 seconds vs. a standard 'Did You Know' question title."
+  "next_experiment": "Test 'Direct Second-Person Visual Hook' vs 'Third-Person Myth Buster': Take one topic (e.g., seatbelts or animal speeds) and compare Hook A ('You're sitting in a car hitting a wall at 50 km/h...') against Hook B ('A seatbelt doesn't just hold you back...') keeping title format and length (18s) identical to isolate initial 3-second retention."
 }

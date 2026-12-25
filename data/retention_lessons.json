@@ -1,22 +1,18 @@
 {
   "lessons": [
-    "Never repeat the video title or hook line verbatim right after the start, as exact repetition causes immediate viewer drops of 25% to 34%.",
-    "Avoid forced pauses, interactive cues, or countdowns (e.g., 'Pause and guess... three, two, one'), which lead to noticeable drop-offs.",
-    "Cut filler transition lines that convey no new information (e.g., 'They are not just there to look cool' or 'They look like similar fruits').",
-    "Lead with extreme, surprising statistics, personal framing, or direct myth-busting to push initial retention above 1.20 and maintain benchmark performance.",
-    "Use visual comparisons and clear physical consequences rather than dense anatomical definitions to sustain high late-video retention."
+    "Keep hooks extremely punchy: videos with high 10% retention (like the Greenland shark at 1.85 and outer Kuiper Belt at 1.77) present immediate high-stakes curiosity rather than slow preamble.",
+    "Eliminate countdowns and explicit pauses ('three, two, one', 'Pause and guess'): these formats correlate directly with heavy drops near the end or middle of the videos.",
+    "Avoid repetitive or redundant phrasing in early lines, as drops frequently cluster right after the initial premise is restated without adding new information.",
+    "Maintain high energy past the 10% mark: steep drop-offs at 50% across multiple scripts (e.g., dropping below 0.35) indicate that explanations slow down too much after the initial hook."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the title or hook line right at the start of the video",
-    "Filler phrases and vague setup sentences that add no new facts",
-    "Explicit interactive pauses and call-to-action countdowns (e.g., 'Pause and guess')",
-    "Repeated explanatory lines delivered back-to-back"
+    "Explicit countdowns and pauses requesting viewer interaction",
+    "Repeated or redundant phrasing that restates the premise",
+    "Delayed core explanations causing viewers to exit between 10% and 50%"
   ],
   "best_hook_types": [
-    "Shocking human-scale or numeric facts linked directly to the viewer (e.g., 'You use 40 kg of this molecule every day')",
-    "Direct debunking of popular myths or common misconceptions (e.g., 'Old window glass isn't slowly flowing')",
-    "Vivid comparative paradoxes contrasting two everyday items (e.g., 'Why Tuna Meat Is Red Meat While Cod Is Pure White')",
-    "Extreme historical or biological scale comparisons (e.g., 'This shark is older than the United States')"
+    "High-stakes biological or physical anomalies stated in a single direct sentence",
+    "Counterintuitive everyday science facts that challenge immediate assumptions"
   ],
   "studied": "2026-12-25",
   "videos": 51
