@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "State a bold, surprising fact or directly challenge a common myth in the first line to maximize early rewatches.",
-    "Avoid meta-prompts like 'pause and guess' or countdowns, as viewer retention drops sharply when pacing stalls.",
-    "Deliver the core scientific explanation immediately after the hook; filler bridge sentences lose 20-35% of remaining viewers.",
-    "Avoid repeating hook ideas or restating obvious observations early in the script.",
-    "Keep technical setups concise, as dense technical definitions placed in the first 15 seconds trigger steep drop-offs."
+    "Start with a specific, high-stakes quantitative stat or direct myth-busting statement (e.g., 'older than the US', '40 kg of ATP', 'glass isn't slowly flowing') to maximize initial retention above 1.4x.",
+    "Eliminate mid-video engagement prompts like 'Pause and guess' or verbal countdowns ('three, two, one'), which trigger sharp retention drops (up to 15%).",
+    "Do not repeat the title or hook question as the second line; repeating the premise rather than introducing new info loses 30%+ of viewers in the first 15%.",
+    "Cut filler transitions and stating the obvious (e.g., 'They look like similar fruits', 'They are not just there to look cool') which consistently cause the largest early drops.",
+    "Avoid line repetition or redundant phrasing, as repeated lines trigger severe viewer drop-off (up to 26.4%)."
   ],
   "worst_moment_types": [
-    "Interactive pauses, countdowns, and 'pause and guess' prompts",
-    "Generic filler lines immediately following the hook (e.g., 'They look like similar fruits', 'They are not just there to look cool')",
-    "Slow setup sentences that restate a relatable scenario rather than delivering new information",
-    "Redundant or repeated lines that reiterate previously stated facts"
+    "Explicit pause prompts and verbal countdowns ('Pause and guess... three, two, one')",
+    "Restating the title or hook question directly after the opening",
+    "Generic filler or setup lines that delay the core scientific explanation",
+    "Accidental script repetition of identical lines"
   ],
   "best_hook_types": [
-    "Extreme scale or absurdity comparisons (e.g., 'older than the United States', 'use 40 kg of a molecule every day')",
-    "Direct myth-busting statements that contradict common knowledge (e.g., 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "Challenging iconic pop-culture assumptions with science (e.g., 'Standing still probably wouldn't hide you from a T. rex')"
+    "Surprising comparative stats or extreme numbers ('older than the US', '40 kg of a molecule')",
+    "Direct, decisive myth-busting claims ('Old window glass isn't slowly flowing')",
+    "Clear, immediate real-world consequences ('Rain doubles your braking distance')"
   ],
   "studied": "2026-12-25",
   "videos": 51
