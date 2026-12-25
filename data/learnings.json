@@ -1,18 +1,18 @@
 {
-  "summary": "1. Replace abstract science news ('Scientists just found...') with relatable, visceral scale matchups (dinosaurs vs. cars, stopping distance, bodily weight). 2. Hook in sentence one with a specific quantitative paradox (e.g., 'Drive twice as fast, and your car needs four times as far to stop') rather than repeating the title verbatim. 3. Frame titles as high-stakes questions or concrete counter-intuitive claims pairing everyday objects with extreme forces. 4. Never use scene-setting or vague openers like 'Your car swerves' or 'Most images hold secrets'; state the jarring physical mechanism immediately. 5. Lock total script length to 15–20 seconds (under 50 words) to prevent the steep drop-off seen in 30+ second videos.",
+  "summary": "1. High-stayed videos (>55% retention) hook viewers by asserting a jarring concrete comparison with specific physical quantities (e.g., '40 kg of ATP', 'four times as far to stop', 'three small cars') rather than abstract curiosities. 2. Low-stayed videos (<42%) fail in the first 3 seconds due to narrative ramp-up or speculative filler ('Fossilized bones can last...', 'Pluto seemed like...'). 3. High-view titles pit prehistoric or extreme physics against familiar everyday modern anchors ('Your Car', 'Braking Distance', 'Family Cars') paired with an emoji. 4. Videos with average view durations between 15 and 20 seconds reliably beat longer 30+ second explainers, which lose audience attention before the algorithm pushes them beyond 1,200 views. 5. Reframing common myths with immediate contrarian negations ('Wrinkly bath fingers aren't waterlogged. Your nerves did that.') prevents swipe-away far better than vague open-loop teasers ('Most James Webb images hold secrets.').",
   "winning_hooks": [
     "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day."
   ],
   "avoid": [
-    "Verbatim title repetition as the hook line (e.g., 'One tiny nucleus holds two metres of DNA.')",
-    "Third-person science news and astronomy topics ('Scientists Just Found a Giant Hidden World...')",
-    "Vague atmospheric scene-setting ('Your car swerves off the highway right toward a steel guardrail.')",
-    "Blunt, low-curiosity statements with zero context ('Your blood is never blue.')",
-    "Scripts formatted for 30+ seconds duration (which systematically plunged stayed_pct down to 24–36%)."
+    "Slow narrative runway or scene-setting before delivering the core fact (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Generic clickbait tropes without tangible metrics (e.g., 'Most James Webb images hold secrets' or 'secretly keeping fish alive')",
+    "Headlines phrased as news discoveries rather than immediate physical puzzles (e.g., 'Why Scientists Missed an Outer Kuiper Belt')",
+    "Abstract cellular biology titles lacking human-scale anchoring (e.g., 'One Tiny Nucleus Holds 2 Metres Of DNA')",
+    "Hypothetical second-person dramatic roleplay setups that delay the payoff (e.g., 'Your car swerves off the highway right toward...')"
   ],
-  "next_experiment": "A/B test a Car vs. Animal physics short: Version A title/hook using an action-scale question ('Could A Gorilla Stop A Moving Car?') vs. Version B using a debunk statement ('A Gorilla's Muscle Is Built To Absorb Car Crashes'), keeping visual pacing and duration strictly identical at 16 seconds."
+  "next_experiment": "Run a 1:1 topic split on car/kinetic physics keeping video duration locked at 16–18 seconds: Test Hook A (Quantitative Physical Contrast: 'Doubling your speed doesn't double your braking distance—it quadruples it.') vs. Hook B (Question Framing: 'How many car lengths does it actually take to stop if you go just 10 mph faster?') to determine whether assertive metric statements retain >58% stayed_pct compared to open questions."
 }

@@ -7456,7 +7456,7 @@
       "shorts"
     ],
     "hook": "Inside your pressure cooker, water boils at about 120 degrees.",
-    "status": "scheduled",
+    "status": "public",
     "narration": "Inside your pressure cooker, water boils at about 120 degrees. In an open pot, steam escapes, and the water gets stuck at 100. Lock the lid, and the trapped steam adds about one more atmosphere of pressure. That pressure pushes down on the water, so it needs more heat to boil. A pressure cooker adds about one atmosphere, so water boils at about 120 degrees, not 100.",
     "voice_engine": "chatterbox",
     "countdown": false,

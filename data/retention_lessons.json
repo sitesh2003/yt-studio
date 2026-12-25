@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Lead with direct myth-debunking or shocking counter-intuitive facts rather than general statements (e.g., 'This shark is older than the United States' hit 1.85 retained at 10% and 0.56 vs similar).",
-    "Never repeat the video title verbatim as the first line of the script; repeating title questions caused immediate drop-offs of over 30% (e.g., Potato Sprouts lost 31.9% and Garlic lost 34.0% at start).",
-    "Eliminate mid-video 'pause and guess' prompts and countdowns, which consistently trigger viewer exits (e.g., 'Pause and guess...' lost 8.3% to 15.2% of viewers).",
-    "Skip generic setup lines and dry research study intros to jump straight into the mechanism (e.g., filler like 'They look like similar fruits' lost 30.0% instantly).",
-    "Framing scientific concepts around extreme human body metrics or sharp visual contrasts drives strong start retention above 0.54 (e.g., 'You use 40 kg of ATP' and Tuna vs. Cod contrast)."
+    "State a bold, surprising fact or directly challenge a common myth in the first line to maximize early rewatches.",
+    "Avoid meta-prompts like 'pause and guess' or countdowns, as viewer retention drops sharply when pacing stalls.",
+    "Deliver the core scientific explanation immediately after the hook; filler bridge sentences lose 20-35% of remaining viewers.",
+    "Avoid repeating hook ideas or restating obvious observations early in the script.",
+    "Keep technical setups concise, as dense technical definitions placed in the first 15 seconds trigger steep drop-offs."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the title in the opening line",
-    "Interactive pauses, guess prompts, and countdown interruptions",
-    "Vague transitionary filler lines before delivering real scientific details",
-    "Detailed descriptions of study methodology or setup details before giving the payoff"
+    "Interactive pauses, countdowns, and 'pause and guess' prompts",
+    "Generic filler lines immediately following the hook (e.g., 'They look like similar fruits', 'They are not just there to look cool')",
+    "Slow setup sentences that restate a relatable scenario rather than delivering new information",
+    "Redundant or repeated lines that reiterate previously stated facts"
   ],
   "best_hook_types": [
-    "Direct debunking of widespread myths or common misconceptions",
-    "Extreme, mind-bending comparative metrics (e.g., 40kg of ATP, shark older than the USA)",
-    "Striking visual contrasts that pose immediate scientific puzzles (e.g., red tuna vs white cod meat)"
+    "Extreme scale or absurdity comparisons (e.g., 'older than the United States', 'use 40 kg of a molecule every day')",
+    "Direct myth-busting statements that contradict common knowledge (e.g., 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Challenging iconic pop-culture assumptions with science (e.g., 'Standing still probably wouldn't hide you from a T. rex')"
   ],
-  "studied": "2026-12-24",
+  "studied": "2026-12-25",
   "videos": 51
 }
