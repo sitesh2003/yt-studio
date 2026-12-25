@@ -1510,14 +1510,14 @@ def st_bb_freeze(cam, tgt):
     inside = (1.60, KIT_Y - 0.40, 1.29)
     move(fd, [(1, (0, 0, 0)), (max(2, fz - 10), (0, 0, 0)), (fz + 2, (0, 0, -1.9)), (fz + 22, (0, 0, -1.9)), (fz + 32, (0, 0, 0)),
               (out - 10, (0, 0, 0)), (out, (0, 0, -1.9))], "rotation_euler")
-    move(p, [(1, (1.12, 0.28, TOP)), (fz + 2, (1.12, 0.28, TOP)), (fz + 18, inside), (out, inside), (out + 16, (1.12, 0.20, TOP))])
+    move(p, [(1, (1.12, 0.28, TOP)), (fz + 2, (1.12, 0.28, TOP)), (fz + 18, inside), (out, inside), (out + 14, (1.12, 0.20, TOP))])
     cold = board("Cold", "cold", 0.15, 0.15, (1.18, KIT_Y - 0.10, 1.62), emit=0.6)
     pop_in(cold, fz + 6, 8)
     gone_at(cold, out)
-    d1 = board("Day1", "day1", 0.14, 0.14, (1.12, 0.12, TOP + 0.30), emit=0.6)
+    d1 = board("Day1", "day1", 0.10, 0.10, (1.12, 0.16, TOP + 0.19), emit=0.6)   # under the headline, over the pack
     pop_in(d1, day - 2, 8)
     cuts(cam, tgt, [(1, view((1.32, 0.20, 1.35), 1.70, 22, 0.12), view((1.34, 0.20, 1.35), 1.55, 17, 0.12), 5.6),
-                    (out + 4, view((1.12, 0.20, TOP + 0.18), 0.60, 4, 0.2), view((1.12, 0.20, TOP + 0.18), 0.52, 2, 0.2), 4)])
+                    (out + 16, view((1.12, 0.20, TOP + 0.18), 0.60, 4, 0.2), view((1.12, 0.20, TOP + 0.18), 0.52, 2, 0.2), 4)])
 
 
 def st_bb_rule(cam, tgt):
