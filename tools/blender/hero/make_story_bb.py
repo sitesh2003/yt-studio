@@ -22,7 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 LANG = sys.argv[1] if len(sys.argv) > 1 else "en"
 D = ROOT / "research" / "hero" / ("bb_dates_hi" if LANG == "hi" else "bb_dates")
-FSA = "UK Food Standards Agency (GOV.UK), Best before and use-by dates"
+FSA = "UK Food Standards Agency (GOV.UK), Best before and use-by dates"   # 25 Dec: the longer line ran off the frame in English
 
 LINE_EN = "Best before is about quality. Use by is about safety."
 LINE_HI = "Best Before मतलब क्वालिटी। Use By मतलब सुरक्षा।"

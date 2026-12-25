@@ -60,7 +60,10 @@ def card_events(shot, t0, t1):
     if shot.get("note"):                   # 17 Dec 2026: a small line that is not a source ("fictional story, real rule")
         out.append((t0, t1, f"{{\\an2\\pos({fw // 2},{int(fh * 0.955)})\\fn{font_}\\fs{int(44 * fh / 1920)}\\c&H00FFFFFF&\\bord4\\shad0}}{shot['note']}"))
     if shot.get("source"):
-        out.append((t0 + 0.3, t1, f"{{\\an1\\pos({int(fw * 0.02)},{int(fh * 0.985)})\\fn{font_}\\fs{int(26 * big)}"
+        # 25 Dec 2026: a 40-character English source ran off the right edge of a portrait Short (bb_dates); measured
+        # ~0.6 x size per character in this font, so shrink to fit 96% of the width.
+        ssize = min(26 * big, 0.96 * fw / (0.62 * max(1, len("Source: " + shot["source"]))))
+        out.append((t0 + 0.3, t1, f"{{\\an1\\pos({int(fw * 0.02)},{int(fh * 0.985)})\\fn{font_}\\fs{int(ssize)}"
                                   f"\\c&H00FFFFFF&\\bord3\\shad0\\alpha&H30&\\fad(300,300)}}Source: {shot['source']}"))
     return out
 OW, OH = W, H
