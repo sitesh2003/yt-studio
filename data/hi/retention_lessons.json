@@ -1,20 +1,17 @@
 {
   "lessons": [
-    "Hook with a specific, surprising physical action or visual stat (e.g., 'copper tube magnet takes 23s', 'T. rex arms lift 200kg') to maximize early rewatches and start retention above 1.10.",
-    "Avoid dumping heavy technical jargon or historical study dates (e.g., '1997 computer model', 'histone proteins', '146 base pairs') immediately after the hook, as this causes massive drops of 30-40% around 10-15% into the video.",
-    "Anchor abstract scientific concepts to everyday visual comparisons (e.g., comparing strength to lifting 3 adult humans or weight to 23 cars) to sustain 50% retention above 35-40%.",
-    "Keep the opening statement concise; long, text-dense hook blocks with multiple rapid facts before establishing a central story drop 30%+ of viewers in under 10% of the video length.",
-    "Debunk familiar everyday myths or human/animal behaviors ('your dog doesn't drink like a spoon', 'straws don't pull water') to reliably hold viewers above average vs. similar videos."
+    "Hook viewers using direct, counter-intuitive physical paradoxes (like falling magnets in copper tubes or walking on glass), as evidenced by the highest 10% retention (>1.10) occurring in these specific structural setups.",
+    "Avoid redundant narrative pacing and slow explanatory loops, which trigger immediate major drop-offs around the 10% to 15% mark across multiple dinosaur and physics shorts.",
+    "Maintain high relative performance at the end (0.60 to 0.74 vs similar videos) by delivering continuous mechanical insights without padding, as seen in the top-performing turbine and magnet scripts.",
+    "Eliminate countdowns entirely since none are utilized in this dataset, and rely instead on direct quantitative comparisons (e.g., car weights, Newtons of force) to hold mid-video attention."
   ],
   "worst_moment_types": [
-    "Immediate transition into dense academic terminology, citations, or year mentions (e.g., '1997 computer model', 'histone proteins').",
-    "Overly long, continuous text blocks in the script without a clear visual shift or narrative payoff early on.",
-    "Abstract numerical explanations before establishing a concrete comparison (e.g., explaining molecular physics or raw force numbers without context)."
+    "Redundant introductory sentences and repeated premises that cause immediate audience drop-offs between 9% and 14% elapsed time.",
+    "Extended technical derivations and background context (such as exact bone measurements or historical study dates) that spike drop rates near 25% to 35%."
   ],
   "best_hook_types": [
-    "Concrete, highly specific visual demonstrations with precise numbers (e.g., magnet taking 23 seconds to fall through copper).",
-    "Provocative counter-intuitive questions about iconic subjects (e.g., T. rex arm strength or T. rex vision limits).",
-    "Debunking common everyday assumptions about familiar objects or animals (e.g., how dogs drink water, how straws work)."
+    "Direct challenges to everyday intuition using concrete physical objects (cars, copper tubes, glass, magnets).",
+    "Astonishing scalar comparisons framed instantly at the start (e.g., cell turbines spinning 100 times per second or 2 meters of DNA in a tiny nucleus)."
   ],
   "studied": "2026-12-25",
   "videos": 22

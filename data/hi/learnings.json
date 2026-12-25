@@ -1,16 +1,16 @@
 {
-  "summary": "Ground abstract scientific principles in familiar macro objects (like cars, seconds, or sound barriers) rather than microscopic terms (ATP, DNA, nucleus). Write titles and hooks in natural Devanagari Hindi mixed with common English nouns; pure English titles/hooks resulted in under 35% stayed_pct. Lead the first sentence with an immediate, high-stakes physical dynamic or direct visual question instead of passive intro setups. Focus on a single counter-intuitive physical fact per video rather than multi-fact list compilations. Keep target script durations concise so viewers reach the core revelation before swiping, driving stayed_pct above 65%.",
+  "summary": "1. Prioritize tactile, counter-intuitive physical phenomena in everyday objects over abstract microscopic or biological facts.\n2. Keep titles phrased as direct, curiosity-inducing questions or paradoxes using emojis.\n3. Make the first sentence immediately challenge a common assumption or establish an impossible scale (e.g., car weights, time durations).\n4. Exclude multi-topic compilation videos, as they destroy audience retention in the critical early seconds.\n5. Keep the length concise and fast-paced to prevent viewer drop-off after the initial hook.",
   "winning_hooks": [
-    "Grounding physics in real-world anchors: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (RpDhP4OX8P0 - 66.5% stayed)",
-    "Using hyper-specific numbers and familiar comparisons: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...' (WxMPmmfvdrk - 67.6% stayed)",
-    "Posing extreme physical paradoxes with clear speed/action markers: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (e07heJ_ZKvQ - 68.6% stayed)",
-    "Stating immediate empirical timer/action results: 'ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।' (owNFUNMvjYk - 2,629 views)"
+    "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।"
   ],
   "avoid": [
-    "Abstract cellular or internal body biology topics lacking macro comparisons (DNA in nucleus, ATP turbine, red blood cells), which yielded <35% stayed_pct.",
-    "English-only titles and Romanized Hinglish script hooks ('Common Household Items That Contain Radioactive Materials', 'Hidden engineering of runway hydroplaning').",
-    "Multi-topic compilation hooks (e.g., '6 रोज़मर्रा की बातें...') which overload the first seconds and delay the core visual payoff.",
-    "Passive explanatory setups that state textbook definitions instead of creating immediate physical tension ('आपके अंदर की घूमती मोटर ऊर्जा कैसे बनाती है')."
+    "Broad compilation topics combining 6 different facts in a single short",
+    "Abstract biological statements about internal cells without a physical metaphor",
+    "Passive statements or introductions that do not immediately present a paradox",
+    "Dry, academic phrasing in the title or first sentence"
   ],
-  "next_experiment": "A/B test a microscopic biology topic (e.g., white blood cells destroying bacteria) using a macro-scale visual comparison hook ('आपकी एक सफ़ेद कोशिका एक भूखे शेर की तरह ज़हरीले बैक्टीरिया का पीछा करती है') against a standard textbook hook ('श्वेत रक्त कोशिकाएं शरीर में संक्रमण से कैसे लड़ती हैं') in Hindi Devanagari under 20 seconds, measuring stayed_pct shift."
+  "next_experiment": "Test two distinct hooks for a new physics short: Hook A (a direct question: 'क्या लोहे की गेंद पानी पर तैर सकती है?') vs Hook B (a paradoxical statement: 'यह लोहे की गेंद पानी में डूबती नहीं, तैरती है।') to measure which phrasing yields a higher stayed_pct."
 }
