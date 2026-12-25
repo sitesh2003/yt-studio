@@ -49,6 +49,8 @@ def main():
     words, parts, t, starts = [], [], 0.0, {}
     for i, (k, who, s) in enumerate(flat):
         rate = BASE + CAST[who][2] - (4 if s.endswith("?") else 0)
+        if script.get("flow") and os.environ.get("STUDIO_CHANNEL") != "hi":
+            rate -= 12          # 25 Dec 2026: without the gaps the English ran 273 wpm at +12; this lands near 245
         for a in range(6):
             p = job / f"v{i:02d}.mp3"
             try:

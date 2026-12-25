@@ -1,0 +1,10 @@
+{
+ "engine": "edge-tts",
+ "cast": {
+  "nar": [
+   "en-US-AndrewMultilingualNeural",
+   "+0Hz",
+   12
+  ]
+ }
+}

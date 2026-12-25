@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 0,
+      "seconds": 5.044,
       "source": "Bose et al., Accident Analysis & Prevention, 2013"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 0,
+      "seconds": 5.066,
       "source": "NCERT Class 9 Science, Force and Laws of Motion"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 0,
+      "seconds": 7.18,
       "source": "Bose et al., Accident Analysis & Prevention, 2013"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 0,
+      "seconds": 4.972,
       "source": "WHO, Global Status Report on Road Safety, 2015"
     },
     {
@@ -56,11 +56,11 @@
       "overlay": "label",
       "label": [
         "SECTION 194B",
-        "₹1,000, driver pays"
+        "\u20b91,000, driver pays"
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 0,
+      "seconds": 5.705,
       "source": "Motor Vehicles Act 1988, s. 194B (India Code)"
     },
     {
@@ -72,7 +72,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 0,
+      "seconds": 8.704,
       "source": "Bose et al., Accident Analysis & Prevention, 2013"
     }
   ]
