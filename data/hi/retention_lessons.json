@@ -1,17 +1,20 @@
 {
   "lessons": [
-    "Hook viewers using direct, counter-intuitive physical paradoxes (like falling magnets in copper tubes or walking on glass), as evidenced by the highest 10% retention (>1.10) occurring in these specific structural setups.",
-    "Avoid redundant narrative pacing and slow explanatory loops, which trigger immediate major drop-offs around the 10% to 15% mark across multiple dinosaur and physics shorts.",
-    "Maintain high relative performance at the end (0.60 to 0.74 vs similar videos) by delivering continuous mechanical insights without padding, as seen in the top-performing turbine and magnet scripts.",
-    "Eliminate countdowns entirely since none are utilized in this dataset, and rely instead on direct quantitative comparisons (e.g., car weights, Newtons of force) to hold mid-video attention."
+    "Hook viewers using direct, counter-intuitive physical claims or comparisons (like T. rex speed or copper tube magnets), as evidenced by videos with 10% retention over 1.10 (e.g., T. rex arms, mantis shrimp, copper tube).",
+    "Avoid starting with slow, multi-clause definitional explanations or redundant statements, which trigger early drop-offs exceeding 35% in the first 10% of playback (seen in woodpecker and mosquito videos).",
+    "Eliminate repetitive phrases and overlapping clause structures in the mid-section (around 30% to 50% video duration), which consistently cause secondary viewer attrition.",
+    "Structure explanations to be concise and fast-paced; complex derivations without immediate practical stakes cause severe drops at the 50% mark (evidenced by red blood cell and DNA videos dropping below 0.14 retention).",
+    "Maintain high momentum throughout the core scientific mechanism, as demonstrated by the top-performing copper tube video achieving 0.65 retention at 50% and 0.34 at the end through a continuous, unbroken causal link."
   ],
   "worst_moment_types": [
-    "Redundant introductory sentences and repeated premises that cause immediate audience drop-offs between 9% and 14% elapsed time.",
-    "Extended technical derivations and background context (such as exact bone measurements or historical study dates) that spike drop rates near 25% to 35%."
+    "Long introductory setups with excessive background context and multiple dependent clauses",
+    "Redundant reiteration of the hook premise immediately after the initial drop",
+    "Slow-paced technical breakdowns of biological or physical definitions lacking immediate visual stakes"
   ],
   "best_hook_types": [
-    "Direct challenges to everyday intuition using concrete physical objects (cars, copper tubes, glass, magnets).",
-    "Astonishing scalar comparisons framed instantly at the start (e.g., cell turbines spinning 100 times per second or 2 meters of DNA in a tiny nucleus)."
+    "Provocative size or scale comparisons using relatable everyday objects (cars, household items)",
+    "Direct challenges to common scientific misconceptions stated within the first sentence",
+    "Surprising physical phenomena with immediate visible anomalies (such as floating droplets or falling magnets)"
   ],
   "studied": "2026-12-25",
   "videos": 22
