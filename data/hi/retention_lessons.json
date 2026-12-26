@@ -1,20 +1,21 @@
 {
   "lessons": [
-    "Open with a dramatic, counter-intuitive stat or physical action (e.g., magnet taking 23 seconds to fall, shrimp double-punching, arm lifting 200kg) to achieve >1.0 kept at 10% through rewashes.",
-    "Avoid heavy academic jargon or experimental setups in the first 10-15% (e.g., listing histone proteins/base pairs or explaining multi-hour nylon sleeve research), as these cause instant viewer drops of 30-40%.",
-    "Use direct viewer immersion hooks using scenario-based phrasing like 'सोचो...' ('Imagine...'), which consistently hold starting engagement above typical benchmark levels (0.30+ vs similar).",
-    "Maintain mid-video retention by delivering continuous visual movement or physical resolution rather than mid-script metric dumps; videos with sustained retention (like the copper tube magnet at 0.6485 at 50%) focus on a single clear physical phenomenon.",
-    "Keep hooks focused on a simple concrete contrast (e.g., copper vs plastic, standing still vs T. rex vision) rather than passive debunking statements, which drop viewers rapidly if the explanation feels slow."
+    "Lead immediately with a dramatic physical demonstration or exact counter-intuitive stat (e.g., copper tube magnet falling in 23 seconds vs 1s in plastic achieved 1.15x retention at 10%).",
+    "Never open with research methodology, historical years, or experiment descriptions; citing 'In 1997 a computer model...' or 'In a research study...' caused massive instant drop-offs of 31-40%.",
+    "Replace scientific jargon with visceral mechanical analogies early (e.g., 'turbines spinning 100x/sec inside your cells' retained 0.74 vs similar, while 'histone proteins and base pairs' lost 37% at 14% mark).",
+    "Keep hooks focused on physical force or relatable human scale (e.g., T. rex arm lifting 200kg/3 people) rather than mathematical conversions or dense tissue counts.",
+    "Avoid multi-step numerical math deductions midway through the script, as viewers drop off when numbers become abstract (e.g., calculating 34 tons vs 18 tons of car equivalents caused a 13.5% drop)."
   ],
   "worst_moment_types": [
-    "Dense technical breakdowns (e.g., mentioning histone proteins, base pairs, van der Waals forces) early in the video",
-    "Protracted explanations of scientific study methodology before revealing the result",
-    "Heavy number and statistic overload in quick succession"
+    "Describing experiment setups or lab methodologies (e.g., wearing nylon sleeves for 6 hours, high-speed camera film details).",
+    "Opening with historical dates or model citations (e.g., 'उन्नीस सौ सत्तानवे में...').",
+    "Introducing heavy technical terminology early without immediate visual payoff (e.g., histone proteins, van der Waals force, amorphous solid).",
+    "Dense numerical counting or unit conversions mid-video."
   ],
   "best_hook_types": [
-    "Surprising, concrete physical stats (e.g., 23 seconds in copper tube, 200kg lift per short arm)",
-    "Direct second-person immersion hooks ('Imagine you are standing in front of T. rex...')",
-    "Action-driven counter-intuitive statements ('This shrimp hits twice in a single punch')"
+    "Visually vivid counter-intuitive physics demos with explicit comparison numbers (e.g., magnet taking 23 seconds in copper vs 1 second in plastic).",
+    "Extreme nature/body stats framed as mechanical combat/action (e.g., shrimp punching twice in one strike, internal cell turbines spinning 100x/sec).",
+    "Direct relatable human comparisons to extreme animal capabilities (e.g., T. rex arms lifting three grown humans)."
   ],
   "studied": "2026-12-26",
   "videos": 22
