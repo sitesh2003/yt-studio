@@ -19,7 +19,7 @@
     "translate_to": {
       "en": "English"
     },
-    "how_made": "यह वीडियो कैसे बना: स्क्रिप्ट को AI tools की मदद से open research के आधार पर लिखा और fact-check किया गया है, आवाज़ AI voice की है, और editing open-source software से हुई है। कोई गलती दिखे तो comment में बताइए — जाँच कर सुधार करेंगे।",
+    "how_made": "यह वीडियो कैसे बना: स्क्रिप्ट को open research के आधार पर लिखा और fact-check किया गया है, और editing open-source software से हुई है। कोई गलती दिखे तो comment में बताइए — जाँच कर सुधार करेंगे।",
     "_note": "Hindi version of Ever Thought Why? (built 16 Nov 2026 after the niche scan: a Hindi hidden-engineering channel started Sep 2026 reached 308K subscribers and a 1.57M median). The owner creates the channel and signs it in (STUDIO_CHANNEL=hi studio.py signin; secret TOKEN_JSON_HI)."
   },
   "voice": {
