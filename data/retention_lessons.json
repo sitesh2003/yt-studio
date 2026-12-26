@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Keep hooks extremely punchy: videos with high 10% retention (like the Greenland shark at 1.85 and outer Kuiper Belt at 1.77) present immediate high-stakes curiosity rather than slow preamble.",
-    "Eliminate countdowns and explicit pauses ('three, two, one', 'Pause and guess'): these formats correlate directly with heavy drops near the end or middle of the videos.",
-    "Avoid repetitive or redundant phrasing in early lines, as drops frequently cluster right after the initial premise is restated without adding new information.",
-    "Maintain high energy past the 10% mark: steep drop-offs at 50% across multiple scripts (e.g., dropping below 0.35) indicate that explanations slow down too much after the initial hook."
+    "Keep hooks concise and direct: hooks with high 10% retention (like Greenland Shark at 1.85 and Outer Kuiper Belt at 1.77) focus on extreme, singular claims rather than wordy setups.",
+    "Eliminate redundant or repetitive lines early: videos that repeat phrasing between the hook and the first drop (such as 'You Don't Suck Drinks Up A Straw') suffer immediate viewer drop-off.",
+    "Avoid structural pauses or countdowns right after the hook: scripts using explicit pauses or countdown prompts (e.g., 'Pause and guess... three, two, one') trigger significant viewer exit points around the 10% to 30% marks.",
+    "Maintain high momentum past the 50% mark: top-performing videos (like the Greenland Shark and T. rex videos) sustain above-average relative performance against similar YouTube content through the end.",
+    "Avoid slow definitions or abstract framing in the first 15 seconds: lines that merely state basic premises ('They look like similar fruits' in Apple vs Pear) consistently drive the biggest drops."
   ],
   "worst_moment_types": [
-    "Explicit countdowns and pauses requesting viewer interaction",
-    "Repeated or redundant phrasing that restates the premise",
-    "Delayed core explanations causing viewers to exit between 10% and 50%"
+    "Explicit countdowns and prompt pauses (e.g., 'Pause and guess... three, two, one')",
+    "Redundant sentence structures that restate the hook immediately after the intro",
+    "Slow structural definitions or descriptive filler lines (e.g., 'They look like similar fruits')",
+    "Abstract background context before the core mechanism is revealed"
   ],
   "best_hook_types": [
-    "High-stakes biological or physical anomalies stated in a single direct sentence",
-    "Counterintuitive everyday science facts that challenge immediate assumptions"
+    "Extreme superlative claims (e.g., age, size, or distance compared to familiar objects)",
+    "Direct counterintuitive trivia that challenges common assumptions instantly",
+    "High-stakes physical scenarios framed in the second person ('You just smashed your elbow...')"
   ],
-  "studied": "2026-12-25",
-  "videos": 51
+  "studied": "2026-12-26",
+  "videos": 52
 }

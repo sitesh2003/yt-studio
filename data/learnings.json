@@ -1,16 +1,24 @@
 {
-  "summary": "1. High-stayed hooks (>55%) instantly establish relatable physical stakes or human-scale comparisons (e.g., comparing dinosaur weight to family cars or driving speed to stopping distance) rather than stating static textbook facts. 2. Titles that score high use short, active questions or strong cause-effect claims ending with a single emoji, whereas low-stayed titles resemble academic headlines. 3. Abstract cellular biology (ATP turbines, DNA length, red blood cell counts) consistently fails to hold initial viewer attention (stayed_pct < 42%), while driving physics, T. rex survival, and everyday bodily phenomena thrive. 4. Passive narrative lead-ins (e.g., 'Fossilized bones can last millions of years...') cause immediate swipe-away; high-stayed scripts start mid-action with zero pre-amble. 5. Keep total script length strictly under 25 seconds (15-20s sweet spot), as videos exceeding 30 seconds suffer massive early drop-off unless rewatch percentage is artificially driven above 100%.",
+  "summary": [
+    "Prioritize high-interest, relatable subjects like dinosaurs, car physics, and human biology over niche science topics to drive initial views.",
+    "Open scripts with direct, disruptive counter-intuitive statements that challenge common assumptions within the first 3 words.",
+    "Keep titles punchy and curiosity-driven, incorporating visual emojis and direct questions or bold declarations.",
+    "Design hooks that present an immediate miniature paradox or vivid physical comparison (e.g., stacking cars, stealing heat) rather than abstract definitions.",
+    "Avoid multi-topic compilations or overly long formats; focus on single-point, tightly edited concepts with high initial retention."
+  ],
   "winning_hooks": [
-    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
+    "An elephant hits twenty-five kilometres an hour without ever leaving the ground.",
+    "Your eyes are leaking right now, and your brain is hiding it."
   ],
   "avoid": [
-    "Abstract cellular or microscopic biology topics without everyday physical stakes (e.g., ATP turbine motors, DNA packing, red blood cell ratios).",
-    "Long, wordy academic title structures lacking concise phrasing and tailing emojis.",
-    "Passive background framing in the first sentence before getting to the main point.",
-    "Short, blunt fact statements under 5 words that lack punch or curiosity (e.g., 'Your blood is never blue', 'One injury, two pain signals')."
+    "Long, descriptive introductions that take more than 5 seconds to state the core premise",
+    "Generic scientific framing like 'Scientists discovered that...' or 'Today we are talking about...'",
+    "Abstract terminology in the hook before establishing a physical, relatable anchor",
+    "Compilations or multi-part lists that dilute the central hook strength",
+    "Vague titles that fail to signal a clear counter-intuitive fact"
   ],
-  "next_experiment": "Test 'Direct Second-Person Visual Hook' vs 'Third-Person Myth Buster': Take one topic (e.g., seatbelts or animal speeds) and compare Hook A ('You're sitting in a car hitting a wall at 50 km/h...') against Hook B ('A seatbelt doesn't just hold you back...') keeping title format and length (18s) identical to isolate initial 3-second retention."
+  "next_experiment": "Test two variations of a hook for a new physics short: Variant A starts with a direct negative statement ('A heavy object doesn't fall faster') versus Variant B starting with a direct question ('Why do heavy objects fall at the same speed?'), keeping titles and visuals identical to isolate hook wording impact on stayed_pct."
 }
