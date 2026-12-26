@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Keep hooks concise and direct: hooks with high 10% retention (like Greenland Shark at 1.85 and Outer Kuiper Belt at 1.77) focus on extreme, singular claims rather than wordy setups.",
-    "Eliminate redundant or repetitive lines early: videos that repeat phrasing between the hook and the first drop (such as 'You Don't Suck Drinks Up A Straw') suffer immediate viewer drop-off.",
-    "Avoid structural pauses or countdowns right after the hook: scripts using explicit pauses or countdown prompts (e.g., 'Pause and guess... three, two, one') trigger significant viewer exit points around the 10% to 30% marks.",
-    "Maintain high momentum past the 50% mark: top-performing videos (like the Greenland Shark and T. rex videos) sustain above-average relative performance against similar YouTube content through the end.",
-    "Avoid slow definitions or abstract framing in the first 15 seconds: lines that merely state basic premises ('They look like similar fruits' in Apple vs Pear) consistently drive the biggest drops."
+    "Bust common myths or present surprising scale metrics in the first sentence; videos starting with bold counter-intuitive claims (e.g., 'This shark is older than the United States', 'Old window glass isn't slowly flowing') achieve the highest 10% retention (>1.6x).",
+    "Never repeat the title question or hook line as the second line; repeating the prompt verbatim (e.g., Garlic, Potato Sprouting) causes immediate retention drops of over 30%.",
+    "Eliminate interactive pauses and countdowns; segments asking the viewer to 'Pause and guess...' or counting down lost up to 15% of remaining viewers at that exact timestamp.",
+    "Cut meta-filler and delay of technical explanations; generic filler lines ('They are not just there to look cool', 'Scientists have argued for 60 years...') cause 28-33% drop-offs at ~10-15% into the video.",
+    "Maintain late-video momentum using computer models or step-by-step simulations; videos with high end retention (>0.50 kept_at_end, e.g., T. rex vision, ATP usage, Kuiper Belt) walk through active reconstructions rather than static definitions."
   ],
   "worst_moment_types": [
-    "Explicit countdowns and prompt pauses (e.g., 'Pause and guess... three, two, one')",
-    "Redundant sentence structures that restate the hook immediately after the intro",
-    "Slow structural definitions or descriptive filler lines (e.g., 'They look like similar fruits')",
-    "Abstract background context before the core mechanism is revealed"
+    "Verbatim restatement of the video title or opening question.",
+    "Interactive friction like 'Pause and guess' prompts or countdown timers.",
+    "Meta-commentary and low-information filler lines (e.g., 'They look like similar fruits', 'They are not just there to look cool').",
+    "Immediate dumps of heavy jargon right after the hook (e.g., named enzymes/organelles before establishing context)."
   ],
   "best_hook_types": [
-    "Extreme superlative claims (e.g., age, size, or distance compared to familiar objects)",
-    "Direct counterintuitive trivia that challenges common assumptions instantly",
-    "High-stakes physical scenarios framed in the second person ('You just smashed your elbow...')"
+    "Direct myth-busting statements challenging widespread assumptions.",
+    "Shocking scale or timeline comparisons contrasting everyday knowledge with extreme facts.",
+    "High-contrast physical comparisons (e.g., red tuna vs white cod meat).",
+    "Concrete, immediate stakes metrics (e.g., using 40 kg of ATP daily, doubling braking distance)."
   ],
   "studied": "2026-12-26",
   "videos": 52
