@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Lead immediately with a surprising physical contrast or counter-intuitive stat (e.g., 23 seconds to fall through copper, small arms lifting 200kg) to maximize rewatches above 100% at the start.",
-    "Avoid shifting into academic history or study mechanics mid-video (e.g., mentioning 1997 computer models or specific research setups caused drops of 30%+ between 10%-25%).",
-    "Cut technical jargon and biochemical details like 'histone proteins', 'base pairs', or 'van der Waals forces', which correlate with the largest mid-script viewer drops (~37%).",
-    "Ground abstract concepts in vivid, relatable metaphors connected to the viewer's body or everyday objects (e.g., 'turbines in cells' yielded the highest end performance at 0.74 vs similar).",
-    "Keep hooks concise and direct; text-heavy, multi-sentence setups upfront (like Gecko or Woodpecker scripts) cause early drop-offs of over 30% before 10% of the video elapses."
+    "Open with a dramatic, counter-intuitive stat or physical action (e.g., magnet taking 23 seconds to fall, shrimp double-punching, arm lifting 200kg) to achieve >1.0 kept at 10% through rewashes.",
+    "Avoid heavy academic jargon or experimental setups in the first 10-15% (e.g., listing histone proteins/base pairs or explaining multi-hour nylon sleeve research), as these cause instant viewer drops of 30-40%.",
+    "Use direct viewer immersion hooks using scenario-based phrasing like 'सोचो...' ('Imagine...'), which consistently hold starting engagement above typical benchmark levels (0.30+ vs similar).",
+    "Maintain mid-video retention by delivering continuous visual movement or physical resolution rather than mid-script metric dumps; videos with sustained retention (like the copper tube magnet at 0.6485 at 50%) focus on a single clear physical phenomenon.",
+    "Keep hooks focused on a simple concrete contrast (e.g., copper vs plastic, standing still vs T. rex vision) rather than passive debunking statements, which drop viewers rapidly if the explanation feels slow."
   ],
   "worst_moment_types": [
-    "Transitions into academic jargon, biochemical terminology, or molecular details (e.g., histone proteins, base pairs, van der Waals forces).",
-    "Explaining scientific methodology, experimental setups, or historical study timelines instead of focusing on the result.",
-    "Dense, unbroken explanatory text blocks immediately following the hook without immediate visual/narrative payoff."
+    "Dense technical breakdowns (e.g., mentioning histone proteins, base pairs, van der Waals forces) early in the video",
+    "Protracted explanations of scientific study methodology before revealing the result",
+    "Heavy number and statistic overload in quick succession"
   ],
   "best_hook_types": [
-    "Counter-intuitive physical mysteries paired with precise numbers (e.g., magnet falling slowly in copper).",
-    "Second-person imagination/roleplay hooks that directly engage the viewer ('Imagine you are...').",
-    "Mind-bending physical facts debunking everyday assumptions about the viewer's body or household items."
+    "Surprising, concrete physical stats (e.g., 23 seconds in copper tube, 200kg lift per short arm)",
+    "Direct second-person immersion hooks ('Imagine you are standing in front of T. rex...')",
+    "Action-driven counter-intuitive statements ('This shrimp hits twice in a single punch')"
   ],
   "studied": "2026-12-26",
   "videos": 22

@@ -1,15 +1,14 @@
 {
-  "summary": "1. Prioritize physical macro-world physics and dinosaurs over internal cellular biology (ATP/DNA topics consistently drop stayed_pct to 28-38% and stall under 300 views).\n2. Keep video duration strictly under 20 seconds (12–17s videos average over 55-68% stayed_pct, whereas 40s+ videos crash below 35% stayed_pct).\n3. Phrase hooks using relatable physical metaphors (e.g., comparing T-Rex bite force to '3 small cars stacked on your teeth') rather than dry textbook definitions.\n4. Frame titles as direct question-confrontations involving familiar objects ('Crash में Car...', 'बारिश में Car...') with 1 emoji at the end.\n5. Avoid multi-topic compilation scripts and English/Hinglish terms like 'hydroplaning' or 'radioactive', which drive initial swipe-away rates above 70%.",
+  "summary": "Focus exclusively on Dinosaurs and Everyday Physics/Car mechanics; completely abandon abstract cellular biology/ATP topics which consistently floor reach. Keep overall script duration under 16 seconds—longer videos (>40s) suffer massive swipe-away rates (stayed_pct dropping below 38%). Frame titles as direct, intriguing Hindi questions featuring concrete objects like Cars, T-Rex, or Magnets ending with a single emoji. Begin the first sentence with an immediate visual scenario ('सोचो...') or a surprising direct counter-fact anchored to the viewer ('तुम्हारी गाड़ी...'). Avoid English/Hinglish long-form explanations and multi-point listicle scripts which collapse view counts under 30.",
   "winning_hooks": [
-    "Vivid comparison hook: 'सोचो, आपके दांतों पर 3 छोटी cars रख दी जाएं...' (Relatable object + scale)",
-    "Immediate counter-intuitive assertion: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (Instant paradox)",
-    "Extreme quantitative question: 'क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी?' (Bizarre extreme metric)"
+    "Socho/Visual comparison opening: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...'",
+    "Direct relational claim: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
+    "Direct punchy question with familiar anchor: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?'"
   ],
   "avoid": [
-    "Abstract cellular/microbiology topics (DNA in nucleus, ATP turbine, red blood cells)",
-    "Long multi-fact lists ('6 रोज़मर्रा की बातें...') which bore viewers in the first 2 seconds",
-    "Technical jargon in titles/hooks (e.g., 'Hydroplaning', 'Radioactive element', 'Shock Absorber')",
-    "Videos longer than 30 seconds"
+    "Cellular/biochemistry topics (ATP turbine, DNA nucleus, red blood cells)",
+    "Long video formats (>40 seconds duration) which drop stayed_pct to 25-37%",
+    "Multi-fact listicles like '6 things everyone misunderstands' or generic English topics"
   ],
-  "next_experiment": "Test a 15-second dinosaur vs. modern physics comparison short using two hook styles: Version A opens with an immediate object comparison hook ('क्या T-Rex एक SUV को पलट सकता था?'), against Version B opening with a myth-busting statement ('T-Rex गाड़ी से तेज़ कभी नहीं दौड़ सकता था'), keeping visual edits and title identical."
+  "next_experiment": "Test a 14-second Dinosaur vs. Car physics comparison with a 'सोचो...' visual hook against a 14-second counter-intuitive everyday physics myth video to determine which anchor drives >70% stayed_pct."
 }
