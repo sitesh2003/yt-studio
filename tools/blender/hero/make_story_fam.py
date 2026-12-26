@@ -129,7 +129,7 @@ F["upi"] = dict(
           ("beta", "रुको माँ! मत डालना!")],
          [("sudha", "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it!"),
           ("beta", "Stop, Maa! Don't!")],
-         ["₹5,000 FREE?", "just enter PIN"], {"source": NPCI}),
+         ["Rs 5,000 FREE?", "just enter PIN"], {"source": NPCI}),
         ("st_upi_key",
          [("beta", "LINE पैसे आते हैं, तो आपको कुछ नहीं करना होता। PIN डाला, मतलब पैसा आपके खाते से बाहर जाएगा।")],
          [("beta", "LINE When money comes in, you don't have to do anything. Enter the PIN, and the money goes out of "
@@ -221,7 +221,7 @@ HI = {"B-27": "B-27", "expiry?": "एक्सपायरी?", "B = APR-JUN": 
       "10 YEARS": "10 साल", "then every 5": "फिर हर 5 साल", "DATE PASSED?": "तारीख़ निकल गई?",
       "tell the distributor": "डिस्ट्रीब्यूटर को बताओ", "SMELL GAS?": "गैस की बदबू?", "regulator off": "रेगुलेटर बंद",
       "READ THE RING": "रिंग पढ़ो", "1906 for leaks": "लीक पर 1906",
-      "₹5,000 FREE?": "₹5,000 मुफ़्त?", "just enter PIN": "बस PIN डालो", "PIN = PAY": "PIN = पैसे जाएँगे",
+      "Rs 5,000 FREE?": "5,000 रुपये मुफ़्त?", "just enter PIN": "बस PIN डालो", "PIN = PAY": "PIN = पैसे जाएँगे",
       "never to receive": "लेने के लिए कभी नहीं", "THE TRICK": "यही चाल है", "a prize that takes": "इनाम जो पैसे ले जाए",
       "FOOLED?": "धोखा हुआ?", "call 1930": "1930 पर फ़ोन", "1930 if fooled": "धोखा हो तो 1930",
       "OUT ALL NIGHT?": "रात भर बाहर?", "to save the fridge": "फ्रिज बचाने को", "4-60°C": "4-60°C",
