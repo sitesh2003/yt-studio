@@ -1,0 +1,143 @@
+{
+  "made": "2026-12-26",
+  "title_options": [
+    "Still Frying In The Same Oil? Your Kadhai Has A 25% Limit 😨"
+  ],
+  "flow": true,
+  "length_test": {
+    "cap_s": 95,
+    "why": "owner 26 Dec 2026: 1-2 min Shorts with a laughing end; the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views) need the time for a real argument"
+  },
+  "share": {
+    "myth": "Frying again and again in the same oil is fine, and old oil even makes crispier pakodas.",
+    "truth": "Every reheat breaks the oil into polar compounds; FSSAI bars oil above 25% polar compounds, and toxic aldehydes in fried food rise with each reuse (Frontiers in Nutrition 2021).",
+    "line": "Once polar compounds pass twenty-five percent, that oil must not be used for food."
+  },
+  "reach": {
+    "stake": "Your own kadhai tonight: the oil your family's pakodas fry in may already be past the limit",
+    "case": "a home kitchen, dark three-day-old oil smoking in the kadhai, Maa frying the fourth batch",
+    "case_at_s": 0.0,
+    "title": "Still Frying In The Same Oil? Your Kadhai Has A 25% Limit 😨",
+    "steps": [
+      "Fry once, then strain",
+      "Use it in sabzi or dal in 1-2 days",
+      "Smoke, foam, dark: change it",
+      "Never down the drain"
+    ],
+    "known_gap": "no news case: the moment is any home kitchen, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "FSSAI fixed a limit of 25 per cent Total Polar Compounds (TPC) beyond which vegetable oil shall not be used (FSS Licensing and Registration First Amendment Regulations 2017; FSSAI press notes, fssai.gov.in).",
+    "Oil that has developed TPC over 25 per cent shall not be topped up with fresh oil (FSSAI guidance note on used cooking oil, as reported on fssai.gov.in).",
+    "Using the same oil repeatedly for frying forms total polar compounds and makes the oil unfit to eat beyond certain limits (FSSAI guidance note on used cooking oil, Nov 2018, FnBnews copy on fssai.gov.in).",
+    "Households: filter the oil after frying once and use it later for curry; use it within a day or two (same guidance note).",
+    "Discard used oil when blue-grey smoke appears, a tough foam forms, it turns dark or murky, or its consistency changes (same guidance note).",
+    "Small food businesses: do not use the same oil more than three times (same guidance note).",
+    "Never pour used oil into drains; sell it to authorised collectors who turn it into biodiesel (same guidance note; FSSAI RUCO).",
+    "Toxic aldehydes in fried food rise as the frying oil is reused more times (review, Frontiers in Nutrition 2021, doi 10.3389/fnut.2021.711640)."
+  ],
+  "sources": "FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.",
+  "description": "Once polar compounds pass twenty-five percent, that oil must not be used for food.\n\n• Every reheat breaks oil down into polar compounds.\n• FSSAI: above 25% polar compounds the oil must not be used, and it must not be topped up with fresh oil.\n• At home: after one fry, strain it and use it in sabzi or dal within a day or two.\n• Blue-grey smoke, thick foam, dark or murky oil: change it.\n• Never pour it down the drain; collected used oil becomes biodiesel.\n\nSources: FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.\n\n#shorts #kitchen #cookingoil #science",
+  "tags": [
+    "cooking oil",
+    "reused oil",
+    "frying oil",
+    "FSSAI",
+    "kitchen",
+    "shorts",
+    "science"
+  ],
+  "scenes": [
+    {
+      "narration": "Maa! Isn't that the same oil that's been sitting in the kadhai for three days? So? Old oil makes crispier pakodas.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "Maa! Isn't that the same oil that's been sitting in the kadhai for three days?"
+        },
+        {
+          "who": "sudha",
+          "text": "So? Old oil makes crispier pakodas."
+        }
+      ]
+    },
+    {
+      "narration": "Every time you heat it, the oil molecules break apart. They turn into polar compounds. And every time you fry in it again, toxic aldehydes in the food go up too.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "Every time you heat it, the oil molecules break apart. They turn into polar compounds. And every time you fry in it again, toxic aldehydes in the food go up too."
+        }
+      ]
+    },
+    {
+      "narration": "That's why FSSAI has a rule. Once polar compounds pass twenty-five percent, that oil must not be used for food. So I'll just top it up with fresh oil? That's not allowed either, Maa.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "That's why FSSAI has a rule. Once polar compounds pass twenty-five percent, that oil must not be used for food."
+        },
+        {
+          "who": "sudha",
+          "text": "So I'll just top it up with fresh oil?"
+        },
+        {
+          "who": "beta",
+          "text": "That's not allowed either, Maa."
+        }
+      ]
+    },
+    {
+      "narration": "How do you tell at home? Blue-grey smoke, thick foam, or oil gone dark and murky. See that, change the oil.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "How do you tell at home? Blue-grey smoke, thick foam, or oil gone dark and murky. See that, change the oil."
+        }
+      ]
+    },
+    {
+      "narration": "So I throw the leftover oil away? No, Maa. After one fry, strain it, and finish it in sabzi or dal within a day or two. Just don't keep frying in it.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "So I throw the leftover oil away?"
+        },
+        {
+          "who": "beta",
+          "text": "No, Maa. After one fry, strain it, and finish it in sabzi or dal within a day or two. Just don't keep frying in it."
+        }
+      ]
+    },
+    {
+      "narration": "And never pour it down the drain. Collected old oil gets turned into biodiesel.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "And never pour it down the drain. Collected old oil gets turned into biodiesel."
+        }
+      ]
+    },
+    {
+      "narration": "So my pakoda oil is going to run a truck? Yes, Maa! Fine. But this last pakoda? The truck isn't getting it! Send this to the home where the kadhai oil never runs out.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "So my pakoda oil is going to run a truck?"
+        },
+        {
+          "who": "beta",
+          "text": "Yes, Maa!"
+        },
+        {
+          "who": "sudha",
+          "text": "Fine. But this last pakoda? The truck isn't getting it!"
+        },
+        {
+          "who": "beta",
+          "text": "Send this to the home where the kadhai oil never runs out."
+        }
+      ]
+    }
+  ]
+}

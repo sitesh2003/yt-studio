@@ -1,0 +1,91 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_oil_hook",
+      "overlay": "label",
+      "label": [
+        "3-DAY-OLD OIL",
+        "fourth fry"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.278,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_inside",
+      "overlay": "label",
+      "label": [
+        "EVERY REHEAT",
+        "molecules break"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 8.912,
+      "source": "Frontiers in Nutrition, 2021 (review on frying oil aldehydes)"
+    },
+    {
+      "kind": "st_oil_meter",
+      "overlay": "label",
+      "label": [
+        "25% LIMIT",
+        "then it's out"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 10.393,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_signs",
+      "overlay": "label",
+      "label": [
+        "CHANGE IT IF",
+        "smoke, foam, dark"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.169,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_reuse",
+      "overlay": "label",
+      "label": [
+        "FRY ONCE",
+        "strain, use in 1-2 days"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.173,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_drain",
+      "overlay": "label",
+      "label": [
+        "NOT THE DRAIN",
+        "it becomes biodiesel"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 4.412,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_joke",
+      "overlay": "label",
+      "label": [
+        "FRY ONCE",
+        "25% = OUT"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 10.319,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    }
+  ]
+}

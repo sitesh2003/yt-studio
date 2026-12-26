@@ -80,6 +80,18 @@ T = {
     "sb_fine": (800, 600, sign("₹1,000", "#b45309", size=210, sub="194B")),
     "sb_sack": (600, 420, sign("60 KG", "#f3e3c3", fg="#7a4b12", size=170, sub="🌾")),
     "day1": (600, 600, sign("⏱ 24h", "#7a3aa8", size=150)),
+    # 26 Dec 2026 kadhai oil (make_story_oil.py): numbers and pictures only, one texture serves both languages
+    "oil_gauge": (800, 520, '<div style="height:100%;background:#fbf7ee;position:relative;overflow:hidden">'
+                  '<div style="position:absolute;left:100px;top:90px;width:600px;height:600px;border-radius:50%;'
+                  'background:conic-gradient(from 270deg,#1f9d57 0deg 45deg,#c2261f 45deg 180deg,transparent 180deg)"></div>'
+                  '<div style="position:absolute;left:190px;top:180px;width:420px;height:420px;border-radius:50%;background:#fbf7ee"></div>'
+                  '<div style="position:absolute;left:0;right:0;top:300px;text-align:center;font-size:150px;color:#2b2320">%</div>'
+                  '<div style="position:absolute;left:186px;top:120px;font-size:64px;color:#1f9d57">25</div>'
+                  '<div style="position:absolute;left:40px;top:400px;font-size:56px;color:#555">0</div>'
+                  '<div style="position:absolute;right:20px;top:400px;font-size:56px;color:#555">100</div></div>'),
+    "oil_fresh": (500, 600, sign("🌻", "#f2c230", size=330)),
+    "oil_bio": (700, 600, sign("🛢️➜⛽", "#1f9d57", size=170)),
+    "oil_3d": (600, 420, sign("3 ×", "#7a3aa8", size=210, sub="📅")),
     "tiles": (800, 800, '<div style="height:100%;background:#e9eef0;background-image:linear-gradient(#b9c3c7 6px,transparent 6px),'
               'linear-gradient(90deg,#b9c3c7 6px,transparent 6px);background-size:200px 200px"></div>'),
     # angithi Short (24 Dec 2026): no words on these, so one render serves the Hindi and the English video

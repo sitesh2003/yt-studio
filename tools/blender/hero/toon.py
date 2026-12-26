@@ -628,8 +628,33 @@ VOW = {"ा": (1.0, 0.10, 0), "आ": (1.0, 0.10, 0), "ॉ": (0.75, 0, 0.45), "�
        "ृ": (0.25, 0.5, 0), "ँ": None, "ं": None}
 
 
+EN_VOW = {"a": (0.95, 0.15, 0), "e": (0.45, 0.85, 0), "i": (0.28, 0.95, 0), "o": (0.40, 0, 0.90), "u": (0.14, 0, 1.0), "y": (0.28, 0.9, 0)}
+
+
+def syllables_en(w):
+    """26 Dec 2026: an English word as mouth shapes, from its letters: each vowel group opens the mouth, b/m/p shut the lips
+    first, f/v bite, w rounds. Close enough for a 3D cast at phone size (the hits' characters move no better)."""
+    import re
+    w = w.lower()
+    out = []
+    for m in re.finditer(r"([^aeiouy]*)([aeiouy]+)", w):
+        cons, vow = m.group(1), m.group(2)
+        if vow == "e" and m.end() == len(w) and out:                 # silent final e
+            continue
+        shut = bool(cons) and cons[-1] in "bmp"
+        v = EN_VOW[vow[0]]
+        if "w" in cons or vow in ("oo", "ou", "ow"):
+            v = (0.20, 0, 1.0)
+        elif cons[-1:] in ("f", "v"):
+            v = (0.18, 0.5, 0)
+        out.append([shut, v])
+    return out or [[False, (0.4, 0.2, 0)]]
+
+
 def syllables(w):
     """A written Hindi word as mouth shapes: [(starts with the lips shut, (open, wide, round))]."""
+    if w and w.isascii():
+        return syllables_en(w)
     out = []
     i = 0
     while i < len(w):

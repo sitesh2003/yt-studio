@@ -1,0 +1,143 @@
+{
+  "made": "2026-12-26",
+  "title_options": [
+    "Kadhai Ka Tel Baar Baar? Ye 25% Wala Rule Jaan Lo 😨"
+  ],
+  "flow": true,
+  "length_test": {
+    "cap_s": 95,
+    "why": "owner 26 Dec 2026: 1-2 min Shorts with a laughing end; the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views) need the time for a real argument"
+  },
+  "share": {
+    "myth": "Frying again and again in the same oil is fine, and old oil even makes crispier pakodas.",
+    "truth": "Every reheat breaks the oil into polar compounds; FSSAI bars oil above 25% polar compounds, and toxic aldehydes in fried food rise with each reuse (Frontiers in Nutrition 2021).",
+    "line": "पोलर कंपाउंड पच्चीस प्रतिशत से ऊपर, तो वो तेल खाने में इस्तेमाल नहीं हो सकता।"
+  },
+  "reach": {
+    "stake": "Your own kadhai tonight: the oil your family's pakodas fry in may already be past the limit",
+    "case": "a home kitchen, dark three-day-old oil smoking in the kadhai, Maa frying the fourth batch",
+    "case_at_s": 0.0,
+    "title": "Kadhai Ka Tel Baar Baar? Ye 25% Wala Rule Jaan Lo 😨",
+    "steps": [
+      "एक बार तलो, फिर छानो",
+      "1-2 दिन में सब्ज़ी या दाल में",
+      "धुआँ, झाग, काला: बदलो",
+      "नाली में कभी नहीं"
+    ],
+    "known_gap": "no news case: the moment is any home kitchen, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "FSSAI fixed a limit of 25 per cent Total Polar Compounds (TPC) beyond which vegetable oil shall not be used (FSS Licensing and Registration First Amendment Regulations 2017; FSSAI press notes, fssai.gov.in).",
+    "Oil that has developed TPC over 25 per cent shall not be topped up with fresh oil (FSSAI guidance note on used cooking oil, as reported on fssai.gov.in).",
+    "Using the same oil repeatedly for frying forms total polar compounds and makes the oil unfit to eat beyond certain limits (FSSAI guidance note on used cooking oil, Nov 2018, FnBnews copy on fssai.gov.in).",
+    "Households: filter the oil after frying once and use it later for curry; use it within a day or two (same guidance note).",
+    "Discard used oil when blue-grey smoke appears, a tough foam forms, it turns dark or murky, or its consistency changes (same guidance note).",
+    "Small food businesses: do not use the same oil more than three times (same guidance note).",
+    "Never pour used oil into drains; sell it to authorised collectors who turn it into biodiesel (same guidance note; FSSAI RUCO).",
+    "Toxic aldehydes in fried food rise as the frying oil is reused more times (review, Frontiers in Nutrition 2021, doi 10.3389/fnut.2021.711640)."
+  ],
+  "sources": "FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.",
+  "description": "पोलर कंपाउंड पच्चीस प्रतिशत से ऊपर, तो वो तेल खाने में इस्तेमाल नहीं हो सकता।\n\n• हर बार गरम करने पर तेल टूटकर पोलर कंपाउंड बनाता है।\n• FSSAI: पोलर कंपाउंड 25% से ऊपर, तो तेल इस्तेमाल नहीं; ऊपर से नया तेल मिलाना भी मना।\n• घर पर: एक बार तलने के बाद छानो, 1-2 दिन में सब्ज़ी या दाल में खत्म करो।\n• नीला-धूसर धुआँ, गाढ़ा झाग, काला या गंदला तेल: बदल दो।\n• नाली में मत डालो; इकट्ठा किया तेल बायोडीज़ल बनता है।\n\nSources: FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.\n\n#shorts #hindi #kitchen #cookingoil",
+  "tags": [
+    "cooking oil",
+    "reused oil",
+    "तेल",
+    "कड़ाही",
+    "FSSAI",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "माँ! ये वही तेल है ना, जो तीन दिन से कड़ाही में पड़ा है? हाँ तो? पुराने तेल में पकौड़े और कुरकुरे बनते हैं।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "माँ! ये वही तेल है ना, जो तीन दिन से कड़ाही में पड़ा है?"
+        },
+        {
+          "who": "sudha",
+          "text": "हाँ तो? पुराने तेल में पकौड़े और कुरकुरे बनते हैं।"
+        }
+      ]
+    },
+    {
+      "narration": "हर बार गरम करने पर, तेल के अणु टूटते हैं। उनसे बनते हैं पोलर कंपाउंड। और हर बार दोबारा तलने पर, खाने में ज़हरीले ऐल्डिहाइड भी बढ़ते जाते हैं।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "हर बार गरम करने पर, तेल के अणु टूटते हैं। उनसे बनते हैं पोलर कंपाउंड। और हर बार दोबारा तलने पर, खाने में ज़हरीले ऐल्डिहाइड भी बढ़ते जाते हैं।"
+        }
+      ]
+    },
+    {
+      "narration": "इसीलिए FSSAI का नियम है। पोलर कंपाउंड पच्चीस प्रतिशत से ऊपर, तो वो तेल खाने में इस्तेमाल नहीं हो सकता। तो थोड़ा नया तेल मिला दूँ? वो भी मना है, माँ।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "इसीलिए FSSAI का नियम है। पोलर कंपाउंड पच्चीस प्रतिशत से ऊपर, तो वो तेल खाने में इस्तेमाल नहीं हो सकता।"
+        },
+        {
+          "who": "sudha",
+          "text": "तो थोड़ा नया तेल मिला दूँ?"
+        },
+        {
+          "who": "beta",
+          "text": "वो भी मना है, माँ।"
+        }
+      ]
+    },
+    {
+      "narration": "घर पर कैसे पहचानें? नीला-धूसर धुआँ, गाढ़ा झाग, या तेल काला और गंदला। ये दिखे, तो तेल बदलो।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "घर पर कैसे पहचानें? नीला-धूसर धुआँ, गाढ़ा झाग, या तेल काला और गंदला। ये दिखे, तो तेल बदलो।"
+        }
+      ]
+    },
+    {
+      "narration": "तो बचा हुआ तेल फेंक दूँ? नहीं माँ। एक बार तलने के बाद छान लो, और एक-दो दिन में सब्ज़ी या दाल में ख़त्म करो। बस उसमें बार-बार मत तलो।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "तो बचा हुआ तेल फेंक दूँ?"
+        },
+        {
+          "who": "beta",
+          "text": "नहीं माँ। एक बार तलने के बाद छान लो, और एक-दो दिन में सब्ज़ी या दाल में ख़त्म करो। बस उसमें बार-बार मत तलो।"
+        }
+      ]
+    },
+    {
+      "narration": "और नाली में कभी मत डालना। इकट्ठा किए पुराने तेल से बायोडीज़ल बनता है।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "और नाली में कभी मत डालना। इकट्ठा किए पुराने तेल से बायोडीज़ल बनता है।"
+        }
+      ]
+    },
+    {
+      "narration": "मतलब मेरे पकौड़ों के तेल से ट्रक चलेगा? हाँ माँ! ठीक है। पर ये आख़िरी पकौड़ा, ट्रक को नहीं मिलेगा! ये वीडियो उस घर में भेजो, जहाँ कड़ाही का तेल कभी ख़त्म नहीं होता।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "मतलब मेरे पकौड़ों के तेल से ट्रक चलेगा?"
+        },
+        {
+          "who": "beta",
+          "text": "हाँ माँ!"
+        },
+        {
+          "who": "sudha",
+          "text": "ठीक है। पर ये आख़िरी पकौड़ा, ट्रक को नहीं मिलेगा!"
+        },
+        {
+          "who": "beta",
+          "text": "ये वीडियो उस घर में भेजो, जहाँ कड़ाही का तेल कभी ख़त्म नहीं होता।"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_oil_hook",
+      "overlay": "label",
+      "label": [
+        "3-DAY-OLD OIL",
+        "fourth fry"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.852,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_inside",
+      "overlay": "label",
+      "label": [
+        "EVERY REHEAT",
+        "molecules break"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 8.75,
+      "source": "Frontiers in Nutrition, 2021 (review on frying oil aldehydes)"
+    },
+    {
+      "kind": "st_oil_meter",
+      "overlay": "label",
+      "label": [
+        "25% LIMIT",
+        "then it's out"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.701,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_signs",
+      "overlay": "label",
+      "label": [
+        "CHANGE IT IF",
+        "smoke, foam, dark"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.445,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_reuse",
+      "overlay": "label",
+      "label": [
+        "FRY ONCE",
+        "strain, use in 1-2 days"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 8.515,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_drain",
+      "overlay": "label",
+      "label": [
+        "NOT THE DRAIN",
+        "it becomes biodiesel"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 4.515,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    },
+    {
+      "kind": "st_oil_joke",
+      "overlay": "label",
+      "label": [
+        "FRY ONCE",
+        "25% = OUT"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 11.426,
+      "source": "FSSAI, used cooking oil guidance and TPC limit (fssai.gov.in)"
+    }
+  ],
+  "hi_labels": {
+    "3-DAY-OLD OIL": "3 \u0926\u093f\u0928 \u092a\u0941\u0930\u093e\u0928\u093e \u0924\u0947\u0932",
+    "fourth fry": "\u091a\u094c\u0925\u0940 \u092c\u093e\u0930 \u0924\u0932\u0928\u093e",
+    "EVERY REHEAT": "\u0939\u0930 \u092c\u093e\u0930 \u0917\u0930\u092e \u0915\u0930\u0928\u0947 \u092a\u0930",
+    "molecules break": "\u0905\u0923\u0941 \u091f\u0942\u091f\u0924\u0947 \u0939\u0948\u0902",
+    "25% LIMIT": "25% \u0915\u0940 \u0938\u0940\u092e\u093e",
+    "then it's out": "\u092b\u093f\u0930 \u0924\u0947\u0932 \u092c\u093e\u0939\u0930",
+    "CHANGE IT IF": "\u0924\u0947\u0932 \u092c\u0926\u0932\u094b \u0905\u0917\u0930",
+    "smoke, foam, dark": "\u0927\u0941\u0906\u0901, \u091d\u093e\u0917, \u0915\u093e\u0932\u093e \u0930\u0902\u0917",
+    "FRY ONCE": "\u090f\u0915 \u092c\u093e\u0930 \u0924\u0932\u094b",
+    "strain, use in 1-2 days": "\u091b\u093e\u0928\u094b, 1-2 \u0926\u093f\u0928 \u092e\u0947\u0902 \u0916\u0924\u094d\u092e",
+    "NOT THE DRAIN": "\u0928\u093e\u0932\u0940 \u092e\u0947\u0902 \u0928\u0939\u0940\u0902",
+    "it becomes biodiesel": "\u092c\u0928\u0924\u093e \u0939\u0948 \u092c\u093e\u092f\u094b\u0921\u0940\u091c\u093c\u0932",
+    "25% = OUT": "25% = \u092c\u093e\u0939\u0930"
+  }
+}

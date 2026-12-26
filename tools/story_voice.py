@@ -24,6 +24,10 @@ F, M = "hi-IN-SwaraNeural", "hi-IN-MadhurNeural"
 CAST = {"nar": (M, "+0Hz", 30), "sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
 if os.environ.get("STUDIO_CHANNEL", "hi") != "hi":                 # English cut: one warm male storyteller
     CAST["nar"] = ("en-US-AndrewMultilingualNeural", "+0Hz", 12)
+    # 26 Dec 2026: the family speaks Indian English in the English cut of a dialogue Short
+    CAST.update({"sudha": ("en-IN-NeerjaExpressiveNeural", "-4Hz", 7), "beta": ("en-IN-PrabhatNeural", "+10Hz", 9),
+                 "padosi": ("en-IN-PrabhatNeural", "-18Hz", -2), "officer": ("en-IN-NeerjaNeural", "+20Hz", 2),
+                 "thug": ("en-IN-PrabhatNeural", "-12Hz", 4)})
 BASE = 20     # percent quicker than the engine's own pace; the voice gate holds the final speed
 
 
@@ -49,7 +53,7 @@ def main():
     words, parts, t, starts = [], [], 0.0, {}
     for i, (k, who, s) in enumerate(flat):
         rate = BASE + CAST[who][2] - (4 if s.endswith("?") else 0)
-        if script.get("flow") and os.environ.get("STUDIO_CHANNEL") != "hi":
+        if script.get("flow") and os.environ.get("STUDIO_CHANNEL") != "hi" and {q[1] for q in flat} == {"nar"}:
             rate -= 12          # 25 Dec 2026: without the gaps the English ran 273 wpm at +12; this lands near 245
         for a in range(6):
             p = job / f"v{i:02d}.mp3"

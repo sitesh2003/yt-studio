@@ -1782,3 +1782,410 @@ def st_sb_joke(cam, tgt):
             q.keyframe_insert("hide_render", frame=g)
     cuts(cam, tgt, [(1, view((SB_REAR + 0.12, SB_NEAR, 1.05), 1.0, -6, 0.1), view((SB_REAR + 0.12, SB_NEAR, 1.05), 0.92, -3, 0.1), 4),
                     (send - 3, view((-0.15, -0.1, 0.98), 2.2, 36, 0.16), view((-0.15, -0.1, 0.98), 2.0, 33, 0.16), 8)])
+
+
+# ------------------------------------------------------------------ kadhai oil (26 Dec 2026, make_story_oil.py)
+# Maa and her son stand behind a stove island and face the camera (a cooking-show layout: faces and the kadhai share the
+# frame). Signs carry numbers and pictures only; the Hindi and English cuts render apart so lips follow each language.
+ISL_Y, ISL_TOP = -0.80, 0.72
+KAD = Vector((-0.16, -0.78, 0.875))                                  # the kadhai's rim centre
+OIL_Z = KAD.z - 0.03
+FRESH, OLD = (0.30, 0.14, 0.012), (0.045, 0.018, 0.004)
+
+
+def oil_set(people=True):
+    """The kitchen, the island with the gas stove and the kadhai; returns (maa, son, oil material) (people None if not)."""
+    import bmesh
+    kitchen_set(fridge=False)
+    light("KeyF", (-1.3, -2.6, 2.3), (0, -0.6, 1.0), 95, 1.8, (1.0, 0.90, 0.78))
+    light("RimF", (0.9, 0.5, 2.1), (0, -0.45, 1.25), 45, 1.0, (0.78, 0.86, 1.0))
+    box("Isl", (1.50, 0.55, ISL_TOP - 0.04), (0.05, ISL_Y, (ISL_TOP - 0.04) / 2), mat("IslCab", (0.72, 0.62, 0.48), 0.6), None, 0.01)
+    box("IslTop", (1.56, 0.61, 0.04), (0.05, ISL_Y, ISL_TOP - 0.02), mat("Granite", (0.06, 0.06, 0.07), 0.25), None, 0.01)
+    box("Stove", (0.62, 0.40, 0.05), (-0.12, ISL_Y, ISL_TOP + 0.025), mat("StoveTop", (0.02, 0.02, 0.025), 0.15, coat=1.0), None, 0.01)
+    for k in range(2):
+        box("Knob%d" % k, (0.035, 0.02, 0.035), (-0.30 + 0.14 * k, ISL_Y - 0.205, ISL_TOP + 0.025), mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0), None, 0.008)
+    torus("Flame", 0.065, 0.009, (KAD.x, KAD.y, ISL_TOP + 0.06), (0, 0, 0), mat("Flame", (0.15, 0.35, 1.0), 0.5, emit=6.0), None)
+    for k in range(4):                                               # the pan support
+        a_ = k * math.pi / 2 + math.pi / 4
+        box("Grate%d" % k, (0.09, 0.012, 0.02), (KAD.x + 0.09 * math.cos(a_), KAD.y + 0.09 * math.sin(a_), ISL_TOP + 0.06),
+            mat("GrateM", (0.04, 0.04, 0.04), 0.6, 0.6), None, 0.003, rot=(0, 0, a_))
+    me = bpy.data.meshes.new("Kad")
+    bm = bmesh.new()
+    bmesh.ops.create_uvsphere(bm, u_segments=48, v_segments=24, radius=1.0)
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if v.co.z > 0.001], context="VERTS")
+    bm.to_mesh(me)
+    bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    kd = bpy.data.objects.new("Kad", me)
+    bpy.context.scene.collection.objects.link(kd)
+    kd.location, kd.scale = KAD, (0.19, 0.19, 0.085)
+    sol = kd.modifiers.new("S", "SOLIDIFY")
+    sol.thickness = 0.05
+    kd.data.materials.append(mat("KadIron", (0.035, 0.032, 0.03), 0.42, 0.85))
+    for s in (-1, 1):
+        torus("KadH%d" % s, 0.032, 0.008, (KAD.x + s * 0.215, KAD.y, KAD.z + 0.004), (math.pi / 2, 0, 0), mat("KadIron", (0, 0, 0)), None)
+    r = 0.19 * math.sqrt(1 - (0.03 / 0.085) ** 2)
+    om = bpy.data.meshes.new("Oil")
+    om.from_pydata([(0, 0, 0)] + [(r * math.cos(t), r * math.sin(t), 0) for t in (2 * math.pi * k / 48 for k in range(48))], [],
+                   [(0, 1 + k, 1 + (k + 1) % 48) for k in range(48)])
+    oil = bpy.data.objects.new("Oil", om)
+    bpy.context.scene.collection.objects.link(oil)
+    oil.location = (KAD.x, KAD.y, OIL_Z)
+    m = bpy.data.materials.new("OilM")
+    m.use_nodes = True
+    b = m.node_tree.nodes["Principled BSDF"]
+    b.inputs["Base Color"].default_value = (*OLD, 1)
+    b.inputs["Roughness"].default_value = 0.10
+    b.inputs["Coat Weight"].default_value = 0.15
+    b.inputs["Specular IOR Level"].default_value = 0.25
+    oil.data.materials.append(m)
+    plate = tube("Plate", [(0.36, ISL_Y - 0.02, ISL_TOP), (0.36, ISL_Y - 0.02, ISL_TOP + 0.012)], 0.12, mat("Steel", (0, 0, 0)), None, res=32)
+    for k, (dx, dy, dz) in enumerate(((-0.04, 0.02, 0.02), (0.04, 0.03, 0.02), (0.0, -0.03, 0.02), (-0.01, 0.0, 0.05), (0.05, -0.02, 0.025))):
+        pakoda("PlPk%d" % k, (0.36 + dx, ISL_Y - 0.02 + dy, ISL_TOP + dz))
+    if not people:
+        return None, None, m
+    a = toon("sudha", T.SUDHA, (-0.22, -0.36, 0), 0.22)
+    s_ = toon("beta", T.BETA, (0.40, -0.30, 0), -0.38)
+    s_["root"].scale = (1.24,) * 3
+    for c, sd in ((a, 5), (s_, 9)):
+        breathe(c, N, period=64 + sd)
+        blink(c, N, seed=sd)
+    return a, s_, m
+
+
+def oil_colour(m, keys):
+    """keys = [(frame, rgb)] on the oil's colour."""
+    b = m.node_tree.nodes["Principled BSDF"]
+    for f, c in keys:
+        b.inputs["Base Color"].default_value = (*c, 1)
+        b.inputs["Base Color"].keyframe_insert("default_value", frame=max(1, int(f)))
+
+
+def pakoda(name, loc, parent=None, s=1.0):
+    """A lumpy gram-flour fritter: five golden blobs with dark crisp edges."""
+    r = empty(name, parent, loc)
+    rnd = random.Random(sum(map(ord, name)))
+    m = mat("Pakoda", (0.36, 0.14, 0.025), 0.55, coat=0.35)
+    m2 = mat("PakodaDark", (0.15, 0.05, 0.01), 0.7, coat=0.2)
+    for k in range(6):
+        ball(name + "%d" % k, (0.021 * s * rnd.uniform(0.8, 1.25), 0.019 * s * rnd.uniform(0.8, 1.25), 0.015 * s),
+             (rnd.uniform(-0.016, 0.016) * s, rnd.uniform(-0.016, 0.016) * s, rnd.uniform(0, 0.012) * s), m2 if k == 5 else m, r, seg=14)
+    return r
+
+
+def fry(n=6, seed=2):
+    """Pakodas bobbing in the oil and bubbles popping round them."""
+    rnd = random.Random(seed)
+    out = []
+    for k in range(n):
+        t = 2 * math.pi * k / n + rnd.uniform(-0.3, 0.3)
+        rr = rnd.uniform(0.04, 0.12)
+        x, y = KAD.x + rr * math.cos(t), KAD.y + rr * math.sin(t)
+        p = pakoda("FryPk%d" % k, (x, y, OIL_Z - 0.006))
+        move(p, [(f, (x + 0.004 * math.sin(f / 7 + k), y + 0.004 * math.cos(f / 9 + k), OIL_Z - 0.008 + 0.004 * math.sin(f / 5 + k)))
+                 for f in range(1, N + 3, 5)])
+        out.append(p)
+    bm_ = mat("Bubble", (0.95, 0.85, 0.55), 0.05, coat=1.0)
+    for k in range(int(N / 2.5)):
+        t, rr = rnd.uniform(0, 2 * math.pi), rnd.uniform(0.02, 0.16)
+        f = rnd.randint(1, max(2, N - 6))
+        bb = ball("Bub%d" % k, rnd.uniform(0.004, 0.008), (KAD.x + rr * math.cos(t), KAD.y + rr * math.sin(t), OIL_Z + 0.002), bm_, None, seg=10)
+        pop_in(bb, f, 4)
+        gone_at(bb, f + rnd.randint(6, 12))
+    return out
+
+
+def smoke(f0, f1, col=(0.55, 0.60, 0.70), dens=0.9, name="OilSmoke"):
+    """Smoke rising from the kadhai, fading in from f0 to f1."""
+    g = gas_mat(name, dens, col)
+    sm = box(name, (0.30, 0.30, 0.42), (KAD.x, KAD.y, KAD.z + 0.24), g, None, 0)
+    gas_fade(g, [(1, 0.0), (f0, 0.0), (f1, 1.0), (N + 2, 1.0)])
+    move(sm, [(1, (KAD.x, KAD.y, KAD.z + 0.22)), (N + 2, (KAD.x, KAD.y, KAD.z + 0.27))])
+    return sm
+
+
+def jhara(a, stir_to, f_end=None, side="R"):
+    """Maa stirs with a slotted ladle; the hand circles over the kadhai."""
+    j = empty("Jhara", None, (0, 0, 0))
+    steel = mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0)
+    tube("JhH", [(0, 0, 0), (0.24, 0, 0)], 0.006, steel, j, res=8)
+    tube("JhS", [(0.24, 0, -0.003), (0.24, 0, 0.003)], 0.045, steel, j, res=24)
+    P0 = Vector((KAD.x - 0.05, KAD.y + 0.17, KAD.z + 0.10))
+    d = Vector((0.10, -0.40, -0.42))
+    keys, place = [], []
+    for f in range(1, (f_end or N) + 3, 6):
+        P = P0 + Vector((0.025 * math.sin(f / 6), 0.02 * math.cos(f / 6), 0)) if f < stir_to else P0 + Vector((0, 0.03, 0.05))
+        keys.append((f, at(a, P, (0.25, -0.85, -0.30), (0.95, 0.1, -0.2), "hold")))
+    hands(a, side, keys)
+    held(j, [(1, a, side, (1, face(P0, d, (0.95, 0.1, -0.2))))])
+    return j
+
+
+def molecule(name, base, s=1.0, seed=1):
+    """A fat molecule: a three-carbon spine with three zigzag chains; returns the far half of each chain (it breaks off)."""
+    rnd = random.Random(seed)
+    root = empty(name, None, base)
+    cm, om, hm = mat("MolC", (0.95, 0.62, 0.08), 0.3, coat=0.7), mat("MolO", (0.85, 0.10, 0.08), 0.3, coat=0.6), mat("MolSpine", (0.92, 0.88, 0.80), 0.4)
+    halves = []
+    for k in range(3):
+        z = (k - 1) * 0.09 * s
+        ball(name + "G%d" % k, 0.022 * s, (0, 0, z), hm, root, seg=16)
+        ball(name + "O%d" % k, 0.017 * s, (0.04 * s, 0, z), om, root, seg=16)
+        near = empty(name + "N%d" % k, root, (0.07 * s, 0, z))
+        far = empty(name + "F%d" % k, root, (0.07 * s + 6 * 0.036 * s, 0, z))
+        for i in range(12):
+            par = near if i < 6 else far
+            x = 0.036 * s * i - (0 if i < 6 else 6 * 0.036 * s)
+            ball(name + "C%d_%d" % (k, i), 0.016 * s, (x, 0, 0.012 * s * (1 if i % 2 else -1)), cm, par, seg=12)
+        halves.append(far)
+        move(root, [(f, (base[0] + 0.006 * math.sin(f / 3 + seed), base[1], base[2] + 0.006 * math.cos(f / 4 + seed))) for f in range(1, N + 3, 4)])
+    root.rotation_euler = (0, rnd.uniform(-0.3, 0.3), rnd.uniform(-0.25, 0.25))
+    return root, halves
+
+
+def st_oil_hook(cam, tgt):
+    a, b, m = oil_set()
+    fry()
+    smoke(1, 2, col=(0.62, 0.64, 0.70), dens=0.35, name="HookSmoke")
+    three, so = cue("three", "तीन"), cue("So", "हाँ")
+    tag = board("Days", "oil_3d", 0.14, 0.10, (KAD.x + 0.30, KAD.y - 0.06, KAD.z + 0.16), emit=0.4)
+    pop_in(tag, three, 8)
+    jhara(a, N)
+    mood(a, [(1, "calm"), (so, "proud")])
+    mood(b, [(1, "worry"), (so + 10, "shock")])
+    gaze(a, [(1, 0.1, -0.7), (6, 0.6, -0.1), (so, 0.6, 0.0), (so + 20, 0.1, -0.1)])
+    nod(a, [(1, 22, 0, 6), (8, 8, 0, -18), (so, 4, 6, -22), (so + 16, 0, -4, -8), (N, 2, -4, -12)])
+    gaze(b, [(1, -0.6, -0.5), (so, -0.7, -0.1)])
+    nod(b, [(1, 14, 0, 22), (so, 6, 0, 26), (N, 4, -4, 20)])
+    rest_l = ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")
+    rest_r = ((-0.20, -0.25, 0.70), (0.3, -0.8, 0.2), (0.4, 0.3, -1), "relax")
+    pt = at(b, (0.16, -0.62, 1.02), (-0.85, -0.45, -0.25), (0, 0.2, -1), "one")
+    hands(b, "R", [(1, rest_r), (4, pt), (so - 2, pt), (so + 12, rest_r)])
+    hands(b, "L", [(1, rest_l)])
+    hands(a, "L", [(1, rest_l), (so + 4, ((0.22, -0.30, 0.86), (-0.3, -0.8, 0.5), (-0.3, 0.2, -1), "open")), (N - 6, rest_l)])
+    fb, fa = face_at(b, 12), face_at(a, so + 6)
+    cuts(cam, tgt, [(1, view((KAD.x, KAD.y, KAD.z + 0.05), 0.34, -6, 0.9), view((KAD.x, KAD.y, KAD.z + 0.04), 0.28, -3, 0.9), 2.8),
+                    (int(0.17 * FPS), view(fb, 0.62, 22, low=0.16), view(fb, 0.55, 18, low=0.16), 4),
+                    (three - 4, view((KAD.x + 0.12, KAD.y, KAD.z + 0.10), 0.46, 6, 0.6), view((KAD.x + 0.12, KAD.y, KAD.z + 0.10), 0.40, 3, 0.6), 2.8),
+                    (so - 2, view(fa, 0.70, -14, low=0.16), view(face_at(a, N), 0.62, -10, low=0.16), 4)])
+
+
+def st_oil_inside(cam, tgt):
+    SC.render.film_transparent = False
+    ambient((0.30, 0.12, 0.02), 0.6)
+    box("OilBack", (6, 0.05, 6), (0, 1.2, 0.4), mat("OilGlow", (0.55, 0.22, 0.02), 0.5, emit=0.55), None, 0)
+    light("MolKey", (-1.2, -1.8, 1.6), (0, 0, 0.4), 120, 1.5, (1.0, 0.85, 0.6))
+    light("MolRim", (1.0, 0.8, 1.4), (0, 0, 0.4), 60, 1.0, (1.0, 0.6, 0.3))
+    brk, ald = cue("break", "टूटते"), cue("aldehydes", "ऐल्डिहाइड")
+    mols = [molecule("M%d" % k, loc, 1.0, k + 1) for k, loc in enumerate(((-0.28, 0.10, 0.62), (0.02, -0.02, 0.38), (-0.22, 0.12, 0.16)))]
+    om = mat("PolarRed", (0.85, 0.10, 0.08), 0.3, coat=0.6, emit=0.4)
+    rnd = random.Random(4)
+    frags = []
+    for k, (root, halves) in enumerate(mols):
+        for i, h in enumerate(halves):
+            f = brk + 3 * (3 * k + i)
+            x0 = h.location.copy()
+            dx = Vector((rnd.uniform(0.10, 0.22), rnd.uniform(-0.12, 0.05), rnd.uniform(-0.08, 0.10)))
+            move(h, [(1, x0), (f, x0), (f + 14, x0 + dx), (N + 2, x0 + dx * 1.25)])
+            o = ball(h.name + "Ox", 0.017, (-0.02, 0, 0), om, h, seg=12)          # the broken end now carries oxygen: polar
+            pop_in(o, f + 2, 6)
+            frags.append(h)
+            spark = ball(h.name + "Sp", 0.03, x0 + Vector((-0.02, 0, 0)), mat("Snap", (1.0, 0.9, 0.5), 0.3, emit=12), root, seg=10)
+            pop_in(spark, f, 3)
+            gone_at(spark, f + 5)
+    pk = pakoda("BigPk", (0.48, -0.05, 0.95), s=5.0)
+    pop_in(pk, max(2, ald - 20), 10)
+    am = mat("Ald", (1.0, 0.45, 0.10), 0.3, coat=0.5, emit=0.8)
+    for k in range(9):                                               # small aldehyde bits drift up into the fried food
+        st = Vector((rnd.uniform(-0.1, 0.35), rnd.uniform(-0.08, 0.05), rnd.uniform(0.15, 0.55)))
+        al = empty("Ald%d" % k, None, st)
+        ball("AldC%d" % k, 0.014, (0, 0, 0), am, al, seg=10)
+        ball("AldO%d" % k, 0.013, (0.022, 0, 0.01), om, al, seg=10)
+        f = ald + 3 * k
+        pop_in(al, f, 5)
+        move(al, [(1, st), (f, st), (f + 22, Vector((0.46, -0.06, 0.92)) + Vector((rnd.uniform(-0.05, 0.05), 0, rnd.uniform(-0.05, 0.05))))])
+        gone_at(al, f + 23)
+    cuts(cam, tgt, [(1, view((-0.05, 0.05, 0.50), 0.90, -8, 0.05), view((0.0, 0.05, 0.48), 0.78, -4, 0.05), 2.8),
+                    (ald - 8, view((0.22, 0.0, 0.70), 0.95, 6, 0.05), view((0.28, 0.0, 0.75), 0.82, 8, 0.05), 2.8)])
+
+
+def st_oil_meter(cam, tgt):
+    a, b, m = oil_set()
+    fry(4, seed=5)
+    tf, past, top, no = cue("twenty", "पच्चीस"), cue("pass", "ऊपर"), cue("top", "नया"), cue("allowed", "मना")
+    g = board("Gauge", "oil_gauge", 0.40, 0.26, (KAD.x + 0.40, KAD.y - 0.10, KAD.z + 0.20), emit=0.35)
+    piv = empty("GPiv", g, (0, -0.03, -0.26 * 0.25))
+    box("Needle", (0.13, 0.006, 0.012), (0.065, 0, 0), mat("NeedleM", (0.08, 0.08, 0.10), 0.4), piv, 0.003)
+    ball("NeedleHub", 0.014, (0, 0, 0), mat("NeedleM", (0, 0, 0)), piv, seg=12)
+    ang = lambda frac: (0, -(1 - frac) * math.pi, 0)
+    move(piv, [(1, ang(0.05)), (max(2, tf - 30), ang(0.10)), (tf, ang(0.25)), (past, ang(0.30)), (past + 12, ang(0.42))], "rotation_euler")
+    x1 = board("NoG", "nox", 0.08, 0.08, (KAD.x + 0.55, KAD.y - 0.14, KAD.z + 0.32), emit=0.6)
+    pop_in(x1, past + 10, 8)
+    gone_at(x1, top - 2)
+    bot = empty("Bottle", None, (0, 0, 0))
+    tube("BotB", [(0, 0, 0), (0, 0, 0.20)], 0.040, mat("BottleP", (0.95, 0.80, 0.25), 0.15, coat=1.0), bot, res=24)
+    tube("BotC", [(0, 0, 0.20), (0, 0, 0.24)], 0.016, mat("CapR", (0.80, 0.12, 0.08), 0.4), bot, res=16)
+    picture("BotL", "oil_fresh", 0.06, 0.07, (0, -0.041, 0.10), parent=bot, emit=0.1)
+    rest_l = ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")
+    rest_r = ((-0.20, -0.25, 0.70), (0.3, -0.8, 0.2), (0.4, 0.3, -1), "relax")
+    B0 = Vector((-0.50, ISL_Y + 0.05, ISL_TOP))
+    up = Vector((-0.14, -0.62, 1.02))
+    hands(a, "R", [(1, rest_r), (top - 14, rest_r), (top - 6, at(a, B0 + Vector((0, 0, 0.10)), (0.9, -0.3, 0), (0, -1, 0.2), "take")),
+                   (top, at(a, B0 + Vector((0, 0, 0.10)), (0.9, -0.3, 0), (0, -1, 0.2), "hold")), (top + 14, at(a, up, (0.9, -0.3, 0.1), (0, -1, 0.2), "hold"))])
+    hands(a, "L", [(1, rest_l)])
+    held(bot, [(1, "put", face(B0, (1, 0, 0), (0, 0, 1))), (top, a, "R", (top + 14, face(up + Vector((0.04, -0.02, -0.08)), (1, 0, 0), (0, -0.3, 1))))])
+    x2 = board("NoB", "nox", 0.07, 0.07, (up.x + 0.02, up.y - 0.10, up.z + 0.24), emit=0.6)
+    pop_in(x2, no, 8)
+    mood(a, [(1, "worry"), (top - 8, "sly"), (no + 4, "sad")])
+    mood(b, [(1, "firm"), (no - 4, "firm")])
+    nod(b, [(1, 6, 0, 18)] + [(no + k * 4, 6, 0, 18 + (10 if k % 2 else -10)) for k in range(6)] + [(N, 6, 0, 18)])
+    gaze(b, [(1, -0.4, -0.4), (top, -0.7, -0.1)])
+    nod(a, [(1, 14, 0, 4), (top, 4, 4, -18), (no + 6, 10, -3, -12)])
+    gaze(a, [(1, 0.2, -0.6), (top, 0.7, 0.0)])
+    hands(b, "R", [(1, rest_r)])
+    hands(b, "L", [(1, rest_l)])
+    fa, fb = face_at(a, top + 10), face_at(b, no)
+    cuts(cam, tgt, [(1, view(face_at(b, 8), 0.62, 20, low=0.16), view(face_at(b, 20), 0.56, 16, low=0.16), 4),
+                    (max(2, tf - 34), view(g.location, 0.44, 0, 0.05), view(g.location, 0.38, 0, 0.05), 4),
+                    (top - 10, view(fa, 0.80, -12, low=0.20), view(fa, 0.72, -8, low=0.20), 4),
+                    (no - 2, view(fb, 0.62, 18, low=0.16), view(fb, 0.56, 14, low=0.16), 4)])
+
+
+def st_oil_signs(cam, tgt):
+    a, b, m = oil_set(people=False)
+    fry(5, seed=8)
+    sm, fo, dk, ch = cue("smoke", "धुआँ"), cue("foam", "झाग"), cue("dark", "काला"), cue("change", "बदलो")
+    oil_colour(m, [(1, (0.14, 0.06, 0.010)), (dk - 6, (0.13, 0.055, 0.010)), (dk + 10, OLD), (ch, OLD), (ch + 14, FRESH)])
+    s1 = smoke(sm - 4, sm + 12, dens=1.2, name="SignSmoke")
+    rnd = random.Random(3)
+    fm = mat("Foam", (0.93, 0.88, 0.72), 0.5, sss=0.3)
+    foam = []
+    for k in range(70):
+        t, rr = rnd.uniform(0, 2 * math.pi), rnd.uniform(0.0, 0.165)
+        q = rnd.uniform(0.005, 0.011)
+        f_ = ball("Foam%d" % k, (q, q, q * 0.45), (KAD.x + rr * math.cos(t), KAD.y + rr * math.sin(t), OIL_Z + 0.006), fm, None, seg=12)
+        pop_in(f_, fo - 4 + k // 5, 6)
+        foam.append(f_)
+    for o in foam + [s1]:
+        gone_at(o, ch + 6)
+    ok = board("Ok", "yes", 0.08, 0.08, (KAD.x + 0.22, KAD.y - 0.12, KAD.z + 0.20), emit=0.6)
+    pop_in(ok, ch + 8, 8)
+    cuts(cam, tgt, [(1, view((KAD.x, KAD.y, KAD.z + 0.10), 0.52, -8, 0.7), view((KAD.x, KAD.y, KAD.z + 0.08), 0.44, -4, 0.7), 2.8),
+                    (fo - 4, view((KAD.x, KAD.y, KAD.z + 0.02), 0.30, 4, 1.1), view((KAD.x, KAD.y, KAD.z + 0.02), 0.26, 2, 1.1), 2.8),
+                    (ch - 2, view((KAD.x + 0.06, KAD.y, KAD.z + 0.10), 0.52, 6, 0.7), view((KAD.x + 0.06, KAD.y, KAD.z + 0.10), 0.46, 4, 0.7), 2.8)])
+
+
+def st_oil_reuse(cam, tgt):
+    a, b, m = oil_set()
+    oil_colour(m, [(1, FRESH)])
+    no, stn, sab, kp = cue("No", "नहीं"), cue("strain", "छान"), cue("sabzi", "सब्ज़ी"), cue("keep", "बार-बार")
+    S = Vector((0.10, ISL_Y - 0.06, ISL_TOP))
+    steel = mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0)
+    bowl = tube("Katori", [S, S + Vector((0, 0, 0.06))], 0.07, steel, None, res=32)
+    sv = empty("Sieve", None, S + Vector((0, 0, 0.085)))
+    torus("SieveR", 0.075, 0.005, (0, 0, 0), (0, 0, 0), steel, sv)
+    ball("SieveM", (0.072, 0.072, 0.035), (0, 0, -0.01), mat("Mesh", (0.55, 0.55, 0.58), 0.5, 0.8), sv, seg=24)
+    tube("SieveH", [(0.075, 0, 0), (0.20, 0, 0.01)], 0.005, steel, sv, res=8)
+    for o in (bowl, sv):
+        pop_in(o, stn - 6, 8)
+    stream = tube("Stream", [S + Vector((0, 0, 0.30)), S + Vector((0, 0, 0.09))], 0.006, mat("OilStream", (0.70, 0.45, 0.08), 0.05, coat=1.0), None, res=10)
+    stream.scale = (1, 1, 0.001)
+    move(stream, [(1, (1, 1, 0.001)), (stn, (1, 1, 0.001)), (stn + 6, (1, 1, 1)), (sab - 6, (1, 1, 1)), (sab, (1, 1, 0.001))], "scale")
+    dal = empty("Dal", None, (0.30, ISL_Y - 0.12, ISL_TOP))
+    tube("DalB", [(0, 0, 0), (0, 0, 0.05)], 0.065, mat("DalBowl", (0.75, 0.75, 0.78), 0.3, 0.9), dal, res=32)
+    tube("DalF", [(0, 0, 0.045), (0, 0, 0.048)], 0.060, mat("DalY", (0.85, 0.62, 0.10), 0.5), dal, res=32)
+    pop_in(dal, sab, 9)
+    xk = board("NoK", "nox", 0.08, 0.08, (KAD.x, KAD.y - 0.14, KAD.z + 0.20), emit=0.6)
+    pop_in(xk, kp, 8)
+    mood(a, [(1, "worry"), (sab, "calm")])
+    mood(b, [(1, "calm"), (stn, "happy")])
+    gaze(a, [(1, 0.6, -0.1)])
+    gaze(b, [(1, -0.6, -0.1), (stn, -0.3, -0.6), (kp, -0.6, -0.1)])
+    nod(a, [(1, 6, 4, -20), (no + 10, 8, 0, -18), (N, 6, 3, -16)])
+    nod(b, [(1, 6, 0, 20), (stn, 18, 0, 12), (kp, 6, 0, 20)])
+    rest_l = ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")
+    rest_r = ((-0.20, -0.25, 0.70), (0.3, -0.8, 0.2), (0.4, 0.3, -1), "relax")
+    for c in (a, b):
+        hands(c, "R", [(1, rest_r)])
+        hands(c, "L", [(1, rest_l)])
+    fa, fb = face_at(a, 8), face_at(b, no + 4)
+    cuts(cam, tgt, [(1, view(fa, 0.66, -14, low=0.16), view(fa, 0.60, -10, low=0.16), 4),
+                    (no - 2, view(fb, 0.62, 16, low=0.16), view(fb, 0.56, 12, low=0.16), 4),
+                    (stn - 4, view(S + Vector((0.08, 0, 0.10)), 0.48, 4, 0.5), view(S + Vector((0.10, 0, 0.10)), 0.42, 2, 0.5), 2.8),
+                    (kp - 4, view((0.05, -0.45, 1.20), 1.50, 2, 0.10), view((0.05, -0.45, 1.20), 1.40, 0, 0.10), 5.6)])
+
+
+def toy_truck(loc, rot_z=-math.pi / 2, s=0.22):
+    """The Kenney truck (CC0) at toy size on the counter; its nose is -y at rot_z = 0."""
+    f = ASSETS / "kenney-car-kit" / "x" / "Models" / "GLB format" / "truck.glb"
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=str(f))
+    r = empty("Truck", None, loc)
+    for o in bpy.data.objects:
+        if o not in before and o.parent is None and o is not r:
+            o.parent = r
+    r.scale, r.rotation_euler.z = (s,) * 3, rot_z
+    return r
+
+
+def st_oil_drain(cam, tgt):
+    a, b, m = oil_set(people=False)
+    dr, bio = cue("drain", "नाली"), cue("biodiesel", "बायोडीज़ल")
+    sink = Vector((0.80, 0.30, TOP))
+    box("Sink", (0.46, 0.36, 0.02), (sink.x, sink.y, TOP - 0.002), mat("SinkSteel", (0.72, 0.73, 0.75), 0.2, 1.0), None, 0.02)
+    tube("Drain", [sink + Vector((0, 0, 0.008)), sink + Vector((0, 0, 0.011))], 0.045, mat("DrainD", (0.02, 0.02, 0.02), 0.4, 0.6), None, res=24)
+    for k in range(3):
+        box("DrBar%d" % k, (0.08, 0.006, 0.004), (sink.x, sink.y - 0.025 + 0.025 * k, TOP + 0.013), mat("Steel", (0, 0, 0)), None, 0.001)
+    for sx in (-0.23, 0.23):
+        box("SinkRim%d" % (sx > 0), (0.02, 0.38, 0.03), (sink.x + sx, sink.y, TOP + 0.012), mat("SinkSteel", (0, 0, 0)), None, 0.005)
+    tube("Tap", [(sink.x, sink.y + 0.24, TOP), (sink.x, sink.y + 0.24, TOP + 0.26), (sink.x, sink.y + 0.10, TOP + 0.26), (sink.x, sink.y + 0.10, TOP + 0.20)],
+         0.012, mat("Steel", (0, 0, 0)), None, res=12)
+    xs = board("NoD", "nox", 0.10, 0.10, (sink.x, sink.y - 0.10, TOP + 0.20), emit=0.6)
+    pop_in(xs, dr + 4, 8)
+    gone_at(xs, bio - 8)
+    can = empty("Can", None, (0.05, ISL_Y - 0.05, ISL_TOP))
+    box("CanB", (0.14, 0.09, 0.20), (0, 0, 0.10), mat("CanY", (0.95, 0.70, 0.10), 0.4, coat=0.4), can, 0.02)
+    tube("CanS", [(0.04, 0, 0.20), (0.04, 0, 0.24)], 0.014, mat("CapR", (0.80, 0.12, 0.08), 0.4), can, res=12)
+    pop_in(can, bio - 10, 8)
+    tr = toy_truck((0.95, ISL_Y - 0.08, ISL_TOP), s=0.20)
+    move(tr, [(1, (1.6, ISL_Y - 0.08, ISL_TOP)), (bio - 2, (1.6, ISL_Y - 0.08, ISL_TOP)), (bio + 16, (0.34, ISL_Y - 0.08, ISL_TOP)), (N + 2, (0.30, ISL_Y - 0.08, ISL_TOP))])
+    sg = board("Bio", "oil_bio", 0.18, 0.15, (0.30, ISL_Y - 0.10, ISL_TOP + 0.28), emit=0.4)
+    pop_in(sg, bio + 10, 8)
+    cuts(cam, tgt, [(1, view(sink + Vector((0, 0, 0.10)), 0.62, 10, 0.6), view(sink + Vector((0, 0, 0.10)), 0.54, 6, 0.6), 2.8),
+                    (bio - 10, view((0.25, ISL_Y - 0.08, ISL_TOP + 0.24), 0.78, 4, 0.25), view((0.22, ISL_Y - 0.08, ISL_TOP + 0.24), 0.70, 2, 0.25), 2.8)])
+
+
+def st_oil_joke(cam, tgt):
+    a, b, m = oil_set()
+    oil_colour(m, [(1, FRESH)])
+    tr = toy_truck((0.62, ISL_Y - 0.10, ISL_TOP), s=0.20)
+    truck, yes, fine, last, send = cue("truck", "ट्रक"), cue("Yes", "हाँ"), cue("Fine", "ठीक"), cue("isn't", "नहीं"), cue("Send", "ये", nth=1)
+    if send < last:                                                  # Hindi "ये" also opens Maa's line: take the son's one
+        send = cue("Send", "वीडियो") - 4
+    move(tr, [(1, (0.62, ISL_Y - 0.10, ISL_TOP)), (last, (0.62, ISL_Y - 0.10, ISL_TOP)), (last + 18, (1.5, ISL_Y - 0.10, ISL_TOP))])
+    pk = pakoda("LastPk", (0.36, ISL_Y - 0.02, ISL_TOP + 0.05))
+    rest_l = ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")
+    rest_r = ((-0.20, -0.25, 0.70), (0.3, -0.8, 0.2), (0.4, 0.3, -1), "relax")
+    grab = max(fine - 8, yes + 6)
+    P = Vector((0.36, ISL_Y - 0.02, ISL_TOP + 0.06))
+    mouthf = last + 6
+    hold_up = Vector((-0.10, -0.58, 1.18))
+    hands(a, "L", [(1, rest_l), (grab - 10, rest_l), (grab - 3, at(a, P, (0.2, -0.6, -0.8), (0, 0.4, -1), "take")), (grab + 2, at(a, P, (0.2, -0.6, -0.8), (0, 0.4, -1), "hold")),
+                   (grab + 16, at(a, hold_up, (0.2, -0.5, 0.8), (0.6, -0.6, 0), "hold")), (mouthf, at(a, hold_up, (0.2, -0.5, 0.8), (0.6, -0.6, 0), "hold"))])
+    hands(a, "R", [(1, rest_r), (last - 6, rest_r), (last + 2, ((-0.16, -0.30, 0.95), (0.2, -0.9, 0.3), (0, -0.3, 1), "one")), (last + 22, rest_r)])
+    held(pk, [(1, "put", face(P, (1, 0, 0), (0, 0, 1))), (grab + 2, a, "L", None)])
+    hands(b, "R", [(1, rest_r)])
+    hands(b, "L", [(1, rest_l)])
+    mood(a, [(1, "shock"), (yes + 4, "happy"), (fine, "sly"), (last + 10, "proud")])
+    mood(b, [(1, "calm"), (yes, "happy"), (last + 4, "happy")])
+    gaze(a, [(1, 0.6, 0.0), (fine, 0.2, -0.1), (last, 0.0, 0.0)])
+    gaze(b, [(1, -0.6, -0.1), (last + 4, -0.4, 0.2), (send, 0.0, 0.0)])
+    nod(a, [(1, 4, 6, -20), (yes, 0, 0, -16), (fine, 6, -6, -4), (last + 4, -6, 8, 0), (N, -2, 4, 0)])
+    nod(b, [(1, 4, 0, 20), (yes, 12, 0, 18), (yes + 8, 2, 0, 18), (last + 6, -14, 6, 14), (last + 16, -10, -6, 10), (send, 0, 0, 0)])
+    fa, fb = face_at(a, fine + 6), face_at(b, send + 8)
+    cuts(cam, tgt, [(1, view(face_at(a, 6), 0.70, -14, low=0.16), view(face_at(a, 16), 0.64, -10, low=0.16), 4),
+                    (yes - 2, view((0.10, -0.40, 1.20), 1.40, 2, 0.10), view((0.10, -0.40, 1.20), 1.30, 0, 0.10), 5.6),
+                    (fine - 2, view(fa + Vector((0.05, 0, -0.08)), 0.78, -10, low=0.20), view(fa + Vector((0.05, 0, -0.08)), 0.70, -6, low=0.20), 4),
+                    (last + 12, view((0.20, -0.45, 1.15), 1.50, 6, 0.10), view((0.18, -0.45, 1.15), 1.42, 4, 0.10), 5.6),
+                    (send, view(fb, 0.62, 10, low=0.16), view(face_at(b, N), 0.56, 6, low=0.16), 4)])
