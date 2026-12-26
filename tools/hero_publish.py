@@ -52,7 +52,8 @@ subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(thumb_t), "-i",
                 str(job / "thumbnail.jpg")], check=True)
 
 hist = read_json(DATA / "history.json", []) or []
-if any(h.get("job") == f"hero_{name}" and h.get("video_id") for h in hist):
+GONE = ("replaced", "broken_upload", "deleted", "missing", "withdrawn", "pulled")   # 27 Dec: an upload YouTube lost may go up again
+if any(h.get("job") == f"hero_{name}" and h.get("video_id") and h.get("status") not in GONE for h in hist):
     sys.exit(f"hero_{name} is already uploaded")
 
 # the slot: the last slot of the first day (from tomorrow) that has no hero Short yet and a free slot
