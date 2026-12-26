@@ -1,22 +1,16 @@
 {
-  "summary": [
-    "Start immediately with a counter-intuitive 'fact-check' statement that explicitly contradicts a common belief.",
-    "Eliminate preamble and branding; every video must open with the primary subject and the specific myth being debunked.",
-    "Prioritize high-stakes physical comparisons (e.g., car crashes, animal bites) over abstract biology to maintain audience interest.",
-    "Keep hooks under 15 words to ensure the 'stayed_pct' remains above the 55% threshold for algorithmic reach.",
-    "Avoid multi-topic compilations as they result in extreme drop-off; focus on a singular, self-contained scientific mystery."
-  ],
+  "summary": "1. Lead hooks immediately with concrete, relatable anchors (cars, T. rex, body parts) rather than vague setup sentences or abstract space news.\n2. Frame titles as direct questions or punchy physical paradoxes, incorporating high-converting visual emojis at the end.\n3. State the central surprising rule in sentence one with exact numbers or physical scales (e.g., '40 kilograms', 'twice as fast') instead of generic setup words like 'investigating evidence'.\n4. Keep video duration under 25 seconds; shorter, focused scripts achieve higher rewatch rates and avoid viewer drop-off.\n5. Target core proven topic pillars—Dinosaurs vs Modern Objects and Driving/Car Physics—while dropping low-converting micro-biology and astrophysics news.",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth."
+    "Direct comparative questions using everyday objects: 'How many family cars would it take to balance one Apatosaurus?' (stayed_pct: 60.5%)",
+    "Immediate counter-intuitive physical facts about familiar human experiences: 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.' (stayed_pct: 57.5%)",
+    "Action-driven driver/speed scenarios: 'Drive twice as fast, and your car needs four times as far to stop.' (stayed_pct: 54.7%)",
+    "Second-person roleplay framing with tangible size scales: 'You're a baby tyrannosaur, no bigger than a small dog.' (stayed_pct: 53.1%)"
   ],
   "avoid": [
-    "Long-form setup sentences that explain the 'why' before stating the 'what'.",
-    "Abstract concepts like 'ATP' or 'cellular respiration' without a physical analogy (e.g., 'turbines').",
-    "Compilations of multiple facts in one Short, as these kill the loop-ability.",
-    "Vague opening statements like 'Scientists found...' which lack immediate visual or visceral impact."
+    "Abstract or multi-clause news intros like: 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...' (stayed_pct: 44.2%, low views)",
+    "Vague mystery statements without a concrete visual anchor: 'Most James Webb images hold secrets.' (stayed_pct: 30.2%)",
+    "Dry micro-biology statements that lack physical scale or human relevance: 'One tiny nucleus holds two metres of DNA.' (stayed_pct: 26.5%)",
+    "Story-based scene setting before hitting the premise: 'Your car swerves off the highway right toward a steel guardrail.' (stayed_pct: 30.6%)"
   ],
-  "next_experiment": "A/B test the same topic (e.g., T. rex bite force) with one hook using a 'Comparison to an everyday object' versus one using a 'Direct denial of a movie myth'."
+  "next_experiment": "Test Hook Framing (Direct Quantified Scale vs Passive Fact): Compare 'A T. rex bite pressed down with the weight of 3 stacked cars' (Quantified Visual) against 'A T. rex had an extremely powerful bite force' (Passive Fact) across identical 18-second Shorts on dinosaur physics to measure impact on stayed_pct."
 }

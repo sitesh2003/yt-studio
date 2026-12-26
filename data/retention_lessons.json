@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Lead immediately with an extreme, specific stat or myth-busting statement (e.g., 'older than the United States', '40 kg of ATP') rather than descriptive setup to maximize initial loop/rewatch retention.",
-    "Eliminate generic filler bridges and obvious setup lines (e.g., 'They are not just there to look cool', 'They look like similar fruits') which trigger immediate drop-offs of over 30%.",
-    "Avoid interactive prompts like 'Pause and guess' or artificial countdowns, as retention drops sharpest when narrative momentum stalls for viewer interaction.",
-    "Deliver the core mechanism quickly rather than taking multiple setup lines to explain background biology or physics.",
-    "Never repeat exact script lines across back-to-back sentences, as seen in the straw video where redundant phrasing caused secondary viewer loss."
+    "Lead with a staggering, specific contrast or counter-intuitive fact (e.g., 'This shark is older than the United States' drove 1.85x retention at 10%), rather than asking a generic question.",
+    "Do not repeat the video title or hook verbatim as the first line of script; videos like 'Why Do Potatoes Sprout From Dents?' lost over 31% of viewers immediately when repeating the title question.",
+    "Avoid weak, filler setup lines around 0.10s (e.g., 'They look like similar fruits' lost 30% retention); jump straight into the mechanism or surprising data.",
+    "Eliminate explicit 'Pause and guess' or countdown prompts, as seen in the Foil and Maple Syrup videos, which consistently triggered viewer drop-offs.",
+    "Ensure script lines do not repeat identical explanations twice, as seen in the Straw video where repeating 'Air presses on your drink...' caused a distinct secondary drop."
   ],
   "worst_moment_types": [
-    "Interactive pauses and countdown calls to action ('Pause and guess... three, two, one')",
-    "Stating the obvious or generic filler setup lines before the explanation ('They look like similar fruits', 'They are not just there to look cool')",
-    "Slow background setup detailing environmental context before the core premise ('When maple trees wake up in spring...')",
-    "Accidental or verbatim line repetition"
+    "Verbatim title/question repetition at the start",
+    "Generic filler transitions and slow background setup (e.g., 'They look like similar fruits', 'When maple trees wake up in spring')",
+    "Explicit countdowns or 'pause and guess' callouts",
+    "Repeated identical lines/phrases later in the script"
   ],
   "best_hook_types": [
-    "Direct myth-busting statements ('Old window glass isn't slowly flowing')",
-    "Extreme numerical scale or physical contrast ('This shark is older than the United States', '40 kg of ATP every day')",
-    "High-stakes counterintuitive stats ('Why Rain Doubles Your Braking Distance')",
-    "Surprising scientific mysteries ('Why Scientists Missed an Outer Kuiper Belt')"
+    "Extreme historical/scale comparisons (e.g., animal older than a country, 40 kg of ATP used daily)",
+    "Direct myth-busting statements challenging common assumptions (e.g., 'Old window glass isn't slowly flowing')",
+    "Clear, high-stakes physical consequences (e.g., doubling braking distance on wet roads)"
   ],
   "studied": "2026-12-26",
   "videos": 52

@@ -28,5 +28,14 @@
     "correct_version": "The 2017 biomechanical model estimated a maximum speed of about 7–8 km/h (4–5 mph), far slower than 20 km/h.",
     "why": "The cited speed contradicts the actual results of the 2017 study.",
     "tries": 0
+  },
+  {
+    "topic": "Your Back-Seat Passenger Can Kill You 😨",
+    "pulled": "nM3ko-9FPJI",
+    "title": "Your Back-Seat Passenger Can Kill You 😨",
+    "false_sentence": "And the back-seat passenger? A belt cuts their own risk of death or serious injury by about a quarter.",
+    "correct_version": "Wearing a rear seat belt cuts the passenger's risk of death or serious injury by roughly half (around 44% to 60%), not just a quarter.",
+    "why": "Rear seat belts reduce the risk of fatal or serious injury by about 44% to 60%, significantly higher than 25%.",
+    "tries": 0
   }
 ]
