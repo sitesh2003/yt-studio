@@ -1,14 +1,22 @@
 {
-  "summary": "High-stayed videos (55-60%+ stayed_pct) succeed by anchoring abstract science to familiar everyday objects (cars, rain, body parts) or high-stakes pop-culture scenarios (T. rex vs car). Winning titles ask specific, provocative question-comparisons featuring emojis, whereas low-stayed videos use dry academic statements or passive news headlines. High-stayed hooks deliver an immediate, counterintuitive plot point or concrete stat within the first 6 words rather than background context. Optimal video length sits tightly between 15 and 20 seconds of concise execution, maintaining over 50% retention without fluff. Low-performing videos suffer from slow narrative setups, abstract scale without relatable benchmarks, and vague topics like astronomy or niche biochemistry.",
+  "summary": [
+    "Start immediately with a counter-intuitive 'fact-check' statement that explicitly contradicts a common belief.",
+    "Eliminate preamble and branding; every video must open with the primary subject and the specific myth being debunked.",
+    "Prioritize high-stakes physical comparisons (e.g., car crashes, animal bites) over abstract biology to maintain audience interest.",
+    "Keep hooks under 15 words to ensure the 'stayed_pct' remains above the 55% threshold for algorithmic reach.",
+    "Avoid multi-topic compilations as they result in extreme drop-off; focus on a singular, self-contained scientific mystery."
+  ],
   "winning_hooks": [
-    "Start with direct, action-oriented second-person framing or striking physical comparisons (e.g., 'You're a baby tyrannosaur, no bigger than a small dog' or 'Drive twice as fast, and your car needs four times as far to stop').",
-    "Pique immediate curiosity with crisp, counter-intuitive stat assertions (e.g., 'How many family cars would it take to balance one Apatosaurus?' or 'Wrinkly bath fingers aren't waterlogged. Your nerves did that').",
-    "Eliminate preamble completely—state the shocking premise on word 1 without setting up historical or context-building sentences."
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth."
   ],
   "avoid": [
-    "Dry news-style headlines and academic summaries (e.g., 'Why Scientists Missed an Outer Kuiper Belt' or 'Fossilized bones can last millions of years...').",
-    "Abstract micro-biology without visual/everyday references (e.g., 'One tiny nucleus holds two metres of DNA' or 'Most of your cells are red blood cells').",
-    "Passive opening sentences that state generic observations before reaching the point (e.g., 'Your leg doesn't actually fall asleep because of blood loss' or 'Most James Webb images hold secrets')."
+    "Long-form setup sentences that explain the 'why' before stating the 'what'.",
+    "Abstract concepts like 'ATP' or 'cellular respiration' without a physical analogy (e.g., 'turbines').",
+    "Compilations of multiple facts in one Short, as these kill the loop-ability.",
+    "Vague opening statements like 'Scientists found...' which lack immediate visual or visceral impact."
   ],
-  "next_experiment": "Test a direct T. rex vs. Everyday Object comparison with a 15-second duration: Title 'Could A T. rex Flip A School Bus? 🦖' using Hook 'It takes three heavy school buses to weigh down one T. rex—and its jaws could crush one in half.'"
+  "next_experiment": "A/B test the same topic (e.g., T. rex bite force) with one hook using a 'Comparison to an everyday object' versus one using a 'Direct denial of a movie myth'."
 }

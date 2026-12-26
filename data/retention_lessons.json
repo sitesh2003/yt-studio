@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Never repeat the hook line or re-ask the title question in sentence two; repeating the question verbatim (e.g. Potato Sprouts, Garlic) caused instant drop-offs over 30%.",
-    "Cut interactive pauses and countdowns like 'Pause and guess... three, two, one', which directly triggered major viewer drops (e.g. 400-Degree Foil lost 15.2% during the pause).",
-    "Start scripts with direct myth-busting or shocking scale comparisons; videos debunking popular beliefs (e.g. Window Glass, Straw Sucking, T. rex vision) or citing mind-bending stats (Greenland Shark, 40kg ATP) achieved the highest 10% retention (1.30x–1.85x).",
-    "Eliminate filler transition sentences immediately following the hook (e.g. 'They look like similar fruits', 'They are not just there to look cool'), which cause immediate ~30% viewer churn.",
-    "Do not repeat exact script lines later in the video; verbatim line repeated in the Straw video caused a secondary drop at 32% mark."
+    "Lead immediately with an extreme, specific stat or myth-busting statement (e.g., 'older than the United States', '40 kg of ATP') rather than descriptive setup to maximize initial loop/rewatch retention.",
+    "Eliminate generic filler bridges and obvious setup lines (e.g., 'They are not just there to look cool', 'They look like similar fruits') which trigger immediate drop-offs of over 30%.",
+    "Avoid interactive prompts like 'Pause and guess' or artificial countdowns, as retention drops sharpest when narrative momentum stalls for viewer interaction.",
+    "Deliver the core mechanism quickly rather than taking multiple setup lines to explain background biology or physics.",
+    "Never repeat exact script lines across back-to-back sentences, as seen in the straw video where redundant phrasing caused secondary viewer loss."
   ],
   "worst_moment_types": [
-    "Verbatim repetition of the hook line or video title right after the opening",
-    "Restating the setup question rhetorically instead of delivering immediate explanation",
-    "Artificial pauses asking the viewer to 'Pause and guess' or wait through countdowns",
-    "Generic filler transition lines that add no new information",
-    "Duplicated script audio/lines repeated later in the video"
+    "Interactive pauses and countdown calls to action ('Pause and guess... three, two, one')",
+    "Stating the obvious or generic filler setup lines before the explanation ('They look like similar fruits', 'They are not just there to look cool')",
+    "Slow background setup detailing environmental context before the core premise ('When maple trees wake up in spring...')",
+    "Accidental or verbatim line repetition"
   ],
   "best_hook_types": [
-    "Direct myth debunking that refutes everyday assumptions (e.g. 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "Shocking scale contrasts and extreme numbers (e.g. 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
-    "Counter-intuitive pop-culture refutations (e.g. 'Standing still probably wouldn't hide you from a T. rex')"
+    "Direct myth-busting statements ('Old window glass isn't slowly flowing')",
+    "Extreme numerical scale or physical contrast ('This shark is older than the United States', '40 kg of ATP every day')",
+    "High-stakes counterintuitive stats ('Why Rain Doubles Your Braking Distance')",
+    "Surprising scientific mysteries ('Why Scientists Missed an Outer Kuiper Belt')"
   ],
   "studied": "2026-12-26",
   "videos": 52
