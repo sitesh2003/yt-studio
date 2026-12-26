@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Hook viewers using direct, counter-intuitive physical claims or comparisons (like T. rex speed or copper tube magnets), as evidenced by videos with 10% retention over 1.10 (e.g., T. rex arms, mantis shrimp, copper tube).",
-    "Avoid starting with slow, multi-clause definitional explanations or redundant statements, which trigger early drop-offs exceeding 35% in the first 10% of playback (seen in woodpecker and mosquito videos).",
-    "Eliminate repetitive phrases and overlapping clause structures in the mid-section (around 30% to 50% video duration), which consistently cause secondary viewer attrition.",
-    "Structure explanations to be concise and fast-paced; complex derivations without immediate practical stakes cause severe drops at the 50% mark (evidenced by red blood cell and DNA videos dropping below 0.14 retention).",
-    "Maintain high momentum throughout the core scientific mechanism, as demonstrated by the top-performing copper tube video achieving 0.65 retention at 50% and 0.34 at the end through a continuous, unbroken causal link."
+    "Lead immediately with a surprising physical contrast or counter-intuitive stat (e.g., 23 seconds to fall through copper, small arms lifting 200kg) to maximize rewatches above 100% at the start.",
+    "Avoid shifting into academic history or study mechanics mid-video (e.g., mentioning 1997 computer models or specific research setups caused drops of 30%+ between 10%-25%).",
+    "Cut technical jargon and biochemical details like 'histone proteins', 'base pairs', or 'van der Waals forces', which correlate with the largest mid-script viewer drops (~37%).",
+    "Ground abstract concepts in vivid, relatable metaphors connected to the viewer's body or everyday objects (e.g., 'turbines in cells' yielded the highest end performance at 0.74 vs similar).",
+    "Keep hooks concise and direct; text-heavy, multi-sentence setups upfront (like Gecko or Woodpecker scripts) cause early drop-offs of over 30% before 10% of the video elapses."
   ],
   "worst_moment_types": [
-    "Long introductory setups with excessive background context and multiple dependent clauses",
-    "Redundant reiteration of the hook premise immediately after the initial drop",
-    "Slow-paced technical breakdowns of biological or physical definitions lacking immediate visual stakes"
+    "Transitions into academic jargon, biochemical terminology, or molecular details (e.g., histone proteins, base pairs, van der Waals forces).",
+    "Explaining scientific methodology, experimental setups, or historical study timelines instead of focusing on the result.",
+    "Dense, unbroken explanatory text blocks immediately following the hook without immediate visual/narrative payoff."
   ],
   "best_hook_types": [
-    "Provocative size or scale comparisons using relatable everyday objects (cars, household items)",
-    "Direct challenges to common scientific misconceptions stated within the first sentence",
-    "Surprising physical phenomena with immediate visible anomalies (such as floating droplets or falling magnets)"
+    "Counter-intuitive physical mysteries paired with precise numbers (e.g., magnet falling slowly in copper).",
+    "Second-person imagination/roleplay hooks that directly engage the viewer ('Imagine you are...').",
+    "Mind-bending physical facts debunking everyday assumptions about the viewer's body or household items."
   ],
-  "studied": "2026-12-25",
+  "studied": "2026-12-26",
   "videos": 22
 }

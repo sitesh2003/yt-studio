@@ -1,16 +1,15 @@
 {
-  "summary": "High-performing Shorts combine familiar high-friction physics (cars crashing, rain braking, copper magnets) or dinosaur power metrics with direct visual contrast in the first sentence. High stayed-pct titles state a precise physical contradiction or question (e.g., car crumpling saves you, 3 cars on teeth) rather than technical terminology. Scripts under 15-20 seconds with immediate real-world objects in sentence one consistently cross the 1,200 view threshold. Cellular biology, ATP, Hinglish tech jargon ('hydroplaning', 'radioactive'), and multi-fact listicles fail to hold initial viewer attention and stall below 300 views. Hooks starting with 'Socho' (Imagine) combined with extreme physical scales (e.g., 200 kg lifting arm, 3 cars weight) secure >65% stayed rates.",
+  "summary": "1. Prioritize physical macro-world physics and dinosaurs over internal cellular biology (ATP/DNA topics consistently drop stayed_pct to 28-38% and stall under 300 views).\n2. Keep video duration strictly under 20 seconds (12–17s videos average over 55-68% stayed_pct, whereas 40s+ videos crash below 35% stayed_pct).\n3. Phrase hooks using relatable physical metaphors (e.g., comparing T-Rex bite force to '3 small cars stacked on your teeth') rather than dry textbook definitions.\n4. Frame titles as direct question-confrontations involving familiar objects ('Crash में Car...', 'बारिश में Car...') with 1 emoji at the end.\n5. Avoid multi-topic compilation scripts and English/Hinglish terms like 'hydroplaning' or 'radioactive', which drive initial swipe-away rates above 70%.",
   "winning_hooks": [
-    "جو car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Direct counter-intuitive safety fact + car visual)",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। (Immediate tactile/visual scale comparison using 'Socho')",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Relatable scenario with immediate clear risk statement)",
-    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है। (Specific measurement + simple physical action)"
+    "Vivid comparison hook: 'सोचो, आपके दांतों पर 3 छोटी cars रख दी जाएं...' (Relatable object + scale)",
+    "Immediate counter-intuitive assertion: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (Instant paradox)",
+    "Extreme quantitative question: 'क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी?' (Bizarre extreme metric)"
   ],
   "avoid": [
-    "Abstract cellular biology terms in the hook (e.g., 'ATP', 'Nucleus', 'Turbine', 'DNA') without an immediate macroscopic hook.",
-    "English/Hinglish technical terminology in titles and scripts (e.g., 'Hydroplaning', 'Radioactive materials', 'Smoke detector').",
-    "Multi-fact compilation shorts (e.g., '6 बातें जो सब गलत समझते हैं') which dilute early curiosity and tank retention.",
-    "Overly long scripts resulting in >40s video durations, which plummet average view percentage below 35%."
+    "Abstract cellular/microbiology topics (DNA in nucleus, ATP turbine, red blood cells)",
+    "Long multi-fact lists ('6 रोज़मर्रा की बातें...') which bore viewers in the first 2 seconds",
+    "Technical jargon in titles/hooks (e.g., 'Hydroplaning', 'Radioactive element', 'Shock Absorber')",
+    "Videos longer than 30 seconds"
   ],
-  "next_experiment": "A/B test a physics concept short: Version A uses a technical cellular/molecular title ('आपकी हड्डियाँ कंक्रीट से 4 गुना मज़बूत हैं'), while Version B uses a car/object comparative title ('क्या इंसान की हड्डी Car की छत का वज़न सह सकती है? 🚗') with a 15-second script starting directly with 'Socho'."
+  "next_experiment": "Test a 15-second dinosaur vs. modern physics comparison short using two hook styles: Version A opens with an immediate object comparison hook ('क्या T-Rex एक SUV को पलट सकता था?'), against Version B opening with a myth-busting statement ('T-Rex गाड़ी से तेज़ कभी नहीं दौड़ सकता था'), keeping visual edits and title identical."
 }
