@@ -1,0 +1,91 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "pet_blink_hook",
+      "overlay": "label",
+      "label": [
+        "THE SLOW BLINK",
+        "not sleepy"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.8,
+      "source": "Humphrey et al. 2020, Scientific Reports"
+    },
+    {
+      "kind": "pet_blink_eye",
+      "overlay": "label",
+      "label": [
+        "HALF-BLINKS",
+        "then eyes narrow"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.18,
+      "source": "Humphrey et al. 2020, Scientific Reports"
+    },
+    {
+      "kind": "pet_blink_owner",
+      "overlay": "label",
+      "label": [
+        "OWNER BLINKS",
+        "cat blinks back"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 8.173,
+      "source": "Humphrey et al. 2020, Scientific Reports"
+    },
+    {
+      "kind": "pet_blink_stranger",
+      "overlay": "label",
+      "label": [
+        "STRANGER BLINKS",
+        "cat comes closer"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.541,
+      "source": "Humphrey et al. 2020, Scientific Reports"
+    },
+    {
+      "kind": "pet_blink_smile",
+      "overlay": "label",
+      "label": [
+        "A CAT SMILE?",
+        "a friendly signal"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.708,
+      "source": "Humphrey et al. 2020, Scientific Reports"
+    },
+    {
+      "kind": "pet_blink_try",
+      "overlay": "label",
+      "label": [
+        "TRY IT",
+        "narrow, close, wait"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 7.489,
+      "source": "Humphrey et al. 2020, Scientific Reports"
+    },
+    {
+      "kind": "pet_blink_joke",
+      "overlay": "label",
+      "label": [
+        "1 SLOW BLINK",
+        "= 1 lost homework"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 8.789,
+      "source": "Humphrey et al. 2020, Scientific Reports"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "pet_box_hook",
+      "overlay": "label",
+      "label": [
+        "THE BOX WINS",
+        "every time"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 3.784,
+      "source": "Vinke et al. 2014; Smith et al. 2021"
+    },
+    {
+      "kind": "pet_box_shelter",
+      "overlay": "label",
+      "label": [
+        "19 SHELTER CATS",
+        "10 got a box"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 7.394,
+      "source": "Vinke et al. 2014; Smith et al. 2021"
+    },
+    {
+      "kind": "pet_box_stress",
+      "overlay": "label",
+      "label": [
+        "LESS STRESS",
+        "settled in 3 days"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 6.735,
+      "source": "Vinke et al. 2014; Smith et al. 2021"
+    },
+    {
+      "kind": "pet_box_hide",
+      "overlay": "label",
+      "label": [
+        "HIDING = COPING",
+        "a safe spot"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 4.645,
+      "source": "Vinke et al. 2014; Smith et al. 2021"
+    },
+    {
+      "kind": "pet_box_fake",
+      "overlay": "label",
+      "label": [
+        "THE FAKE SQUARE",
+        "only an illusion"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 7.737,
+      "source": "Vinke et al. 2014; Smith et al. 2021"
+    },
+    {
+      "kind": "pet_box_sits",
+      "overlay": "label",
+      "label": [
+        "FAKE SQUARE",
+        "still counts"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 9.247,
+      "source": "Vinke et al. 2014; Smith et al. 2021"
+    },
+    {
+      "kind": "pet_box_joke",
+      "overlay": "label",
+      "label": [
+        "FREE SQUARE",
+        "best cat bed"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 7.964,
+      "source": "Vinke et al. 2014; Smith et al. 2021"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "pet_tongue_hook",
+      "overlay": "label",
+      "label": [
+        "SANDPAPER TONGUE",
+        "on purpose"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 4.019,
+      "source": "Noel & Hu 2018, PNAS"
+    },
+    {
+      "kind": "pet_tongue_hooks",
+      "overlay": "label",
+      "label": [
+        "HUNDREDS OF HOOKS",
+        "called papillae"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.467,
+      "source": "Noel & Hu 2018, PNAS"
+    },
+    {
+      "kind": "pet_tongue_scoop",
+      "overlay": "label",
+      "label": [
+        "HOLLOW TIP",
+        "soaks up saliva"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 7.829,
+      "source": "Noel & Hu 2018, PNAS"
+    },
+    {
+      "kind": "pet_tongue_fur",
+      "overlay": "label",
+      "label": [
+        "DEEP CLEAN",
+        "saliva to the skin"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 7.338,
+      "source": "Noel & Hu 2018, PNAS"
+    },
+    {
+      "kind": "pet_tongue_cool",
+      "overlay": "label",
+      "label": [
+        "BUILT-IN COOLER",
+        "spit dries, cat cools"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.784,
+      "source": "Noel & Hu 2018, PNAS"
+    },
+    {
+      "kind": "pet_tongue_lion",
+      "overlay": "label",
+      "label": [
+        "6 CAT SPECIES",
+        "house cat to lion"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 7.008,
+      "source": "Noel & Hu 2018, PNAS"
+    },
+    {
+      "kind": "pet_tongue_joke",
+      "overlay": "label",
+      "label": [
+        "TONGUE BRUSH",
+        "you lick now"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 10.434,
+      "source": "Noel & Hu 2018, PNAS"
+    }
+  ]
+}

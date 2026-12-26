@@ -1,0 +1,91 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "pet_purr_hook",
+      "overlay": "label",
+      "label": [
+        "THAT PURR",
+        "too deep?"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 3.418,
+      "source": "Herbst et al. 2023, Current Biology"
+    },
+    {
+      "kind": "pet_purr_low",
+      "overlay": "label",
+      "label": [
+        "25-30 A SECOND",
+        "piano's lowest key"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 4.837,
+      "source": "Herbst et al. 2023, Current Biology"
+    },
+    {
+      "kind": "pet_purr_old",
+      "overlay": "label",
+      "label": [
+        "OLD IDEA",
+        "brain twitches muscles"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.531,
+      "source": "Herbst et al. 2023, Current Biology"
+    },
+    {
+      "kind": "pet_purr_test",
+      "overlay": "label",
+      "label": [
+        "2023 TEST",
+        "no brain, still purrs"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 8.604,
+      "source": "Herbst et al. 2023, Current Biology"
+    },
+    {
+      "kind": "pet_purr_pads",
+      "overlay": "label",
+      "label": [
+        "HIDDEN PADS",
+        "heavy folds, low note"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 9.664,
+      "source": "Herbst et al. 2023, Current Biology"
+    },
+    {
+      "kind": "pet_purr_own",
+      "overlay": "label",
+      "label": [
+        "BUILT-IN PADS",
+        "the purr engine"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 5.71,
+      "source": "Herbst et al. 2023, Current Biology"
+    },
+    {
+      "kind": "pet_purr_joke",
+      "overlay": "label",
+      "label": [
+        "FEEDBACK LOOP",
+        "you work for the cat"
+      ],
+      "look": "cycles",
+      "samples": 48,
+      "seconds": 9.728,
+      "source": "Herbst et al. 2023, Current Biology"
+    }
+  ]
+}
