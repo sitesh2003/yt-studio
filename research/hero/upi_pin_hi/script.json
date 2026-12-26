@@ -1,0 +1,126 @@
+{
+  "made": "2026-12-27",
+  "title_options": [
+    "Paise Lene Ke Liye PIN? Ruko! Ye UPI Ka Sabse Bada Dhokha Hai 😨"
+  ],
+  "flow": true,
+  "rate_add": 6,
+  "length_test": {
+    "cap_s": 100,
+    "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"
+  },
+  "share": {
+    "myth": "To receive money on UPI you sometimes have to enter your PIN.",
+    "truth": "NPCI: the UPI PIN is entered only for payments, never for receipts; a request or QR code that asks for your PIN to 'receive' takes money out. Report fraud on 1930 or cybercrime.gov.in.",
+    "line": "UPI PIN सिर्फ़ पैसे भेजने के लिए है, पैसे लेने के लिए कभी नहीं।"
+  },
+  "reach": {
+    "stake": "Any phone in your family: the next 'you have won' message",
+    "case": "a home kitchen, Maa about to type her PIN to 'receive' 5,000 rupees",
+    "case_at_s": 0.0,
+    "title": "Paise Lene Ke Liye PIN? Ruko! Ye UPI Ka Sabse Bada Dhokha Hai 😨",
+    "steps": [
+      "पैसे आने पर PIN नहीं",
+      "PIN = पैसे जाएँगे",
+      "इनाम वाला QR: रुक जाओ",
+      "धोखा हुआ: 1930"
+    ],
+    "known_gap": "no news case: the moment is any home, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Every LPG cylinder carries its test date, embossed or painted, with tare weight and serial number (IOCL Citizen Charter on LPG, iocl.com, 2026).",
+    "The ring code (for example B-27) gives the quarter and year the cylinder is due for its statutory test: A Jan-Mar, B Apr-Jun, C Jul-Sep, D Oct-Dec (oil company consumer guidance, e.g. TotalEnergies India 2020; said as \"due for testing\", never as an official quote).",
+    "Cylinders are re-tested 10 years after manufacture, then every five years (Ministry of Petroleum and Natural Gas, PIB, citing the Gas Cylinders Rules 2016).",
+    "At delivery, check the cylinder is sound and fit for use; if anything looks defective, contact the distributor (IOCL charter).",
+    "On a leak: switch off the regulator, no electrical switches, mobile phones or flame, open doors and windows, call the 24x7 toll-free leak line 1906 (IOCL charter, section 5).",
+    "\"UPI pin is to be entered only for payments and not for receipts\" (NPCI fraud awareness; BHIM-UPI guidelines: only sending money requires the PIN).",
+    "Person-to-person \"collect\" requests are not permitted on UPI (NPCI UPI consolidated circular, clause 2.16, 2026).",
+    "Report cyber financial fraud on the national helpline 1930 or cybercrime.gov.in (I4C, Ministry of Home Affairs).",
+    "\"Hot food won't harm your refrigerator, so it's okay to place hot food inside\" (US FDA, Tips to Chill Food).",
+    "Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).",
+    "Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).",
+    "Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018)."
+  ],
+  "sources": "NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.",
+  "description": "UPI PIN सिर्फ़ पैसे भेजने के लिए है, पैसे लेने के लिए कभी नहीं।\n\n• पैसे आने पर PIN नहीं\n• PIN = पैसे जाएँगे\n• इनाम वाला QR: रुक जाओ\n• धोखा हुआ: 1930\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n\n#shorts #hindi #upi #fraud",
+  "tags": [
+    "UPI",
+    "UPI PIN",
+    "fraud",
+    "धोखा",
+    "1930",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "बेटा! कोई मुझे पाँच हज़ार रुपये भेज रहा है! बस पैसे लेने के लिए PIN डालना है! रुको माँ! मत डालना!",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "बेटा! कोई मुझे पाँच हज़ार रुपये भेज रहा है! बस पैसे लेने के लिए PIN डालना है!"
+        },
+        {
+          "who": "beta",
+          "text": "रुको माँ! मत डालना!"
+        }
+      ]
+    },
+    {
+      "narration": "UPI PIN सिर्फ़ पैसे भेजने के लिए है, पैसे लेने के लिए कभी नहीं। पैसे आते हैं, तो आपको कुछ नहीं करना होता। PIN डाला, मतलब पैसा आपके खाते से बाहर जाएगा।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "UPI PIN सिर्फ़ पैसे भेजने के लिए है, पैसे लेने के लिए कभी नहीं। पैसे आते हैं, तो आपको कुछ नहीं करना होता। PIN डाला, मतलब पैसा आपके खाते से बाहर जाएगा।"
+        }
+      ]
+    },
+    {
+      "narration": "पर इसमें तो लिखा है, पैसे पाने के लिए! यही तो चाल है। इनाम के नाम पर भेजा गया पेमेंट रिक्वेस्ट, या QR कोड। और NPCI ख़ुद कहता है, PIN सिर्फ़ पेमेंट के लिए है।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "पर इसमें तो लिखा है, पैसे पाने के लिए!"
+        },
+        {
+          "who": "beta",
+          "text": "यही तो चाल है। इनाम के नाम पर भेजा गया पेमेंट रिक्वेस्ट, या QR कोड। और NPCI ख़ुद कहता है, PIN सिर्फ़ पेमेंट के लिए है।"
+        }
+      ]
+    },
+    {
+      "narration": "और अगर किसी ने पहले ही PIN डाल दिया हो? तो तुरंत एक नौ तीन शून्य पर फ़ोन करो, या cybercrime.gov.in पर शिकायत करो।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "और अगर किसी ने पहले ही PIN डाल दिया हो?"
+        },
+        {
+          "who": "beta",
+          "text": "तो तुरंत एक नौ तीन शून्य पर फ़ोन करो, या cybercrime.gov.in पर शिकायत करो।"
+        }
+      ]
+    },
+    {
+      "narration": "मतलब तुझे पॉकेट मनी भेजूँ, तो तुझे मेरा PIN नहीं चाहिए? नहीं माँ। बढ़िया! तो PIN भी नहीं मिलेगा... और पॉकेट मनी भी नहीं! माँ! ये वीडियो उसे भेजो, जिसे अभी 'आपने इनाम जीता' वाला मैसेज आया है।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "मतलब तुझे पॉकेट मनी भेजूँ, तो तुझे मेरा PIN नहीं चाहिए?"
+        },
+        {
+          "who": "beta",
+          "text": "नहीं माँ।"
+        },
+        {
+          "who": "sudha",
+          "text": "बढ़िया! तो PIN भी नहीं मिलेगा... और पॉकेट मनी भी नहीं!"
+        },
+        {
+          "who": "beta",
+          "text": "माँ! ये वीडियो उसे भेजो, जिसे अभी 'आपने इनाम जीता' वाला मैसेज आया है।"
+        }
+      ]
+    }
+  ]
+}

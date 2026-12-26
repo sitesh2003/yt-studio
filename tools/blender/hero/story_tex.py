@@ -92,6 +92,35 @@ T = {
     "oil_fresh": (500, 600, sign("🌻", "#f2c230", size=330)),
     "oil_bio": (700, 600, sign("🛢️➜⛽", "#1f9d57", size=170)),
     "oil_3d": (600, 420, sign("3 ×", "#7a3aa8", size=210, sub="📅")),
+    # 27 Dec 2026 family films (make_story_fam.py): numbers and symbols only, one texture serves both languages
+    "lpg_ring": (1000, 260, '<div class="c" style="background:#c8c3b8;color:#222;font-size:200px;letter-spacing:12px;'
+                 'font-family:Consolas,monospace">B-27</div>'),
+    "lpg_q": (900, 620, '<div style="height:100%;background:#fbf7ee;display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:26px">'
+              + "".join(f'<div class="c" style="background:{c};color:#fff;border-radius:22px"><div style="font-size:150px;line-height:1">{q}</div>'
+                        f'<div style="font-size:60px">{m}</div></div>' for q, m, c in (("A", "1-3", "#7f8a96"), ("B", "4-6", "#c2261f"),
+                                                                                      ("C", "7-9", "#7f8a96"), ("D", "10-12", "#7f8a96")))
+              + "</div>"),
+    "lpg_10": (900, 420, sign("10 ➜ 5 ➜ 5", "#1b4f9c", size=150, sub="📅")),
+    "s1906": (700, 700, sign("1906", "#c2261f", size=250, sub="📞")),
+    "reg_off": (600, 600, sign("⏻", "#1f9d57", size=360)),
+    "no_sw": (600, 600, sign("💡", "#c2261f", size=300, sub="✕")),
+    "no_ph": (600, 600, sign("📱", "#c2261f", size=300, sub="✕")),
+    "window": (600, 600, sign("🪟", "#2f7fb8", size=320)),
+    "upi_win": (540, 1080, '<div class="c" style="background:linear-gradient(#5b2a86,#22103a);color:#fff;gap:36px">'
+                '<div style="font-size:150px">🎁</div><div style="font-size:120px">₹5,000</div>'
+                '<div style="font-size:90px;letter-spacing:18px;background:#fff;color:#22103a;border-radius:20px;padding:10px 30px">PIN ●●●●</div></div>'),
+    "upi_out": (540, 1080, '<div class="c" style="background:#fff;color:#c81e1e;gap:30px"><div style="font-size:150px">🏦</div>'
+                '<div style="font-size:130px">−₹5,000</div><div style="font-size:140px">➜</div></div>'),
+    "upi_in": (540, 1080, '<div class="c" style="background:#fff;color:#1f9d57;gap:30px"><div style="font-size:150px">🏦</div>'
+               '<div style="font-size:130px">+₹500</div><div style="font-size:120px">✓</div></div>'),
+    "upi_qr": (600, 600, '<div style="height:100%;background:#fff;padding:40px;display:grid;grid-template-columns:repeat(9,1fr);gap:6px">'
+               + "".join('<div style="background:%s"></div>' % ("#111" if (i * 7 + i // 9 * 3) % 5 < 2 else "#fff") for i in range(81)) + "</div>"),
+    "s1930n": (700, 700, sign("1930", "#c2261f", size=250, sub="📞")),
+    "fr_zone": (900, 520, '<div style="height:100%;background:linear-gradient(90deg,#2f7fb8 0 18%,#c2261f 18% 82%,#e07a1f 82%);'
+                'display:flex;align-items:center;justify-content:space-around;color:#fff;font-size:120px"><span>4°</span><span>🦠</span><span>60°</span></div>'),
+    "fr_2h": (700, 520, sign("⏱ 2h", "#1f9d57", size=190)),
+    "fr_1h": (700, 520, sign("32°C ➜ 1h", "#b45309", size=130)),
+    "fr_ok": (600, 600, sign("❄️ ✓", "#2f7fb8", size=240)),
     "tiles": (800, 800, '<div style="height:100%;background:#e9eef0;background-image:linear-gradient(#b9c3c7 6px,transparent 6px),'
               'linear-gradient(90deg,#b9c3c7 6px,transparent 6px);background-size:200px 200px"></div>'),
     # angithi Short (24 Dec 2026): no words on these, so one render serves the Hindi and the English video

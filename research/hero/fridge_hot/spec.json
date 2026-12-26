@@ -1,0 +1,67 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_fr_hook",
+      "overlay": "label",
+      "label": [
+        "OUT ALL NIGHT?",
+        "to save the fridge"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 5.824,
+      "source": "US FDA, Tips to Chill Food / Storing Food Safely"
+    },
+    {
+      "kind": "st_fr_germs",
+      "overlay": "label",
+      "label": [
+        "4-60\u00b0C",
+        "the danger zone"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.932,
+      "source": "US FDA, Tips to Chill Food / Storing Food Safely"
+    },
+    {
+      "kind": "st_fr_rule",
+      "overlay": "label",
+      "label": [
+        "2 HOURS",
+        "1 hour if hot"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.336,
+      "source": "US FDA, Tips to Chill Food / Storing Food Safely"
+    },
+    {
+      "kind": "st_fr_split",
+      "overlay": "label",
+      "label": [
+        "SPLIT IT",
+        "shallow boxes cool fast"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 7.266,
+      "source": "US FDA, Tips to Chill Food / Storing Food Safely"
+    },
+    {
+      "kind": "st_fr_joke",
+      "overlay": "label",
+      "label": [
+        "2 HOURS",
+        "hot food is fine"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 10.876,
+      "source": "US FDA, Tips to Chill Food / Storing Food Safely"
+    }
+  ]
+}

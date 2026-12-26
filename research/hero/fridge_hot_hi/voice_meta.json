@@ -1,0 +1,15 @@
+{
+ "engine": "edge-tts",
+ "cast": {
+  "beta": [
+   "hi-IN-MadhurNeural",
+   "+16Hz",
+   4
+  ],
+  "sudha": [
+   "hi-IN-SwaraNeural",
+   "-6Hz",
+   0
+  ]
+ }
+}

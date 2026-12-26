@@ -1,0 +1,67 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_upi_hook",
+      "overlay": "label",
+      "label": [
+        "\u20b95,000 FREE?",
+        "just enter PIN"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.021,
+      "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
+    },
+    {
+      "kind": "st_upi_key",
+      "overlay": "label",
+      "label": [
+        "PIN = PAY",
+        "never to receive"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.279,
+      "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
+    },
+    {
+      "kind": "st_upi_trick",
+      "overlay": "label",
+      "label": [
+        "THE TRICK",
+        "a prize that takes"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.754,
+      "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
+    },
+    {
+      "kind": "st_upi_1930",
+      "overlay": "label",
+      "label": [
+        "FOOLED?",
+        "call 1930"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 7.194,
+      "source": "I4C, Ministry of Home Affairs (cybercrime.gov.in)"
+    },
+    {
+      "kind": "st_upi_joke",
+      "overlay": "label",
+      "label": [
+        "PIN = PAY",
+        "1930 if fooled"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 11.379,
+      "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
+    }
+  ]
+}

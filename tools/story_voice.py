@@ -52,7 +52,7 @@ def main():
     flat = [(k, ln["who"], s) for k, sc in enumerate(script["scenes"]) for ln in sc["lines"] for s in V.sentences(ln["text"])]
     words, parts, t, starts = [], [], 0.0, {}
     for i, (k, who, s) in enumerate(flat):
-        rate = BASE + CAST[who][2] - (4 if s.endswith("?") else 0)
+        rate = BASE + CAST[who][2] - (4 if s.endswith("?") else 0) + int(script.get("rate_add", 0))  # 27 Dec: per-film pace
         if script.get("flow") and os.environ.get("STUDIO_CHANNEL") != "hi" and {q[1] for q in flat} == {"nar"}:
             rate -= 12          # 25 Dec 2026: without the gaps the English ran 273 wpm at +12; this lands near 245
         for a in range(6):

@@ -2189,3 +2189,347 @@ def st_oil_joke(cam, tgt):
                     (fine - 2, view(fa + Vector((0.05, 0, -0.08)), 0.78, -10, low=0.20), view(fa + Vector((0.05, 0, -0.08)), 0.70, -6, low=0.20), 4),
                     (last + 12, view((0.20, -0.45, 1.15), 1.50, 6, 0.10), view((0.18, -0.45, 1.15), 1.42, 4, 0.10), 5.6),
                     (send, view(fb, 0.62, 10, low=0.16), view(face_at(b, N), 0.56, 6, low=0.16), 4)])
+
+
+# ------------------------------------------------------------------ talking scenes, shared by the 27 Dec 2026 family films
+REST_L = ((0.20, -0.22, 0.68), (-0.2, -0.8, -0.1), (-0.8, 0, -0.5), "relax")
+REST_R = ((-0.20, -0.25, 0.70), (0.3, -0.8, 0.2), (0.4, 0.3, -1), "relax")
+
+
+def turns():
+    """[(frame, who)] each time the speaker changes in this shot."""
+    d = pathlib.Path(args.spec).parent
+    ws = json.loads((d / "words.json").read_text(encoding="utf-8"))
+    a0, b0 = json.loads((d / "scenes.json").read_text(encoding="utf-8"))[args.shot]
+    out = []
+    for w in ws:
+        if a0 - 0.01 <= w["start"] < b0 and (not out or out[-1][1] != w.get("who")):
+            out.append((max(1, int((w["start"] - a0) * FPS) + 1), w.get("who")))
+    return out
+
+
+def chat(cam, tgt, a, b, inserts=(), moods=None, busy=(), long_s=4.5):
+    """Maa (a) and her son (b) talk: listeners look at the speaker, the camera cuts to whoever speaks, a long line gets a
+    wide two-shot halfway, and inserts = [(frame, view0, view1, f-stop, frames)] cut away to a prop for that many frames.
+    busy = names whose hands the scene animates itself."""
+    tn = turns() or [(1, b["name"])]
+    for p, s in ((a, 1), (b, -1)):
+        if p["name"] not in busy:
+            hands(p, "L", [(1, REST_L)])
+            hands(p, "R", [(1, REST_R)])
+        mine = [f for f, w in tn if w == p["name"]]
+        gaze(p, [(1, 0.6 * s, -0.05)] + [(f, 0.55 * s, 0.05 if k % 2 else -0.05) for k, f in enumerate(mine)])
+        keys = [(1, 4, 0, -18 * s)]
+        for k, (f, w) in enumerate(tn):
+            keys += [(f, 8 if w == p["name"] else 3, (5 if k % 2 else -5) if w == p["name"] else 0, -20 * s),
+                     (f + 10, 2, 0, -16 * s)]
+        nod(p, sorted(keys + [(N, 3, 0, -16 * s)]))
+        mood(p, (moods or {}).get(p["name"], [(1, "calm")]))
+    who = {a["name"]: (a, -12), b["name"]: (b, 16)}
+    segs = []
+    for k, (f, w) in enumerate(tn):
+        p, az = who.get(w, (b, 16))
+        end = tn[k + 1][0] if k + 1 < len(tn) else N
+        fc = face_at(p, f + 6)
+        segs.append((f - 2 if k else 1, view(fc, 0.64, az, low=0.16), view(face_at(p, max(f + 8, end - 4)), 0.57, az * 0.7, low=0.16), 4))
+        if (end - f) / FPS > long_s:
+            mid = f + (end - f) // 2
+            segs.append((mid, view((0.10, -0.40, 1.18), 1.30, 4 * (1 if k % 2 else -1), 0.10), view((0.10, -0.40, 1.18), 1.20, 0, 0.10), 5.6))
+    for f0, v0, v1, stop, dur in inserts:
+        back = max((s for s in segs if s[0] <= f0 + dur), key=lambda s: s[0], default=segs[0])
+        segs = [s for s in segs if not (f0 <= s[0] < f0 + dur)] + [(f0, v0, v1, stop), (f0 + dur, *back[1:])]
+    segs.sort(key=lambda s: s[0])
+    cuts(cam, tgt, segs)
+
+
+def family(props=None):
+    """The kitchen with Maa and her son at the island, nothing on the stove; returns (maa, son)."""
+    a, b, m = oil_set()
+    for o in list(bpy.data.objects):                                 # no kadhai, no flame in these films
+        if o.name.startswith(("Kad", "Oil", "Flame", "Grate")):
+            bpy.data.objects.remove(o, do_unlink=True)
+    return a, b
+
+
+def ins(p, h, f0, dur, az=0.0, up=0.08):
+    """An insert for chat(): a slow push on point p, h metres tall, from frame f0 for dur frames."""
+    return (f0, view(p, h, az, up), view(p, h * 0.88, az * 0.6, up), 4, dur)
+
+
+def row_boards(specs, y=-1.02, z=1.04, gap=0.24, s=0.17):
+    """Signs in a row in front of the island, each popping on its frame: specs = [(tex, frame)]; returns their places."""
+    x0 = -gap * (len(specs) - 1) / 2
+    out = []
+    for k, (tex, f) in enumerate(specs):
+        o = board("Row%d" % k, tex, s, s, (x0 + gap * k, y, z), emit=0.5)
+        pop_in(o, max(2, f), 8)
+        out.append((Vector(o.location), f))
+    return out
+
+
+def follow(places, h=0.42, last=None):
+    """Inserts for chat() that follow each sign as it pops; the last one holds to the end of the shot."""
+    out = []
+    for k, (p, f) in enumerate(places):
+        f1 = places[k + 1][1] - 2 if k + 1 < len(places) else (last or N)
+        out.append((f - 3, view(p, h, -3, 0.05), view(p, h * 0.92, 3, 0.05), 5.6, max(8, f1 - f + 3)))
+    return out
+
+
+def void(col, glow=0.5):
+    SC.render.film_transparent = False
+    ambient(tuple(c * 0.5 for c in col), 0.6)
+    box("VoidBack", (8, 0.05, 8), (0, 1.4, 0.5), mat("VoidGlow", col, 0.5, emit=glow), None, 0)
+    light("VKey", (-1.2, -1.8, 1.6), (0, 0, 0.5), 120, 1.5, (1.0, 0.92, 0.82))
+    light("VRim", (1.0, 0.8, 1.4), (0, 0, 0.5), 60, 1.0, (0.8, 0.88, 1.0))
+
+
+# ------------------------------------------------------------------ LPG ring code (27 Dec 2026, make_story_fam.py lpg)
+CYL = Vector((0.98, -0.66, 0.0))
+
+
+def cylinder(loc=CYL, s=1.0, name="Cyl"):
+    r = empty(name, None, loc)
+    r.scale = (s, s, s)
+    red = mat("CylRed", (0.62, 0.04, 0.03), 0.32, coat=0.7)
+    steel = mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0)
+    tube(name + "B", [(0, 0, 0.06), (0, 0, 0.50)], 0.15, red, r, res=40)
+    ball(name + "T", (0.15, 0.15, 0.08), (0, 0, 0.50), red, r, seg=32)
+    ball(name + "Bt", (0.15, 0.15, 0.05), (0, 0, 0.06), red, r, seg=32)
+    tube(name + "F", [(0, 0, 0.0), (0, 0, 0.05)], 0.135, red, r, res=40)
+    tube(name + "N", [(0, 0, 0.55), (0, 0, 0.61)], 0.035, steel, r, res=16)
+    tube(name + "V", [(0, 0, 0.59), (0, 0, 0.64)], 0.022, mat("Valve", (0.75, 0.6, 0.2), 0.3, 1.0), r, res=16)
+    tube(name + "Col", [(0, 0, 0.60), (0, 0, 0.68)], 0.105, mat("CylBand", (0.60, 0.58, 0.55), 0.35, 0.7), r, res=40)
+    picture(name + "Code", "lpg_ring", 0.12, 0.031, (0, -0.1065, 0.64), parent=r, emit=0.08)
+    return r
+
+
+CODE = CYL + Vector((0, -0.11, 0.64))
+
+
+def st_lpg_hook(cam, tgt):
+    a, b = family()
+    cylinder()
+    exp, gas = cue("expiry", "एक्सपायरी"), cue("Gas", "गैस")
+    chat(cam, tgt, a, b, inserts=[ins(CODE, 0.16, 1, 24), ins(CODE, 0.22, exp - 2, 26, 8)],
+         moods={"beta": [(1, "shock")], "sudha": [(1, "worry"), (gas + 6, "happy")]})
+
+
+def st_lpg_code(cam, tgt):
+    a, b = family()
+    cylinder()
+    ring, q, ex = cue("ring", "रिंग"), cue("quarter", "हिस्सा"), cue("exam", "इम्तिहान")
+    qb = board("Quarters", "lpg_q", 0.30, 0.21, (0.62, -0.98, 1.08), emit=0.4)
+    pop_in(qb, q - 6, 8)
+    chat(cam, tgt, a, b, inserts=[ins(CODE, 0.16, ring, 40), ins(qb.location, 0.38, q - 4, 60)],
+         moods={"beta": [(1, "firm"), (ex + 8, "happy")], "sudha": [(1, "worry"), (ex, "shock"), (ex + 20, "happy")]})
+
+
+def st_lpg_test(cam, tgt):
+    void((0.10, 0.16, 0.30), 0.45)
+    c = cylinder(Vector((0, 0, 0)), s=1.6, name="Big")
+    ten, five = cue("ten", "दस"), cue("five", "पाँच")
+    tb = board("Years", "lpg_10", 0.34, 0.16, (0.0, -0.42, 1.24), emit=0.4)
+    pop_in(tb, ten - 4, 8)
+    ar = mat("Push", (0.30, 0.75, 1.0), 0.3, emit=2.0)
+    pr = cue("pressure", "दबाव")
+    for k in range(8):                                               # the pressure pushes out on the steel, in pulses
+        a_ = k * math.pi / 4
+        r = empty("Ar%d" % k, None, (0.30 * math.cos(a_), 0.30 * math.sin(a_) - 0.05, 0.25 + 0.28 * (k % 2)))
+        r.rotation_euler = (0, math.pi / 2, a_)
+        tube("ArS%d" % k, [(0, 0, 0), (0, 0, 0.16)], 0.022, ar, r, res=10)
+        bpy.ops.mesh.primitive_cone_add(radius1=0.05, depth=0.09, location=(0, 0, 0.20))
+        cn = bpy.context.object
+        cn.parent = r
+        cn.data.materials.append(ar)
+        pop_in(r, pr + 2 * k, 6)
+        o = r.location.copy()
+        d = Vector((math.cos(a_), math.sin(a_), 0)) * 0.05
+        move(r, [(f, o + d * (0.5 + 0.5 * math.sin(f / 4))) for f in range(1, N + 3, 3)])
+    move(c, [(1, (0, 0, 0)), (N + 2, (0, 0, 0))])
+    move(c, [(1, (0, 0, -0.4)), (N + 2, (0, 0, 0.5))], "rotation_euler")
+    cuts(cam, tgt, [(1, view((0, 0, 0.95), 1.75, -6, 0.06), view((0, 0, 0.92), 1.60, 4, 0.06), 5.6),
+                    (pr - 4, view((0.0, 0, 0.75), 1.45, 10, 0.06), view((0.0, 0, 0.75), 1.32, 14, 0.06), 5.6)])
+
+
+def st_lpg_check(cam, tgt):
+    a, b = family()
+    cylinder()
+    dl, snd = cue("delivery", "डिलीवरी"), cue("sound", "ठीक")
+    ok = board("Ok", "yes", 0.09, 0.09, CODE + Vector((0.14, -0.04, 0.10)), emit=0.6)
+    pop_in(ok, snd, 8)
+    chat(cam, tgt, a, b, inserts=[ins(CODE + Vector((0.05, 0, 0.02)), 0.30, max(dl, snd - 24), 44, 6)],
+         moods={"sudha": [(1, "worry")], "beta": [(1, "calm"), (dl, "firm")]})
+
+
+def st_lpg_leak(cam, tgt):
+    a, b = family()
+    cylinder()
+    rg, sw, ph, wn, nu = (cue("regulator", "रेगुलेटर"), cue("switches", "स्विच"), cue("phone", "फ़ोन"), cue("windows", "दरवाज़े"),
+                          cue("one", "एक"))
+    c = row_boards([("reg_off", rg), ("no_sw", sw), ("no_ph", ph), ("window", wn), ("s1906", nu)])
+    chat(cam, tgt, a, b, inserts=follow(c),
+         moods={"beta": [(1, "firm")], "sudha": [(1, "worry")]}, long_s=99)
+
+
+def st_lpg_joke(cam, tgt):
+    a, b = family()
+    cylinder()
+    fa, ha, bk = cue("father", "पापा"), cue("Ha", "हा"), cue("booking", "नंबर")
+    chat(cam, tgt, a, b, moods={"sudha": [(1, "calm"), (fa - 6, "sly"), (bk, "proud")],
+                                "beta": [(1, "calm"), (ha - 4, "happy")]})
+
+
+# ------------------------------------------------------------------ UPI PIN (27 Dec 2026, make_story_fam.py upi)
+PH = Vector((-0.16, ISL_Y + 0.12, ISL_TOP + 0.16))
+
+
+def standing_phone(tex, loc=PH, name="UPh", s=1.5):
+    p = phone(name, None, tex, s=s)
+    p.location = loc
+    p.rotation_euler = (math.radians(-12), 0, math.radians(8))
+    box(name + "Stand", (0.06, 0.08, 0.02), (loc.x, loc.y + 0.03, ISL_TOP + 0.01), mat("StandM", (0.15, 0.15, 0.17), 0.5), None, 0.005)
+    return p
+
+
+def st_upi_hook(cam, tgt):
+    a, b = family()
+    standing_phone("upi_win")
+    pin, stop = cue("PIN", "PIN"), cue("Stop", "रुको")
+    chat(cam, tgt, a, b, inserts=[ins(PH, 0.30, 1, 26), ins(PH, 0.34, pin - 2, 22, -6)],
+         moods={"sudha": [(1, "happy"), (stop + 4, "shock")], "beta": [(1, "worry"), (stop - 6, "shock")]})
+
+
+def st_upi_key(cam, tgt):
+    void((0.30, 0.12, 0.45), 0.5)
+    comes, enter = cue("comes", "आते"), cue("Enter", "डाला")
+    P = Vector((0, 0, 0.62))
+    ph = {}
+    for k, tex in enumerate(("upi_win", "upi_in", "upi_out")):
+        p = phone("Big%d" % k, None, tex, s=3.6)
+        p.location = P + Vector((0, -0.002 * k, 0))
+        ph[tex] = p
+    gone_at(ph["upi_win"], comes)
+    pop_in(ph["upi_in"], comes, 6)
+    gone_at(ph["upi_in"], enter)
+    pop_in(ph["upi_out"], enter, 6)
+    gold = mat("Coin", (0.95, 0.70, 0.15), 0.25, 1.0)
+    rnd = random.Random(3)
+    for k in range(14):                                              # the money leaves the account
+        co = empty("Coin%d" % k, None, P)
+        tube("CoinD%d" % k, [(0, -0.004, 0), (0, 0.004, 0)], 0.04, gold, co, res=24)
+        f = enter + 6 + 3 * k
+        pop_in(co, f, 4)
+        end = P + Vector((rnd.uniform(0.7, 1.1), rnd.uniform(-0.3, 0.1), rnd.uniform(-0.4, 0.5)))
+        move(co, [(1, P), (f, P), (f + 18, end)])
+        move(co, [(1, (0, 0, 0)), (f + 18, (rnd.uniform(-3, 3), 0, rnd.uniform(-3, 3)))], "rotation_euler")
+    cuts(cam, tgt, [(1, view(P + Vector((0, 0, 0.05)), 1.00, -6, 0.05), view(P + Vector((0, 0, 0.05)), 0.90, -2, 0.05), 5.6),
+                    (enter - 4, view(P + Vector((0.12, 0, 0.05)), 1.40, 6, 0.05), view(P + Vector((0.18, 0, 0.05)), 1.30, 10, 0.05), 5.6)])
+
+
+def st_upi_trick(cam, tgt):
+    a, b = family()
+    standing_phone("upi_qr")
+    tr, np_ = cue("trick", "चाल"), cue("NPCI", "NPCI")
+    no = board("NoQ", "nox", 0.07, 0.07, PH + Vector((0.12, -0.06, 0.14)), emit=0.6)
+    pop_in(no, tr + 4, 8)
+    chat(cam, tgt, a, b, inserts=[ins(PH, 0.36, tr - 2, 40, 6)],
+         moods={"sudha": [(1, "worry")], "beta": [(1, "firm"), (np_, "calm")]})
+
+
+def st_upi_1930(cam, tgt):
+    a, b = family()
+    standing_phone("upi_out")
+    one = cue("one", "नौ")
+    bd = board("Help", "s1930n", 0.20, 0.20, (0.40, -0.98, 1.06), emit=0.5)
+    pop_in(bd, one - 6, 8)
+    chat(cam, tgt, a, b, inserts=[ins(bd.location, 0.36, one - 4, 50)],
+         moods={"sudha": [(1, "sad")], "beta": [(1, "firm")]})
+
+
+def st_upi_joke(cam, tgt):
+    a, b = family()
+    standing_phone("upi_in")
+    gr, no_ = cue("Great", "बढ़िया"), cue("pocket", "पॉकेट", nth=2)
+    chat(cam, tgt, a, b, moods={"sudha": [(1, "calm"), (gr - 4, "sly"), (no_, "proud")],
+                                "beta": [(1, "calm"), (no_ + 4, "shock"), (no_ + 30, "happy")]})
+
+
+# ------------------------------------------------------------------ hot food in the fridge (27 Dec 2026, make_story_fam.py fridge)
+POT = Vector((0.08, ISL_Y + 0.02, ISL_TOP))
+
+
+def pot(loc=POT, steam=True, lid=False):
+    r = empty("Pot", None, loc)
+    steel = mat("PotSteel", (0.72, 0.72, 0.74), 0.22, 1.0)
+    tube("PotB", [(0, 0, 0.005), (0, 0, 0.15)], 0.13, steel, r, res=40)
+    torus("PotRim", 0.13, 0.008, (0, 0, 0.15), (0, 0, 0), steel, r)
+    tube("PotDal", [(0, 0, 0.148), (0, 0, 0.153)], 0.122, mat("Dal", (0.55, 0.30, 0.02), 0.45, coat=0.15), r, res=40)
+    if steam:
+        g = gas_mat("Steam", 0.14, (0.95, 0.95, 0.97))
+        s = box("SteamB", (0.15, 0.15, 0.30), (0, 0, 0.40), g, r, 0)
+        gas_fade(g, [(1, 0.8), (N + 2, 0.8)])
+        move(s, [(1, (0, 0, 0.32)), (N + 2, (0, 0, 0.38))])
+    return r
+
+
+def st_fr_hook(cam, tgt):
+    a, b = family()
+    pot()
+    my = cue("myth", "ग़लतफ़हमी")
+    chat(cam, tgt, a, b, inserts=[ins(POT + Vector((0, 0, 0.16)), 0.40, 1, 26, up=0.55)],
+         moods={"sudha": [(1, "proud")], "beta": [(1, "calm"), (my - 8, "shock")]})
+
+
+def st_fr_germs(cam, tgt):
+    void((0.55, 0.34, 0.04), 0.5)
+    four, party = cue("four", "चार"), cue("party", "पार्टी")
+    box("DalWall", (1.6, 0.04, 1.2), (0, 0.06, 0.55), mat("DalBig", (0.80, 0.52, 0.06), 0.4, coat=0.3), None, 0)
+    rnd = random.Random(9)
+    gm = mat("GermBig", (0.12, 0.62, 0.16), 0.35, emit=0.35, coat=0.5)
+    for k in range(60):                                              # bacteria doubling in the warm dal
+        f = int(four + (party + 20 - four) * math.log2(1 + k) / math.log2(60))
+        g = empty("Bug%d" % k, None, (rnd.uniform(-0.50, 0.50), 0.0, rnd.uniform(0.12, 0.70)))
+        ball("BugB%d" % k, (0.035, 0.02, 0.022), (0, 0, 0), gm, g, seg=16, rot=(0, rnd.uniform(0, 3), 0))
+        for j in range(4):
+            ball("BugD%d_%d" % (k, j), 0.006, (0.03 * math.cos(j * 1.6), -0.012, 0.018 * math.sin(j * 1.6)), gm, g, seg=8)
+        pop_in(g, max(2, f), 6)
+        move(g, [(ff, Vector(g.location) + Vector((0.01 * math.sin(ff / 5 + k), 0, 0.01 * math.cos(ff / 6 + k)))) for ff in range(1, N + 3, 4)])
+    z = board("Zone", "fr_zone", 0.50, 0.29, (0, -0.25, 0.86), emit=0.4)
+    pop_in(z, four - 4, 8)
+    cuts(cam, tgt, [(1, view((0, 0, 0.75), 1.30, -4, 0.05), view((0, 0, 0.72), 1.15, 2, 0.05), 5.6),
+                    (party - 6, view((0.1, 0, 0.55), 0.70, 6, 0.05), view((0.1, 0, 0.55), 0.60, 8, 0.05), 5.6)])
+
+
+def st_fr_rule(cam, tgt):
+    a, b = family()
+    pot()
+    two, hot, ser = cue("leftovers", "दो"), cue("thirty", "बत्तीस"), cue("Two", "सीरियल")
+    t2 = board("Two", "fr_2h", 0.22, 0.16, (-0.20, -1.0, 1.06), emit=0.5)
+    t1 = board("One", "fr_1h", 0.22, 0.16, (0.20, -1.0, 1.06), emit=0.5)
+    pop_in(t2, two - 4, 8)
+    pop_in(t1, hot - 4, 8)
+    chat(cam, tgt, a, b, inserts=follow([(Vector(t2.location), two), (Vector(t1.location), hot)], 0.40, hot + 40),
+         moods={"beta": [(1, "firm")], "sudha": [(1, "calm"), (ser - 4, "shock")]}, long_s=99)
+
+
+def st_fr_split(cam, tgt):
+    a, b = family()
+    pt = pot(steam=True)
+    sp = cue("Split", "बाँट")
+    gone_at(pt, sp + 4)
+    for k in range(3):
+        r = empty("Box%d" % k, None, (POT.x - 0.20 + 0.20 * k, POT.y, ISL_TOP + 0.05))
+        box("BoxB%d" % k, (0.16, 0.12, 0.05), (0, 0, 0.025), mat("BoxClear", (0.85, 0.90, 0.95), 0.15, coat=1.0), r, 0.01)
+        box("BoxD%d" % k, (0.14, 0.10, 0.006), (0, 0, 0.052), mat("Dal", (0.80, 0.52, 0.06)), r, 0.004)
+        pop_in(r, sp + 4 + 4 * k, 8)
+    ok = board("Cold", "fr_ok", 0.09, 0.09, (POT.x + 0.33, POT.y - 0.04, ISL_TOP + 0.10), emit=0.5)
+    pop_in(ok, sp + 24, 8)
+    chat(cam, tgt, a, b, inserts=[ins(POT + Vector((0.0, 0, 0.02)), 0.88, sp - 2, 46, up=0.45)],
+         moods={"beta": [(1, "calm")], "sudha": [(1, "worry"), (sp + 40, "happy")]})
+
+
+def st_fr_joke(cam, tgt):
+    a, b = family()
+    fa, ha = cue("father", "पापा"), cue("Ha", "हा")
+    chat(cam, tgt, a, b, moods={"sudha": [(1, "worry"), (fa - 8, "sly")], "beta": [(1, "calm"), (ha - 4, "happy")]})

@@ -1,0 +1,142 @@
+{
+  "made": "2026-12-27",
+  "title_options": [
+    "What Does B-27 On Your Gas Cylinder Mean? It's Not Expiry 😨"
+  ],
+  "flow": true,
+  "rate_add": 3,
+  "length_test": {
+    "cap_s": 100,
+    "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"
+  },
+  "share": {
+    "myth": "The letter and number on the LPG cylinder ring are the gas's expiry date.",
+    "truth": "The code is the quarter and year the cylinder is due for its statutory pressure test; cylinders are re-tested 10 years after manufacture, then every 5 years (Gas Cylinders Rules 2016), and a leak means regulator off, no switches, windows open, call 1906 (IOCL).",
+    "line": "The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing."
+  },
+  "reach": {
+    "stake": "The cylinder in your own kitchen: most people have never read its ring",
+    "case": "a home kitchen, the son kneels by the red cylinder and reads the code on its ring",
+    "case_at_s": 0.0,
+    "title": "What Does B-27 On Your Gas Cylinder Mean? It's Not Expiry 😨",
+    "steps": [
+      "Read the ring code",
+      "Date passed: tell the distributor",
+      "Smell gas: regulator off, windows open",
+      "Call 1906 from outside"
+    ],
+    "known_gap": "no news case: the moment is any home, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Every LPG cylinder carries its test date, embossed or painted, with tare weight and serial number (IOCL Citizen Charter on LPG, iocl.com, 2026).",
+    "The ring code (for example B-27) gives the quarter and year the cylinder is due for its statutory test: A Jan-Mar, B Apr-Jun, C Jul-Sep, D Oct-Dec (oil company consumer guidance, e.g. TotalEnergies India 2020; said as \"due for testing\", never as an official quote).",
+    "Cylinders are re-tested 10 years after manufacture, then every five years (Ministry of Petroleum and Natural Gas, PIB, citing the Gas Cylinders Rules 2016).",
+    "At delivery, check the cylinder is sound and fit for use; if anything looks defective, contact the distributor (IOCL charter).",
+    "On a leak: switch off the regulator, no electrical switches, mobile phones or flame, open doors and windows, call the 24x7 toll-free leak line 1906 (IOCL charter, section 5).",
+    "\"UPI pin is to be entered only for payments and not for receipts\" (NPCI fraud awareness; BHIM-UPI guidelines: only sending money requires the PIN).",
+    "Person-to-person \"collect\" requests are not permitted on UPI (NPCI UPI consolidated circular, clause 2.16, 2026).",
+    "Report cyber financial fraud on the national helpline 1930 or cybercrime.gov.in (I4C, Ministry of Home Affairs).",
+    "\"Hot food won't harm your refrigerator, so it's okay to place hot food inside\" (US FDA, Tips to Chill Food).",
+    "Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).",
+    "Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).",
+    "Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018)."
+  ],
+  "sources": "IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.",
+  "description": "The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing.\n\n• Read the ring code\n• Date passed: tell the distributor\n• Smell gas: regulator off, windows open\n• Call 1906 from outside\n\nSources: IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.\n\n#shorts #science #lpg #gascylinder",
+  "tags": [
+    "LPG",
+    "gas cylinder",
+    "cylinder expiry",
+    "kitchen safety",
+    "shorts",
+    "science"
+  ],
+  "scenes": [
+    {
+      "narration": "Maa! Our gas cylinder has an expiry date written on it! Gas goes off too? Then I'd better cook everything today, quickly!",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "Maa! Our gas cylinder has an expiry date written on it!"
+        },
+        {
+          "who": "sudha",
+          "text": "Gas goes off too? Then I'd better cook everything today, quickly!"
+        }
+      ]
+    },
+    {
+      "narration": "Wait, Maa. Look at the ring on top. B-27. The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing. B means the second quarter, April to June. And twenty-seven means twenty twenty-seven. So the cylinder has an exam too? Yes, Maa!",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "Wait, Maa. Look at the ring on top. B-27. The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing."
+        },
+        {
+          "who": "beta",
+          "text": "B means the second quarter, April to June. And twenty-seven means twenty twenty-seven."
+        },
+        {
+          "who": "sudha",
+          "text": "So the cylinder has an exam too?"
+        },
+        {
+          "who": "beta",
+          "text": "Yes, Maa!"
+        }
+      ]
+    },
+    {
+      "narration": "A new cylinder gets its first test after ten years, then every five years. They put it under pressure to check the steel is still strong.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "A new cylinder gets its first test after ten years, then every five years. They put it under pressure to check the steel is still strong."
+        }
+      ]
+    },
+    {
+      "narration": "And if the date has already passed? Then show it at delivery, and tell the distributor. Check the cylinder is sound before you take it.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "And if the date has already passed?"
+        },
+        {
+          "who": "beta",
+          "text": "Then show it at delivery, and tell the distributor. Check the cylinder is sound before you take it."
+        }
+      ]
+    },
+    {
+      "narration": "And if you ever smell gas, turn the regulator off. No switches, no phone. Open the doors and windows. Then go outside and call one nine zero six.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "And if you ever smell gas, turn the regulator off. No switches, no phone. Open the doors and windows. Then go outside and call one nine zero six."
+        }
+      ]
+    },
+    {
+      "narration": "The cylinder gets checked every five years... and your father hasn't seen a doctor in ten! Ha ha! Maa! Wait, I'm booking his test right now! Send this to someone who has never read the ring on their cylinder.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "The cylinder gets checked every five years... and your father hasn't seen a doctor in ten!"
+        },
+        {
+          "who": "beta",
+          "text": "Ha ha! Maa!"
+        },
+        {
+          "who": "sudha",
+          "text": "Wait, I'm booking his test right now!"
+        },
+        {
+          "who": "beta",
+          "text": "Send this to someone who has never read the ring on their cylinder."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "made": "2026-12-27",
+  "title_options": [
+    "Cylinder Pe Likha B-27 Kya Hai? Ye Expiry Nahi Hai 😨"
+  ],
+  "flow": true,
+  "rate_add": 6,
+  "length_test": {
+    "cap_s": 100,
+    "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"
+  },
+  "share": {
+    "myth": "The letter and number on the LPG cylinder ring are the gas's expiry date.",
+    "truth": "The code is the quarter and year the cylinder is due for its statutory pressure test; cylinders are re-tested 10 years after manufacture, then every 5 years (Gas Cylinders Rules 2016), and a leak means regulator off, no switches, windows open, call 1906 (IOCL).",
+    "line": "रिंग पर लिखा कोड गैस की एक्सपायरी नहीं, सिलेंडर की जाँच की तारीख़ है।"
+  },
+  "reach": {
+    "stake": "The cylinder in your own kitchen: most people have never read its ring",
+    "case": "a home kitchen, the son kneels by the red cylinder and reads the code on its ring",
+    "case_at_s": 0.0,
+    "title": "Cylinder Pe Likha B-27 Kya Hai? Ye Expiry Nahi Hai 😨",
+    "steps": [
+      "रिंग का कोड पढ़ो",
+      "तारीख़ निकल गई: डिस्ट्रीब्यूटर को बताओ",
+      "बदबू: रेगुलेटर बंद, खिड़की खोलो",
+      "बाहर से 1906"
+    ],
+    "known_gap": "no news case: the moment is any home, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Every LPG cylinder carries its test date, embossed or painted, with tare weight and serial number (IOCL Citizen Charter on LPG, iocl.com, 2026).",
+    "The ring code (for example B-27) gives the quarter and year the cylinder is due for its statutory test: A Jan-Mar, B Apr-Jun, C Jul-Sep, D Oct-Dec (oil company consumer guidance, e.g. TotalEnergies India 2020; said as \"due for testing\", never as an official quote).",
+    "Cylinders are re-tested 10 years after manufacture, then every five years (Ministry of Petroleum and Natural Gas, PIB, citing the Gas Cylinders Rules 2016).",
+    "At delivery, check the cylinder is sound and fit for use; if anything looks defective, contact the distributor (IOCL charter).",
+    "On a leak: switch off the regulator, no electrical switches, mobile phones or flame, open doors and windows, call the 24x7 toll-free leak line 1906 (IOCL charter, section 5).",
+    "\"UPI pin is to be entered only for payments and not for receipts\" (NPCI fraud awareness; BHIM-UPI guidelines: only sending money requires the PIN).",
+    "Person-to-person \"collect\" requests are not permitted on UPI (NPCI UPI consolidated circular, clause 2.16, 2026).",
+    "Report cyber financial fraud on the national helpline 1930 or cybercrime.gov.in (I4C, Ministry of Home Affairs).",
+    "\"Hot food won't harm your refrigerator, so it's okay to place hot food inside\" (US FDA, Tips to Chill Food).",
+    "Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).",
+    "Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).",
+    "Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018)."
+  ],
+  "sources": "IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.",
+  "description": "रिंग पर लिखा कोड गैस की एक्सपायरी नहीं, सिलेंडर की जाँच की तारीख़ है।\n\n• रिंग का कोड पढ़ो\n• तारीख़ निकल गई: डिस्ट्रीब्यूटर को बताओ\n• बदबू: रेगुलेटर बंद, खिड़की खोलो\n• बाहर से 1906\n\nSources: IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.\n\n#shorts #hindi #lpg #gascylinder",
+  "tags": [
+    "LPG",
+    "gas cylinder",
+    "सिलेंडर",
+    "गैस",
+    "safety",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "माँ! अपने गैस सिलेंडर पर तो एक्सपायरी डेट लिखी है! गैस भी ख़राब होती है? तो आज जल्दी-जल्दी सारा खाना बना लेती हूँ!",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "माँ! अपने गैस सिलेंडर पर तो एक्सपायरी डेट लिखी है!"
+        },
+        {
+          "who": "sudha",
+          "text": "गैस भी ख़राब होती है? तो आज जल्दी-जल्दी सारा खाना बना लेती हूँ!"
+        }
+      ]
+    },
+    {
+      "narration": "रुको माँ। ऊपर के रिंग पर देखो, B-27. रिंग पर लिखा कोड गैस की एक्सपायरी नहीं, सिलेंडर की जाँच की तारीख़ है। B मतलब साल का दूसरा हिस्सा, अप्रैल से जून। और सत्ताईस मतलब दो हज़ार सत्ताईस। मतलब सिलेंडर का भी इम्तिहान होता है? हाँ माँ!",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "रुको माँ। ऊपर के रिंग पर देखो, B-27. रिंग पर लिखा कोड गैस की एक्सपायरी नहीं, सिलेंडर की जाँच की तारीख़ है।"
+        },
+        {
+          "who": "beta",
+          "text": "B मतलब साल का दूसरा हिस्सा, अप्रैल से जून। और सत्ताईस मतलब दो हज़ार सत्ताईस।"
+        },
+        {
+          "who": "sudha",
+          "text": "मतलब सिलेंडर का भी इम्तिहान होता है?"
+        },
+        {
+          "who": "beta",
+          "text": "हाँ माँ!"
+        }
+      ]
+    },
+    {
+      "narration": "नया सिलेंडर दस साल बाद पहली बार जाँचा जाता है, फिर हर पाँच साल में। दबाव डालकर देखते हैं कि स्टील अब भी मज़बूत है।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "नया सिलेंडर दस साल बाद पहली बार जाँचा जाता है, फिर हर पाँच साल में। दबाव डालकर देखते हैं कि स्टील अब भी मज़बूत है।"
+        }
+      ]
+    },
+    {
+      "narration": "और अगर तारीख़ निकल चुकी हो? तो डिलीवरी के वक़्त ही दिखाओ, और डिस्ट्रीब्यूटर को बताओ। सिलेंडर लेने से पहले देखो कि वो ठीक है।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "और अगर तारीख़ निकल चुकी हो?"
+        },
+        {
+          "who": "beta",
+          "text": "तो डिलीवरी के वक़्त ही दिखाओ, और डिस्ट्रीब्यूटर को बताओ। सिलेंडर लेने से पहले देखो कि वो ठीक है।"
+        }
+      ]
+    },
+    {
+      "narration": "और कभी गैस की बदबू आए, तो रेगुलेटर बंद करो। कोई स्विच नहीं, कोई फ़ोन नहीं। दरवाज़े खिड़कियाँ खोलो। फिर बाहर जाकर, एक नौ शून्य छह पर फ़ोन करो।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "और कभी गैस की बदबू आए, तो रेगुलेटर बंद करो। कोई स्विच नहीं, कोई फ़ोन नहीं। दरवाज़े खिड़कियाँ खोलो। फिर बाहर जाकर, एक नौ शून्य छह पर फ़ोन करो।"
+        }
+      ]
+    },
+    {
+      "narration": "सिलेंडर की हर पाँच साल में जाँच होती है... और तेरे पापा दस साल से डॉक्टर के पास नहीं गए! हा हा! माँ! रुक, अभी उनका भी नंबर लगाती हूँ! ये वीडियो उसे भेजो, जिसने कभी सिलेंडर का रिंग नहीं पढ़ा।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "सिलेंडर की हर पाँच साल में जाँच होती है... और तेरे पापा दस साल से डॉक्टर के पास नहीं गए!"
+        },
+        {
+          "who": "beta",
+          "text": "हा हा! माँ!"
+        },
+        {
+          "who": "sudha",
+          "text": "रुक, अभी उनका भी नंबर लगाती हूँ!"
+        },
+        {
+          "who": "beta",
+          "text": "ये वीडियो उसे भेजो, जिसने कभी सिलेंडर का रिंग नहीं पढ़ा।"
+        }
+      ]
+    }
+  ]
+}

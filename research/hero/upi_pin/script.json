@@ -1,0 +1,124 @@
+{
+  "made": "2026-12-27",
+  "title_options": [
+    "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨"
+  ],
+  "flow": true,
+  "length_test": {
+    "cap_s": 100,
+    "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"
+  },
+  "share": {
+    "myth": "To receive money on UPI you sometimes have to enter your PIN.",
+    "truth": "NPCI: the UPI PIN is entered only for payments, never for receipts; a request or QR code that asks for your PIN to 'receive' takes money out. Report fraud on 1930 or cybercrime.gov.in.",
+    "line": "Your UPI PIN is only for paying money, never for receiving it."
+  },
+  "reach": {
+    "stake": "Any phone in your family: the next 'you have won' message",
+    "case": "a home kitchen, Maa about to type her PIN to 'receive' 5,000 rupees",
+    "case_at_s": 0.0,
+    "title": "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨",
+    "steps": [
+      "No PIN to receive",
+      "PIN = money leaves",
+      "Reward QR or request: stop",
+      "Fooled? Call 1930"
+    ],
+    "known_gap": "no news case: the moment is any home, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Every LPG cylinder carries its test date, embossed or painted, with tare weight and serial number (IOCL Citizen Charter on LPG, iocl.com, 2026).",
+    "The ring code (for example B-27) gives the quarter and year the cylinder is due for its statutory test: A Jan-Mar, B Apr-Jun, C Jul-Sep, D Oct-Dec (oil company consumer guidance, e.g. TotalEnergies India 2020; said as \"due for testing\", never as an official quote).",
+    "Cylinders are re-tested 10 years after manufacture, then every five years (Ministry of Petroleum and Natural Gas, PIB, citing the Gas Cylinders Rules 2016).",
+    "At delivery, check the cylinder is sound and fit for use; if anything looks defective, contact the distributor (IOCL charter).",
+    "On a leak: switch off the regulator, no electrical switches, mobile phones or flame, open doors and windows, call the 24x7 toll-free leak line 1906 (IOCL charter, section 5).",
+    "\"UPI pin is to be entered only for payments and not for receipts\" (NPCI fraud awareness; BHIM-UPI guidelines: only sending money requires the PIN).",
+    "Person-to-person \"collect\" requests are not permitted on UPI (NPCI UPI consolidated circular, clause 2.16, 2026).",
+    "Report cyber financial fraud on the national helpline 1930 or cybercrime.gov.in (I4C, Ministry of Home Affairs).",
+    "\"Hot food won't harm your refrigerator, so it's okay to place hot food inside\" (US FDA, Tips to Chill Food).",
+    "Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).",
+    "Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).",
+    "Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018)."
+  ],
+  "sources": "NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.",
+  "description": "Your UPI PIN is only for paying money, never for receiving it.\n\n• No PIN to receive\n• PIN = money leaves\n• Reward QR or request: stop\n• Fooled? Call 1930\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n\n#shorts #science #upi #fraud",
+  "tags": [
+    "UPI",
+    "UPI PIN",
+    "UPI fraud",
+    "scam",
+    "1930",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it! Stop, Maa! Don't!",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it!"
+        },
+        {
+          "who": "beta",
+          "text": "Stop, Maa! Don't!"
+        }
+      ]
+    },
+    {
+      "narration": "Your UPI PIN is only for paying money, never for receiving it. When money comes in, you don't have to do anything. Enter the PIN, and the money goes out of your account.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "Your UPI PIN is only for paying money, never for receiving it. When money comes in, you don't have to do anything. Enter the PIN, and the money goes out of your account."
+        }
+      ]
+    },
+    {
+      "narration": "But it says right here, to get money! That's the trick. A payment request or a QR code, dressed up as a prize. And NPCI itself says, the PIN is only for payments.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "But it says right here, to get money!"
+        },
+        {
+          "who": "beta",
+          "text": "That's the trick. A payment request or a QR code, dressed up as a prize. And NPCI itself says, the PIN is only for payments."
+        }
+      ]
+    },
+    {
+      "narration": "And if someone has already entered the PIN? Then call one nine three zero at once, or report it on cybercrime dot gov dot in.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "And if someone has already entered the PIN?"
+        },
+        {
+          "who": "beta",
+          "text": "Then call one nine three zero at once, or report it on cybercrime dot gov dot in."
+        }
+      ]
+    },
+    {
+      "narration": "So when I send you pocket money, you don't need my PIN? No, Maa. Great! Then no PIN for you... and no pocket money either! Maa! Send this to someone who just got a 'you have won' message.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "So when I send you pocket money, you don't need my PIN?"
+        },
+        {
+          "who": "beta",
+          "text": "No, Maa."
+        },
+        {
+          "who": "sudha",
+          "text": "Great! Then no PIN for you... and no pocket money either!"
+        },
+        {
+          "who": "beta",
+          "text": "Maa! Send this to someone who just got a 'you have won' message."
+        }
+      ]
+    }
+  ]
+}

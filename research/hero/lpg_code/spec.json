@@ -1,0 +1,79 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_lpg_hook",
+      "overlay": "label",
+      "label": [
+        "B-27",
+        "expiry?"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.741,
+      "source": "IOCL Citizen Charter on LPG (iocl.com)"
+    },
+    {
+      "kind": "st_lpg_code",
+      "overlay": "label",
+      "label": [
+        "B = APR-JUN",
+        "27 = 2027"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 14.691,
+      "source": "IOCL Citizen Charter on LPG (iocl.com)"
+    },
+    {
+      "kind": "st_lpg_test",
+      "overlay": "label",
+      "label": [
+        "10 YEARS",
+        "then every 5"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 7.138,
+      "source": "MoPNG via PIB, Gas Cylinders Rules 2016"
+    },
+    {
+      "kind": "st_lpg_check",
+      "overlay": "label",
+      "label": [
+        "DATE PASSED?",
+        "tell the distributor"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 6.856,
+      "source": "IOCL Citizen Charter on LPG (iocl.com)"
+    },
+    {
+      "kind": "st_lpg_leak",
+      "overlay": "label",
+      "label": [
+        "SMELL GAS?",
+        "regulator off"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 8.687,
+      "source": "IOCL Citizen Charter on LPG (iocl.com)"
+    },
+    {
+      "kind": "st_lpg_joke",
+      "overlay": "label",
+      "label": [
+        "READ THE RING",
+        "1906 for leaks"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 11.87,
+      "source": "IOCL Citizen Charter on LPG (iocl.com)"
+    }
+  ]
+}

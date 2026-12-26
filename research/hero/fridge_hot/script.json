@@ -1,0 +1,124 @@
+{
+  "made": "2026-12-27",
+  "title_options": [
+    "Hot Food In The Fridge? The Rule Your Family Got Wrong 😨"
+  ],
+  "flow": true,
+  "length_test": {
+    "cap_s": 100,
+    "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"
+  },
+  "share": {
+    "myth": "Hot food must cool completely on the counter first, or it spoils the fridge.",
+    "truth": "US FDA: hot food won't harm your refrigerator; leftovers go in within two hours (one hour above 32 C), in shallow containers, because bacteria multiply fastest between about 4 and 60 C.",
+    "line": "Hot food won't hurt your fridge. Get leftovers in within two hours."
+  },
+  "reach": {
+    "stake": "Tonight's dal: the pot left out to cool all night",
+    "case": "a home kitchen at night, Maa covering a big hot pot of dal to leave on the counter till morning",
+    "case_at_s": 0.0,
+    "title": "Hot Food In The Fridge? The Rule Your Family Got Wrong 😨",
+    "steps": [
+      "In the fridge within 2 hours",
+      "Hot day: 1 hour",
+      "Big pot: split into shallow boxes",
+      "4 to 60 C: danger zone"
+    ],
+    "known_gap": "no news case: the moment is any home, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Every LPG cylinder carries its test date, embossed or painted, with tare weight and serial number (IOCL Citizen Charter on LPG, iocl.com, 2026).",
+    "The ring code (for example B-27) gives the quarter and year the cylinder is due for its statutory test: A Jan-Mar, B Apr-Jun, C Jul-Sep, D Oct-Dec (oil company consumer guidance, e.g. TotalEnergies India 2020; said as \"due for testing\", never as an official quote).",
+    "Cylinders are re-tested 10 years after manufacture, then every five years (Ministry of Petroleum and Natural Gas, PIB, citing the Gas Cylinders Rules 2016).",
+    "At delivery, check the cylinder is sound and fit for use; if anything looks defective, contact the distributor (IOCL charter).",
+    "On a leak: switch off the regulator, no electrical switches, mobile phones or flame, open doors and windows, call the 24x7 toll-free leak line 1906 (IOCL charter, section 5).",
+    "\"UPI pin is to be entered only for payments and not for receipts\" (NPCI fraud awareness; BHIM-UPI guidelines: only sending money requires the PIN).",
+    "Person-to-person \"collect\" requests are not permitted on UPI (NPCI UPI consolidated circular, clause 2.16, 2026).",
+    "Report cyber financial fraud on the national helpline 1930 or cybercrime.gov.in (I4C, Ministry of Home Affairs).",
+    "\"Hot food won't harm your refrigerator, so it's okay to place hot food inside\" (US FDA, Tips to Chill Food).",
+    "Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).",
+    "Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).",
+    "Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018)."
+  ],
+  "sources": "US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.",
+  "description": "Hot food won't hurt your fridge. Get leftovers in within two hours.\n\n• In the fridge within 2 hours\n• Hot day: 1 hour\n• Big pot: split into shallow boxes\n• 4 to 60 C: danger zone\n\nSources: US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.\n\n#shorts #science #fridge #foodsafety",
+  "tags": [
+    "fridge",
+    "hot food",
+    "leftovers",
+    "food safety",
+    "shorts",
+    "science"
+  ],
+  "scenes": [
+    {
+      "narration": "Leave this dal out all night. Put hot food in the fridge, and the fridge gets ruined. Maa, that's the biggest myth of all!",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "Leave this dal out all night. Put hot food in the fridge, and the fridge gets ruined."
+        },
+        {
+          "who": "beta",
+          "text": "Maa, that's the biggest myth of all!"
+        }
+      ]
+    },
+    {
+      "narration": "Between four and sixty degrees, bacteria multiply really fast. Warm dal left out all night is an all-night party for them.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "Between four and sixty degrees, bacteria multiply really fast. Warm dal left out all night is an all-night party for them."
+        }
+      ]
+    },
+    {
+      "narration": "Hot food won't hurt your fridge. Get leftovers in within two hours. And if it's hotter than thirty-two degrees, within one hour. Two hours? That's one whole episode of my serial!",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "Hot food won't hurt your fridge. Get leftovers in within two hours. And if it's hotter than thirty-two degrees, within one hour."
+        },
+        {
+          "who": "sudha",
+          "text": "Two hours? That's one whole episode of my serial!"
+        }
+      ]
+    },
+    {
+      "narration": "A big pot cools slowly in the middle. Split the dal into small, shallow boxes, and it cools fast. Okay, okay, I get it.",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "A big pot cools slowly in the middle. Split the dal into small, shallow boxes, and it cools fast."
+        },
+        {
+          "who": "sudha",
+          "text": "Okay, okay, I get it."
+        }
+      ]
+    },
+    {
+      "narration": "So the fridge was never the problem? No, Maa. Then the real problem is your father, opening it ten times a night to check! Ha ha! Send this to the home where the dal sleeps outside all night.",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "So the fridge was never the problem?"
+        },
+        {
+          "who": "beta",
+          "text": "No, Maa."
+        },
+        {
+          "who": "sudha",
+          "text": "Then the real problem is your father, opening it ten times a night to check!"
+        },
+        {
+          "who": "beta",
+          "text": "Ha ha! Send this to the home where the dal sleeps outside all night."
+        }
+      ]
+    }
+  ]
+}

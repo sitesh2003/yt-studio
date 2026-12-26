@@ -1,0 +1,124 @@
+{
+  "made": "2026-12-27",
+  "title_options": [
+    "Garam Khana Fridge Mein? Mummy Ka Rule Galat Nikla 😨"
+  ],
+  "flow": true,
+  "length_test": {
+    "cap_s": 100,
+    "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"
+  },
+  "share": {
+    "myth": "Hot food must cool completely on the counter first, or it spoils the fridge.",
+    "truth": "US FDA: hot food won't harm your refrigerator; leftovers go in within two hours (one hour above 32 C), in shallow containers, because bacteria multiply fastest between about 4 and 60 C.",
+    "line": "गरम खाने से फ्रिज ख़राब नहीं होता, बचा खाना दो घंटे के अंदर फ्रिज में रखो।"
+  },
+  "reach": {
+    "stake": "Tonight's dal: the pot left out to cool all night",
+    "case": "a home kitchen at night, Maa covering a big hot pot of dal to leave on the counter till morning",
+    "case_at_s": 0.0,
+    "title": "Garam Khana Fridge Mein? Mummy Ka Rule Galat Nikla 😨",
+    "steps": [
+      "दो घंटे के अंदर फ्रिज में",
+      "गर्मी में: एक घंटा",
+      "बड़ा बर्तन: छोटे डिब्बों में बाँटो",
+      "चार से साठ डिग्री: ख़तरा"
+    ],
+    "known_gap": "no news case: the moment is any home, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Every LPG cylinder carries its test date, embossed or painted, with tare weight and serial number (IOCL Citizen Charter on LPG, iocl.com, 2026).",
+    "The ring code (for example B-27) gives the quarter and year the cylinder is due for its statutory test: A Jan-Mar, B Apr-Jun, C Jul-Sep, D Oct-Dec (oil company consumer guidance, e.g. TotalEnergies India 2020; said as \"due for testing\", never as an official quote).",
+    "Cylinders are re-tested 10 years after manufacture, then every five years (Ministry of Petroleum and Natural Gas, PIB, citing the Gas Cylinders Rules 2016).",
+    "At delivery, check the cylinder is sound and fit for use; if anything looks defective, contact the distributor (IOCL charter).",
+    "On a leak: switch off the regulator, no electrical switches, mobile phones or flame, open doors and windows, call the 24x7 toll-free leak line 1906 (IOCL charter, section 5).",
+    "\"UPI pin is to be entered only for payments and not for receipts\" (NPCI fraud awareness; BHIM-UPI guidelines: only sending money requires the PIN).",
+    "Person-to-person \"collect\" requests are not permitted on UPI (NPCI UPI consolidated circular, clause 2.16, 2026).",
+    "Report cyber financial fraud on the national helpline 1930 or cybercrime.gov.in (I4C, Ministry of Home Affairs).",
+    "\"Hot food won't harm your refrigerator, so it's okay to place hot food inside\" (US FDA, Tips to Chill Food).",
+    "Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).",
+    "Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).",
+    "Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018)."
+  ],
+  "sources": "US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.",
+  "description": "गरम खाने से फ्रिज ख़राब नहीं होता, बचा खाना दो घंटे के अंदर फ्रिज में रखो।\n\n• दो घंटे के अंदर फ्रिज में\n• गर्मी में: एक घंटा\n• बड़ा बर्तन: छोटे डिब्बों में बाँटो\n• चार से साठ डिग्री: ख़तरा\n\nSources: US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.\n\n#shorts #hindi #fridge #foodsafety",
+  "tags": [
+    "fridge",
+    "food safety",
+    "फ्रिज",
+    "बचा खाना",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "ये दाल रात भर बाहर रहने दो। गरम खाना फ्रिज में रखो, तो फ्रिज ख़राब हो जाता है। माँ, यही तो सबसे बड़ी ग़लतफ़हमी है!",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "ये दाल रात भर बाहर रहने दो। गरम खाना फ्रिज में रखो, तो फ्रिज ख़राब हो जाता है।"
+        },
+        {
+          "who": "beta",
+          "text": "माँ, यही तो सबसे बड़ी ग़लतफ़हमी है!"
+        }
+      ]
+    },
+    {
+      "narration": "चार से साठ डिग्री के बीच, बैक्टीरिया बहुत तेज़ी से बढ़ते हैं। रात भर बाहर रखी गुनगुनी दाल, उनके लिए पूरी रात की पार्टी है।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "चार से साठ डिग्री के बीच, बैक्टीरिया बहुत तेज़ी से बढ़ते हैं। रात भर बाहर रखी गुनगुनी दाल, उनके लिए पूरी रात की पार्टी है।"
+        }
+      ]
+    },
+    {
+      "narration": "गरम खाने से फ्रिज ख़राब नहीं होता, बचा खाना दो घंटे के अंदर फ्रिज में रखो। अगर बाहर बत्तीस डिग्री से ज़्यादा गर्मी है, तो एक घंटे के अंदर। दो घंटे? इतने में तो मेरा पूरा सीरियल ख़त्म हो जाता है!",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "गरम खाने से फ्रिज ख़राब नहीं होता, बचा खाना दो घंटे के अंदर फ्रिज में रखो। अगर बाहर बत्तीस डिग्री से ज़्यादा गर्मी है, तो एक घंटे के अंदर।"
+        },
+        {
+          "who": "sudha",
+          "text": "दो घंटे? इतने में तो मेरा पूरा सीरियल ख़त्म हो जाता है!"
+        }
+      ]
+    },
+    {
+      "narration": "बड़ा बर्तन बीच में देर से ठंडा होता है। दाल को छोटे, चपटे डिब्बों में बाँट दो, जल्दी ठंडी होगी। अच्छा, अच्छा, समझ गई।",
+      "lines": [
+        {
+          "who": "beta",
+          "text": "बड़ा बर्तन बीच में देर से ठंडा होता है। दाल को छोटे, चपटे डिब्बों में बाँट दो, जल्दी ठंडी होगी।"
+        },
+        {
+          "who": "sudha",
+          "text": "अच्छा, अच्छा, समझ गई।"
+        }
+      ]
+    },
+    {
+      "narration": "मतलब फ्रिज कभी ख़राब नहीं था? नहीं माँ। तो असली दिक्कत तेरे पापा हैं, जो रात में दस बार फ्रिज खोलकर देखते हैं! हा हा! ये वीडियो उस घर भेजो, जहाँ दाल रात भर बाहर सोती है।",
+      "lines": [
+        {
+          "who": "sudha",
+          "text": "मतलब फ्रिज कभी ख़राब नहीं था?"
+        },
+        {
+          "who": "beta",
+          "text": "नहीं माँ।"
+        },
+        {
+          "who": "sudha",
+          "text": "तो असली दिक्कत तेरे पापा हैं, जो रात में दस बार फ्रिज खोलकर देखते हैं!"
+        },
+        {
+          "who": "beta",
+          "text": "हा हा! ये वीडियो उस घर भेजो, जहाँ दाल रात भर बाहर सोती है।"
+        }
+      ]
+    }
+  ]
+}
