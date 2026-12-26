@@ -1152,19 +1152,19 @@
   "bJ8B8S02rWA": {
     "title": "Wrinkly Fingers Aren't Waterlogged. Your Nerves Did It 🖐️",
     "hook_line": "Wrinkly bath fingers aren't waterlogged.",
-    "kept_at_10pct": 1.1006,
-    "kept_at_50pct": 0.4763,
-    "kept_at_end": 0.2125,
+    "kept_at_10pct": 1.101,
+    "kept_at_50pct": 0.47619999999999996,
+    "kept_at_end": 0.2133,
     "vs_similar_start": 0.39,
     "vs_similar_end": 0.51,
     "biggest_drops": [
       {
         "at": 0.16,
-        "lost": 0.283,
+        "lost": 0.284,
         "line": "Tiny blood vessels keep your fingertip pads plump."
       },
       {
-        "at": 0.29,
+        "at": 0.28,
         "lost": 0.063,
         "line": "In warm water, nerves tell them to tighten."
       }

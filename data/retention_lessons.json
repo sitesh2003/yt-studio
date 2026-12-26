@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Bust common myths or present surprising scale metrics in the first sentence; videos starting with bold counter-intuitive claims (e.g., 'This shark is older than the United States', 'Old window glass isn't slowly flowing') achieve the highest 10% retention (>1.6x).",
-    "Never repeat the title question or hook line as the second line; repeating the prompt verbatim (e.g., Garlic, Potato Sprouting) causes immediate retention drops of over 30%.",
-    "Eliminate interactive pauses and countdowns; segments asking the viewer to 'Pause and guess...' or counting down lost up to 15% of remaining viewers at that exact timestamp.",
-    "Cut meta-filler and delay of technical explanations; generic filler lines ('They are not just there to look cool', 'Scientists have argued for 60 years...') cause 28-33% drop-offs at ~10-15% into the video.",
-    "Maintain late-video momentum using computer models or step-by-step simulations; videos with high end retention (>0.50 kept_at_end, e.g., T. rex vision, ATP usage, Kuiper Belt) walk through active reconstructions rather than static definitions."
+    "Never repeat the hook line or re-ask the title question in sentence two; repeating the question verbatim (e.g. Potato Sprouts, Garlic) caused instant drop-offs over 30%.",
+    "Cut interactive pauses and countdowns like 'Pause and guess... three, two, one', which directly triggered major viewer drops (e.g. 400-Degree Foil lost 15.2% during the pause).",
+    "Start scripts with direct myth-busting or shocking scale comparisons; videos debunking popular beliefs (e.g. Window Glass, Straw Sucking, T. rex vision) or citing mind-bending stats (Greenland Shark, 40kg ATP) achieved the highest 10% retention (1.30x–1.85x).",
+    "Eliminate filler transition sentences immediately following the hook (e.g. 'They look like similar fruits', 'They are not just there to look cool'), which cause immediate ~30% viewer churn.",
+    "Do not repeat exact script lines later in the video; verbatim line repeated in the Straw video caused a secondary drop at 32% mark."
   ],
   "worst_moment_types": [
-    "Verbatim restatement of the video title or opening question.",
-    "Interactive friction like 'Pause and guess' prompts or countdown timers.",
-    "Meta-commentary and low-information filler lines (e.g., 'They look like similar fruits', 'They are not just there to look cool').",
-    "Immediate dumps of heavy jargon right after the hook (e.g., named enzymes/organelles before establishing context)."
+    "Verbatim repetition of the hook line or video title right after the opening",
+    "Restating the setup question rhetorically instead of delivering immediate explanation",
+    "Artificial pauses asking the viewer to 'Pause and guess' or wait through countdowns",
+    "Generic filler transition lines that add no new information",
+    "Duplicated script audio/lines repeated later in the video"
   ],
   "best_hook_types": [
-    "Direct myth-busting statements challenging widespread assumptions.",
-    "Shocking scale or timeline comparisons contrasting everyday knowledge with extreme facts.",
-    "High-contrast physical comparisons (e.g., red tuna vs white cod meat).",
-    "Concrete, immediate stakes metrics (e.g., using 40 kg of ATP daily, doubling braking distance)."
+    "Direct myth debunking that refutes everyday assumptions (e.g. 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Shocking scale contrasts and extreme numbers (e.g. 'This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
+    "Counter-intuitive pop-culture refutations (e.g. 'Standing still probably wouldn't hide you from a T. rex')"
   ],
   "studied": "2026-12-26",
   "videos": 52
