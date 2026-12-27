@@ -7639,5 +7639,29 @@
     "video_id": "Z37tF_g6GAQ",
     "publish_at": "2026-12-31T00:00:00+00:00",
     "thumbnail_set": true
+  },
+  {
+    "job": "hero_upi_pin",
+    "topic": "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨",
+    "title": "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨",
+    "description": "Your UPI PIN is only for paying money, never for receiving it.\n\n• No PIN to receive\n• PIN = money leaves\n• Reward QR or request: stop\n• Fooled? Call 1930\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n\n#shorts #science #upi #fraud\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
+    "tags": [
+      "UPI",
+      "UPI PIN",
+      "UPI fraud",
+      "scam",
+      "1930",
+      "shorts"
+    ],
+    "hook": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it! Stop, Maa! Don't!",
+    "status": "scheduled",
+    "narration": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it! Stop, Maa! Don't! Your UPI PIN is only for paying money, never for receiving it. When money comes in, you don't have to do anything. Enter the PIN, and the money goes out of your account. But it says right here, to get money! That's the trick. A payment request or a QR code, dressed up as a prize. And NPCI itself says, the PIN is only for payments. And if someone has already entered the PIN? Then call one nine three zero at once, or report it on cybercrime dot gov dot in. So when I send you pocket money, you don't need my PIN? No, Maa. Great! Then no PIN for you... and no pocket money either! Maa! Send this to someone who just got a 'you have won' message.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "So when I send you pocket money, you don't need my PIN? No, Maa. Great! Then no PIN for you... and no pocket money either! Maa! Send this to someone who just got a 'you have won' message.",
+    "video_id": "C3nXc2GaLs4",
+    "publish_at": "2027-01-01T00:00:00+00:00",
+    "thumbnail_set": true
   }
 ]
