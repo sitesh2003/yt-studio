@@ -1,16 +1,20 @@
 {
-  "summary": "1. High-stayed hooks use immediate active framing, second-person direct address ('You', 'Your car'), or bold numerical comparisons right in frame one. 2. Low-stayed hooks suffer from slow academic setup, passive explanations, or meta-introductions ('Pluto seemed like...', 'Scientists just found...'). 3. High-performing titles frame content around tangible visual comparisons or direct questions (e.g., car vs. T. rex, double speed vs. 4x braking distance) rather than vague concepts. 4. Videos under 20 seconds with hooks that state a surprising, inverted premise ('It isn't floating', 'Your blood is never blue') hold viewers significantly better through the initial decision window. 5. Long multi-topic titles or generic video titles ('6 Everyday Things...', 'The Secret Life Of Your Cells') fail in the feed because they lack a single strong hook.",
+  "summary": [
+    "High-performing Shorts focus on two primary high-interest topics: Dinosaurs (T. rex, Apatosaurus) and Everyday Driving Physics (car crashes, braking distance).",
+    "High-stayed hooks deliver an immediate, vivid visual comparison (e.g., 'three small cars', '4x braking distance', '40 kilograms') in the very first 3 seconds.",
+    "Low-stayed hooks fail when using abstract mystery setups ('holds secrets'), slow narrative scenarios ('Your car swerves off...'), or passive scientific facts without a scale.",
+    "Winning titles use direct question format or striking rule-of-thumb statements pairing clear nouns with single topic-matching emojis (🦖, 🚗, 🦕).",
+    "Target an optimal length of 15 to 20 seconds; longer scripts (>30s) suffer steep retention drops unless built for 100%+ loop rewatching."
+  ],
   "winning_hooks": [
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth."
+    "Vivid everyday scale comparisons (e.g., 'pressed down like three small cars stacked on its teeth')",
+    "Direct counter-intuitive safety/physics facts (e.g., 'Drive twice as fast, and your car needs four times as far to stop')",
+    "Second-person immersive roleplay anchored to familiar objects (e.g., 'You're a baby tyrannosaur, no bigger than a small dog')"
   ],
   "avoid": [
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Compilation/multi-topic titles like '6 Everyday Things Everyone Gets Wrong'",
-    "Vague abstract hooks that take longer than 3 seconds to get to the main subject"
+    "Vague abstract statements lacking tangible scale (e.g., 'Most James Webb images hold secrets')",
+    "Slow narrative story setups that take time to get to the point (e.g., 'Your car swerves off the highway right toward...')",
+    "Bare blunt declarations without visual context or comparison (e.g., 'Your blood is never blue')"
   ],
-  "next_experiment": "A/B test second-person roleplay hooks ('You are a [subject]') vs. quantitative comparison hooks ('X weighs/costs/moves as much as Y') while keeping title format identical."
+  "next_experiment": "A/B test a dinosaur physics concept at 16 seconds using an everyday object scale hook (e.g., Title: 'Could A T. rex Crush A Shipping Container? 🦖' vs Title: 'T. rex Bite Strength Explained') with hook: 'A T. rex jaw could crush a steel shipping container like an aluminum can.'"
 }

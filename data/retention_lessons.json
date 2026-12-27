@@ -1,19 +1,21 @@
 {
   "lessons": [
-    "Keep hooks direct and punchy: questions like 'Why do potatoes sprout shoots from those tiny dents instead of anywhere else?' or surprising facts that immediately state the premise outperform vague or truncated introductory lines.",
-    "Avoid meta-commentary, pauses, and interactive prompts (like 'Pause and guess... three, two, one') near the end, as evidenced by sharp drop-offs at timestamps 0.94 in videos like 'Why Cold Water Fails Against Spicy Food'.",
-    "Maintain a fast pacing transition right after the 10-15% mark; identical drops across multiple videos (averaging a loss of ~0.25 to 0.33) indicate that overly descriptive second sentences cause immediate viewer fatigue.",
-    "Incorporate high-contrast, counterintuitive physical phenomena ('A magnet takes 23 seconds to fall through copper') to lift end-retention and outperform typical YouTube baselines (scoring 0.8+ vs similar videos)."
+    "State direct myth-debunking or shocking counter-intuitive statements in the first line; videos directly challenging common beliefs ('Glass isn't slowly flowing', 'You don't suck a drink up a straw') consistently exceed 1.30 retention at 10%.",
+    "Use extreme scale comparisons or high-contrast numerical metrics in hooks; videos framing facts around unexpected scales ('older than the United States', '40 kg of ATP every day') yielded the highest mid-video retention (0.78 to 1.32 at 50%).",
+    "Eliminate interactive stalls and countdowns; artificial prompts like 'Pause and guess...' or 'three, two, one' caused immediate viewer drop-offs of up to 15%.",
+    "Do not repeat the video title or state obvious filler in the opening line; restating the title or stating trivial setup ('They look like similar fruits', 'They are not just there to look cool') triggered early drop-offs of 28% to 33%.",
+    "Avoid redundant audio/script repetition and abstract rhetorical commands; repeating sentences verbatim or asking viewers to abstractly 'think about what happens' consistently caused retention dips."
   ],
   "worst_moment_types": [
-    "Interactive prompts and countdowns near the end of the video",
-    "Overly detailed methodological explanations or redundant phrasing in the second sentence",
-    "Slow structural transitions where the script pauses to address the viewer directly"
+    "Artificial pauses and interactive prompts (e.g., 'Pause and guess', countdowns)",
+    "Title repetition or stating obvious filler early in the script",
+    "Verbatim sentence repetition or redundant explanations",
+    "Abstract rhetorical prompts forcing viewers to imagine complex mechanics"
   ],
   "best_hook_types": [
-    "Direct counter-intuitive statements ('Fresh pineapple is literally eating you back')",
-    "Physically striking scenarios ('Dropped down a copper pipe, a magnet takes almost twenty-three seconds')",
-    "Immediate mystery-driven questions about everyday objects"
+    "Direct myth-debunking of everyday habits or popular culture beliefs",
+    "High-contrast, extreme numerical comparisons and startling personal metrics",
+    "Paradigm shifts and mysteries revealing hidden secrets about familiar topics"
   ],
   "studied": "2026-12-27",
   "videos": 53
