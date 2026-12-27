@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Lead with a staggering, specific contrast or counter-intuitive fact (e.g., 'This shark is older than the United States' drove 1.85x retention at 10%), rather than asking a generic question.",
-    "Do not repeat the video title or hook verbatim as the first line of script; videos like 'Why Do Potatoes Sprout From Dents?' lost over 31% of viewers immediately when repeating the title question.",
-    "Avoid weak, filler setup lines around 0.10s (e.g., 'They look like similar fruits' lost 30% retention); jump straight into the mechanism or surprising data.",
-    "Eliminate explicit 'Pause and guess' or countdown prompts, as seen in the Foil and Maple Syrup videos, which consistently triggered viewer drop-offs.",
-    "Ensure script lines do not repeat identical explanations twice, as seen in the Straw video where repeating 'Air presses on your drink...' caused a distinct secondary drop."
+    "Keep hooks direct and punchy: questions like 'Why do potatoes sprout shoots from those tiny dents instead of anywhere else?' or surprising facts that immediately state the premise outperform vague or truncated introductory lines.",
+    "Avoid meta-commentary, pauses, and interactive prompts (like 'Pause and guess... three, two, one') near the end, as evidenced by sharp drop-offs at timestamps 0.94 in videos like 'Why Cold Water Fails Against Spicy Food'.",
+    "Maintain a fast pacing transition right after the 10-15% mark; identical drops across multiple videos (averaging a loss of ~0.25 to 0.33) indicate that overly descriptive second sentences cause immediate viewer fatigue.",
+    "Incorporate high-contrast, counterintuitive physical phenomena ('A magnet takes 23 seconds to fall through copper') to lift end-retention and outperform typical YouTube baselines (scoring 0.8+ vs similar videos)."
   ],
   "worst_moment_types": [
-    "Verbatim title/question repetition at the start",
-    "Generic filler transitions and slow background setup (e.g., 'They look like similar fruits', 'When maple trees wake up in spring')",
-    "Explicit countdowns or 'pause and guess' callouts",
-    "Repeated identical lines/phrases later in the script"
+    "Interactive prompts and countdowns near the end of the video",
+    "Overly detailed methodological explanations or redundant phrasing in the second sentence",
+    "Slow structural transitions where the script pauses to address the viewer directly"
   ],
   "best_hook_types": [
-    "Extreme historical/scale comparisons (e.g., animal older than a country, 40 kg of ATP used daily)",
-    "Direct myth-busting statements challenging common assumptions (e.g., 'Old window glass isn't slowly flowing')",
-    "Clear, high-stakes physical consequences (e.g., doubling braking distance on wet roads)"
+    "Direct counter-intuitive statements ('Fresh pineapple is literally eating you back')",
+    "Physically striking scenarios ('Dropped down a copper pipe, a magnet takes almost twenty-three seconds')",
+    "Immediate mystery-driven questions about everyday objects"
   ],
-  "studied": "2026-12-26",
-  "videos": 52
+  "studied": "2026-12-27",
+  "videos": 53
 }

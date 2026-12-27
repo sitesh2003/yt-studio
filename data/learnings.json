@@ -1,16 +1,16 @@
 {
-  "summary": "1. Lead hooks immediately with concrete, relatable anchors (cars, T. rex, body parts) rather than vague setup sentences or abstract space news.\n2. Frame titles as direct questions or punchy physical paradoxes, incorporating high-converting visual emojis at the end.\n3. State the central surprising rule in sentence one with exact numbers or physical scales (e.g., '40 kilograms', 'twice as fast') instead of generic setup words like 'investigating evidence'.\n4. Keep video duration under 25 seconds; shorter, focused scripts achieve higher rewatch rates and avoid viewer drop-off.\n5. Target core proven topic pillars—Dinosaurs vs Modern Objects and Driving/Car Physics—while dropping low-converting micro-biology and astrophysics news.",
+  "summary": "1. High-stayed hooks use immediate active framing, second-person direct address ('You', 'Your car'), or bold numerical comparisons right in frame one. 2. Low-stayed hooks suffer from slow academic setup, passive explanations, or meta-introductions ('Pluto seemed like...', 'Scientists just found...'). 3. High-performing titles frame content around tangible visual comparisons or direct questions (e.g., car vs. T. rex, double speed vs. 4x braking distance) rather than vague concepts. 4. Videos under 20 seconds with hooks that state a surprising, inverted premise ('It isn't floating', 'Your blood is never blue') hold viewers significantly better through the initial decision window. 5. Long multi-topic titles or generic video titles ('6 Everyday Things...', 'The Secret Life Of Your Cells') fail in the feed because they lack a single strong hook.",
   "winning_hooks": [
-    "Direct comparative questions using everyday objects: 'How many family cars would it take to balance one Apatosaurus?' (stayed_pct: 60.5%)",
-    "Immediate counter-intuitive physical facts about familiar human experiences: 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.' (stayed_pct: 57.5%)",
-    "Action-driven driver/speed scenarios: 'Drive twice as fast, and your car needs four times as far to stop.' (stayed_pct: 54.7%)",
-    "Second-person roleplay framing with tangible size scales: 'You're a baby tyrannosaur, no bigger than a small dog.' (stayed_pct: 53.1%)"
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth."
   ],
   "avoid": [
-    "Abstract or multi-clause news intros like: 'Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...' (stayed_pct: 44.2%, low views)",
-    "Vague mystery statements without a concrete visual anchor: 'Most James Webb images hold secrets.' (stayed_pct: 30.2%)",
-    "Dry micro-biology statements that lack physical scale or human relevance: 'One tiny nucleus holds two metres of DNA.' (stayed_pct: 26.5%)",
-    "Story-based scene setting before hitting the premise: 'Your car swerves off the highway right toward a steel guardrail.' (stayed_pct: 30.6%)"
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence that the Kuiper Belt extends much further than we once thought.",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Compilation/multi-topic titles like '6 Everyday Things Everyone Gets Wrong'",
+    "Vague abstract hooks that take longer than 3 seconds to get to the main subject"
   ],
-  "next_experiment": "Test Hook Framing (Direct Quantified Scale vs Passive Fact): Compare 'A T. rex bite pressed down with the weight of 3 stacked cars' (Quantified Visual) against 'A T. rex had an extremely powerful bite force' (Passive Fact) across identical 18-second Shorts on dinosaur physics to measure impact on stayed_pct."
+  "next_experiment": "A/B test second-person roleplay hooks ('You are a [subject]') vs. quantitative comparison hooks ('X weighs/costs/moves as much as Y') while keeping title format identical."
 }
