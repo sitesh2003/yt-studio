@@ -1,21 +1,21 @@
 {
   "summary": [
-    "High-view and high-stayed videos use direct, counter-intuitive statements or visual-heavy physical phenomena in their first sentence rather than slow introductions.",
-    "Titles in the top tier explicitly challenge common misconceptions or use high-contrast comparisons (e.g., using cars as scale objects for dinosaurs and physical forces).",
-    "The bottom-performing third of videos suffer from overly abstract, descriptive hooks or academic phrasing that causes immediate swipe-away behavior in the initial feed test.",
-    "Shorter, punchier hooks starting with direct declarations of physical actions retain significantly more viewers past the critical first seconds compared to question-based hooks.",
-    "Videos featuring tangible everyday objects or animals with surprising mechanical truths consistently outperform abstract biological or microscopic topics."
+    "High-performing videos rely on immediate curiosity gaps, often formulated as direct questions or counter-intuitive statements about familiar objects or animals.",
+    "The first sentence of top-stayed videos successfully challenges a common misconception within the first three seconds to prevent swiping.",
+    "Titles in the top tier explicitly state the core anomaly or paradox using high-interest nouns like cars, dinosaurs, or everyday items paired with emojis.",
+    "Low-stayed videos suffer from vague setups, overly academic phrasing, or slow-paced introductory sentences that fail to immediately arrest attention.",
+    "Videos with strong retention keep narrative tension tight by addressing direct user scenarios (e.g., driving in rain, handling a pet, or dinosaur survival mechanics)."
   ],
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
     "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता है।"
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।"
   ],
   "avoid": [
-    "Starting hooks with slow definitions or abstract questions like 'डायनासोर के जीवाश्मों में वैज्ञानिकों को...' that delay the core revelation.",
-    "Using passive or overly academic phrasing in the first sentence instead of an immediate, startling physical claim.",
-    "Topics focused on microscopic or internal biological processes without a macro-scale analogy or everyday point of comparison."
+    "Starting scripts with broad historical or encyclopedic context instead of an immediate local contradiction.",
+    "Using lengthy academic definitions in the first sentence before establishing why the viewer should care.",
+    "Creating titles that sound like textbook chapter headings rather than provocative everyday puzzles."
   ],
-  "next_experiment": "Test an A/B split on two dinosaur videos: Video A uses a direct counter-intuitive statement in the hook ('T. rex गाड़ी से नहीं जीत सकता था'), while Video B uses a direct question hook ('क्या T. rex car से तेज़ दौड़ सकता था?'), keeping all visual elements identical to measure the impact on stayed_pct."
+  "next_experiment": "Test an A/B variation where video A starts with a direct question addressing a common myth ('क्या आपका कुत्ता...'), and video B starts with the direct counter-intuitive statement ('आपका कुत्ता पानी चम्मच की तरह नहीं उठाता'), keeping all visual pacing identical to measure which style better secures the initial stayed_pct."
 }

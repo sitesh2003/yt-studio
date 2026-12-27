@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Start with high-stakes counter-intuitive claims or direct physical comparisons (e.g., car weights, magnets in copper tubes) to consistently drive 10% retention above 1.0.",
-    "Avoid redundant restatements or slow methodological explanations mid-video, as these directly correlate with the sharpest audience drop-offs between 10% and 50% retention.",
-    "Keep technical jargon and heavy definitions out of the first 20% of the script; videos that dive straight into observable action retain audience attention much better.",
-    "Do not rely on countdowns or lingering pauses; the data shows strong engagement is maintained when pacing remains brisk and action-oriented."
+    "Start with a specific, surprising numerical value or physical contrast (e.g., '23 seconds in copper tube', '200kg arm strength', '100 turbine rotations/sec') rather than general facts to maximize start retention (kept_at_10pct > 1.08).",
+    "Avoid dumping heavy technical background or historical model references immediately after the hook (between 8% and 15% duration), as dense explanations cause massive early viewer drop-offs (up to 30-40% lost).",
+    "Maintain physical real-world comparisons (e.g., comparing magnet braking force or arm strength to human weight) throughout the video to sustain end retention well above YouTube benchmarks (vs_similar_end up to 0.74).",
+    "Keep hooks active and direct—avoid passive negative statings like 'is not a shock absorber' which showed the highest early drop-off (40.3% lost at 9%)."
   ],
   "worst_moment_types": [
-    "Redundant concluding restatements of previously established facts",
-    "Detailed procedural descriptions of scientific studies and measurements",
-    "Slow narrative transitions between abstract concepts"
+    "Immediate technical jargon/mechanism dump between 8%–15% timestamp right after the hook.",
+    "Abstract or historical research context setups (e.g., citing '1997 computer model' or research methodology early on).",
+    "Negative assertion hooks that explain what something is NOT before demonstrating what it IS."
   ],
   "best_hook_types": [
-    "Direct physical and numerical comparisons (e.g., comparing dinosaur weight to cars)",
-    "Counter-intuitive physical phenomena explained immediately (e.g., magnets falling slowly through copper)",
-    "Challenging everyday assumptions with surprising facts"
+    "Concrete quantitative visual paradoxes (e.g., copper pipe slow fall time of 23 seconds vs plastic pipe 1 second).",
+    "Extreme physical stats attached to familiar creatures/objects (e.g., T. rex arms lifting 200kg / 3 humans).",
+    "Action-oriented counter-intuitive mechanical descriptions (e.g., internal cellular turbines spinning 100 times per second, shrimp double-punching)."
   ],
   "studied": "2026-12-27",
   "videos": 22
