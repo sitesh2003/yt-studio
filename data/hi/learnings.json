@@ -1,22 +1,21 @@
 {
   "summary": [
-    "Prioritize 'counter-intuitive' physics or biological myths in the title to immediately trigger curiosity.",
-    "The first sentence must directly challenge a common belief or state a paradoxical fact within 10 words.",
-    "High-performing hooks use simple, relatable objects (cars, spoons, dogs) to ground abstract scientific concepts.",
-    "Avoid long, academic framing; start with the 'what' or 'why' rather than setting the scene.",
-    "Ensure the title is a question or a direct contradiction that makes the viewer feel smart for knowing the truth."
+    "High-view and high-stayed videos use direct, counter-intuitive statements or visual-heavy physical phenomena in their first sentence rather than slow introductions.",
+    "Titles in the top tier explicitly challenge common misconceptions or use high-contrast comparisons (e.g., using cars as scale objects for dinosaurs and physical forces).",
+    "The bottom-performing third of videos suffer from overly abstract, descriptive hooks or academic phrasing that causes immediate swipe-away behavior in the initial feed test.",
+    "Shorter, punchier hooks starting with direct declarations of physical actions retain significantly more viewers past the critical first seconds compared to question-based hooks.",
+    "Videos featuring tangible everyday objects or animals with surprising mechanical truths consistently outperform abstract biological or microscopic topics."
   ],
   "winning_hooks": [
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
     "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "स्ट्रॉ से आप पानी नहीं खींचते। हवा उसे धकेलती है।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए。"
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता है।"
   ],
   "avoid": [
-    "Abstract biological topics (e.g., DNA, ATP, cellular energy) which fail to maintain high stayed_pct.",
-    "Vague, descriptive, or long-winded first sentences that don't immediately provide a 'hook' or conflict.",
-    "Complex scientific terminology in the first 3 seconds, which causes immediate viewer drop-off.",
-    "Titles that are purely descriptive rather than challenging (e.g., 'Your body's hidden energy')."
+    "Starting hooks with slow definitions or abstract questions like 'डायनासोर के जीवाश्मों में वैज्ञानिकों को...' that delay the core revelation.",
+    "Using passive or overly academic phrasing in the first sentence instead of an immediate, startling physical claim.",
+    "Topics focused on microscopic or internal biological processes without a macro-scale analogy or everyday point of comparison."
   ],
-  "next_experiment": "A/B test a 'Myth vs. Reality' format: use the same scientific topic (e.g., how ice melts), but title video A as a question ('Is ice actually cold?') and video B as a direct challenge ('Why everything you know about melting ice is wrong')."
+  "next_experiment": "Test an A/B split on two dinosaur videos: Video A uses a direct counter-intuitive statement in the hook ('T. rex गाड़ी से नहीं जीत सकता था'), while Video B uses a direct question hook ('क्या T. rex car से तेज़ दौड़ सकता था?'), keeping all visual elements identical to measure the impact on stayed_pct."
 }
