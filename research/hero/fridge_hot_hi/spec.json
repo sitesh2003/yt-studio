@@ -11,7 +11,7 @@
         "to save the fridge"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 7.33,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
@@ -23,7 +23,7 @@
         "the danger zone"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 7.621,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
@@ -35,7 +35,7 @@
         "1 hour if hot"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 12.111,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
@@ -47,7 +47,7 @@
         "shallow boxes cool fast"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 7.984,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
@@ -59,7 +59,7 @@
         "hot food is fine"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 12.226,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     }
