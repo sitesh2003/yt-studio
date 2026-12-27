@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "State direct myth-debunking or shocking counter-intuitive statements in the first line; videos directly challenging common beliefs ('Glass isn't slowly flowing', 'You don't suck a drink up a straw') consistently exceed 1.30 retention at 10%.",
-    "Use extreme scale comparisons or high-contrast numerical metrics in hooks; videos framing facts around unexpected scales ('older than the United States', '40 kg of ATP every day') yielded the highest mid-video retention (0.78 to 1.32 at 50%).",
-    "Eliminate interactive stalls and countdowns; artificial prompts like 'Pause and guess...' or 'three, two, one' caused immediate viewer drop-offs of up to 15%.",
-    "Do not repeat the video title or state obvious filler in the opening line; restating the title or stating trivial setup ('They look like similar fruits', 'They are not just there to look cool') triggered early drop-offs of 28% to 33%.",
-    "Avoid redundant audio/script repetition and abstract rhetorical commands; repeating sentences verbatim or asking viewers to abstractly 'think about what happens' consistently caused retention dips."
+    "Lead immediately with a shocking counter-intuitive stat or bold myth-bust: Videos stating extreme facts ('shark older than the US') or directly busting myths ('glass isn't flowing') achieve the highest 10% retention (1.43x-1.85x).",
+    "Never restate the video title in the hook line: Repeating the title concept as the first line (e.g., Potato Sprout, Funny Bone, Highway Guardrails) causes immediate viewer drop-offs between 23% and 32%.",
+    "Avoid interactive delays like 'pause and guess' or countdowns: Adding mid-video guessing prompts or countdowns directly correlates with sharp drop spikes (e.g., 15.2% lost on Foil, 8.3% lost on Maple Syrup).",
+    "Get straight to the mechanism without filler setups: Generic descriptive filler lines before the explanation ('They look like similar fruits', 'They are not just there to look cool') cause up to 31.5% drop-offs at the start.",
+    "Deliver fast visual contrast or dual-scenario comparisons: Videos showing side-by-side or contrasting scenarios (e.g., Tuna vs. Cod, Wet vs. Dry braking) sustain significantly higher retention at 50% and end-of-video comparison metrics."
   ],
   "worst_moment_types": [
-    "Artificial pauses and interactive prompts (e.g., 'Pause and guess', countdowns)",
-    "Title repetition or stating obvious filler early in the script",
-    "Verbatim sentence repetition or redundant explanations",
-    "Abstract rhetorical prompts forcing viewers to imagine complex mechanics"
+    "Title restatements and redundant premise setups",
+    "Interactive pauses ('Pause and guess...') and countdown timers",
+    "Vague filler lines preceding the scientific explanation",
+    "Repeated or duplicated script lines"
   ],
   "best_hook_types": [
-    "Direct myth-debunking of everyday habits or popular culture beliefs",
-    "High-contrast, extreme numerical comparisons and startling personal metrics",
-    "Paradigm shifts and mysteries revealing hidden secrets about familiar topics"
+    "Extreme historical or numerical scale facts (e.g., older than the USA, 40 kg of ATP daily)",
+    "Direct myth-busting statements (e.g., glass is not flowing, leg asleep isn't blood loss)",
+    "Immediate side-by-side material/biological contrasts (e.g., red tuna vs white cod meat)"
   ],
   "studied": "2026-12-27",
   "videos": 53

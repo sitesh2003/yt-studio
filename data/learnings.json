@@ -1,20 +1,16 @@
 {
-  "summary": [
-    "High-performing Shorts focus on two primary high-interest topics: Dinosaurs (T. rex, Apatosaurus) and Everyday Driving Physics (car crashes, braking distance).",
-    "High-stayed hooks deliver an immediate, vivid visual comparison (e.g., 'three small cars', '4x braking distance', '40 kilograms') in the very first 3 seconds.",
-    "Low-stayed hooks fail when using abstract mystery setups ('holds secrets'), slow narrative scenarios ('Your car swerves off...'), or passive scientific facts without a scale.",
-    "Winning titles use direct question format or striking rule-of-thumb statements pairing clear nouns with single topic-matching emojis (🦖, 🚗, 🦕).",
-    "Target an optimal length of 15 to 20 seconds; longer scripts (>30s) suffer steep retention drops unless built for 100%+ loop rewatching."
-  ],
+  "summary": "1. Lead hooks with relatable, concrete comparisons to everyday objects (e.g., cars, household scale) rather than abstract scientific units or generic facts.\n2. Frame titles as direct, intriguing questions or clear counter-intuitive rules ending with a single thematic emoji.\n3. State the central paradox or surprising consequence in the very first sentence without narrative preambles or setup phrases.\n4. Focus topics on dinosaurs, car physics, and immediate human body phenomena, avoiding distant astronomy or niche biology.\n5. Keep script duration tight and direct so the core payoff happens quickly before swipe-away drop-off occurs.",
   "winning_hooks": [
-    "Vivid everyday scale comparisons (e.g., 'pressed down like three small cars stacked on its teeth')",
-    "Direct counter-intuitive safety/physics facts (e.g., 'Drive twice as fast, and your car needs four times as far to stop')",
-    "Second-person immersive roleplay anchored to familiar objects (e.g., 'You're a baby tyrannosaur, no bigger than a small dog')"
+    "Quantified physical comparisons: 'How many family cars would it take to balance one Apatosaurus?' (60.5% stayed)",
+    "Counter-intuitive safety/physics rules: 'A car that folds up in a crash keeps you safer than one that doesn't.' (59.5% stayed)",
+    "Shocking human-scale bodily facts: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.' (58.8% stayed)",
+    "Direct debunking of common physical myths: 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.' (57.5% stayed)"
   ],
   "avoid": [
-    "Vague abstract statements lacking tangible scale (e.g., 'Most James Webb images hold secrets')",
-    "Slow narrative story setups that take time to get to the point (e.g., 'Your car swerves off the highway right toward...')",
-    "Bare blunt declarations without visual context or comparison (e.g., 'Your blood is never blue')"
+    "Abstract scale stats with no anchor: 'One tiny nucleus holds two metres of DNA.' (26.5% stayed)",
+    "Generic mystery statements lacking immediate payoff: 'Most James Webb images hold secrets.' (30.2% stayed)",
+    "Academic preambles: 'Fossilized bones can last millions of years, but sometimes they hide more...' (43.9% stayed)",
+    "Flat, textbook fact statements: 'Inside your pressure cooker, water boils at about 120 degrees.' (14.3% stayed)"
   ],
-  "next_experiment": "A/B test a dinosaur physics concept at 16 seconds using an everyday object scale hook (e.g., Title: 'Could A T. rex Crush A Shipping Container? 🦖' vs Title: 'T. rex Bite Strength Explained') with hook: 'A T. rex jaw could crush a steel shipping container like an aluminum can.'"
+  "next_experiment": "A/B test Hook Structure on the topic 'How Hard Could a T. rex Bite?': Test A starts with an abstract measurement ('A T. rex bite force reached 35,000 Newtons') vs Test B starting with an immediate car comparison ('A T. rex bite had enough power to crush two pickup trucks at once')."
 }
