@@ -2533,3 +2533,157 @@ def st_fr_joke(cam, tgt):
     a, b = family()
     fa, ha = cue("father", "पापा"), cue("Ha", "हा")
     chat(cam, tgt, a, b, moods={"sudha": [(1, "worry"), (fa - 8, "sly")], "beta": [(1, "calm"), (ha - 4, "happy")]})
+
+
+# ------------------------------------------------------------------ pressure cooker check (27 Dec 2026, make_story_fam.py cooker)
+COOK = Vector((0.08, ISL_Y + 0.02, ISL_TOP))
+
+
+def cooker(loc=COOK, s=1.0, name="Ck", brim=True):
+    """A steel pressure cooker: body, lid, long handle, vent tube with its weight, safety plug and a dark gasket ring."""
+    r = empty(name, None, loc)
+    r.scale = (s, s, s)
+    steel = mat("CkSteel", (0.74, 0.74, 0.76), 0.18, 1.0)
+    black = mat("CkBlack", (0.03, 0.03, 0.035), 0.45)
+    body = tube(name + "B", [(0, 0, 0.005), (0, 0, 0.15)], 0.115, steel, r, res=40)
+    body.data.bevel_resolution = 16   # round at 3x size
+    ball(name + "Lid", (0.112, 0.112, 0.030), (0, 0, 0.152), steel, r, seg=40)
+    torus(name + "Gk", 0.114, 0.006, (0, 0, 0.150), (0, 0, 0), black, r)
+    box(name + "H", (0.17, 0.034, 0.026), (0.20, 0, 0.165), black, r, 0.01)
+    box(name + "H2", (0.08, 0.030, 0.022), (-0.15, 0, 0.150), black, r, 0.01)
+    tube(name + "V", [(0, 0, 0.17), (0, 0, 0.20)], 0.007, steel, r, res=12)
+    w = empty(name + "W", r, (0, 0, 0.205))
+    tube(name + "WB", [(0, 0, 0), (0, 0, 0.030)], 0.017, black, w, res=20)
+    ball(name + "WT", 0.012, (0, 0, 0.034), black, w, seg=16)
+    tube(name + "Pl", [(0.05, -0.035, 0.170), (0.05, -0.035, 0.182)], 0.008, mat("CkPlug", (0.78, 0.66, 0.30), 0.3, 1.0), r, res=12)
+    if brim:                                                         # dal bulging out under the lid edge
+        dal = mat("Dal", (0.55, 0.30, 0.02), 0.45, coat=0.15)
+        for k in range(7):
+            a_ = k * 0.9 + 0.3
+            ball(name + "Dr%d" % k, (0.020, 0.012, 0.016), (0.112 * math.cos(a_), 0.112 * math.sin(a_), 0.140), dal, r, seg=12)
+    return r
+
+
+def st_ck_hook(cam, tgt):
+    a, b = family()
+    cooker()
+    st = cue("stop", "रुको")
+    chat(cam, tgt, a, b, inserts=[ins(COOK + Vector((0, 0, 0.12)), 0.42, 1, 28, up=0.45),
+                                  ins(COOK + Vector((0, 0, 0.17)), 0.30, st + 10, 36, 8, up=0.35)],
+         moods={"sudha": [(1, "proud"), (st + 4, "shock")], "beta": [(1, "calm"), (st - 8, "shock")]})
+
+
+def st_ck_parts(cam, tgt):
+    void((0.62, 0.60, 0.56), 0.35)
+    P = Vector((0, 0, 0.30))
+    box("Plinth", (1.4, 1.0, 0.30), (0, 0.1, 0.15), mat("PlinthM", (0.80, 0.74, 0.66), 0.5), None, 0.02)
+    cooker(P, 3.0, "Big", brim=False)
+    wh, pl, gk = cue("whistle", "सीटी"), cue("plug", "प्लग"), cue("gasket", "गैसकेट")
+    for k, (tex, f, at) in enumerate((("ck_whistle", wh, (-0.30, -0.20, 1.00)), ("ck_plug", pl, (0.42, -0.25, 0.92)),
+                                       ("ck_gasket", gk, (-0.48, -0.30, 0.64)))):
+        o = board("Part%d" % k, tex, 0.20, 0.20, at, emit=0.5)
+        pop_in(o, max(2, f - 2), 8)
+    steam = gas_mat("CkSteam", 0.0, (0.95, 0.95, 0.97))
+    box("CkSteamB", (0.10, 0.10, 0.40), (0, 0, 1.30), steam, None, 0)
+    gas_fade(steam, [(1, 0.0), (wh, 0.0), (wh + 10, 0.5), (pl, 0.3)])
+    cuts(cam, tgt, [(1, view(Vector((0, 0, 0.75)), 1.55, -6, 0.15), view(Vector((0, 0, 0.75)), 1.42, 0, 0.15), 5.6),
+                    (wh - 4, view(Vector((-0.14, -0.1, 1.00)), 0.80, -6, 0.08), view(Vector((-0.14, -0.1, 1.00)), 0.72, -2, 0.08), 5.6),
+                    (pl - 4, view(Vector((0.28, -0.15, 0.88)), 0.80, 6, 0.10), view(Vector((0.28, -0.15, 0.88)), 0.72, 3, 0.10), 5.6),
+                    (gk - 4, view(Vector((-0.30, -0.2, 0.70)), 0.85, -8, 0.10), view(Vector((-0.30, -0.2, 0.70)), 0.78, -4, 0.10), 5.6),
+                    (gk + 50, view(Vector((0, -0.1, 0.80)), 1.50, 0, 0.10), view(Vector((0, -0.1, 0.80)), 1.40, 0, 0.10), 5.6)])
+
+
+def st_ck_fill(cam, tgt):
+    a, b = family()
+    cooker(brim=False)
+    two, rice, tw = cue("two", "दो"), cue("Rice", "चावल"), cue("twice", "पकाना")
+    places = row_boards([("ck_23", two), ("ck_12", rice)], gap=0.26, s=0.19)
+    chat(cam, tgt, a, b, inserts=follow(places, 0.44, tw - 6),
+         moods={"beta": [(1, "firm")], "sudha": [(1, "calm"), (tw - 4, "shock")]}, long_s=99)
+
+
+def st_ck_check(cam, tgt):
+    a, b = family()
+    cooker(brim=False)
+    fo, gk = cue("force", "ज़बरदस्ती"), cue("Gasket", "गैसकेट")
+    places = row_boards([("ck_force", fo), ("ck_year", gk)], gap=0.27, s=0.19)
+    chat(cam, tgt, a, b, inserts=follow(places, 0.44),
+         moods={"beta": [(1, "firm")], "sudha": [(1, "worry")]}, long_s=99)
+
+
+def st_ck_joke(cam, tgt):
+    a, b = family()
+    cooker(brim=False)
+    so, se = cue("someone", "कोई"), cue("Send", "भेजो")
+    chat(cam, tgt, a, b, moods={"sudha": [(1, "calm"), (so - 8, "sly"), (so + 30, "proud")],
+                                "beta": [(1, "calm"), (se - 20, "happy")]})
+
+
+# ------------------------------------------------------------------ fake ISI helmet (27 Dec 2026, make_story_fam.py helmet)
+HELM = Vector((-0.50, ISL_Y + 0.02, ISL_TOP))   # on the counter, not the glass hob
+
+
+def helmet(loc=HELM, tex="hel_isi", name="Hel"):
+    """A cheap open-face helmet sitting on the counter, its sticker facing the camera."""
+    r = empty(name, None, loc)
+    shell = mat("HelShell", (0.04, 0.24, 0.78), 0.28, coat=0.9)
+    ball(name + "S", (0.12, 0.14, 0.14), (0, 0.0, 0.0), shell, r, seg=56)
+    ball(name + "Pad", (0.108, 0.128, 0.128), (0, 0.0, 0.004), mat("HelPad", (0.04, 0.04, 0.05), 0.8), r, seg=32)
+    ball(name + "Peak", (0.075, 0.035, 0.010), (0, -0.128, 0.095), mat("HelVis", (0.05, 0.06, 0.08), 0.15, coat=1.0), r, seg=32,
+         rot=(math.radians(-30), 0, 0))
+    torus(name + "Rim", 0.12, 0.008, (0, 0, 0.004), (0, 0, 0), mat("HelRim", (0.03, 0.03, 0.035), 0.5), r)
+    picture(name + "Stk", tex, 0.075, 0.05, (0.0, -0.134, 0.05), rot=(math.radians(-21), 0, 0), parent=r, emit=0.05)
+    return r
+
+
+STK = HELM + Vector((0, -0.135, 0.05))
+
+
+def st_hel_hook(cam, tgt):
+    a, b = family()
+    helmet()
+    stk, ma = cue("ISI", "ISI"), cue("Maa", "माँ")
+    chat(cam, tgt, a, b, inserts=[ins(STK + Vector((0, 0, 0.03)), 0.36, 1, 30, -8, 0.3), ins(STK, 0.20, max(34, stk - 6), 26, 0, 0.2)],
+         moods={"sudha": [(1, "proud"), (ma + 20, "worry")], "beta": [(1, "calm"), (ma - 4, "sly")]})
+
+
+def st_hel_law(cam, tgt):
+    a, b = family()
+    helmet()
+    jn, th = cue("June", "जून"), cue("thousand", "रुपये")
+    places = row_boards([("hel_2021", jn), ("hel_fine", th)], gap=0.30, s=0.22)
+    chat(cam, tgt, a, b, inserts=follow(places, 0.46),
+         moods={"beta": [(1, "firm")], "sudha": [(1, "calm"), (th + 6, "shock")]}, long_s=99)
+
+
+def st_hel_cml(cam, tgt):
+    void((0.22, 0.22, 0.30), 0.4)
+    li, th = cue("licence", "लाइसेंस"), cue("this", "इस")
+    good = board("Good", "hel_isi_ok", 0.48, 0.32, (-0.30, 0, 0.62), emit=0.5)
+    bad = board("Bad", "hel_isi", 0.48, 0.32, (0.30, 0, 0.62), emit=0.5)
+    pop_in(good, 2, 8)
+    pop_in(bad, max(2, th - 6), 8)
+    no = board("NoNum", "nox", 0.12, 0.12, (0.30, -0.04, 0.40), emit=0.6)
+    pop_in(no, th + 20, 8)
+    cuts(cam, tgt, [(1, view((-0.30, 0, 0.60), 0.95, -4, 0.05), view((-0.30, 0, 0.60), 0.85, 0, 0.05), 5.6),
+                    (th - 8, view((0.30, 0, 0.58), 0.95, 4, 0.05), view((0.30, 0, 0.56), 0.85, 2, 0.05), 5.6),
+                    (th + 40, view((0, 0, 0.58), 1.55, 0, 0.05), view((0, 0, 0.58), 1.45, 0, 0.05), 5.6)])
+
+
+def st_hel_app(cam, tgt):
+    a, b = family()
+    standing_phone("hel_app")
+    helmet(HELM + Vector((-0.05, 0.02, 0)))
+    mt = cue("match", "मिलना")
+    m = board("Match", "hel_match", 0.22, 0.16, (0.0, -1.0, 1.06), emit=0.5)
+    pop_in(m, mt - 4, 8)
+    chat(cam, tgt, a, b, inserts=[ins(PH, 0.34, 4, 40, -6), ins(Vector(m.location), 0.40, mt - 2, 40)],
+         moods={"beta": [(1, "firm")], "sudha": [(1, "calm")]})
+
+
+def st_hel_joke(cam, tgt):
+    a, b = family()
+    helmet()
+    fr, se = cue("fridge", "फ्रिज"), cue("Send", "भेजो")
+    chat(cam, tgt, a, b, moods={"sudha": [(1, "worry"), (fr - 20, "sly"), (fr, "proud")],
+                                "beta": [(1, "calm"), (se - 24, "happy")]})

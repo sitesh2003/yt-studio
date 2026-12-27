@@ -1,6 +1,6 @@
 """Three family kitchen films (27 Dec 2026): Maa and her son, one useful rule each, a laughing end, Hindi and English.
 
-    python tools/blender/hero/make_story_fam.py lpg|upi|fridge en|hi   # -> research/hero/<name>[_hi]/{script,spec}.json
+    python tools/blender/hero/make_story_fam.py lpg|upi|fridge|cooker|helmet en|hi   # -> research/hero/<name>[_hi]/{script,spec}.json
 
 Owner, 26 Dec 2026: "Finish at least 3 to 4 video generations for each channels", and 1-2 min Shorts with a laughing
 cliffhanger. Same cast and kitchen as oil_kadhai, so the sets are already proven. Facts checked 26 Dec 2026:
@@ -20,7 +20,18 @@ Fridge (fridge_hot)
 - Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).
 - Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).
 - Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018).
-Not said: any injury count, any brand or app name, any claim that an expired test date means the cylinder will burst.
+Cooker (cooker_check), facts checked 27 Dec 2026
+- Domestic pressure cookers must carry the ISI mark to IS 2347 (Domestic Pressure Cooker Quality Control Order 2020, S.O. 294(E), in force 01 Feb 2021 after S.O. 2019(E); BIS Scheme-I list).
+- The weight (whistle) sits on the vent tube and holds the pressure near 1 kgf/cm2; a metallic safety plug melts and the gasket can push out through a lid window if the vent is blocked (Prestige manual; Hawkins basic product information).
+- Never fill more than two-thirds; rice and food that swells, no more than half (Hawkins safeguards; Prestige manual).
+- Check the vent tube is clear just before closing; never force the lid open: hard handles mean pressure inside (Hawkins safeguards).
+- Replace the safety plug and gasket after a year of daily use (Prestige manual).
+Helmet (helmet_isi), facts checked 27 Dec 2026
+- Two-wheeler helmets must meet IS 4151:2015 and carry the ISI mark from 01 Jun 2021 (Helmet for Riders of Two Wheeler Motor Vehicles QCO 2020, MoRTH S.O. 4252(E)).
+- Riding without the prescribed helmet: Rs 1,000 fine and licence disqualified for three months (Motor Vehicles Act s.194D, Amendment Act 2019, Gazette).
+- A genuine ISI mark carries a licence number CM/L followed by digits; the BIS Care app's Verify Licence Details shows whose licence it is (BIS, BIS Care app guide; BIS Genuine vs Spurious Marks sheet).
+- A copied number can still show valid, so the maker named in the app must match the helmet in your hand (our reading of the BIS guide; said as advice, not a BIS quote).
+Not said: any injury count, any seizure count, any brand or app name, any claim that an expired test date means the cylinder will burst.
 """
 import json
 import sys
@@ -35,6 +46,8 @@ MOPNG = "MoPNG via PIB, Gas Cylinders Rules 2016"
 NPCI = "NPCI fraud awareness and UPI circular (npci.org.in)"
 I4C = "I4C, Ministry of Home Affairs (cybercrime.gov.in)"
 FDA = "US FDA, Tips to Chill Food / Storing Food Safely"
+CK = "Hawkins safeguards; Prestige manual; BIS QCO 2020"
+HEL = "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
 
 F = {}
 F["lpg"] = dict(
@@ -217,6 +230,121 @@ F["fridge"] = dict(
          ["2 HOURS", "hot food is fine"], {"source": FDA}),
     ])
 
+F["cooker"] = dict(
+    name="cooker_check",
+    line_hi="कुकर दो-तिहाई से ज़्यादा मत भरो, और ढक्कन लगाने से पहले उसकी नली देख लो।",
+    line_en="Never fill a cooker more than two-thirds, and look through its vent before you close it.",
+    title_hi="Cooker Muh Tak Bhar Diya? Ye 2 Second Ki Jaanch Zaroori Hai 😨",
+    title_en="Filling Your Pressure Cooker To The Top? Stop! Do This 2-Second Check 😨",
+    myth="A pressure cooker is safe however full you fill it, because the whistle lets the steam out.",
+    truth="Cooker makers say never fill more than two-thirds (half for rice and food that swells), check the vent is clear "
+          "before closing, never force the lid, and replace the gasket and safety plug after a year of daily use; overfilled "
+          "food can block the vent the whistle needs (Hawkins, Prestige).",
+    stake="The cooker on your stove tonight: filled to the brim with dal",
+    case="a home kitchen, Maa filling the cooker to the very top with dal and rice",
+    steps_hi=["दो-तिहाई से ज़्यादा नहीं", "चावल, फूलने वाला खाना: आधा", "बंद करने से पहले नली देखो", "ढक्कन ज़बरदस्ती मत खोलो"],
+    steps_en=["Never above two-thirds", "Rice, food that swells: half", "Look through the vent before closing", "Never force the lid open"],
+    sources="Hawkins cooker safeguards and basic product information (hawkinscookers.com); Prestige pressure cooker "
+            "instruction manual (fill levels, gasket release, safety plug, replace after a year of daily use); BIS Domestic "
+            "Pressure Cooker Quality Control Order 2020 (ISI mark to IS 2347, from 01 Feb 2021). Read 27 Dec 2026.",
+    tags_hi=["pressure cooker", "कुकर", "kitchen safety", "रसोई", "hindi", "shorts"],
+    tags_en=["pressure cooker", "cooker safety", "kitchen safety", "shorts", "science"],
+    hashtag="#pressurecooker #kitchensafety",
+    scenes=[
+        ("st_ck_hook",
+         [("sudha", "दाल और चावल एक साथ, कुकर मुँह तक भर दिया। एक बार में सब बन जाएगा!"),
+          ("beta", "माँ, रुको! इतना भरा कुकर अपनी ही सीटी का रास्ता बंद कर सकता है।")],
+         [("sudha", "Dal and rice together, cooker filled to the top. Everything cooks in one go!"),
+          ("beta", "Maa, stop! A cooker this full can block the very path its whistle needs.")],
+         ["FULL TO THE TOP?", "stop"], {"source": CK}),
+        ("st_ck_parts",
+         [("beta", "कुकर में तीन पहरेदार हैं। सीटी, जो भाप छोड़ती है। धातु का सेफ्टी प्लग, जो ज़्यादा गर्मी में पिघल जाता है। "
+                   "और रबर की गैसकेट, जो रास्ता बंद होने पर बाहर निकलकर भाप छोड़ देती है।")],
+         [("beta", "Your cooker has three guards. The whistle, which lets steam out. A metal safety plug, which melts if it "
+                   "gets too hot. And the rubber gasket, which pushes out to let steam escape if the vent gets blocked.")],
+         ["3 GUARDS", "whistle, plug, gasket"], {"source": CK}),
+        ("st_ck_fill",
+         [("beta", "LINE चावल और फूलने वाला खाना, आधे से ज़्यादा नहीं।"),
+          ("sudha", "आधा? फिर तो दो बार पकाना पड़ेगा!")],
+         [("beta", "LINE Rice and food that swells, no more than half."),
+          ("sudha", "Half? Then I'll have to cook twice!")],
+         ["2/3 MAX", "rice: half"], {"source": CK}),
+        ("st_ck_check",
+         [("beta", "और ढक्कन ज़बरदस्ती कभी मत खोलो। हैंडल सख़्त है, मतलब अंदर अभी भी दबाव है। "
+                   "गैसकेट और सेफ्टी प्लग, रोज़ इस्तेमाल हो तो साल भर में बदल दो।")],
+         [("beta", "And never force the lid open. If the handles are stiff, there's still pressure inside. Gasket and safety "
+                   "plug, change them after a year of daily use.")],
+         ["NEVER FORCE IT", "stiff = pressure"], {"source": CK}),
+        ("st_ck_joke",
+         [("sudha", "मतलब सीटी शिकायत नहीं करती, अपना काम करती है?"),
+          ("beta", "हाँ माँ।"),
+          ("sudha", "चलो, इस घर में कोई तो है जो सीटी बजाकर काम करता है!"),
+          ("beta", "हा हा! ये वीडियो उसे भेजो, जो कुकर मुँह तक भरता है।")],
+         [("sudha", "So the whistle isn't complaining, it's working?"),
+          ("beta", "Yes, Maa."),
+          ("sudha", "Good, at least someone in this house whistles AND works!"),
+          ("beta", "Ha ha! Send this to the one who fills the cooker to the top.")],
+         ["2/3 MAX", "check the vent"], {"source": CK}),
+    ])
+
+F["helmet"] = dict(
+    name="helmet_isi",
+    line_hi="ISI का स्टिकर नहीं, उसके नीचे का CM/L नंबर देखो, और BIS Care ऐप में जाँचो।",
+    line_en="Don't trust the ISI sticker, check the CM/L number under it in the BIS Care app.",
+    title_hi="300 Ka Helmet, ISI Sticker Ke Saath? Ye Number Check Karo 😨",
+    title_en="Your Helmet Has An ISI Sticker? It Can Still Be Fake. Check This Number 😨",
+    myth="If a helmet has an ISI sticker, it is a certified safe helmet.",
+    truth="Since 01 Jun 2021 every two-wheeler helmet must meet IS 4151 with the ISI mark (MoRTH order); a genuine mark carries "
+          "a CM/L licence number you can check in BIS's free BIS Care app, and riding without a proper helmet costs Rs 1,000 "
+          "and three months off your licence (MV Act s.194D).",
+    stake="The helmet by your door: bought from the roadside for the sticker",
+    case="a home kitchen, Maa proudly showing a cheap roadside helmet with an ISI sticker",
+    steps_hi=["ISI के नीचे CM/L नंबर ढूँढो", "BIS Care ऐप: Verify Licence Details", "ऐप का नाम = हेलमेट का ब्रांड?", "नंबर नहीं: मत ख़रीदो"],
+    steps_en=["Find the CM/L number under ISI", "BIS Care app: Verify Licence Details", "App name = helmet brand?", "No number: don't buy"],
+    sources="Helmet for Riders of Two Wheeler Motor Vehicles (Quality Control) Order 2020, MoRTH S.O. 4252(E) (IS 4151:2015, "
+            "ISI mark from 01 Jun 2021, bis.gov.in); Motor Vehicles (Amendment) Act 2019, s.194D (Rs 1,000, three months' "
+            "disqualification, egazette.gov.in); BIS Care app guide and BIS Genuine vs Spurious Marks sheet (bis.gov.in). "
+            "Read 27 Dec 2026.",
+    tags_hi=["helmet", "ISI", "हेलमेट", "BIS", "road safety", "hindi", "shorts"],
+    tags_en=["helmet", "ISI mark", "fake helmet", "BIS Care", "road safety", "shorts"],
+    hashtag="#helmet #roadsafety",
+    scenes=[
+        ("st_hel_hook",
+         [("sudha", "देख, तीन सौ का हेलमेट, और ऊपर ISI भी लिखा है!"),
+          ("beta", "माँ, ऐसा स्टिकर तो एक रुपये में मिल जाता है।")],
+         [("sudha", "Look, a three hundred rupee helmet, and it even says ISI!"),
+          ("beta", "Maa, a sticker like that costs one rupee.")],
+         ["ISI = SAFE?", "not always"], {"source": HEL}),
+        ("st_hel_law",
+         [("beta", "जून दो हज़ार इक्कीस से, हर दोपहिया हेलमेट को BIS के मानक पर खरा उतरना ज़रूरी है। "
+                   "और सही हेलमेट न पहनो, तो एक हज़ार रुपये जुर्माना, और तीन महीने लाइसेंस गया।")],
+         [("beta", "Since June twenty twenty-one, every two-wheeler helmet must meet the BIS standard. And ride without a "
+                   "proper helmet, it's a thousand rupee fine and three months without your licence.")],
+         ["SINCE JUNE 2021", "BIS standard, by law"], {"source": HEL}),
+        ("st_hel_cml",
+         [("beta", "LINE असली ISI निशान के साथ हमेशा एक लाइसेंस नंबर होता है, CM/L और फिर अंक।"),
+          ("sudha", "और इस पर? यहाँ तो सिर्फ़ ISI है, नंबर ही नहीं!")],
+         [("beta", "LINE A real ISI mark always comes with a licence number, CM/L and then digits."),
+          ("sudha", "And this one? It only says ISI, there's no number at all!")],
+         ["FIND CM/L", "the licence number"], {"source": HEL}),
+        ("st_hel_app",
+         [("beta", "नंबर हो, तो BIS Care ऐप खोलो, Verify Licence Details में डालो। ऐप में जो कंपनी का नाम आए, "
+                   "वो हेलमेट के ब्रांड से मिलना चाहिए। नंबर कॉपी भी हो सकता है।")],
+         [("beta", "If there's a number, open the BIS Care app and type it in Verify Licence Details. The company name the app "
+                   "shows must match the brand on your helmet. Numbers can be copied too.")],
+         ["CHECK IT", "BIS Care app"], {"source": HEL}),
+        ("st_hel_joke",
+         [("sudha", "मतलब ये स्टिकर सिर्फ़ स्टिकर को बचाता है?"),
+          ("beta", "हाँ माँ!"),
+          ("sudha", "ठीक है, हेलमेट नया लाएँगे, और ये स्टिकर मैं फ्रिज पर लगा दूँगी!"),
+          ("beta", "हा हा! ये वीडियो उसे भेजो, जिसने अभी सस्ता हेलमेट ख़रीदा है।")],
+         [("sudha", "So this sticker only protects... the sticker?"),
+          ("beta", "Yes, Maa!"),
+          ("sudha", "Fine, we buy a real helmet, and this sticker goes on my fridge!"),
+          ("beta", "Ha ha! Send this to someone who just bought a cheap helmet.")],
+         ["CHECK CM/L", "not the sticker"], {"source": HEL}),
+    ])
+
 HI = {"B-27": "B-27", "expiry?": "एक्सपायरी?", "B = APR-JUN": "B = अप्रैल-जून", "27 = 2027": "27 = 2027",
       "10 YEARS": "10 साल", "then every 5": "फिर हर 5 साल", "DATE PASSED?": "तारीख़ निकल गई?",
       "tell the distributor": "डिस्ट्रीब्यूटर को बताओ", "SMELL GAS?": "गैस की बदबू?", "regulator off": "रेगुलेटर बंद",
@@ -226,7 +354,7 @@ HI = {"B-27": "B-27", "expiry?": "एक्सपायरी?", "B = APR-JUN": 
       "FOOLED?": "धोखा हुआ?", "call 1930": "1930 पर फ़ोन", "1930 if fooled": "धोखा हो तो 1930",
       "OUT ALL NIGHT?": "रात भर बाहर?", "to save the fridge": "फ्रिज बचाने को", "4-60°C": "4-60°C",
       "the danger zone": "ख़तरे की रेंज", "2 HOURS": "2 घंटे", "1 hour if hot": "गर्मी में 1 घंटा",
-      "SPLIT IT": "बाँट दो", "shallow boxes cool fast": "चपटे डिब्बे जल्दी ठंडे", "hot food is fine": "गरम खाना ठीक"}
+      "FULL TO THE TOP?": "मुँह तक भरा?", "stop": "रुको", "3 GUARDS": "3 पहरेदार", "whistle, plug, gasket": "सीटी, प्लग, गैसकेट", "2/3 MAX": "2/3 से ज़्यादा नहीं", "rice: half": "चावल: आधा", "NEVER FORCE IT": "ज़बरदस्ती नहीं", "stiff = pressure": "सख़्त = दबाव", "check the vent": "नली देखो", "ISI = SAFE?": "ISI = सुरक्षित?", "not always": "हमेशा नहीं", "SINCE JUNE 2021": "जून 2021 से", "BIS standard, by law": "BIS मानक, क़ानूनन", "FIND CM/L": "CM/L ढूँढो", "the licence number": "लाइसेंस नंबर", "CHECK IT": "जाँचो", "BIS Care app": "BIS Care ऐप", "CHECK CM/L": "CM/L जाँचो", "not the sticker": "स्टिकर नहीं", "SPLIT IT": "बाँट दो", "shallow boxes cool fast": "चपटे डिब्बे जल्दी ठंडे", "hot food is fine": "गरम खाना ठीक"}
 
 
 def main():

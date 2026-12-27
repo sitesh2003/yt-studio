@@ -121,6 +121,23 @@ T = {
     "fr_2h": (700, 520, sign("⏱ 2h", "#1f9d57", size=190)),
     "fr_1h": (700, 520, sign("32°C ➜ 1h", "#b45309", size=130)),
     "fr_ok": (600, 600, sign("❄️ ✓", "#2f7fb8", size=240)),
+    # cooker and helmet films (27 Dec 2026): symbols and numbers only, one look for Hindi and English
+    "ck_23": (600, 600, sign("⅔", "#1f9d57", size=330, sub="MAX")),
+    "ck_12": (600, 600, sign("½", "#b45309", size=330, sub="🍚")),
+    "ck_whistle": (600, 600, sign("💨", "#2f7fb8", size=300, sub="1")),
+    "ck_plug": (600, 600, sign("🔩", "#5b6672", size=300, sub="2")),
+    "ck_gasket": (600, 600, sign("⭕", "#c2261f", size=300, sub="3")),
+    "ck_force": (600, 600, sign("✋", "#c2261f", size=300, sub="✕")),
+    "ck_year": (700, 520, sign("📅 1", "#1b4f9c", size=170, sub="🔩 + ⭕")),
+    "hel_isi": (600, 400, '<div class="c" style="background:#fff;color:#111"><div style="border:14px solid #111;padding:10px 40px;font-size:170px;letter-spacing:10px">ISI</div></div>'),
+    "hel_isi_ok": (600, 400, '<div class="c" style="background:#fff;color:#111;gap:10px"><div style="border:14px solid #111;padding:4px 40px;font-size:140px;letter-spacing:10px">ISI</div>'
+                   '<div style="font-size:64px;color:#1b4f9c">CM/L-XXXXXXX</div></div>'),
+    "hel_2021": (700, 520, sign("JUN 2021", "#1b4f9c", size=130, sub="IS 4151")),
+    "hel_fine": (700, 520, sign("₹1,000", "#c2261f", size=160, sub="+ 3 📅")),
+    "hel_app": (540, 1080, '<div class="c" style="background:linear-gradient(#0f3d7a,#071d3d);color:#fff;gap:50px">'
+                '<div style="font-size:120px">🔎</div><div style="font-size:66px;background:#fff;color:#071d3d;border-radius:16px;padding:16px 24px">CM/L-XXXXXXX</div>'
+                '<div style="font-size:120px">🏷 ?</div></div>'),
+    "hel_match": (700, 520, sign("🏷 = 🪖", "#1f9d57", size=150)),
     "tiles": (800, 800, '<div style="height:100%;background:#e9eef0;background-image:linear-gradient(#b9c3c7 6px,transparent 6px),'
               'linear-gradient(90deg,#b9c3c7 6px,transparent 6px);background-size:200px 200px"></div>'),
     # angithi Short (24 Dec 2026): no words on these, so one render serves the Hindi and the English video

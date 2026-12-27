@@ -1,0 +1,67 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_ck_hook",
+      "overlay": "label",
+      "label": [
+        "FULL TO THE TOP?",
+        "stop"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 7.476,
+      "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
+    },
+    {
+      "kind": "st_ck_parts",
+      "overlay": "label",
+      "label": [
+        "3 GUARDS",
+        "whistle, plug, gasket"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 10.605,
+      "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
+    },
+    {
+      "kind": "st_ck_fill",
+      "overlay": "label",
+      "label": [
+        "2/3 MAX",
+        "rice: half"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 8.588,
+      "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
+    },
+    {
+      "kind": "st_ck_check",
+      "overlay": "label",
+      "label": [
+        "NEVER FORCE IT",
+        "stiff = pressure"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 8.415,
+      "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
+    },
+    {
+      "kind": "st_ck_joke",
+      "overlay": "label",
+      "label": [
+        "2/3 MAX",
+        "check the vent"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 10.355,
+      "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
+    }
+  ]
+}

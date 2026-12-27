@@ -1,0 +1,67 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_hel_hook",
+      "overlay": "label",
+      "label": [
+        "ISI = SAFE?",
+        "not always"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 5.7,
+      "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
+    },
+    {
+      "kind": "st_hel_law",
+      "overlay": "label",
+      "label": [
+        "SINCE JUNE 2021",
+        "BIS standard, by law"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.3,
+      "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
+    },
+    {
+      "kind": "st_hel_cml",
+      "overlay": "label",
+      "label": [
+        "FIND CM/L",
+        "the licence number"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 12.336,
+      "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
+    },
+    {
+      "kind": "st_hel_app",
+      "overlay": "label",
+      "label": [
+        "CHECK IT",
+        "BIS Care app"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 9.427,
+      "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
+    },
+    {
+      "kind": "st_hel_joke",
+      "overlay": "label",
+      "label": [
+        "CHECK CM/L",
+        "not the sticker"
+      ],
+      "look": "cycles",
+      "samples": 64,
+      "seconds": 10.533,
+      "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
+    }
+  ]
+}
