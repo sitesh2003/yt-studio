@@ -2579,18 +2579,18 @@ def st_ck_parts(cam, tgt):
     box("Plinth", (1.4, 1.0, 0.30), (0, 0.1, 0.15), mat("PlinthM", (0.80, 0.74, 0.66), 0.5), None, 0.02)
     cooker(P, 3.0, "Big", brim=False)
     wh, pl, gk = cue("whistle", "सीटी"), cue("plug", "प्लग"), cue("gasket", "गैसकेट")
-    for k, (tex, f, at) in enumerate((("ck_whistle", wh, (-0.30, -0.20, 1.00)), ("ck_plug", pl, (0.42, -0.25, 0.92)),
-                                       ("ck_gasket", gk, (-0.48, -0.30, 0.64)))):
+    for k, (tex, f, at) in enumerate((("ck_whistle", wh, (-0.24, -0.20, 1.02)), ("ck_plug", pl, (0.31, -0.25, 0.92)),
+                                       ("ck_gasket", gk, (-0.34, -0.36, 0.64)))):
         o = board("Part%d" % k, tex, 0.20, 0.20, at, emit=0.5)
         pop_in(o, max(2, f - 2), 8)
     steam = gas_mat("CkSteam", 0.0, (0.95, 0.95, 0.97))
     box("CkSteamB", (0.10, 0.10, 0.40), (0, 0, 1.30), steam, None, 0)
     gas_fade(steam, [(1, 0.0), (wh, 0.0), (wh + 10, 0.5), (pl, 0.3)])
     cuts(cam, tgt, [(1, view(Vector((0, 0, 0.75)), 1.55, -6, 0.15), view(Vector((0, 0, 0.75)), 1.42, 0, 0.15), 5.6),
-                    (wh - 4, view(Vector((-0.14, -0.1, 1.00)), 0.80, -6, 0.08), view(Vector((-0.14, -0.1, 1.00)), 0.72, -2, 0.08), 5.6),
-                    (pl - 4, view(Vector((0.28, -0.15, 0.88)), 0.80, 6, 0.10), view(Vector((0.28, -0.15, 0.88)), 0.72, 3, 0.10), 5.6),
-                    (gk - 4, view(Vector((-0.30, -0.2, 0.70)), 0.85, -8, 0.10), view(Vector((-0.30, -0.2, 0.70)), 0.78, -4, 0.10), 5.6),
-                    (gk + 50, view(Vector((0, -0.1, 0.80)), 1.50, 0, 0.10), view(Vector((0, -0.1, 0.80)), 1.40, 0, 0.10), 5.6)])
+                    (wh - 4, view(Vector((-0.12, -0.1, 0.98)), 0.98, -6, 0.08), view(Vector((-0.12, -0.1, 0.98)), 0.90, -2, 0.08), 5.6),
+                    (pl - 4, view(Vector((0.20, -0.15, 0.88)), 0.98, 6, 0.10), view(Vector((0.20, -0.15, 0.88)), 0.90, 3, 0.10), 5.6),
+                    (gk - 4, view(Vector((-0.20, -0.2, 0.70)), 1.00, -8, 0.10), view(Vector((-0.20, -0.2, 0.70)), 0.92, -4, 0.10), 5.6),
+                    (gk + 50, view(Vector((0.0, -0.1, 0.82)), 2.10, 0, 0.10), view(Vector((0.0, -0.1, 0.82)), 2.00, 0, 0.10), 5.6)])
 
 
 def st_ck_fill(cam, tgt):
