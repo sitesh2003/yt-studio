@@ -1,21 +1,14 @@
 {
-  "summary": [
-    "High-performing videos rely on immediate curiosity gaps, often formulated as direct questions or counter-intuitive statements about familiar objects or animals.",
-    "The first sentence of top-stayed videos successfully challenges a common misconception within the first three seconds to prevent swiping.",
-    "Titles in the top tier explicitly state the core anomaly or paradox using high-interest nouns like cars, dinosaurs, or everyday items paired with emojis.",
-    "Low-stayed videos suffer from vague setups, overly academic phrasing, or slow-paced introductory sentences that fail to immediately arrest attention.",
-    "Videos with strong retention keep narrative tension tight by addressing direct user scenarios (e.g., driving in rain, handling a pet, or dinosaur survival mechanics)."
-  ],
+  "summary": "1. Prioritize macro-scale physics and vehicle/dinosaur comparisons (Cars, T-Rex bite/tail, Magnets) over abstract cell biology (ATP, DNA, blood cells), which consistently stalls below 300 views.\n2. Open hooks with direct, vivid visual analogies using relatable objects (e.g., '3 small cars stacked on your teeth') rather than generic trivia questions or abstract statements.\n3. Keep titles focused on single-concept curiosity framing under 15 seconds of spoken duration; long-form explanations (>40s) suffer extreme drop-offs.\n4. High stayed_pct (>65%) is driven by counter-intuitive everyday physical mechanics ('car crumpling saves you', 'doubled braking distance in rain').\n5. Avoid multi-item listicles ('6 everyday facts') or dense English technical terms ('Hydroplaning', 'Radioactive', 'Nucleus') which fail to hook Hindi-speaking Shorts feed scrollers.",
   "winning_hooks": [
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Vivid visual scale)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Counter-intuitive physical truth)",
+    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है। (Specific time + physical phenomenon)"
   ],
   "avoid": [
-    "Starting scripts with broad historical or encyclopedic context instead of an immediate local contradiction.",
-    "Using lengthy academic definitions in the first sentence before establishing why the viewer should care.",
-    "Creating titles that sound like textbook chapter headings rather than provocative everyday puzzles."
+    "Abstract microscopic biology topics (ATP turbine, 2m DNA in nucleus, red blood cell counts).",
+    "English/Hinglish jargon titles ('Hydroplaning', 'Radioactive Materials', 'Leftover Food').",
+    "Listicle formats containing multiple disparate facts in one video."
   ],
-  "next_experiment": "Test an A/B variation where video A starts with a direct question addressing a common myth ('क्या आपका कुत्ता...'), and video B starts with the direct counter-intuitive statement ('आपका कुत्ता पानी चम्मच की तरह नहीं उठाता'), keeping all visual pacing identical to measure which style better secures the initial stayed_pct."
+  "next_experiment": "A/B test the same topic ('Why warm metal feels colder than wood') with Hook A: Direct action visualization ('यह चम्मच ठंडा नहीं है, यह आपकी गर्मी चुरा रहा है') vs Hook B: Passive question ('क्या आपने कभी सोचा है स्टील ठंडा क्यों लगता है?'), keeping video length strictly under 15 seconds."
 }

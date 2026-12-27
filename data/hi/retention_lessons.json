@@ -1,19 +1,20 @@
 {
   "lessons": [
-    "Start with a specific, surprising numerical value or physical contrast (e.g., '23 seconds in copper tube', '200kg arm strength', '100 turbine rotations/sec') rather than general facts to maximize start retention (kept_at_10pct > 1.08).",
-    "Avoid dumping heavy technical background or historical model references immediately after the hook (between 8% and 15% duration), as dense explanations cause massive early viewer drop-offs (up to 30-40% lost).",
-    "Maintain physical real-world comparisons (e.g., comparing magnet braking force or arm strength to human weight) throughout the video to sustain end retention well above YouTube benchmarks (vs_similar_end up to 0.74).",
-    "Keep hooks active and direct—avoid passive negative statings like 'is not a shock absorber' which showed the highest early drop-off (40.3% lost at 9%)."
+    "Keep hooks under 15 words: videos with direct, punchy hooks (like the copper tube magnet and shrimp punch) retain over 1.10 at 10%, whereas multi-clause or descriptive hooks drop below 1.05.",
+    "Eliminate slow transitions and definitions: biggest audience drop-offs happen predominantly between 10% and 30% when scripts introduce dense technical background or measure explanations instead of continuing the action.",
+    "Avoid meta-commentary and rhetorical wrap-ups: lines asking conversational questions or summarizing abstract concepts (seen in drops around 30% to 50%) actively bleed viewers, keeping 50% retention clustered below 0.35 unless paired with visual physics.",
+    "Lead with tangible physical phenomena and immediate visual stakes: top-performing videos (like the copper tube and ATP synthase) leverage counter-intuitive physics right at the start, scoring well above 0.70 vs similar videos at the end.",
+    "Maintain a fast, unbroken narrative pace: data shows that even strong hooks fail if the middle 20% to 40% segment dwells on redundant background details rather than escalating the core mechanism."
   ],
   "worst_moment_types": [
-    "Immediate technical jargon/mechanism dump between 8%–15% timestamp right after the hook.",
-    "Abstract or historical research context setups (e.g., citing '1997 computer model' or research methodology early on).",
-    "Negative assertion hooks that explain what something is NOT before demonstrating what it IS."
+    "Dense background definitions and technical methodology breakdowns between 10% and 30%",
+    "Conversational filler questions and philosophical wrap-ups around the 30% to 50% mark",
+    "Redundant restatements of the premise after the initial reveal"
   ],
   "best_hook_types": [
-    "Concrete quantitative visual paradoxes (e.g., copper pipe slow fall time of 23 seconds vs plastic pipe 1 second).",
-    "Extreme physical stats attached to familiar creatures/objects (e.g., T. rex arms lifting 200kg / 3 humans).",
-    "Action-oriented counter-intuitive mechanical descriptions (e.g., internal cellular turbines spinning 100 times per second, shrimp double-punching)."
+    "Short, highly counter-intuitive statements challenging everyday assumptions",
+    "Direct numerical or physical paradoxes ('falls in 23 seconds' instead of general descriptions)",
+    "Action-first premises focusing on immediate physical forces or surprising animal mechanics"
   ],
   "studied": "2026-12-27",
   "videos": 22
