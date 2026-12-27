@@ -890,8 +890,8 @@ def pet_tongue_joke(cam, tgt):
     fi = MS.cue("impressed", "", default=0.85)
     lid_keys(c, [(1, 22), (fi - 6, 22), (fi, HALF)])
     head_turn(c, [(1, 0.0), (fi - 8, 0.0), (fi + 4, -1.0)])
-    q = rot((0, 0.02, 0.22))
-    cam_cut(cam, tgt, [(1, (q, 0.72, 0, 0.35), (q, 0.62, 6, 0.30), 5.0)])
+    q = rot((0, -0.05, 0.22))   # 27 Dec: face was cut off the right edge; aim nearer the head, step back
+    cam_cut(cam, tgt, [(1, (q, 0.95, -22, 0.33), (q, 0.85, -16, 0.30), 5.0)])
 
 
 # ------------------------------------------------------------ film 3: the box

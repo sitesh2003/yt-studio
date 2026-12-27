@@ -960,7 +960,7 @@
     {
       "id": "lpg_expiry",
       "title": "The letter and number on your gas cylinder",
-      "status": "idea",
+      "status": "uploaded",
       "score": 0,
       "from": "owner",
       "format": "useful_story",
@@ -978,7 +978,8 @@
           "checked": false,
           "claim": "overdue cylinder not to be filled until re-tested (reported by research agent, re-read before scripting)"
         }
-      ]
+      ],
+      "made_as": "lpg_code"
     },
     {
       "id": "co_angithi",
@@ -1039,24 +1040,26 @@
     {
       "id": "upi_pin_receive",
       "title": "PIN is only for paying, never for receiving",
-      "status": "idea",
+      "status": "uploaded",
       "score": 0,
       "from": "claude 24 Dec reach list",
       "format": "useful_story",
       "note": "NPCI UPI Safety Shield. P2P collect requests ended 01 Oct 2025: rebuild around QR-refund / cashback-PIN scams. Crowded angle.",
       "sources": [],
-      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+      "checked_by": "web search 24 Dec; open each primary page before locking the script",
+      "made_as": "upi_pin"
     },
     {
       "id": "reused_oil",
       "title": "Reused oil: the 25% rule",
-      "status": "idea",
+      "status": "uploaded",
       "score": 0,
       "from": "claude 24 Dec reach list",
       "format": "useful_story",
       "note": "FSSAI TPC 25% (businesses, 01 Jul 2018), RUCO. Health harm needs a peer-reviewed source before scripting.",
       "sources": [],
-      "checked_by": "web search 24 Dec; open each primary page before locking the script"
+      "checked_by": "web search 24 Dec; open each primary page before locking the script",
+      "made_as": "oil_kadhai"
     },
     {
       "id": "ev_fire_2022",
