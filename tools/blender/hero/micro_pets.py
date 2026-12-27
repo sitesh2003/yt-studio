@@ -553,7 +553,7 @@ def pet_blink_eye(cam, tgt):
     keys += [(f1, OPEN + 10), (f1 + 8, 46), (f2, 50), (f2 + 6, SHUT), (f2 + 22, SHUT), (f2 + 32, OPEN)]
     lid_keys(c, keys)
     e = (wpos(c["eyes"][0]) + wpos(c["eyes"][1])) / 2
-    cam_cut(cam, tgt, [(1, (e, 0.17, 0, 0.0), (e, 0.13, 0, 0.0), 3.2)])
+    cam_cut(cam, tgt, [(1, (e, 0.34, 0, 0.0), (e, 0.27, 0, 0.0), 3.2)])   # 27 Dec: 0.17->0.13 was a blur of nose
 
 
 def pet_blink_owner(cam, tgt):
@@ -644,7 +644,7 @@ def pet_blink_joke(cam, tgt):
     red = _mat("Red", (0.9, 0.08, 0.06), 0.4, emit=0.8)
     d = text3d("DELETED", (0, -0.008, 0.19), 0.07, red, (math.pi / 2, 0, 0), sc)
     MS.pop_in(d, fh, 8)
-    p = Vector((0, 0.02, 0.17))
+    p = Vector((0, 0.02, 0.27))   # 27 Dec: aim higher so the screen sits below the headline
     cam_cut(cam, tgt, [(1, (p, 0.72, 10, 0.40), (p, 0.62, 4, 0.36), 5.0)])
 
 
