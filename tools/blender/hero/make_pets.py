@@ -192,7 +192,7 @@ def make(key):
     old = json.loads(spec_p.read_text(encoding="utf-8"))["shots"] if spec_p.exists() else []
     shots = []
     for i, (kind, _, lab) in enumerate(f["scenes"]):
-        s = {"kind": kind, "overlay": "label", "label": lab, "look": "cycles", "samples": 48, "seconds": 0,
+        s = {"kind": kind, "overlay": "label", "label": lab, "look": "eevee", "samples": 48, "seconds": 0,
              "source": f["source"]}
         if i < len(old) and old[i]["kind"] == kind:
             s.update({k: old[i][k] for k in ("seconds", "render_seconds", "event_seconds") if k in old[i]})

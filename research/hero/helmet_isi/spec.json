@@ -11,7 +11,7 @@
         "not always"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 5.7,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
@@ -23,7 +23,7 @@
         "BIS standard, by law"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 9.3,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
@@ -35,7 +35,7 @@
         "the licence number"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 12.336,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
@@ -47,7 +47,7 @@
         "BIS Care app"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 9.427,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
@@ -59,7 +59,7 @@
         "not the sticker"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 10.533,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     }

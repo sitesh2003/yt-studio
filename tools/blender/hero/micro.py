@@ -849,6 +849,22 @@ build()
 if LOOK == "v2":
     import look
     look.apply(SC, args.preview, SHOT)
+# 27 Dec 2026: look "eevee" - the fast cartoon path (owner: renders must take hours, not a day). Real-time engine with
+# ray-traced light and soft shadows, same AgX colour and story exposure as the Cycles look.
+if LOOK == "eevee":
+    SC.render.engine = "BLENDER_EEVEE_NEXT" if "BLENDER_EEVEE_NEXT" in ENG else "BLENDER_EEVEE"
+    SC.eevee.taa_render_samples = 12 if args.preview else int(os.environ.get("HERO_SAMPLES") or 48)
+    for _k, _v in (("use_raytracing", True), ("use_shadows", True), ("use_gtao", True), ("shadow_ray_count", 2),
+                   ("shadow_step_count", 8), ("use_volumetric_shadows", True)):
+        if hasattr(SC.eevee, _k):
+            setattr(SC.eevee, _k, _v)
+    if hasattr(SC.eevee, "ray_tracing_options"):
+        SC.eevee.ray_tracing_options.resolution_scale = "1"
+    SC.view_settings.view_transform = "AgX"
+    if "AgX - Medium High Contrast" in _looks:
+        SC.view_settings.look = "AgX - Medium High Contrast"
+    if KIND.startswith("st_"):
+        SC.view_settings.exposure = 0.25
 # 09 Dec 2026: look "cycles" - the hybrid rule's top-notch science shots (owner: "raise the blender to top notch").
 # Path-traced on the GPU: subsurface skin, true glass/water refraction. The topic module builds its own lights.
 if LOOK == "cycles":
@@ -864,15 +880,17 @@ if LOOK == "cycles":
             break
         except Exception:
             pass
-    SC.cycles.samples = 16 if args.preview else int(SHOT.get("samples", 64))
+    SC.cycles.samples = 16 if args.preview else int(os.environ.get("HERO_SAMPLES") or SHOT.get("samples", 64))
     SC.cycles.use_denoising = True
     # 25 Dec 2026: measured on the RTX 4050 - the denoiser ran on the CPU and took ~9 of every ~12 s a frame; on the
     # GPU it is the SAME OpenImageDenoise (frames differ by <0.1/255) and a frame takes ~3 s. Persistent data keeps
     # the scene on the GPU between frames instead of rebuilding it every frame.
     SC.cycles.denoising_use_gpu = True
     SC.render.use_persistent_data = True
-    SC.cycles.max_bounces = 12
-    SC.cycles.transmission_bounces = 12
+    # 27 Dec 2026 speed test (same frame, same GPU): 64 samples/12 bounces 17.5 s, 32/4 9.5 s and the pictures match;
+    # a story film now takes the 32/4 path (owner: hours, not a day).
+    SC.cycles.max_bounces = int(os.environ.get("HERO_BOUNCES") or (4 if KIND.startswith("st_") else 12))
+    SC.cycles.transmission_bounces = SC.cycles.max_bounces
     SC.view_settings.view_transform = "AgX"
     if "AgX - Medium High Contrast" in _looks:
         SC.view_settings.look = "AgX - Medium High Contrast"

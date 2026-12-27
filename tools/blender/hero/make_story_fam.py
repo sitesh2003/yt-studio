@@ -388,7 +388,7 @@ def main():
     old = json.loads(spec_p.read_text(encoding="utf-8"))["shots"] if spec_p.exists() else []
     shots = []
     for i, (kind, _, _, lab, extra) in enumerate(scenes):
-        s = {"kind": kind, "overlay": "label", "label": lab, "look": "cycles", "samples": 64, "seconds": 0, **extra}
+        s = {"kind": kind, "overlay": "label", "label": lab, "look": "cycles", "samples": 32, "seconds": 0, **extra}
         if i < len(old) and old[i]["kind"] == kind:
             s.update({k: old[i][k] for k in ("seconds", "render_seconds", "event_seconds") if k in old[i]})
         shots.append(s)

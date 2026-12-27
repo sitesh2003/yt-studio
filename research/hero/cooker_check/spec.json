@@ -11,7 +11,7 @@
         "stop"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 7.476,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
@@ -23,7 +23,7 @@
         "whistle, plug, gasket"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 10.605,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
@@ -35,7 +35,7 @@
         "rice: half"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 8.588,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
@@ -47,7 +47,7 @@
         "stiff = pressure"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 8.415,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
@@ -59,7 +59,7 @@
         "check the vent"
       ],
       "look": "cycles",
-      "samples": 64,
+      "samples": 32,
       "seconds": 10.355,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     }
