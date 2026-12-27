@@ -1114,13 +1114,39 @@ def pet_box_joke(cam, tgt):
     wag(c, N, 0.3, 40)
     fd, fsq = MS.cue("draw", "", default=0.75), MS.cue("square", "", default=0.9)
     chalk = _mat("Chalk", (1.0, 1.0, 1.0), 0.9, emit=1.0)
-    for k, (x, y, w, d) in enumerate(((0.10, -0.42, 0.42, 0.035), (0.10, -0.02, 0.42, 0.035), (-0.10, -0.22, 0.035, 0.42), (0.30, -0.22, 0.035, 0.42))):
-        s_ = MS.box("Chalk%d" % k, (w, d, 0.003), (x, y, 0.013), chalk, None, 0)
+    sq = bpy.data.objects.new("ChalkSq", None)                      # 27 Dec: the what-if ending - the square keeps shrinking
+    SC.collection.objects.link(sq)
+    sq.location = (0.10, -0.22, 0.013)
+    for k, (x, y, w, d) in enumerate(((0, -0.20, 0.42, 0.035), (0, 0.20, 0.42, 0.035), (-0.20, 0, 0.035, 0.42), (0.20, 0, 0.035, 0.42))):
+        s_ = MS.box("Chalk%d" % k, (w, d, 0.003), (x, y, 0), chalk, sq, 0)
         MS.pop_in(s_, fd + 3 * k, 5)
     hop(c, max(fsq, fd + 14), 14, (0.10, -0.22, -0.05))
     lid_keys(c, [(1, 15), (N, 15)])
+    s1, s2, fm = MS.cue("smaller", "", default=0.72), MS.cue("smaller", "", nth=2, default=0.8), MS.cue("matchbox", "", default=0.92)
+    keyv(sq, "scale", [(1, (1, 1, 1)), (s1, (1, 1, 1)), (s1 + 8, (0.62, 0.62, 1)), (s2, (0.62, 0.62, 1)), (s2 + 8, (0.36, 0.36, 1)),
+                       (fm - 4, (0.36, 0.36, 1)), (fm + 4, (0.22, 0.22, 1))])
+    r = c["root"]
+    base = tuple(r.scale)
+    keyv(r, "scale", [(1, base), (s1, base), (s1 + 8, tuple(q * 0.62 for q in base)), (s2, tuple(q * 0.62 for q in base)),
+                      (s2 + 8, tuple(q * 0.36 for q in base)), (fm - 4, tuple(q * 0.36 for q in base)), (fm + 4, tuple(q * 0.22 for q in base))])
+    z0 = -0.05                                                       # keep the shrinking cat standing on the floor
+    keyv(r, "location", [(s1, (0.10, -0.22, z0)), (s1 + 8, (0.10, -0.22, z0 * 0.62)), (s2 + 8, (0.10, -0.22, z0 * 0.36)),
+                         (fm - 4, (0.10, -0.24, z0 * 0.36)), (fm + 4, (0.10, -0.24, 0.004))])
+    mb = bpy.data.objects.new("Matchbox", None)
+    SC.collection.objects.link(mb)
+    mb.location = (0.10, -0.22, 0.0)
+    red = _mat("MbRed", (0.85, 0.12, 0.08), 0.5)
+    tray = _mat("MbTrayM", (0.90, 0.80, 0.60), 0.7)               # an open tray, so the tiny cat shows
+    MS.box("MbFloor", (0.13, 0.20, 0.004), (0, 0.02, 0.002), tray, mb, 0.001)
+    for k, (x, y, w, d) in enumerate(((0, -0.08, 0.13, 0.004), (-0.063, 0.02, 0.004, 0.20), (0.063, 0.02, 0.004, 0.20))):
+        MS.box("MbWall%d" % k, (w, d, 0.03), (x, y, 0.015), tray, mb, 0.001)
+    MS.box("MbSleeve", (0.136, 0.12, 0.04), (0, 0.13, 0.02), red, mb, 0.002)
+    text3d("MATCHES", (0, 0.069, 0.022), 0.016, _mat("MbInk", (1.0, 0.95, 0.70), 0.4, emit=0.6), (math.pi / 2, 0, 0), mb)
+    MS.pop_in(mb, fm, 8)
     p = Vector((-0.02, -0.10, 0.10))
-    cam_cut(cam, tgt, [(1, (p, 1.40, 4, 0.55), (p, 1.28, 0, 0.52), 6.0)])
+    q = Vector((0.10, -0.20, 0.04))
+    cam_cut(cam, tgt, [(1, (p, 1.40, 4, 0.55), (p, 1.28, 0, 0.52), 6.0),
+                       (s1 - 2, (q, 0.95, 6, 0.55), (q, 0.42, 2, 0.62), 6.0)])
 
 
 # ------------------------------------------------------------ film 4: the purr
@@ -1370,8 +1396,22 @@ def pet_purr_joke(cam, tgt):
     text3d("FULL-TIME", (0, -0.004, 0.012), 0.022, _mat("Ink", (0.08, 0.10, 0.20), 0.5), (math.pi / 2, 0, 0), card)
     text3d("STAFF", (0, -0.004, -0.018), 0.022, _mat("Red", (0.9, 0.08, 0.06), 0.4, emit=0.8), (math.pi / 2, 0, 0), card)
     MS.pop_in(card, fj, 10)
+    fv = MS.cue("vibrate", "", default=0.85)                          # 27 Dec: the what-if ending - vibrate mode
+    r = c["root"]
+    p0 = r.location.copy()
+    rnd = __import__("random").Random(11)
+    for f in range(fv, N + 3):
+        t = (f - fv) / max(1, N + 2 - fv)
+        drift = Vector((0.30 * t, -0.10 * t, 0))
+        r.location = p0 + drift + Vector((rnd.uniform(-0.012, 0.012), rnd.uniform(-0.012, 0.012), rnd.uniform(0, 0.010)))
+        r.keyframe_insert("location", frame=f)
+    keyv(hd, "location", [(fv, keys[-1][1] if keys else bc), (fv + 10, bc + Vector((0, 0, 0.60)))])
+    purr_rings(bc + Vector((0, 0, 0.06)), fv, N, 5, big=1.8)
+    bz = text3d("BZZZ!", bc + Vector((0.18, -0.20, 0.26)), 0.06, _mat("Bzz", (1.0, 0.85, 0.10), 0.3, emit=2.0), (math.pi / 2 - 0.3, 0, 0))
+    MS.pop_in(bz, fv + 4, 6)
     p = bc + fwd * 0.06 + Vector((0, 0, 0.08))
-    cam_cut(cam, tgt, [(1, (p, 0.80, 10, 0.35), (p, 0.72, 4, 0.32), 5.0)])
+    q = bc + Vector((0.12, -0.05, 0.10))
+    cam_cut(cam, tgt, [(1, (p, 0.80, 10, 0.35), (p, 0.72, 4, 0.32), 5.0), (fv - 2, (q, 1.05, 6, 0.30), (q, 1.15, 0, 0.30), 6.0)])
 
 
 def build(cam, tgt):

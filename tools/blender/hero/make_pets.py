@@ -130,7 +130,7 @@ FILMS = {
                              "jumbled shapes. A box lowers a new cat's stress, and cats even sit in squares that aren't really there.",
              ["FAKE SQUARE", "still counts"]),
             ("pet_box_joke", "So remember. The more money you spend on the cat bed, the more your cat loves the box it came in. "
-                             "Save the box, skip the bed, or just draw one square.", ["FREE SQUARE", "best cat bed"]),
+                             "Save the box, skip the bed, just draw a square. Then draw a smaller one, and a smaller one, until one day your cat lives in a matchbox!", ["FREE SQUARE", "best cat bed"]),
         ]},
     "purr": {
         "title": "How Does Your Cat Purr So Deep? Scientists Found Hidden Pads 😺",
@@ -163,7 +163,7 @@ FILMS = {
                              "But a cat's voice box has built-in pads that let it purr deep, even on its own.",
              ["BUILT-IN PADS", "the purr engine"]),
             ("pet_purr_joke", "And the more you stroke a cat, the more it purrs. The more it purrs, the more you stroke. "
-                              "Scientists call that a feedback loop. Your cat calls it your full-time job, seven days a week.",
+                              "Scientists call that a feedback loop. Your cat calls it your full-time job. Stroke it all day, and your cat goes on vibrate mode, like a phone!",
              ["FEEDBACK LOOP", "you work for the cat"]),
         ]},
 }
