@@ -1,23 +1,17 @@
 {
-  "summary": [
-    "Discard the 'question-first' hook format; high-stayed videos use declarative, counter-intuitive statements that challenge established assumptions immediately.",
-    "Prioritize length between 15-20 seconds; longer videos risk information fatigue, while shorter ones fail to establish the necessary cognitive tension.",
-    "Use 'The [noun] is not [adjective]' syntax as the opening sentence to trigger an immediate curiosity gap in the first 3 seconds.",
-    "Eliminate preamble and context-setting; start in the middle of the 'mystery' where the physical action is already occurring.",
-    "Ensure the title functions as a specific debunking claim rather than a vague topic, creating a promise of a correction the viewer feels compelled to verify."
-  ],
+  "summary": "Focus purely on counterintuitive, everyday science topics like animal mechanics, biology, and physics phenomena. Craft titles that directly challenge common assumptions, using conversational, direct statements rather than clickbait questions. Open the first sentence with an immediate myth-buster or tactile physical scale to lock in the viewer before the swipe threshold. Keep total duration under 35 seconds to prevent drop-off in average view percentage. Eliminate vague setups, multi-topic compilation videos, and longwinded introductory clauses.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Old window glass isn't slowly flowing. It was made uneven.",
-    "You don't suck a drink up a straw. The air pushes it.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
     "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Starting with a 'How' or 'Could' question, which allows the viewer's brain to categorize the video as a lecture and swipe away.",
-    "Using long, multi-clause sentences in the hook that delay the core counter-intuitive reveal.",
-    "Addressing the audience with 'You' as a hypothetical scenario (e.g., 'You are a baby T. rex'), as this has lower retention than objective fact-based debunking.",
-    "Vague titles that don't signal a 'myth-busting' payoff."
+    "Multi-topic roundups or compilation videos with long durations",
+    "Vague introductory questions or generic setup phrases like 'Have you ever wondered...'",
+    "Publishing without a clear, definitive counter-claim in the first 3 seconds",
+    "Overly broad cosmic topics that lack a direct, tangible physical anchor"
   ],
-  "next_experiment": "A/B test the exact same video content using two different hooks: one that starts with a 'Question' (e.g., 'Why is your skin wrinkly?') vs. a 'Direct Correction' (e.g., 'Your skin doesn't wrinkle from water; it’s a nervous system response.')"
+  "next_experiment": "Test two distinct hooks for a new video on why ice floats: Version A uses a direct myth-buster statement ('Ice doesn't float because it's light') versus Version B using a spatial scale hook ('A frozen pond is secretly keeping fish alive')."
 }

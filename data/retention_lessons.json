@@ -1,22 +1,18 @@
 {
   "lessons": [
-    "Prioritize immediate, high-stakes curiosity over slow setups; videos with the highest retention (e.g., Greenland Shark) skip build-up and jump straight to a surprising, counter-intuitive premise.",
-    "Avoid redundant information or repeating lines; retention drops are consistently higher (e.g., 'You Don't Suck Drinks Up A Straw') when a line is repeated or the explanation is redundant.",
-    "Eliminate 'pause and guess' segments; while intended to engage, these segments (e.g., 'How 400 Degree Foil Stays Safe', 'Why Maple Syrup Takes 40 Gallons') lead to measurable audience drop-off rather than retention spikes.",
-    "Structure facts as binary conflicts; the best-performing videos contrast two common beliefs (e.g., Tuna vs. Cod, Dry vs. Wet road, Steel vs. Wood spoon) rather than explaining a single concept in isolation.",
-    "Ensure the hook directly mirrors the conflict; hooks that explicitly state the 'myth vs. reality' dynamic have significantly higher 'vs_similar_start' metrics compared to vague or atmospheric hooks."
+    "Hooks framed as surprising physiological corrections or misconceptions outperform generic descriptions by keeping 10% retention well above 1.10.",
+    "Instructional pauses or explicit prompts to guess severely degrade retention in the middle stages, as seen in drops on 'Pause and guess' lines.",
+    "Repetitive phrasing or restating simple premises within the first 30% causes immediate drop-offs exceeding 30% audience loss.",
+    "Videos with high end retention maintain exceptionally strong relative performance (above 0.80) against similar YouTube content from start to finish."
   ],
   "worst_moment_types": [
-    "Redundant phrasing (repeating the same fact within a few seconds)",
-    "Instructional pauses ('Pause and guess', 'Three, two, one')",
-    "Slow narrative build-ups that delay the core scientific mystery",
-    "Conceptual digressions that move away from the primary premise"
+    "Explicit countdown prompts",
+    "Slow explanations of basic concepts",
+    "Repeated facts or phrasing within early timestamps"
   ],
   "best_hook_types": [
-    "Direct counter-intuitive statements (e.g., 'Your blood is never blue')",
-    "Comparative framing ('A bluefin tuna and a cod are both fish, but...')",
-    "High-stakes/Extreme claims ('This shark is older than the United States')",
-    "Immediate debunking of a common physical myth ('You don't suck a drink up a straw')"
+    "Surprising counter-intuitive claims about everyday phenomena",
+    "Direct challenges to common beliefs about the human body or nature"
   ],
   "studied": "2026-12-28",
   "videos": 53
