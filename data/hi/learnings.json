@@ -1,16 +1,15 @@
 {
-  "summary": "High-view and high-stayed videos rely heavily on short, punchy titles that pose a direct, counter-intuitive question or physical paradox using recognizable comparisons like cars or body parts. The first sentence immediately challenges a common everyday assumption without preamble or filler words. Successful hooks focus on concrete objects and everyday phenomena like rain, cars, dinosaur bites, or water behavior. Avoid long explanatory introductions, dense biological facts without a physical frame of reference, and abstract conceptual hooks. Keep the first sentence under 12 words to maintain high retention in the critical initial seconds.",
+  "summary": "High-view and high-stayed videos exclusively focus on counter-intuitive everyday facts or popular dinosaur misconceptions rather than abstract biology. Titles must explicitly pose a provocative question or state a shocking physical contrast using familiar objects like cars or animals. The first sentence should immediately challenge a common belief or drop a bizarre counter-intuitive metric without introductory fluff. Keep the opening direct, bold, and strictly under 15 words to prevent early swipes. Use concrete physical comparisons (such as weighing cars or measuring falling time) to build immediate visual curiosity in the viewer's mind.",
   "winning_hooks": [
+    "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।",
     "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए。",
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।"
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।"
   ],
   "avoid": [
-    "Starting with generic background information, historical context, or scientific definitions instead of a direct statement.",
-    "Using abstract scientific concepts without tying them to an everyday physical object like a car, animal, or household item.",
-    "Writing long, winding first sentences that delay the core premise beyond the swipe threshold.",
-    "Creating titles that merely state a topic instead of challenging a misconception or asking an intriguing question."
+    "Long conceptual introductions about internal human biology or cellular processes that fail to hook within the first 3 seconds",
+    "Generic scientific framing like 'इस वक़्त आपके अंदर...' or 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं'",
+    "Vague or purely descriptive titles that lack a direct question, bold contradiction, or relatable scale comparison"
   ],
-  "next_experiment": "Test an A/B split where Video A uses a direct counter-intuitive claim about an everyday object as the hook (e.g., 'Your phone charger is lying to you about speed'), and Video B uses a question format about the same topic, tracking which format achieves a higher stayed_pct above 65%."
+  "next_experiment": "A/B test two distinct hooks for a physics Short: Hook A uses a direct question ('क्या भारी वस्तुएं तेज़ी से गिरती हैं?') versus Hook B using an immediate counter-intuitive statement ('लोहे का गोला और पंख एक साथ ज़मीन पर गिरते हैं।')"
 }

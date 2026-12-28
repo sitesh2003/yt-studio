@@ -1,19 +1,19 @@
 {
   "lessons": [
-    "Hook viewers using direct, counterintuitive physical contrasts and bold numerical claims rather than slow setups, as videos with strong start retention (e.g., the copper tube magnet video at 0.49 vs similar) successfully retain over 1.15x viewers at 10%.",
-    "Avoid redundant explanations or restating the premise in the middle section, which correlates with sharp audience drop-offs around the 10% to 30% timestamps across underperforming scripts.",
-    "Keep explanations concise and fast-paced; content that lingers on historical context or multi-sentence definitions without an immediate narrative payoff triggers immediate audience loss.",
-    "Do not rely on countdowns or slow introductory pacing, as zero videos in this dataset utilized countdowns and the highest-performing hooks immediately dropped viewers into high-stakes scientific measurements."
+    "Start with provocative physical contrasts or direct scale comparisons (e.g., copper tubes slowing magnets or microscopic hair counts) to drive 10% retention above 1.1x.",
+    "Avoid overly dense academic naming or historical study references early in the video, as heavy exposition points cause sudden double-digit drops near the 10-15% mark.",
+    "Keep explanations concise; repetitive restatements or redundant phrasing in the middle sections correlate heavily with viewer drop-off around 30-50% progress.",
+    "Use direct action verbs and present tense phenomena in the script rather than passive conditional loops to maintain engagement through the second half."
   ],
   "worst_moment_types": [
-    "Redundant summary lines that repeat the exact premise stated in the hook without introducing new data",
-    "Slow-paced historical context and academic background details placed early in the script",
-    "Extended technical descriptions of computer models or scientific measurements without immediate visual stakes"
+    "Dense historical context and experiment methodology names",
+    "Redundant phrasing and repetitive restatements of the core premise",
+    "Slow structural transitions into secondary data points"
   ],
   "best_hook_types": [
-    "Counterintuitive physical phenomena framed with direct questions about everyday objects (cars, magnets, dogs)",
-    "Astonishing numerical comparisons involving weight, speed, or force (e.g., multi-tonne forces or microsecond timings)",
-    "Direct biological or mechanical paradoxes that challenge common assumptions (e.g., gecko feet, woodpecker skulls)"
+    "Counterintuitive physical phenomena with immediate visual scale",
+    "Astonishing numeric contrasts involving everyday objects",
+    "Direct physical paradoxes challenging common assumptions"
   ],
   "studied": "2026-12-28",
   "videos": 22
