@@ -7567,7 +7567,7 @@
     "note": "27 Dec 2026: gone from the channel uploads list; re-uploaded"
   },
   {
-    "job": "hero_oil_kadhai",
+    "job": "hero_oil_kadhai_replaced",
     "topic": "Still Frying In The Same Oil? Your Kadhai Has A 25% Limit 😨",
     "title": "Still Frying In The Same Oil? Your Kadhai Has A 25% Limit 😨",
     "description": "Once polar compounds pass twenty-five percent, that oil must not be used for food.\n\n• Every reheat breaks oil down into polar compounds.\n• FSSAI: above 25% polar compounds the oil must not be used, and it must not be topped up with fresh oil.\n• At home: after one fry, strain it and use it in sabzi or dal within a day or two.\n• Blue-grey smoke, thick foam, dark or murky oil: change it.\n• Never pour it down the drain; collected used oil becomes biodiesel.\n\nSources: FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.\n\n#shorts #kitchen #cookingoil #science\n\nSources: FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
@@ -7581,7 +7581,7 @@
       "science"
     ],
     "hook": "Maa! Isn't that the same oil that's been sitting in the kadhai for three days? So? Old oil makes crispier pakodas.",
-    "status": "scheduled",
+    "status": "replaced",
     "narration": "Maa! Isn't that the same oil that's been sitting in the kadhai for three days? So? Old oil makes crispier pakodas. Every time you heat it, the oil molecules break apart. They turn into polar compounds. And every time you fry in it again, toxic aldehydes in the food go up too. That's why FSSAI has a rule. Once polar compounds pass twenty-five percent, that oil must not be used for food. So I'll just top it up with fresh oil? That's not allowed either, Maa. How do you tell at home? Blue-grey smoke, thick foam, or oil gone dark and murky. See that, change the oil. So I throw the leftover oil away? No, Maa. After one fry, strain it, and finish it in sabzi or dal within a day or two. Just don't keep frying in it. And never pour it down the drain. Collected old oil gets turned into biodiesel. So my pakoda oil is going to run a truck? Yes, Maa! Fine. But this last pakoda? The truck isn't getting it! Send this to the home where the kadhai oil never runs out.",
     "voice_engine": "chatterbox",
     "countdown": false,
@@ -7589,7 +7589,9 @@
     "question": "So my pakoda oil is going to run a truck? Yes, Maa! Fine. But this last pakoda? The truck isn't getting it! Send this to the home where the kadhai oil never runs out.",
     "video_id": "zuuWcq0TNZ4",
     "publish_at": "2026-12-30T00:00:00+00:00",
-    "thumbnail_set": true
+    "thumbnail_set": true,
+    "replaced_reason": "voice too fast; re-voiced at ~170/155 wpm, owner 28 Dec 2026",
+    "old_publish_at": "2026-12-30T00:00:00Z"
   },
   {
     "job": "hero_sb_rear_replaced",
@@ -7619,7 +7621,7 @@
     "old_publish_at": "2026-12-29T00:00:00Z"
   },
   {
-    "job": "hero_lpg_code",
+    "job": "hero_lpg_code_replaced",
     "topic": "What Does B-27 On Your Gas Cylinder Mean? It's Not Expiry 😨",
     "title": "What Does B-27 On Your Gas Cylinder Mean? It's Not Expiry 😨",
     "description": "The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing.\n\n• Read the ring code\n• Date passed: tell the distributor\n• Smell gas: regulator off, windows open\n• Call 1906 from outside\n\nSources: IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.\n\n#shorts #science #lpg #gascylinder\n\nSources: IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
@@ -7632,7 +7634,7 @@
       "science"
     ],
     "hook": "Maa! Our gas cylinder has an expiry date written on it! Gas goes off too? Then I'd better cook everything today, quickly!",
-    "status": "scheduled",
+    "status": "replaced",
     "narration": "Maa! Our gas cylinder has an expiry date written on it! Gas goes off too? Then I'd better cook everything today, quickly! Wait, Maa. Look at the ring on top. B-27. The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing. B means the second quarter, April to June. And twenty-seven means twenty twenty-seven. So the cylinder has an exam too? Yes, Maa! A new cylinder gets its first test after ten years, then every five years. They put it under pressure to check the steel is still strong. And if the date has already passed? Then show it at delivery, and tell the distributor. Check the cylinder is sound before you take it. And if you ever smell gas, turn the regulator off. No switches, no phone. Open the doors and windows. Then go outside and call one nine zero six. The cylinder gets checked every five years... and your father hasn't seen a doctor in ten! Ha ha! Maa! Wait, I'm booking his test right now! Send this to someone who has never read the ring on their cylinder.",
     "voice_engine": "chatterbox",
     "countdown": false,
@@ -7640,10 +7642,12 @@
     "question": "The cylinder gets checked every five years... and your father hasn't seen a doctor in ten! Ha ha! Maa! Wait, I'm booking his test right now! Send this to someone who has never read the ring on their cylinder.",
     "video_id": "Z37tF_g6GAQ",
     "publish_at": "2026-12-31T00:00:00+00:00",
-    "thumbnail_set": true
+    "thumbnail_set": true,
+    "replaced_reason": "voice too fast; re-voiced at ~170/155 wpm, owner 28 Dec 2026",
+    "old_publish_at": "2026-12-31T00:00:00Z"
   },
   {
-    "job": "hero_upi_pin",
+    "job": "hero_upi_pin_replaced",
     "topic": "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨",
     "title": "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨",
     "description": "Your UPI PIN is only for paying money, never for receiving it.\n\n• No PIN to receive\n• PIN = money leaves\n• Reward QR or request: stop\n• Fooled? Call 1930\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n\n#shorts #science #upi #fraud\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
@@ -7656,7 +7660,7 @@
       "shorts"
     ],
     "hook": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it! Stop, Maa! Don't!",
-    "status": "scheduled",
+    "status": "replaced",
     "narration": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it! Stop, Maa! Don't! Your UPI PIN is only for paying money, never for receiving it. When money comes in, you don't have to do anything. Enter the PIN, and the money goes out of your account. But it says right here, to get money! That's the trick. A payment request or a QR code, dressed up as a prize. And NPCI itself says, the PIN is only for payments. And if someone has already entered the PIN? Then call one nine three zero at once, or report it on cybercrime dot gov dot in. So when I send you pocket money, you don't need my PIN? No, Maa. Great! Then no PIN for you... and no pocket money either! Maa! Send this to someone who just got a 'you have won' message.",
     "voice_engine": "chatterbox",
     "countdown": false,
@@ -7664,10 +7668,12 @@
     "question": "So when I send you pocket money, you don't need my PIN? No, Maa. Great! Then no PIN for you... and no pocket money either! Maa! Send this to someone who just got a 'you have won' message.",
     "video_id": "C3nXc2GaLs4",
     "publish_at": "2027-01-01T00:00:00+00:00",
-    "thumbnail_set": true
+    "thumbnail_set": true,
+    "replaced_reason": "voice too fast; re-voiced at ~170/155 wpm, owner 28 Dec 2026",
+    "old_publish_at": "2027-01-01T00:00:00Z"
   },
   {
-    "job": "hero_fridge_hot",
+    "job": "hero_fridge_hot_replaced",
     "topic": "Hot Food In The Fridge? The Rule Your Family Got Wrong 😨",
     "title": "Hot Food In The Fridge? The Rule Your Family Got Wrong 😨",
     "description": "Hot food won't hurt your fridge. Get leftovers in within two hours.\n\n• In the fridge within 2 hours\n• Hot day: 1 hour\n• Big pot: split into shallow boxes\n• 4 to 60 C: danger zone\n\nSources: US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.\n\n#shorts #science #fridge #foodsafety\n\nSources: US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
@@ -7680,7 +7686,7 @@
       "science"
     ],
     "hook": "Leave this dal out all night. Put hot food in the fridge, and the fridge gets ruined. Maa, that's the biggest myth of all!",
-    "status": "scheduled",
+    "status": "replaced",
     "narration": "Leave this dal out all night. Put hot food in the fridge, and the fridge gets ruined. Maa, that's the biggest myth of all! Between four and sixty degrees, bacteria multiply really fast. Warm dal left out all night is an all-night party for them. Hot food won't hurt your fridge. Get leftovers in within two hours. And if it's hotter than thirty-two degrees, within one hour. Two hours? That's one whole episode of my serial! A big pot cools slowly in the middle. Split the dal into small, shallow boxes, and it cools fast. Okay, okay, I get it. So the fridge was never the problem? No, Maa. Then the real problem is your father, opening it ten times a night to check! Ha ha! Send this to the home where the dal sleeps outside all night.",
     "voice_engine": "chatterbox",
     "countdown": false,
@@ -7688,7 +7694,9 @@
     "question": "So the fridge was never the problem? No, Maa. Then the real problem is your father, opening it ten times a night to check! Ha ha! Send this to the home where the dal sleeps outside all night.",
     "video_id": "8b9XNdBjgSE",
     "publish_at": "2027-01-02T00:00:00+00:00",
-    "thumbnail_set": true
+    "thumbnail_set": true,
+    "replaced_reason": "voice too fast; re-voiced at ~170/155 wpm (fridge_hot: also a 10-frame black glitch fixed), owner 28 Dec 2026",
+    "old_publish_at": "2027-01-02T00:00:00Z"
   },
   {
     "job": "hero_sb_rear",
@@ -7713,6 +7721,126 @@
     "question": "So if you ride in the back without a belt, you're not a passenger. You're a sixty-kilo sack of rice holding a phone. Send this to the friend who always sits in the back.",
     "video_id": "Tk34QbeVE_E",
     "publish_at": "2026-12-29T00:00:00+00:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_oil_kadhai",
+    "topic": "Still Frying In The Same Oil? Your Kadhai Has A 25% Limit 😨",
+    "title": "Still Frying In The Same Oil? Your Kadhai Has A 25% Limit 😨",
+    "description": "Once polar compounds pass twenty-five percent, that oil must not be used for food.\n\n• Every reheat breaks oil down into polar compounds.\n• FSSAI: above 25% polar compounds the oil must not be used, and it must not be topped up with fresh oil.\n• At home: after one fry, strain it and use it in sabzi or dal within a day or two.\n• Blue-grey smoke, thick foam, dark or murky oil: change it.\n• Never pour it down the drain; collected used oil becomes biodiesel.\n\nSources: FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.\n\n#shorts #kitchen #cookingoil #science\n\nSources: FSSAI: limit of 25% Total Polar Compounds in used vegetable oil (FSS Licensing and Registration First Amendment Regulations 2017) and guidance note on handling and disposal of used cooking oil (Nov 2018), fssai.gov.in; review on aldehydes in repeatedly used frying oil, Frontiers in Nutrition 2021, doi:10.3389/fnut.2021.711640. Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
+    "tags": [
+      "cooking oil",
+      "reused oil",
+      "frying oil",
+      "FSSAI",
+      "kitchen",
+      "shorts",
+      "science"
+    ],
+    "hook": "Maa! Isn't that the same oil that's been sitting in the kadhai for three days? So? Old oil makes crispier pakodas.",
+    "status": "scheduled",
+    "narration": "Maa! Isn't that the same oil that's been sitting in the kadhai for three days? So? Old oil makes crispier pakodas. Every time you heat it, the oil molecules break apart. They turn into polar compounds. And every time you fry in it again, toxic aldehydes in the food go up too. That's why FSSAI has a rule. Once polar compounds pass twenty-five percent, that oil must not be used for food. So I'll just top it up with fresh oil? That's not allowed either, Maa. How do you tell at home? Blue-grey smoke, thick foam, or oil gone dark and murky. See that, change the oil. So I throw the leftover oil away? No, Maa. After one fry, strain it, and finish it in sabzi or dal within a day or two. Just don't keep frying in it. And never pour it down the drain. Collected old oil gets turned into biodiesel. So my pakoda oil is going to run a truck? Yes, Maa! Fine. But this last pakoda? The truck isn't getting it! Send this to the home where the kadhai oil never runs out.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "So my pakoda oil is going to run a truck? Yes, Maa! Fine. But this last pakoda? The truck isn't getting it! Send this to the home where the kadhai oil never runs out.",
+    "video_id": "Cd1UDWgp0Iw",
+    "publish_at": "2026-12-30T00:00:00+00:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_lpg_code",
+    "topic": "What Does B-27 On Your Gas Cylinder Mean? It's Not Expiry 😨",
+    "title": "What Does B-27 On Your Gas Cylinder Mean? It's Not Expiry 😨",
+    "description": "The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing.\n\n• Read the ring code\n• Date passed: tell the distributor\n• Smell gas: regulator off, windows open\n• Call 1906 from outside\n\nSources: IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.\n\n#shorts #science #lpg #gascylinder\n\nSources: IOCL Citizen Charter on LPG (test date marked on every cylinder; leak steps; 1906), iocl.com 2026; Ministry of Petroleum and Natural Gas via PIB (re-test 10 years after manufacture, then every 5 years, Gas Cylinders Rules 2016); quarter letters as given in oil company consumer guidance. Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
+    "tags": [
+      "LPG",
+      "gas cylinder",
+      "cylinder expiry",
+      "kitchen safety",
+      "shorts",
+      "science"
+    ],
+    "hook": "Maa! Our gas cylinder has an expiry date written on it! Gas goes off too? Then I'd better cook everything today, quickly!",
+    "status": "scheduled",
+    "narration": "Maa! Our gas cylinder has an expiry date written on it! Gas goes off too? Then I'd better cook everything today, quickly! Wait, Maa. Look at the ring on top. B-27. The code on the ring is not the gas's expiry date, it's when the cylinder is due for testing. B means the second quarter, April to June. And twenty-seven means twenty twenty-seven. So the cylinder has an exam too? Yes, Maa! A new cylinder gets its first test after ten years, then every five years. They put it under pressure to check the steel is still strong. And if the date has already passed? Then show it at delivery, and tell the distributor. Check the cylinder is sound before you take it. And if you ever smell gas, turn the regulator off. No switches, no phone. Open the doors and windows. Then go outside and call one nine zero six. The cylinder gets checked every five years... and your father hasn't seen a doctor in ten! Ha ha! Maa! Wait, I'm booking his test right now! Send this to someone who has never read the ring on their cylinder.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "The cylinder gets checked every five years... and your father hasn't seen a doctor in ten! Ha ha! Maa! Wait, I'm booking his test right now! Send this to someone who has never read the ring on their cylinder.",
+    "video_id": "HIkbpm8cQa0",
+    "publish_at": "2026-12-31T00:00:00+00:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_upi_pin",
+    "topic": "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨",
+    "title": "Enter PIN To RECEIVE Money? Stop! Your PIN Only Sends It 😨",
+    "description": "Your UPI PIN is only for paying money, never for receiving it.\n\n• No PIN to receive\n• PIN = money leaves\n• Reward QR or request: stop\n• Fooled? Call 1930\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n\n#shorts #science #upi #fraud\n\nSources: NPCI fraud awareness ('UPI pin is to be entered only for payments and not for receipts') and BHIM-UPI guidelines, npci.org.in; NPCI UPI consolidated circular clause 2.16 (P2P collect not permitted), 2026; I4C, Ministry of Home Affairs: helpline 1930 and cybercrime.gov.in. Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
+    "tags": [
+      "UPI",
+      "UPI PIN",
+      "UPI fraud",
+      "scam",
+      "1930",
+      "shorts"
+    ],
+    "hook": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it! Stop, Maa! Don't!",
+    "status": "scheduled",
+    "narration": "Beta! Someone is sending me five thousand rupees! I just have to enter my PIN to receive it! Stop, Maa! Don't! Your UPI PIN is only for paying money, never for receiving it. When money comes in, you don't have to do anything. Enter the PIN, and the money goes out of your account. But it says right here, to get money! That's the trick. A payment request or a QR code, dressed up as a prize. And NPCI itself says, the PIN is only for payments. And if someone has already entered the PIN? Then call one nine three zero at once, or report it on cybercrime dot gov dot in. So when I send you pocket money, you don't need my PIN? No, Maa. Great! Then no PIN for you... and no pocket money either! Maa! Send this to someone who just got a 'you have won' message.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "So when I send you pocket money, you don't need my PIN? No, Maa. Great! Then no PIN for you... and no pocket money either! Maa! Send this to someone who just got a 'you have won' message.",
+    "video_id": "GpWiLBYM7zs",
+    "publish_at": "2027-01-01T00:00:00+00:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_fridge_hot",
+    "topic": "Hot Food In The Fridge? The Rule Your Family Got Wrong 😨",
+    "title": "Hot Food In The Fridge? The Rule Your Family Got Wrong 😨",
+    "description": "Hot food won't hurt your fridge. Get leftovers in within two hours.\n\n• In the fridge within 2 hours\n• Hot day: 1 hour\n• Big pot: split into shallow boxes\n• 4 to 60 C: danger zone\n\nSources: US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.\n\n#shorts #science #fridge #foodsafety\n\nSources: US FDA, Tips to Chill Food ('Hot food won't harm your refrigerator'; shallow containers; 4-60 C) and Are You Storing Food Safely? (2023: within 2 hours, 1 hour above 32 C), fda.gov; FSSAI catering guidance 2018 (shallow containers) and meat and poultry note 2021 (5-60 C). Read 26 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
+    "tags": [
+      "fridge",
+      "hot food",
+      "leftovers",
+      "food safety",
+      "shorts",
+      "science"
+    ],
+    "hook": "Leave this dal out all night. Put hot food in the fridge, and the fridge gets ruined. Maa, that's the biggest myth of all!",
+    "status": "scheduled",
+    "narration": "Leave this dal out all night. Put hot food in the fridge, and the fridge gets ruined. Maa, that's the biggest myth of all! Between four and sixty degrees, bacteria multiply really fast. Warm dal left out all night is an all-night party for them. Hot food won't hurt your fridge. Get leftovers in within two hours. And if it's hotter than thirty-two degrees, within one hour. Two hours? That's one whole episode of my serial! A big pot cools slowly in the middle. Split the dal into small, shallow boxes, and it cools fast. Okay, okay, I get it. So the fridge was never the problem? No, Maa. Then the real problem is your father, opening it ten times a night to check! Ha ha! Send this to the home where the dal sleeps outside all night.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "So the fridge was never the problem? No, Maa. Then the real problem is your father, opening it ten times a night to check! Ha ha! Send this to the home where the dal sleeps outside all night.",
+    "video_id": "X-iaDsdVrp4",
+    "publish_at": "2027-01-02T00:00:00+00:00",
+    "thumbnail_set": true
+  },
+  {
+    "job": "hero_cooker_check",
+    "topic": "Filling Your Pressure Cooker To The Top? Stop! Do This 2-Second Check 😨",
+    "title": "Filling Your Pressure Cooker To The Top? Stop! Do This 2-Second Check 😨",
+    "description": "Never fill a cooker more than two-thirds, and look through its vent before you close it.\n\n• Never above two-thirds\n• Rice, food that swells: half\n• Look through the vent before closing\n• Never force the lid open\n\nSources: Hawkins cooker safeguards and basic product information (hawkinscookers.com); Prestige pressure cooker instruction manual (fill levels, gasket release, safety plug, replace after a year of daily use); BIS Domestic Pressure Cooker Quality Control Order 2020 (ISI mark to IS 2347, from 01 Feb 2021). Read 27 Dec 2026.\n\n#shorts #science #pressurecooker #kitchensafety\n\nSources: Hawkins cooker safeguards and basic product information (hawkinscookers.com); Prestige pressure cooker instruction manual (fill levels, gasket release, safety plug, replace after a year of daily use); BIS Domestic Pressure Cooker Quality Control Order 2020 (ISI mark to IS 2347, from 01 Feb 2021). Read 27 Dec 2026.\n3D: every model built from scratch in Blender (procedural; no stock models or footage).\n\nHow this was made: the script is researched and fact-checked against published research (sources above), then animated in 3D in Blender.",
+    "tags": [
+      "pressure cooker",
+      "cooker safety",
+      "kitchen safety",
+      "shorts",
+      "science"
+    ],
+    "hook": "Dal and rice together, cooker filled to the top. Everything cooks in one go! Maa, stop! A cooker this full can block the very path its whistle needs.",
+    "status": "scheduled",
+    "narration": "Dal and rice together, cooker filled to the top. Everything cooks in one go! Maa, stop! A cooker this full can block the very path its whistle needs. Your cooker has three guards. The whistle, which lets steam out. A metal safety plug, which melts if it gets too hot. And the rubber gasket, which pushes out to let steam escape if the vent gets blocked. Never fill a cooker more than two-thirds, and look through its vent before you close it. Rice and food that swells, no more than half. Half? Then I'll have to cook twice! And never force the lid open. If the handles are stiff, there's still pressure inside. Gasket and safety plug, change them after a year of daily use. So the whistle isn't complaining, it's working? Yes, Maa. Good, at least someone in this house whistles AND works! Ha ha! Send this to the one who fills the cooker to the top.",
+    "voice_engine": "chatterbox",
+    "countdown": false,
+    "hero_3d": true,
+    "question": "So the whistle isn't complaining, it's working? Yes, Maa. Good, at least someone in this house whistles AND works! Ha ha! Send this to the one who fills the cooker to the top.",
+    "video_id": "T-YFzFPtynE",
+    "publish_at": "2027-01-03T00:00:00+00:00",
     "thumbnail_set": true
   }
 ]

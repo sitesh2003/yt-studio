@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 5.8,
+      "seconds": 9.536,
       "source": "Humphrey et al. 2020, Scientific Reports"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 5.18,
+      "seconds": 6.079,
       "source": "Humphrey et al. 2020, Scientific Reports"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 8.173,
+      "seconds": 10.838,
       "source": "Humphrey et al. 2020, Scientific Reports"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 5.541,
+      "seconds": 8.196,
       "source": "Humphrey et al. 2020, Scientific Reports"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 5.708,
+      "seconds": 7.065,
       "source": "Humphrey et al. 2020, Scientific Reports"
     },
     {
@@ -72,7 +72,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 7.489,
+      "seconds": 11.353,
       "source": "Humphrey et al. 2020, Scientific Reports"
     },
     {
@@ -84,8 +84,9 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 8.789,
+      "seconds": 12.804,
       "source": "Humphrey et al. 2020, Scientific Reports"
     }
-  ]
+  ],
+  "repaced": true
 }

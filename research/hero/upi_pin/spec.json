@@ -7,12 +7,12 @@
       "kind": "st_upi_hook",
       "overlay": "label",
       "label": [
-        "\u20b95,000 FREE?",
+        "Rs 5,000 FREE?",
         "just enter PIN"
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 6.021,
+      "seconds": 7.405,
       "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 9.279,
+      "seconds": 11.323,
       "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 9.754,
+      "seconds": 11.933,
       "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 7.194,
+      "seconds": 8.936,
       "source": "I4C, Ministry of Home Affairs (cybercrime.gov.in)"
     },
     {
@@ -60,8 +60,9 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 11.379,
+      "seconds": 13.672,
       "source": "NPCI fraud awareness and UPI circular (npci.org.in)"
     }
-  ]
+  ],
+  "repaced": true
 }

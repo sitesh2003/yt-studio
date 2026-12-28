@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 8.132,
+      "seconds": 10.674,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 10.423,
+      "seconds": 13.627,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 9.481,
+      "seconds": 12.345,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 8.642,
+      "seconds": 11.155,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 11.552,
+      "seconds": 14.855,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     }
   ],
@@ -114,5 +114,6 @@
     "SPLIT IT": "बाँट दो",
     "shallow boxes cool fast": "चपटे डिब्बे जल्दी ठंडे",
     "hot food is fine": "गरम खाना ठीक"
-  }
+  },
+  "repaced": true
 }

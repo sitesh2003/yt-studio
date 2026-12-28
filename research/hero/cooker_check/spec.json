@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 7.476,
+      "seconds": 9.409,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 10.605,
+      "seconds": 13.227,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 8.588,
+      "seconds": 10.996,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 8.415,
+      "seconds": 10.623,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     },
     {
@@ -60,8 +60,9 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 10.355,
+      "seconds": 12.603,
       "source": "Hawkins safeguards; Prestige manual; BIS QCO 2020"
     }
-  ]
+  ],
+  "repaced": true
 }

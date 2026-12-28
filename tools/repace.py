@@ -52,7 +52,26 @@ if not keep.exists():
 before = len(json.loads((keep / "words.json").read_text(encoding="utf-8")))
 script = json.loads((d / "script.json").read_text(encoding="utf-8"))
 script["rate_add"] = 0
-for take in range(4):
+if os.environ.get("REPACE_VOICE") == "chatterbox":
+    # 28 Dec 2026 benchmark: the owner's fixed narrator (17 Nov: Chatterbox E2, its own voice, no clone) moves its
+    # pitch more than Edge Andrew (14.6 vs 11.8 semitones), closest to Zack D. Films / Kurzgesagt. Narrator films only.
+    for f in ("voice_orig.mp3", "words_orig.json", "scenes_orig.json"):
+        (d / f).unlink(missing_ok=True)          # hero_slow must start from THIS take, not an older one
+    vpy = str(ROOT / ".venv-voice" / "Scripts" / "python.exe")
+    r = subprocess.run([vpy, "tools/hero_voice.py", name], cwd=ROOT, env=dict(env, STUDIO_CHANNEL="main"),
+                       capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if r.returncode:
+        sys.exit(f"FAILED chatterbox\n{((r.stdout or '') + (r.stderr or ''))[-1500:]}")
+    now = wpm()
+    print(f"chatterbox take: {now:.0f} words a minute")
+    if abs(now - target) > 6:
+        run("tools/hero_slow.py", name, f"{target / now:.4f}")
+        now = wpm()
+        print(f"set to {now:.0f} words a minute")
+    takes = []
+else:
+    takes = range(4)
+for take in takes:
     (d / "script.json").write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")
     run("tools/story_voice.py", name)
     now = wpm()
@@ -61,7 +80,8 @@ for take in range(4):
         break
     script["rate_add"] = int(script["rate_add"] + round(100 * (target / now - 1)))
 else:
-    sys.exit("pace did not settle; look at it by hand")
+    if takes:
+        sys.exit("pace did not settle; look at it by hand")
 print(run("tools/hero_gate.py", name, "voice").strip().splitlines()[-1])
 run("tools/blender/hero/timings.py", name)
 spec = json.loads((d / "spec.json").read_text(encoding="utf-8"))

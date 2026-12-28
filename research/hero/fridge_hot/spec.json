@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 5.824,
+      "seconds": 7.154,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 6.932,
+      "seconds": 8.495,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 9.336,
+      "seconds": 11.562,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 7.266,
+      "seconds": 8.882,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     },
     {
@@ -60,8 +60,9 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 10.876,
+      "seconds": 13.176,
       "source": "US FDA, Tips to Chill Food / Storing Food Safely"
     }
-  ]
+  ],
+  "repaced": true
 }

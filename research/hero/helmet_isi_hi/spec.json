@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 6.017,
+      "seconds": 7.748,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 9.474,
+      "seconds": 12.381,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 13.182,
+      "seconds": 17.059,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 9.123,
+      "seconds": 11.872,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "cycles",
       "samples": 32,
-      "seconds": 11.681,
+      "seconds": 14.908,
       "source": "MoRTH helmet QCO 2020; MV Act s.194D; BIS Care app"
     }
   ],
@@ -114,5 +114,6 @@
     "SPLIT IT": "बाँट दो",
     "shallow boxes cool fast": "चपटे डिब्बे जल्दी ठंडे",
     "hot food is fine": "गरम खाना ठीक"
-  }
+  },
+  "repaced": true
 }

@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 6.741,
+      "seconds": 8.477,
       "source": "IOCL Citizen Charter on LPG (iocl.com)"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 14.691,
+      "seconds": 18.482,
       "source": "IOCL Citizen Charter on LPG (iocl.com)"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 7.138,
+      "seconds": 9.037,
       "source": "MoPNG via PIB, Gas Cylinders Rules 2016"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 6.856,
+      "seconds": 8.674,
       "source": "IOCL Citizen Charter on LPG (iocl.com)"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 8.687,
+      "seconds": 10.888,
       "source": "IOCL Citizen Charter on LPG (iocl.com)"
     },
     {
@@ -72,8 +72,9 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 11.87,
+      "seconds": 14.562,
       "source": "IOCL Citizen Charter on LPG (iocl.com)"
     }
-  ]
+  ],
+  "repaced": true
 }
