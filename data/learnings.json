@@ -1,18 +1,23 @@
 {
-  "summary": "1. Prioritize pop-culture mega-fauna (T. rex, Apatosaurus) and tangible human-scale mechanics (car braking, crumple zones), which drive both top-third views (>1,500) and stayed rates (>53%), while abandoning abstract micro-cellular topics (ATP turbines, DNA length) and space news. 2. Structure titles as direct, intriguing questions or myth-debunks with emojis (e.g., 'Could A T. rex Outrun Your Car? 🦖'), avoiding long news headlines or multi-topic compilations. 3. Script the first sentence to immediately deploy concrete, absurd-yet-relatable visual scales ('stacked like three small cars', 'no bigger than a small dog') or active second-person framing ('You're a baby tyrannosaur...'). 4. Target a concise video duration yielding a 12–19 second average view duration, as videos exceeding 30 seconds drop stayed_pct down to 24–44%. 5. Ensure the opening hook adds immediate unexpected context rather than repeating the title word-for-word, creating an instant curiosity gap in the first 2 seconds.",
+  "summary": [
+    "Discard the 'question-first' hook format; high-stayed videos use declarative, counter-intuitive statements that challenge established assumptions immediately.",
+    "Prioritize length between 15-20 seconds; longer videos risk information fatigue, while shorter ones fail to establish the necessary cognitive tension.",
+    "Use 'The [noun] is not [adjective]' syntax as the opening sentence to trigger an immediate curiosity gap in the first 3 seconds.",
+    "Eliminate preamble and context-setting; start in the middle of the 'mystery' where the physical action is already occurring.",
+    "Ensure the title functions as a specific debunking claim rather than a vague topic, creating a promise of a correction the viewer feels compelled to verify."
+  ],
   "winning_hooks": [
     "The real T. rex probably couldn't run. Not even a jog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "Old window glass isn't slowly flowing. It was made uneven.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Opening with dry factual declarations (e.g., 'One tiny nucleus holds two metres of DNA.')",
-    "News-style background setups before delivering the core fact (e.g., 'Pluto seemed like our solar system's edge, yet astronomers...')",
-    "Microscopic cellular/chemical topics lacking immediate macro visual anchors (e.g., ATP turbines, 120 °C pressure cookers)",
-    "Multi-topic compilations or weekly round-up titles that dilute search and feed targeting",
-    "Pacing scripts for longer durations (>30 seconds) that lead to steep early swipe-away rates"
+    "Starting with a 'How' or 'Could' question, which allows the viewer's brain to categorize the video as a lecture and swipe away.",
+    "Using long, multi-clause sentences in the hook that delay the core counter-intuitive reveal.",
+    "Addressing the audience with 'You' as a hypothetical scenario (e.g., 'You are a baby T. rex'), as this has lower retention than objective fact-based debunking.",
+    "Vague titles that don't signal a 'myth-busting' payoff."
   ],
-  "next_experiment": "A/B test a 15-second dinosaur scale video comparing a second-person visual POV hook ('You are standing under a T. rex's jaw...') against a third-person statement hook ('A T. rex jaw was massive...') to isolate stayed_pct impact."
+  "next_experiment": "A/B test the exact same video content using two different hooks: one that starts with a 'Question' (e.g., 'Why is your skin wrinkly?') vs. a 'Direct Correction' (e.g., 'Your skin doesn't wrinkle from water; it’s a nervous system response.')"
 }

@@ -37,5 +37,14 @@
     "correct_version": "Wearing a rear seat belt cuts the passenger's risk of death or serious injury by roughly half (around 44% to 60%), not just a quarter.",
     "why": "Rear seat belts reduce the risk of fatal or serious injury by about 44% to 60%, significantly higher than 25%.",
     "tries": 0
+  },
+  {
+    "topic": "Your Back-Seat Passenger Can Kill You 😨",
+    "pulled": "Tk34QbeVE_E",
+    "title": "Your Back-Seat Passenger Can Kill You 😨",
+    "false_sentence": "And the back-seat passenger? A belt cuts their own risk of death or serious injury by about a quarter.",
+    "correct_version": "Wearing a seat belt in the back seat reduces the passenger's risk of death or serious injury by about half (around 45% to 60%), not just a quarter.",
+    "why": "Rear seat belts reduce the risk of fatal or serious injury by roughly 45% to 60%, so stating it only cuts risk by a quarter significantly understates their effectiveness.",
+    "tries": 0
   }
 ]
