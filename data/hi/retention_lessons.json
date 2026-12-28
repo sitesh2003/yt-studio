@@ -1,21 +1,19 @@
 {
   "lessons": [
-    "Start with high-stakes facts or physical impossibilities: videos that open with surprising counter-intuitive statements (e.g., 'Straws don't pull water,' 'Woodpecker skulls aren't shock absorbers') achieve better audience retention vs. similar content.",
-    "Eliminate early redundancy: The biggest drops (often 0.1 to 0.25 into the video) occur when the script restates the hook or drags in the explanation. Keep the transition from hook to core mechanism under 5% of the video duration.",
-    "Prioritize active, kinetic descriptions over static definitions: Videos that describe movement (e.g., magnets falling in copper, shrimp punching) maintain significantly higher retention (above 0.3) compared to structural or descriptive facts.",
-    "Avoid 'pause' or setup-heavy intros: The data shows that immediate entry into the 'why' or 'how' is crucial, as the first 10-15% of the video is the most volatile period for viewer drop-off.",
-    "Keep explanations punchy: Videos that break complex concepts into high-speed, sequential steps (like the magnet-in-copper experiment) hold 3x more viewers at the 50% mark than those that focus on abstract theory or lists."
+    "Hook viewers using direct, counterintuitive physical contrasts and bold numerical claims rather than slow setups, as videos with strong start retention (e.g., the copper tube magnet video at 0.49 vs similar) successfully retain over 1.15x viewers at 10%.",
+    "Avoid redundant explanations or restating the premise in the middle section, which correlates with sharp audience drop-offs around the 10% to 30% timestamps across underperforming scripts.",
+    "Keep explanations concise and fast-paced; content that lingers on historical context or multi-sentence definitions without an immediate narrative payoff triggers immediate audience loss.",
+    "Do not rely on countdowns or slow introductory pacing, as zero videos in this dataset utilized countdowns and the highest-performing hooks immediately dropped viewers into high-stakes scientific measurements."
   ],
   "worst_moment_types": [
-    "Redundant restatement of the hook within the first 15 seconds.",
-    "Transition periods where the narrator pauses or sets up the premise instead of immediately delivering the 'science'.",
-    "Detailed technical jargon sequences that appear immediately after the hook before the visual payout is established.",
-    "Slow-paced transitions that do not advance the primary action or argument."
+    "Redundant summary lines that repeat the exact premise stated in the hook without introducing new data",
+    "Slow-paced historical context and academic background details placed early in the script",
+    "Extended technical descriptions of computer models or scientific measurements without immediate visual stakes"
   ],
   "best_hook_types": [
-    "Direct challenges to common beliefs (e.g., 'You are wrong about how X works').",
-    "Extreme, quantifiable stakes (e.g., '10 tons of air pressure,' '1,500 newtons of force').",
-    "Visually evocative, fast-paced scenarios involving physical movement (e.g., 'The shrimp punches twice')."
+    "Counterintuitive physical phenomena framed with direct questions about everyday objects (cars, magnets, dogs)",
+    "Astonishing numerical comparisons involving weight, speed, or force (e.g., multi-tonne forces or microsecond timings)",
+    "Direct biological or mechanical paradoxes that challenge common assumptions (e.g., gecko feet, woodpecker skulls)"
   ],
   "studied": "2026-12-28",
   "videos": 22

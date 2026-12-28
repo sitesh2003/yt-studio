@@ -1,15 +1,16 @@
 {
-  "summary": "1. High-stayed videos (>65% stayed_pct and >1,200 views) focus on macro-visual topics like Dinosaurs, Car Physics, and Physics Experiments, while microscopic biology (ATP, DNA, blood cells) consistently fails (<35% stayed).\n2. Winning titles use crisp Hinglish question/curiosity frames with relatable real-world anchors ('Car', 'T. rex', 'Crash', 'Bite') accompanied by a single emoji.\n3. Winning first sentences instantly evoke visceral visual imagination using relatable scales (e.g., '3 cars stacked on teeth') or action setups ('Socho...'), rather than declaring textbook definitions.\n4. Videos with an average view duration of 12-16 seconds achieve significantly higher retained reach than longer 40-50 second explanatory Shorts.\n5. Low-performing videos suffer from abstract script hooks, wordy English/Hinglish title mixes, and topics lacking immediate visual payoff.",
+  "summary": "High-view and high-stayed videos rely heavily on short, punchy titles that pose a direct, counter-intuitive question or physical paradox using recognizable comparisons like cars or body parts. The first sentence immediately challenges a common everyday assumption without preamble or filler words. Successful hooks focus on concrete objects and everyday phenomena like rain, cars, dinosaur bites, or water behavior. Avoid long explanatory introductions, dense biological facts without a physical frame of reference, and abstract conceptual hooks. Keep the first sentence under 12 words to maintain high retention in the critical initial seconds.",
   "winning_hooks": [
-    "Socho (Imagine) + Concrete scale comparison (e.g., 'Socho, tumhare daanton par 3 chhoti cars ek ke upar ek rakh di jaayein')",
-    "Counter-intuitive action rule (e.g., 'Jo car crash mein pichak jaati hai, wo tumhein zyada bachaati hai')",
-    "Specific physical measurement challenge (e.g., 'Taambe ki nali mein girta chumbak lagbhag 23 second leta hai')"
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए。",
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।"
   ],
   "avoid": [
-    "Abstract microscopic biology topics (ATP molecules, cell turbines, DNA in nucleus)",
-    "Flat textbook declarations as first sentences (e.g., 'Aapki nason mein neela khoon nahi hai')",
-    "Full-English titles or overly long title text exceeding 50 characters",
-    "Shorts exceeding 30 seconds total duration without immediate visual transformation"
+    "Starting with generic background information, historical context, or scientific definitions instead of a direct statement.",
+    "Using abstract scientific concepts without tying them to an everyday physical object like a car, animal, or household item.",
+    "Writing long, winding first sentences that delay the core premise beyond the swipe threshold.",
+    "Creating titles that merely state a topic instead of challenging a misconception or asking an intriguing question."
   ],
-  "next_experiment": "Test a 15-second visual physics Short using the winning 'Socho + Car/T-Rex anchor' hook pattern vs. a direct claim hook: A/B test Title 'क्या T. rex आपकी SUV को पलट सकता था? 🦖' with Hook A ('Socho, ek T. rex tumhari SUV ko khilone ki tarah...') against Hook B ('T. rex ek jhatke mein SUV ko palat sakta tha')."
+  "next_experiment": "Test an A/B split where Video A uses a direct counter-intuitive claim about an everyday object as the hook (e.g., 'Your phone charger is lying to you about speed'), and Video B uses a question format about the same topic, tracking which format achieves a higher stayed_pct above 65%."
 }
