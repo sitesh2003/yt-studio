@@ -12,7 +12,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 3.784,
+      "seconds": 7.824,
       "source": "Vinke et al. 2014; Smith et al. 2021"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 7.394,
+      "seconds": 10.267,
       "source": "Vinke et al. 2014; Smith et al. 2021"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 6.735,
+      "seconds": 8.88,
       "source": "Vinke et al. 2014; Smith et al. 2021"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 4.645,
+      "seconds": 7.25,
       "source": "Vinke et al. 2014; Smith et al. 2021"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 7.737,
+      "seconds": 11.328,
       "source": "Vinke et al. 2014; Smith et al. 2021"
     },
     {
@@ -72,7 +72,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 9.247,
+      "seconds": 11.621,
       "source": "Vinke et al. 2014; Smith et al. 2021"
     },
     {
@@ -84,8 +84,9 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 11.958,
+      "seconds": 16.836,
       "source": "Vinke et al. 2014; Smith et al. 2021"
     }
-  ]
+  ],
+  "repaced": true
 }

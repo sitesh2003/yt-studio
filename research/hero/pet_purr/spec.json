@@ -12,7 +12,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 3.418,
+      "seconds": 5.944,
       "source": "Herbst et al. 2023, Current Biology"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 4.837,
+      "seconds": 6.654,
       "source": "Herbst et al. 2023, Current Biology"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 5.531,
+      "seconds": 7.008,
       "source": "Herbst et al. 2023, Current Biology"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 8.594,
+      "seconds": 13.799,
       "source": "Herbst et al. 2023, Current Biology"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 9.664,
+      "seconds": 12.593,
       "source": "Herbst et al. 2023, Current Biology"
     },
     {
@@ -72,7 +72,7 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 5.71,
+      "seconds": 7.834,
       "source": "Herbst et al. 2023, Current Biology"
     },
     {
@@ -84,8 +84,9 @@
       ],
       "look": "eevee",
       "samples": 48,
-      "seconds": 11.681,
+      "seconds": 16.293,
       "source": "Herbst et al. 2023, Current Biology"
     }
-  ]
+  ],
+  "repaced": true
 }

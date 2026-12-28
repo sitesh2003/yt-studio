@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 4.019,
+      "seconds": 6.827,
       "source": "Noel & Hu 2018, PNAS"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 5.467,
+      "seconds": 7.537,
       "source": "Noel & Hu 2018, PNAS"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 7.829,
+      "seconds": 11.368,
       "source": "Noel & Hu 2018, PNAS"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 7.338,
+      "seconds": 8.294,
       "source": "Noel & Hu 2018, PNAS"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 5.784,
+      "seconds": 6.911,
       "source": "Noel & Hu 2018, PNAS"
     },
     {
@@ -72,7 +72,7 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 7.008,
+      "seconds": 8.375,
       "source": "Noel & Hu 2018, PNAS"
     },
     {
@@ -84,8 +84,9 @@
       ],
       "look": "cycles",
       "samples": 48,
-      "seconds": 10.434,
+      "seconds": 14.451,
       "source": "Noel & Hu 2018, PNAS"
     }
-  ]
+  ],
+  "repaced": true
 }
