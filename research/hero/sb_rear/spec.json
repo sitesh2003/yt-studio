@@ -12,7 +12,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 5.044,
+      "seconds": 7.317,
       "source": "Bose et al., Accident Analysis & Prevention, 2013"
     },
     {
@@ -24,7 +24,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 5.066,
+      "seconds": 7.189,
       "source": "NCERT Class 9 Science, Force and Laws of Motion"
     },
     {
@@ -36,7 +36,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 7.18,
+      "seconds": 10.722,
       "source": "Bose et al., Accident Analysis & Prevention, 2013"
     },
     {
@@ -48,7 +48,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 4.972,
+      "seconds": 7.075,
       "source": "WHO, Global Status Report on Road Safety, 2015"
     },
     {
@@ -60,7 +60,7 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 5.705,
+      "seconds": 8.929,
       "source": "Motor Vehicles Act 1988, s. 194B (India Code)"
     },
     {
@@ -72,8 +72,9 @@
       ],
       "look": "cycles",
       "samples": 64,
-      "seconds": 8.704,
+      "seconds": 11.427,
       "source": "Bose et al., Accident Analysis & Prevention, 2013"
     }
-  ]
+  ],
+  "repaced": true
 }

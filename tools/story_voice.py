@@ -21,14 +21,14 @@ from agents import voice as V   # noqa: E402
 
 F, M = "hi-IN-SwaraNeural", "hi-IN-MadhurNeural"
 # "nar" (24 Dec 2026): one storyteller, like the hits (male, ~240 words a minute, no dead air)
-CAST = {"nar": (M, "+0Hz", 30), "sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
+CAST = {"nar": (M, "+0Hz", 8), "sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
 if os.environ.get("STUDIO_CHANNEL", "hi") != "hi":                 # English cut: one warm male storyteller
     CAST["nar"] = ("en-US-AndrewMultilingualNeural", "+0Hz", 12)
     # 26 Dec 2026: the family speaks Indian English in the English cut of a dialogue Short
     CAST.update({"sudha": ("en-IN-NeerjaExpressiveNeural", "-4Hz", 7), "beta": ("en-IN-PrabhatNeural", "+10Hz", 9),
                  "padosi": ("en-IN-PrabhatNeural", "-18Hz", -2), "officer": ("en-IN-NeerjaNeural", "+20Hz", 2),
                  "thug": ("en-IN-PrabhatNeural", "-12Hz", 4)})
-BASE = 20     # percent quicker than the engine's own pace; the voice gate holds the final speed
+BASE = -6     # 28 Dec 2026 (owner: "our voice is really fast"): ~170 wpm English, ~160 Hindi; was 20 (~240)
 
 
 async def speak(text, who, rate, path):
@@ -54,8 +54,8 @@ def main():
     for i, (k, who, s) in enumerate(flat):
         rate = BASE + CAST[who][2] - (4 if s.endswith("?") else 0) + int(script.get("rate_add", 0))  # 27 Dec: per-film pace
         if script.get("flow") and os.environ.get("STUDIO_CHANNEL") != "hi" and {q[1] for q in flat} == {"nar"}:
-            rate -= 12          # 25 Dec 2026: without the gaps the English ran 273 wpm at +12; this lands near 245
-        for a in range(6):
+            rate -= 18          # 28 Dec 2026: with breaths back this lands near 170 (was -12, ~245)
+        for a in range(20):          # 28 Dec 2026: the free service failed ~60% in bursts; ride out ~15 min
             p = job / f"v{i:02d}.mp3"
             try:
                 w = asyncio.run(speak(s, who, rate, p))
@@ -63,7 +63,7 @@ def main():
                     break
             except Exception as e:  # noqa: BLE001  the free service drops a request now and then
                 print("retry", i, type(e).__name__, flush=True)
-            time.sleep(3 * (a + 1))
+            time.sleep(min(60, 5 * (a + 1)))
         else:
             sys.exit(f"no audio for: {s}")
         p, lead, cuts = V._shape_clip(p, w, 0.045 if s.endswith("?") else 0.0)
@@ -79,6 +79,11 @@ def main():
             # 25 Dec 2026: the explainers that win (PawThoughts, Vigyan Recharge) speak with 0-7 pauses a minute; ours had 26
             # (a ~0.3 s gap after every full stop). "flow" keeps one breath between thoughts and a short beat between scenes.
             gap = 0.12 if nxt[0] != k else 0.03
+            if {q[1] for q in flat} == {"nar"}:
+                # 28 Dec 2026 benchmark (owner: "properly human and clear"): Zack D. Films ~175 wpm with ~12 breaths a
+                # minute; ours had 5 at 256 wpm and sounded like a machine. A narrator (no lips to keep in step) breathes
+                # again; dialogue films keep the short gaps because their mouths were animated to them.
+                gap = 0.5 if nxt[0] != k else 0.3
         parts.append((p, gap))
         t += V._exact_dur(p) + gap
     inp, ch = [], []

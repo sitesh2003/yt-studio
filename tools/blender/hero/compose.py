@@ -666,14 +666,23 @@ def main():
             have = int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                                        "stream=nb_frames", "-of", "csv=p=0", str(clip)],
                                       capture_output=True, text=True).stdout.strip() or 0)
-            if have + 15 < n:
+            if spec.get("repaced") and have < n:
+                # 28 Dec 2026 (owner: "our voice is really fast"): the voice was re-recorded slower (repace.py), so
+                # the shot rendered at the old pace is stretched to its new length; no Blender re-render
+                inp = ["-i", str(clip), "-vf", f"setpts={n / have:.5f}*PTS,fps={FPS},tpad=stop_mode=clone:stop=15"]
+            elif have + 15 < n:
                 raise SystemExit(f"shot {i}: clip has {have} of {n} frames")
-            inp = ["-i", str(clip), "-vf", "tpad=stop_mode=clone:stop=15"]
+            else:
+                inp = ["-i", str(clip), "-vf", "tpad=stop_mode=clone:stop=15"]
         else:
             have = len(list(src.glob("*.png")))
-            if have < n:
+            if spec.get("repaced") and 0 < have < n:
+                inp = ["-framerate", str(FPS), "-i", str(src / "%05d.png"), "-vf",
+                       f"setpts={n / have:.5f}*PTS,fps={FPS},tpad=stop_mode=clone:stop=15"]
+            elif have < n:
                 raise SystemExit(f"shot {i}: {have} of {n} frames rendered")
-            inp = ["-framerate", str(FPS), "-i", str(src / "%05d.png")]
+            else:
+                inp = ["-framerate", str(FPS), "-i", str(src / "%05d.png")]
         if shot["kind"].startswith("st_"):                           # story films: richer colour, like a family cartoon
             rich = "eq=saturation=1.18"
             if "-vf" in inp:

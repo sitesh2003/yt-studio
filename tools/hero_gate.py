@@ -25,7 +25,9 @@ fails, notes = [], []
 
 # speed bands (owner: "not telling very fast"); Hindi carries more syllables per word, so fewer words a minute
 # 24 Dec 2026: measured hits speak 239-252 words a minute with no pauses (cats 1.8 crore, pipe 9 lakh); ours 154-188.
-BAND = (195, 245) if hindi else (205, 255)
+# 28 Dec 2026, owner: "our voice is really fast" -> ~170 words a minute (Hindi ~160); the explainer benchmark
+# above is NOT the target any more (memory voice-pace-170)
+BAND = (150, 172) if hindi else (160, 182)
 
 
 HI_NUM = {"एक": "1", "दो": "2", "तीन": "3", "चार": "4", "पांच": "5", "पाँच": "5", "छह": "6", "छः": "6", "सात": "7",
