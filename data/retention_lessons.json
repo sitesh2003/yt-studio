@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Lead immediately with a shocking counter-intuitive stat or bold myth-bust: Videos stating extreme facts ('shark older than the US') or directly busting myths ('glass isn't flowing') achieve the highest 10% retention (1.43x-1.85x).",
-    "Never restate the video title in the hook line: Repeating the title concept as the first line (e.g., Potato Sprout, Funny Bone, Highway Guardrails) causes immediate viewer drop-offs between 23% and 32%.",
-    "Avoid interactive delays like 'pause and guess' or countdowns: Adding mid-video guessing prompts or countdowns directly correlates with sharp drop spikes (e.g., 15.2% lost on Foil, 8.3% lost on Maple Syrup).",
-    "Get straight to the mechanism without filler setups: Generic descriptive filler lines before the explanation ('They look like similar fruits', 'They are not just there to look cool') cause up to 31.5% drop-offs at the start.",
-    "Deliver fast visual contrast or dual-scenario comparisons: Videos showing side-by-side or contrasting scenarios (e.g., Tuna vs. Cod, Wet vs. Dry braking) sustain significantly higher retention at 50% and end-of-video comparison metrics."
+    "Hook with a specific, shocking counter-intuitive myth-bust or scale statistic rather than vague filler or simple rhetorical questions.",
+    "Eliminate explicit pauses and countdowns (e.g., 'Pause and guess... 3, 2, 1'), as they directly correlate with sharp retention drops.",
+    "Cut filler transition phrases (e.g., 'They are not just there to look cool', 'They look like similar fruits'); viewers leave during sentences that delay the scientific payload.",
+    "Avoid verbatim line repetitions or duplicate script ideas, which trigger immediate drop-offs when recognized by the viewer.",
+    "Sustain end-of-video retention by anchoring topics around extreme survival facts, immense physical scales, or high-stakes physics mechanisms."
   ],
   "worst_moment_types": [
-    "Title restatements and redundant premise setups",
-    "Interactive pauses ('Pause and guess...') and countdown timers",
-    "Vague filler lines preceding the scientific explanation",
-    "Repeated or duplicated script lines"
+    "Interactive delays, countdowns, and 'pause and guess' calls to action",
+    "Empty filler/transition sentences before delivering the core explanation",
+    "Verbatim phrase repetitions or redundant script logic",
+    "Slow anatomical/technical setups without early payoff"
   ],
   "best_hook_types": [
-    "Extreme historical or numerical scale facts (e.g., older than the USA, 40 kg of ATP daily)",
-    "Direct myth-busting statements (e.g., glass is not flowing, leg asleep isn't blood loss)",
-    "Immediate side-by-side material/biological contrasts (e.g., red tuna vs white cod meat)"
+    "Shocking scale/time comparisons (e.g., 'This shark is older than the United States', 'You use 40 kg of this molecule every day')",
+    "Direct counter-intuitive statements shattering common intuition (e.g., 'You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
+    "High-stakes physical safety or dinosaur survival scenarios (e.g., 'Why rain doubles your braking distance', 'Could a T. rex see you standing still?')"
   ],
-  "studied": "2026-12-27",
+  "studied": "2026-12-28",
   "videos": 53
 }
