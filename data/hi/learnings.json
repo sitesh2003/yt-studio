@@ -1,14 +1,15 @@
 {
-  "summary": "1. Prioritize macro-scale physics and vehicle/dinosaur comparisons (Cars, T-Rex bite/tail, Magnets) over abstract cell biology (ATP, DNA, blood cells), which consistently stalls below 300 views.\n2. Open hooks with direct, vivid visual analogies using relatable objects (e.g., '3 small cars stacked on your teeth') rather than generic trivia questions or abstract statements.\n3. Keep titles focused on single-concept curiosity framing under 15 seconds of spoken duration; long-form explanations (>40s) suffer extreme drop-offs.\n4. High stayed_pct (>65%) is driven by counter-intuitive everyday physical mechanics ('car crumpling saves you', 'doubled braking distance in rain').\n5. Avoid multi-item listicles ('6 everyday facts') or dense English technical terms ('Hydroplaning', 'Radioactive', 'Nucleus') which fail to hook Hindi-speaking Shorts feed scrollers.",
+  "summary": "1. High-stayed videos (>65% stayed_pct and >1,200 views) focus on macro-visual topics like Dinosaurs, Car Physics, and Physics Experiments, while microscopic biology (ATP, DNA, blood cells) consistently fails (<35% stayed).\n2. Winning titles use crisp Hinglish question/curiosity frames with relatable real-world anchors ('Car', 'T. rex', 'Crash', 'Bite') accompanied by a single emoji.\n3. Winning first sentences instantly evoke visceral visual imagination using relatable scales (e.g., '3 cars stacked on teeth') or action setups ('Socho...'), rather than declaring textbook definitions.\n4. Videos with an average view duration of 12-16 seconds achieve significantly higher retained reach than longer 40-50 second explanatory Shorts.\n5. Low-performing videos suffer from abstract script hooks, wordy English/Hinglish title mixes, and topics lacking immediate visual payoff.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (Vivid visual scale)",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Counter-intuitive physical truth)",
-    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है। (Specific time + physical phenomenon)"
+    "Socho (Imagine) + Concrete scale comparison (e.g., 'Socho, tumhare daanton par 3 chhoti cars ek ke upar ek rakh di jaayein')",
+    "Counter-intuitive action rule (e.g., 'Jo car crash mein pichak jaati hai, wo tumhein zyada bachaati hai')",
+    "Specific physical measurement challenge (e.g., 'Taambe ki nali mein girta chumbak lagbhag 23 second leta hai')"
   ],
   "avoid": [
-    "Abstract microscopic biology topics (ATP turbine, 2m DNA in nucleus, red blood cell counts).",
-    "English/Hinglish jargon titles ('Hydroplaning', 'Radioactive Materials', 'Leftover Food').",
-    "Listicle formats containing multiple disparate facts in one video."
+    "Abstract microscopic biology topics (ATP molecules, cell turbines, DNA in nucleus)",
+    "Flat textbook declarations as first sentences (e.g., 'Aapki nason mein neela khoon nahi hai')",
+    "Full-English titles or overly long title text exceeding 50 characters",
+    "Shorts exceeding 30 seconds total duration without immediate visual transformation"
   ],
-  "next_experiment": "A/B test the same topic ('Why warm metal feels colder than wood') with Hook A: Direct action visualization ('यह चम्मच ठंडा नहीं है, यह आपकी गर्मी चुरा रहा है') vs Hook B: Passive question ('क्या आपने कभी सोचा है स्टील ठंडा क्यों लगता है?'), keeping video length strictly under 15 seconds."
+  "next_experiment": "Test a 15-second visual physics Short using the winning 'Socho + Car/T-Rex anchor' hook pattern vs. a direct claim hook: A/B test Title 'क्या T. rex आपकी SUV को पलट सकता था? 🦖' with Hook A ('Socho, ek T. rex tumhari SUV ko khilone ki tarah...') against Hook B ('T. rex ek jhatke mein SUV ko palat sakta tha')."
 }

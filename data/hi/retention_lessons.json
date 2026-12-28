@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Keep hooks under 15 words: videos with direct, punchy hooks (like the copper tube magnet and shrimp punch) retain over 1.10 at 10%, whereas multi-clause or descriptive hooks drop below 1.05.",
-    "Eliminate slow transitions and definitions: biggest audience drop-offs happen predominantly between 10% and 30% when scripts introduce dense technical background or measure explanations instead of continuing the action.",
-    "Avoid meta-commentary and rhetorical wrap-ups: lines asking conversational questions or summarizing abstract concepts (seen in drops around 30% to 50%) actively bleed viewers, keeping 50% retention clustered below 0.35 unless paired with visual physics.",
-    "Lead with tangible physical phenomena and immediate visual stakes: top-performing videos (like the copper tube and ATP synthase) leverage counter-intuitive physics right at the start, scoring well above 0.70 vs similar videos at the end.",
-    "Maintain a fast, unbroken narrative pace: data shows that even strong hooks fail if the middle 20% to 40% segment dwells on redundant background details rather than escalating the core mechanism."
+    "Start with high-stakes facts or physical impossibilities: videos that open with surprising counter-intuitive statements (e.g., 'Straws don't pull water,' 'Woodpecker skulls aren't shock absorbers') achieve better audience retention vs. similar content.",
+    "Eliminate early redundancy: The biggest drops (often 0.1 to 0.25 into the video) occur when the script restates the hook or drags in the explanation. Keep the transition from hook to core mechanism under 5% of the video duration.",
+    "Prioritize active, kinetic descriptions over static definitions: Videos that describe movement (e.g., magnets falling in copper, shrimp punching) maintain significantly higher retention (above 0.3) compared to structural or descriptive facts.",
+    "Avoid 'pause' or setup-heavy intros: The data shows that immediate entry into the 'why' or 'how' is crucial, as the first 10-15% of the video is the most volatile period for viewer drop-off.",
+    "Keep explanations punchy: Videos that break complex concepts into high-speed, sequential steps (like the magnet-in-copper experiment) hold 3x more viewers at the 50% mark than those that focus on abstract theory or lists."
   ],
   "worst_moment_types": [
-    "Dense background definitions and technical methodology breakdowns between 10% and 30%",
-    "Conversational filler questions and philosophical wrap-ups around the 30% to 50% mark",
-    "Redundant restatements of the premise after the initial reveal"
+    "Redundant restatement of the hook within the first 15 seconds.",
+    "Transition periods where the narrator pauses or sets up the premise instead of immediately delivering the 'science'.",
+    "Detailed technical jargon sequences that appear immediately after the hook before the visual payout is established.",
+    "Slow-paced transitions that do not advance the primary action or argument."
   ],
   "best_hook_types": [
-    "Short, highly counter-intuitive statements challenging everyday assumptions",
-    "Direct numerical or physical paradoxes ('falls in 23 seconds' instead of general descriptions)",
-    "Action-first premises focusing on immediate physical forces or surprising animal mechanics"
+    "Direct challenges to common beliefs (e.g., 'You are wrong about how X works').",
+    "Extreme, quantifiable stakes (e.g., '10 tons of air pressure,' '1,500 newtons of force').",
+    "Visually evocative, fast-paced scenarios involving physical movement (e.g., 'The shrimp punches twice')."
   ],
-  "studied": "2026-12-27",
+  "studied": "2026-12-28",
   "videos": 22
 }
