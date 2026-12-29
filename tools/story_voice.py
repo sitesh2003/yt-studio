@@ -22,7 +22,8 @@ from agents import voice as V   # noqa: E402
 F, M = "hi-IN-SwaraNeural", "hi-IN-MadhurNeural"
 # "nar" (24 Dec 2026): one storyteller, like the hits (male, ~240 words a minute, no dead air)
 CAST = {"nar": (M, "+0Hz", 8), "sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
-if os.environ.get("STUDIO_CHANNEL", "hi") != "hi":                 # English cut: one warm male storyteller
+HINDI_CH = {"hi", "aastha"}                                         # 29 Dec 2026: Aastha Ka Vigyan is a Hindi channel too
+if os.environ.get("STUDIO_CHANNEL", "hi") not in HINDI_CH:          # English cut: one warm male storyteller
     # 29 Dec 2026 (owner picked "British male stock voice" after the That British Guy benchmark): the only British male
     # Edge voice (was Andrew, +12). First set +22% from a sample timed with its silences in; the pipeline trims those and
     # the first film came out at 222 wpm, so -7% total (BASE -6, -1 here) for ~170
@@ -56,7 +57,7 @@ def main():
     words, parts, t, starts = [], [], 0.0, {}
     for i, (k, who, s) in enumerate(flat):
         rate = BASE + CAST[who][2] - (4 if s.endswith("?") else 0) + int(script.get("rate_add", 0))  # 27 Dec: per-film pace
-        if script.get("flow") and os.environ.get("STUDIO_CHANNEL") != "hi" and {q[1] for q in flat} == {"nar"} and "Oliver" not in CAST["nar"][0]:
+        if script.get("flow") and os.environ.get("STUDIO_CHANNEL") not in HINDI_CH and {q[1] for q in flat} == {"nar"} and "Oliver" not in CAST["nar"][0]:
             rate -= 18          # 28 Dec 2026: with breaths back this lands near 170 (was -12, ~245)
         for a in range(20):          # 28 Dec 2026: the free service failed ~60% in bursts; ride out ~15 min
             p = job / f"v{i:02d}.mp3"

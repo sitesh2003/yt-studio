@@ -1073,7 +1073,12 @@ def build(cam, tgt):
     T.bpy = bpy
     T.CAST.clear()
     HELD.clear()
-    out = globals()[KIND](cam, tgt)
+    if KIND.startswith("st_tp_"):                                     # 29 Dec 2026: temple Shorts (Aastha Ka Vigyan)
+        import micro_temple
+        micro_temple.install(globals())
+        out = getattr(micro_temple, KIND)(cam, tgt)
+    else:
+        out = globals()[KIND](cam, tgt)
     d = pathlib.Path(args.spec).parent
     ws = json.loads((d / "words.json").read_text(encoding="utf-8"))
     a0, b0 = json.loads((d / "scenes.json").read_text(encoding="utf-8"))[args.shot]

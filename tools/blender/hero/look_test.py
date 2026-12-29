@@ -245,7 +245,7 @@ def apply(mode, g):
                     print("look_test: keys", [kb.name for kb in sk.key_blocks][:12])
                 faceless(o)
         dress(g)
-        sky()
+        sky(*(g.get("SPEC", {}).get("sky") or ("lythwood_room", 0.9)))   # outdoor films name their own sky
         sc.view_settings.view_transform = "AgX" if "AgX" in [i.identifier for i in type(sc.view_settings).bl_rna.properties["view_transform"].enum_items] else "Filmic"
         try:
             sc.view_settings.look = "AgX - Medium High Contrast"

@@ -1,0 +1,99 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_tp_rt_hook",
+      "overlay": "label",
+      "label": [
+        "NEW EVERY YEAR",
+        "only the kalasa stays"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 10.087,
+      "source": "Government of Odisha, Odisha Reference Annual 2014, 'Car Festival' (magazines.odisha.gov.in/orissaannualreference/2014, pp. 73-75; same text in ORA 2011)"
+    },
+    {
+      "kind": "st_tp_rt_logs",
+      "overlay": "label",
+      "label": [
+        "1,072 LOGS",
+        "Daspalla, Ranapur"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 10.44,
+      "source": "Government of Odisha, Odisha Reference Annual 2014, 'Car Festival' (magazines.odisha.gov.in/orissaannualreference/2014, pp. 73-75; same text in ORA 2011)"
+    },
+    {
+      "kind": "st_tp_rt_carve",
+      "overlay": "label",
+      "label": [
+        "2,188 PIECES",
+        "125 carpenters, 58 days"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 7.479,
+      "source": "Government of Odisha, Odisha Reference Annual 2014, 'Car Festival' (magazines.odisha.gov.in/orissaannualreference/2014, pp. 73-75; same text in ORA 2011)"
+    },
+    {
+      "kind": "st_tp_rt_three",
+      "overlay": "label",
+      "label": [
+        "16 \u00b7 14 \u00b7 12",
+        "wheels"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 10.815,
+      "source": "Government of Odisha, Odisha Reference Annual 2014, 'Car Festival' (magazines.odisha.gov.in/orissaannualreference/2014, pp. 73-75; same text in ORA 2011)"
+    },
+    {
+      "kind": "st_tp_rt_nails",
+      "overlay": "label",
+      "label": [
+        "NO NAILS?",
+        "iron nails, the record says"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 11.591,
+      "source": "Government of Odisha, Odisha Reference Annual 2014, 'Car Festival' (magazines.odisha.gov.in/orissaannualreference/2014, pp. 73-75; same text in ORA 2011)"
+    },
+    {
+      "kind": "st_tp_rt_end",
+      "overlay": "label",
+      "label": [
+        "BUILT AGAIN",
+        "every year, by hand"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 8.978,
+      "source": "Government of Odisha, Odisha Reference Annual 2014, 'Car Festival' (magazines.odisha.gov.in/orissaannualreference/2014, pp. 73-75; same text in ORA 2011)"
+    }
+  ],
+  "people": "mannequin",
+  "sky": [
+    "belfast_open_field",
+    1.0
+  ],
+  "hi_labels": {
+    "NEW EVERY YEAR": "\u0939\u0930 \u0938\u093e\u0932 \u0928\u090f",
+    "only the kalasa stays": "\u0938\u093f\u0930\u094d\u092b\u093c \u0915\u0932\u0936 \u092a\u0941\u0930\u093e\u0928\u093e",
+    "1,072 LOGS": "1,072 \u0932\u091f\u094d\u0920\u0947",
+    "Daspalla, Ranapur": "\u0926\u0938\u092a\u0932\u094d\u0932\u093e, \u0930\u0923\u092a\u0941\u0930",
+    "2,188 PIECES": "2,188 \u091f\u0941\u0915\u0921\u093c\u0947",
+    "125 carpenters, 58 days": "125 \u0915\u093e\u0930\u0940\u0917\u0930, 58 \u0926\u093f\u0928",
+    "16 \u00b7 14 \u00b7 12": "16 \u00b7 14 \u00b7 12",
+    "wheels": "\u092a\u0939\u093f\u090f",
+    "NO NAILS?": "\u0915\u0940\u0932 \u0928\u0939\u0940\u0902?",
+    "iron nails, the record says": "\u0930\u093f\u0915\u0949\u0930\u094d\u0921: \u0932\u094b\u0939\u0947 \u0915\u0940 \u0915\u0940\u0932\u0947\u0902",
+    "BUILT AGAIN": "\u092b\u093f\u0930 \u0938\u0947 \u0928\u090f",
+    "every year, by hand": "\u0939\u0930 \u0938\u093e\u0932, \u0939\u093e\u0925\u094b\u0902 \u0938\u0947"
+  },
+  "credits": "3D: built in Blender; ground texture and sky light from Poly Haven (CC0). The deities are not depicted."
+}
