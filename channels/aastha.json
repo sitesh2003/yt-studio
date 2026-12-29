@@ -1,0 +1,66 @@
+{
+  "channel": {
+    "name": "Aastha Ka Vigyan",
+    "language": "hi-IN",
+    "niche": "the history, engineering and science behind India's temples, festivals and sacred traditions (Jagannath Puri, Rath Yatra, temple kitchens, architecture), told respectfully in everyday Hindi; every fact from a published source, viral 'miracles' never stated as fact",
+    "audience": "Hindi-speaking viewers in India aged 16-55 who love temple stories and want the real reasons behind them",
+    "voice_tone": "warm, reverent, curious; never mocking faith, never clickbait-false",
+    "seed_keywords": [
+      "jagannath puri rahasya",
+      "rath yatra facts",
+      "mandir ka vigyan",
+      "temple secrets hindi",
+      "jagannath mandir",
+      "hindu temple architecture"
+    ],
+    "countdown": false,
+    "translate_to": {
+      "en": "English"
+    },
+    "how_made": "यह वीडियो कैसे बना: स्क्रिप्ट प्रकाशित स्रोतों (मंदिर प्रशासन, सरकारी और शोध स्रोत) के आधार पर लिखी और जाँची गई है; 3D दृश्य Blender में बने हैं। कोई गलती दिखे तो comment में बताइए, जाँच कर सुधार करेंगे।",
+    "_note": "Created 29 Dec 2026 on the owner's pick (AskUserQuestion: new separate channel, Hindi, name Aastha Ka Vigyan, handle @aasthakavigyan). Sign-in: STUDIO_CHANNEL=aastha (token_aastha.json)."
+  },
+  "voice": {
+    "engine": "edge-tts",
+    "name": "hi-IN-SwaraNeural",
+    "narrators": {
+      "host": {
+        "edge": "hi-IN-SwaraNeural"
+      },
+      "explainer": {
+        "edge": "hi-IN-SwaraNeural"
+      }
+    },
+    "_note": "ONE narrator per channel (16 Nov 2026, owner: two voices felt like an overheard conversation; a single consistent voice becomes the channel's identity). host/explainer only change delivery.",
+    "_engine_note": "17 Nov 2026, owner picked H6 (Swara) at +18% instead of +15%, reading Hinglish (Hindi with everyday English words, as people really talk). Chatterbox Hindi was rejected: it mumbles and is not always clear.",
+    "rate": "+18%"
+  },
+  "captions": {
+    "font": "Hind",
+    "font_file": "assets/fonts/Hind-Bold.ttf",
+    "size": 108
+  },
+  "publish": {
+    "category_id": "28",
+    "slots_et": [
+      "20:30"
+    ],
+    "timezone_note": "20:30 ET = 07:00 IST next morning (puja time)",
+    "videos_per_day": 1,
+    "bank_days": 5,
+    "upload_captions": false
+  },
+  "animate": {
+    "max_per_video": 0,
+    "_note": "Manim labels use a Latin-only font; off until a Devanagari font is wired in"
+  },
+  "visuals": {
+    "board": false,
+    "story": false,
+    "diagrams": false,
+    "two_shots": true
+  },
+  "format": {
+    "target_seconds": 45
+  }
+}
