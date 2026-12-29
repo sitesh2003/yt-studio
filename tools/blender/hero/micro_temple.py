@@ -362,13 +362,12 @@ def st_tp_rt_carve(cam, tgt):
     m.location, m.rotation_euler = (0.25, -0.05, 0.93), (0, math.pi / 2, 0.3)
     c = chisel(None)
     c.location, c.rotation_euler = (-0.05, -0.08, 0.93), (0, math.pi / 2, -0.2)
-    box("Notch", (0.16, 0.06, 0.05), cut + Vector((0, 0.02, 0.02)), mat("LogEnd", (0.78, 0.58, 0.34), 0.7), None, 0.01)
     strikes = list(range(8, N - 10, 16))
     chips(cut, strikes)
     nn = cue("2188", "2188", default=0.65)
     w = word3d("2,188", (0.55, 0.9, 2.15), 0.34, (1.0, 0.82, 0.30), 1.6, "N2188")
     pop_in(w, nn, 10)
-    cuts(cam, tgt, [(1, view(cut + Vector((0.15, 0.1, 0.05)), 0.9, -14, 0.85), view(cut + Vector((0.15, 0.1, 0.05)), 0.8, -8, 0.85), 4),
+    cuts(cam, tgt, [(1, view((1.9, 0.5, 0.35), 1.4, -20, 0.55), view((1.9, 0.5, 0.40), 1.2, -12, 0.55), 4),
                     (int(N * 0.42), view((0.55, 0.35, 0.85), 4.4, 4, 0.62), view((0.55, 0.35, 0.90), 4.1, 0, 0.62), 5.6)])
 
 
