@@ -1,24 +1,24 @@
 {
   "summary": [
-    "Open the hook with an exact number and physical unit (kilos, km/h, 4x, seconds) tied to the viewer's body or car; videos doing this held stayed_pct above 54%, while vague hooks fell below 31%.",
-    "Phrase the title and first line as a direct correction using 'isn't,' 'doesn't,' or 'never actually' rather than an open 'Why/How' question; correction frames dominated the top third by stayed_pct.",
-    "Start the first sentence with 'Your' or 'You're' (your eyes, your blood, you're a baby T. rex) to create personal stakes; third-person setups like 'Scientists found' clustered in the bottom third.",
-    "Do not use countdowns or label videos 'standard' or 'long'; every clip with an explicit length_arm other than None stayed under 520 views and roughly 44% retention.",
-    "Deliver the surprising fact in the first sentence; opening with a scene, date, or story ('December 2025, India...') collapsed stayed_pct to the 18-26% range."
+    "Prioritize counter-intuitive, myth-busting statements in the first 3 seconds to trigger immediate cognitive dissonance.",
+    "Structure titles to directly pose a question or declare a false belief that the viewer feels certain about.",
+    "Keep hook sentences under 15 words to ensure high readability and rapid pacing within the Shorts feed.",
+    "Maintain high 'stayed_pct' by removing fluff or conversational introductions; start immediately with the core scientific anomaly.",
+    "Focus on physical, relatable scales (cars, dogs, body heat, daily habits) to make abstract science feel tangible and urgent."
   ],
   "winning_hooks": [
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "Every red cell in this drop will travel about 480 kilometres.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
     "You're a baby tyrannosaur, no bigger than a small dog.",
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
+    "One T. rex bite pressed down like three small cars stacked on its teeth."
   ],
   "avoid": [
-    "Most James Webb images hold secrets.",
-    "December 2025, India. Five people slept in a closed room with a coal fire to keep warm. In the morning, none of them woke up.",
-    "Inside your pressure cooker, water boils at about 120 degrees.",
-    "Your frozen pond is secretly keeping fish alive.",
-    "A hotter pan makes water drops last longer. They float on their own steam."
+    "Avoid long, setup-heavy sentences that describe the context before the reveal.",
+    "Avoid using passive voice or academic language which slows down the perceived speed of the video.",
+    "Avoid vague or broad titles that do not contain a specific object or phenomenon.",
+    "Avoid intros that mention 'scientists say' or 'studies show'—state the fact as an absolute truth.",
+    "Avoid content that lacks a clear, physical comparison or unit of measurement (kg, distance, speed)."
   ],
-  "next_experiment": "A/B test the same topic with Hook A = exact number + 'your' (e.g., 'Your car needs 4x the distance to stop at double speed') versus Hook B = vague curiosity ('Why faster cars take longer to stop'); measure stayed_pct at 3 seconds and total views."
+  "next_experiment": "Create two versions of a video on 'Why ice cubes crack': Version A (Standard: 'Why ice cracks in your drink') vs Version B (Myth-Bust: 'Your ice cube isn't cracking because of the cold. It's the temperature shock.') and compare stayed_pct."
 }

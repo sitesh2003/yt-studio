@@ -1,21 +1,23 @@
 {
   "lessons": [
-    "Keep hooks concise and punchy; hooks with over-explained or multi-sentence setups (e.g., Maple Syrup, Potatoes, or Guardrails) lead to massive early drop-offs (over 30% lost at the start).",
-    "Avoid redundant lines; videos that repeat the same concept back-to-back (such as 'You Don't Suck Drinks Up A Straw') suffer from severe viewer attrition immediately following the repetition.",
-    "Eliminate awkward pauses and prompts like 'Pause and guess' early in the video, as they consistently trigger drops before the 50% mark.",
-    "Hook viewers by immediately presenting a counterintuitive scientific fact or a direct question rather than a long descriptive preamble, correlating with higher relative start retention (>0.5 vs similar).",
-    "Maintain high energy and brisk pacing through the mid-section; videos that retain strong end viewership (>0.4) strictly avoid slow explanatory transitions between the 20% and 50% marks."
+    "Prioritize high-stakes or surprising claims over descriptive introductions. Videos with 'This' or 'Why' questions that imply an immediate answer (e.g., Greenland shark, Kuiper Belt, Old window glass) perform significantly better at the 10% mark.",
+    "Eliminate 'Pause and guess' prompts. Videos containing these (e.g., Maple Syrup, Hot Foil) consistently experience sharp retention drops during the pause segment or immediately following it.",
+    "Avoid repetitive phrasing in the hook. When the hook line is essentially the same as the first few seconds of content, the drop-off is higher, as seen in 'Why Fruits Float' and 'Why Garlic Doesn't Make You Cry'.",
+    "Keep technical explanations dynamic. When a technical point requires more than one sentence to explain a process (e.g., Pressure Cooker, Red Blood Cells), keep the pacing tight. Loops or redundant explanations of the same concept (as in the 'Straw' video) lead to immediate audience exit.",
+    "Leverage the 'Visual/Action' hook. The 'Greenland Shark' video, which features a clear, high-concept narrative hook, maintains double the retention of static, descriptive hooks at the 50% mark."
   ],
   "worst_moment_types": [
-    "Repetitive phrasing or repeating the exact same point twice within the first 30%",
-    "Interactive pauses ('Pause and guess') placed too early in the narrative",
-    "Slow, over-elaborate setups and multi-clause premise introductions",
-    "Dry mechanical descriptions without a narrative anchor in the mid-section"
+    "Interactive 'guess' or 'pause' prompts that interrupt flow",
+    "Redundant sentences that repeat the same information back-to-back",
+    "Extended technical setups that lack immediate visual payoff",
+    "Pacing delays where the narrative stalls to explain a measurement (e.g., 'about 120 degrees')",
+    "Slow-paced transitions between the hook and the core explanation"
   ],
   "best_hook_types": [
-    "Direct, counterintuitive paradoxes (e.g., 'Chilli never actually heats your mouth' or 'A steel spoon isn't colder than a wooden one')",
-    "Short, high-impact statements that challenge everyday assumptions within the first 3 words",
-    "Visceral or bodily mysteries that directly involve the viewer's immediate physical reality (e.g., pain, blood, temperature, or reflex)"
+    "Direct, high-impact counter-intuitive statements (e.g., 'Fresh pineapple is eating you back')",
+    "Inquiries about common physical phenomena that challenge perceived knowledge (e.g., 'Why raindrops smell')",
+    "Urgent or scale-based claims (e.g., 'Older than the United States', 'You use 40kg of ATP')",
+    "Direct addresses that frame the viewer as the subject (e.g., 'Your fingers prune...')"
   ],
   "studied": "2026-12-29",
   "videos": 55
