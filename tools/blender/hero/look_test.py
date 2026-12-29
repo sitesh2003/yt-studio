@@ -254,3 +254,10 @@ def apply(mode, g):
         if sc.render.engine == "CYCLES":
             # samples stay as the spec says (story films: 32, owner rule 27 Dec); 48 cost 15-22 s a frame with fog and props
             sc.cycles.use_denoising = True
+            # 29 Dec 2026: the kitchen gas fog took 23 s a frame; coarser fog steps and no bounces inside it
+            sc.cycles.volume_step_rate = 4.0
+            sc.cycles.volume_max_steps = 256
+            sc.cycles.volume_bounces = 0
+            sc.cycles.max_bounces = min(sc.cycles.max_bounces, 6)
+            sc.cycles.use_adaptive_sampling = True
+            sc.cycles.adaptive_threshold = max(sc.cycles.adaptive_threshold, 0.03)

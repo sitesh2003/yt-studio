@@ -2526,6 +2526,126 @@ def st_sm_end(cam, tgt):
                     (snd - 2, view(v, 0.66, 40, 0.04), view(v, 0.46, 34, 0.04), 4)])   # ends where the hook begins: it loops
 
 
+# ------------------------------------------------------------------ Fridge magnet (29 Dec 2026, make_story_fam.py fridge_mag)
+# New format, kuro clips length: one hidden mechanism in ~35 s, a playful end (the door "hugs" shut).
+HINGE = Vector((1.31, KIT_Y - 0.71, 0.0))
+
+
+def fm_kitchen(son=True):
+    """The kitchen with the fridge; the fridge door swings on a hinge at its left edge and carries a rubber seal."""
+    kitchen_set(fridge=True)
+    light("KeyF", (-0.4, -2.6, 2.3), (1.3, -0.2, 1.0), 95, 1.8, (1.0, 0.90, 0.78))
+    piv = empty("FdPiv", None, HINGE)
+    for n in ("FdDoor", "FdHandle"):
+        o = bpy.data.objects[n]
+        o.parent = piv
+        o.location = o.location - HINGE
+    rub = mat("Gasket", (0.70, 0.71, 0.72), 0.65)
+    x0, x1, z0, z1, y = 0.03, 0.67, 0.08, 1.24, 0.03
+    ring = [Vector((x0, y, z0)), Vector((x1, y, z0)), Vector((x1, y, z1)), Vector((x0, y, z1)), Vector((x0, y, z0))]
+    tube("Seal", ring, 0.016, rub, piv, res=8)
+    p = None
+    if son:
+        p = toon("beta", T.BETA, (0.95, -0.75, 0), 0.9)
+        p["root"].scale = (1.24,) * 3
+        hands(p, "L", [(1, REST_L)])
+        hands(p, "R", [(1, REST_R)])
+        nod(p, [(1, 6, 0, 20)])
+    return piv, p
+
+
+def swing(piv, keys):
+    """keys = [(frame, degrees open)]; the door opens towards the camera."""
+    move(piv, [(f, (0, 0, -math.radians(d))) for f, d in keys], "rotation_euler")
+
+
+def heart(name, loc, s, m):
+    r = empty(name, None, loc)
+    for k in (-1, 1):
+        ball(name + "L%d" % k, 0.5, (0.35 * k, 0, 0.18), m, r, seg=24)
+    box(name + "V", (0.72, 0.5, 0.72), (0, 0, -0.18), m, r, 0.1, rot=(0, math.pi / 4, 0))
+    r.rotation_euler = (math.pi / 2 - math.pi / 2, 0, 0)
+    r.scale = (s,) * 3
+    return r
+
+
+SEAL = HINGE + Vector((0.67, 0.03, 0.80))
+
+
+def st_fm_hook(cam, tgt):
+    piv, p = fm_kitchen()
+    swing(piv, [(1, 22), (int(N * 0.28), 0), (int(N * 0.50), 0), (int(N * 0.75), 30), (N + 2, 26)])   # swings shut on its seal
+    edge = HINGE + Vector((0.70, -0.06, 0.80))
+    cuts(cam, tgt, [(1, view(HINGE + Vector((0.30, -0.30, 0.80)), 1.45, 20, 0.10), view(HINGE + Vector((0.40, -0.20, 0.80)), 1.20, 14, 0.10), 5.6),
+                    (int(N * 0.30), view(edge, 0.50, 18, 0.04), view(edge, 0.42, 12, 0.04), 4),
+                    (int(N * 0.60), view(HINGE + Vector((0.35, -0.2, 0.75)), 1.50, 24, 0.10), view(HINGE + Vector((0.35, -0.2, 0.75)), 1.35, 18, 0.10), 5.6)])
+
+
+def st_fm_seal(cam, tgt):
+    void((0.10, 0.16, 0.30), 0.45)
+    rub = mat("GasketGlass", (0.78, 0.80, 0.82), 0.35)
+    rb = rub.node_tree.nodes["Principled BSDF"]
+    rb.inputs["Transmission Weight"].default_value = 1.0
+    rb.inputs["Roughness"].default_value = 0.12
+    root = empty("GasRoot", None, (0, 0, 0.85))
+    tube("Rubber", [(-0.75, 0, 0), (0.75, 0, 0)], 0.17, rub, root, res=40)
+    mg = box("MagStrip", (1.5, 0.06, 0.16), (0, 0, 0), mat("Ferrite", (0.16, 0.14, 0.13), 0.55, 0.3), root, 0.01)
+    mgc = cue("magnet", "मैग्नेट")
+    pop_in(mg, mgc, 10)
+    bend = cue("bends", "मुड़")
+    move(root, [(1, (0, 0, -0.25)), (bend, (0, 0, 0.10)), (N + 2, (0, 0.25, 0.35))], "rotation_euler")
+    cuts(cam, tgt, [(1, view((0, 0, 0.85), 1.30, -10, 0.10), view((0, 0, 0.85), 1.10, -4, 0.10), 5.6),
+                    (mgc - 3, view((0.15, 0, 0.85), 0.95, 14, 0.06), view((0.15, 0, 0.85), 0.85, 20, 0.06), 4)])
+
+
+def st_fm_stripes(cam, tgt):
+    void((0.08, 0.12, 0.24), 0.40)
+    box("Strip", (1.6, 0.05, 0.36), (0, 0.03, 0.85), mat("Ferrite", (0.16, 0.14, 0.13), 0.55, 0.3), None, 0.01)
+    st, no = cue("stripes", "पट्टियाँ"), cue("north", "नॉर्थ")
+    red, blu = mat("PoleN", (0.85, 0.06, 0.04), 0.4, emit=0.25), mat("PoleS", (0.03, 0.22, 0.85), 0.4, emit=0.25)
+    for k in range(16):
+        x = -0.75 + 0.1 * k
+        o = box("Pole%d" % k, (0.085, 0.02, 0.34), (x, 0.0, 0.85), red if k % 2 == 0 else blu, None, 0.004)
+        pop_in(o, st + 2 * k, 7)
+        if k < 4:
+            w = word3d("N" if k % 2 == 0 else "S", (x, -0.03, 0.74), 0.07, (1, 1, 1), 1.5, name="Pole%dW" % k)
+            pop_in(w, no + 9 * k, 8)
+    cuts(cam, tgt, [(1, view((0, 0, 0.85), 0.95, -8, 0.10), view((0, 0, 0.85), 0.85, -3, 0.10), 5.6),
+                    (no - 3, view((-0.55, 0, 0.90), 0.62, 6, 0.06), view((-0.48, 0, 0.90), 0.56, 10, 0.06), 4)])
+
+
+def st_fm_why(cam, tgt):
+    void((0.22, 0.14, 0.10), 0.35)
+    white = mat("OldFridge", (0.88, 0.86, 0.80), 0.3, coat=0.6)
+    box("OldBody", (0.75, 0.62, 1.35), (0, 0.1, 0.675), white, None, 0.09)
+    box("OldDoorLine", (0.75, 0.004, 0.006), (0, -0.212, 1.05), mat("Seam", (0.05, 0.05, 0.05), 0.6), None, 0)
+    latch = empty("Latch", None, (0.24, -0.23, 0.80))
+    chrome = mat("Chrome", (0.9, 0.9, 0.92), 0.1, 1.0)
+    box("LatchBase", (0.10, 0.05, 0.16), (0, 0, 0), chrome, latch, 0.02)
+    box("LatchLever", (0.05, 0.05, 0.34), (0, -0.04, 0.10), chrome, latch, 0.02, rot=(0.25, 0, 0))
+    law = cue("law", "क़ानून")
+    move(latch, [(1, (0.24, -0.23, 0.80)), (law, (0.24, -0.23, 0.80)), (law + 16, (0.9, -0.9, 1.6))])
+    move(latch, [(1, (0, 0, 0)), (law, (0, 0, 0)), (law + 16, (1.5, 2.0, 1.0))], "rotation_euler")
+    gone_at(latch, law + 17)
+    y = word3d("1956", (0, -0.30, 1.30), 0.15, (1.0, 0.85, 0.35), 2.0, name="Year")
+    pop_in(y, law + 4, 9)
+    cuts(cam, tgt, [(1, view((0, 0, 0.95), 1.65, -6, 0.08), view((0, 0, 0.95), 1.50, 0, 0.08), 5.6),
+                    (law - 4, view((0.1, 0, 1.15), 1.25, 6, 0.08), view((0.1, 0, 1.15), 1.10, 10, 0.08), 5.6)])
+
+
+def st_fm_end(cam, tgt):
+    piv, p = fm_kitchen()
+    hug = cue("hug", "गले")
+    swing(piv, [(1, 0), (int(N * 0.15), 0), (int(N * 0.35), 38), (int(hug - 14), 30), (hug - 2, 0), (N + 2, 0)])
+    pink = mat("Heart", (1.0, 0.35, 0.55), 0.3, emit=2.5)
+    for k, dz in enumerate((0.25, 0.55, 0.85)):
+        h = heart("Heart%d" % k, SEAL + Vector((0.06, -0.10, dz - 0.80)), 0.05, pink)
+        pop_in(h, hug + 2 + 5 * k, 9, size=0.05)
+        move(h, [(hug + 2 + 5 * k, h.location.copy()), (N + 2, h.location + Vector((0.05, -0.05, 0.12)))])
+    cuts(cam, tgt, [(1, view(HINGE + Vector((0.35, -0.2, 0.75)), 1.55, 22, 0.10), view(HINGE + Vector((0.35, -0.2, 0.75)), 1.40, 16, 0.10), 5.6),
+                    (hug - 8, view(SEAL + Vector((0, 0, -0.25)), 0.75, 34, 0.04), view(SEAL + Vector((0, 0, -0.25)), 0.62, 28, 0.04), 4)])
+
+
 # ------------------------------------------------------------------ UPI PIN (27 Dec 2026, make_story_fam.py upi)
 PH = Vector((-0.16, ISL_Y + 0.12, ISL_TOP + 0.16))
 

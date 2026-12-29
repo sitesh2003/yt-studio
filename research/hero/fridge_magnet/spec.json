@@ -1,0 +1,68 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_fm_hook",
+      "overlay": "label",
+      "label": [
+        "NO LATCH?",
+        "so what holds it"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 4.048,
+      "source": "US patent 3,132,386; Dexter Magnetic; Univ. of Iowa; 15 U.S.C. 1211; US CPSC"
+    },
+    {
+      "kind": "st_fm_seal",
+      "overlay": "label",
+      "label": [
+        "A MAGNET",
+        "inside the rubber"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.437,
+      "source": "US patent 3,132,386; Dexter Magnetic; Univ. of Iowa; 15 U.S.C. 1211; US CPSC"
+    },
+    {
+      "kind": "st_fm_stripes",
+      "overlay": "label",
+      "label": [
+        "N S N S",
+        "thin stripes"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 7.064,
+      "source": "US patent 3,132,386; Dexter Magnetic; Univ. of Iowa; 15 U.S.C. 1211; US CPSC"
+    },
+    {
+      "kind": "st_fm_why",
+      "overlay": "label",
+      "label": [
+        "1956 LAW",
+        "open from inside"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 9.821,
+      "source": "US patent 3,132,386; Dexter Magnetic; Univ. of Iowa; 15 U.S.C. 1211; US CPSC"
+    },
+    {
+      "kind": "st_fm_end",
+      "overlay": "label",
+      "label": [
+        "A TIGHT HUG",
+        "a child can push it open"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 8.285,
+      "source": "US patent 3,132,386; Dexter Magnetic; Univ. of Iowa; 15 U.S.C. 1211; US CPSC"
+    }
+  ],
+  "people": "mannequin"
+}

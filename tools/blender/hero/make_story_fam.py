@@ -474,7 +474,65 @@ F["smell"] = dict(
          ["THE SMELL", "is your warning"], {"source": SMELL}),
     ])
 
-HI = {"NO SMELL?": "गंध नहीं?", "the gas itself": "गैस में ख़ुद", "BUTANE + PROPANE": "ब्यूटेन + प्रोपेन",
+# 29 Dec 2026, owner: new format, and the kuro clips Kuru Toga Short (36 s, 15.4M in 4 days): ONE hidden mechanism in
+# ~35 s with a playful end. Facts checked 29 Dec 2026:
+# - Door-gasket magnets of "barium ferrite" bonded in rubber for "flexibility", "exerting door closing forces"
+#   (Westinghouse patent US 3,132,386, 1964).
+# - Flexible magnets are "magnetized in a multi-polar arrangement: N-S-N-S" (Dexter Magnetic); fridge magnets are "made
+#   with alternating lines of North and South poles" (University of Iowa physics demo). Spacing varies by maker: said as
+#   "a few millimetres". Not said: "all the field on one side".
+# - US law since 1956 (15 U.S.C. 1211): a refrigerator needs "a device, enabling the door thereof to be opened from the
+#   inside"; CPSC: "a mechanism, such as a magnet, permitting a child to push open the door", after children were trapped.
+FM = "US patent 3,132,386; Dexter Magnetic; Univ. of Iowa; 15 U.S.C. 1211; US CPSC"
+F["fridge_mag"] = dict(
+    name="fridge_magnet", people="mannequin", rate_en=8,   # short sentences = many breaths: 154 wpm at 0
+    line_hi="फ्रिज का दरवाज़ा लॉक नहीं है, उसे धारीदार मैग्नेट पकड़ता है, जिसे बच्चा भी धक्का देकर खोल दे।",
+    line_en="Your fridge door isn't locked. It's held by a striped magnet a child can push open.",
+    title_hi="Fridge Ke Darwaze Mein Kundi Hi Nahi Hai. Phir Band Kaise Rehta Hai? 🤯",
+    title_en="Your Fridge Door Has No Latch. So What Holds It Shut? 🤯",
+    myth="A fridge door stays shut because of a catch or a lock in the door.",
+    truth="The rubber door seal holds a flexible magnet (ferrite in rubber) magnetised in alternating north-south stripes; "
+          "since a 1956 US law, fridge doors must open from inside, and the CPSC names a magnet that a child can push open.",
+    stake="The fridge in your kitchen, and the child who hides in a box when playing",
+    case="any home fridge",
+    steps_hi=["दरवाज़े की रबर सील में मैग्नेट है", "नॉर्थ-साउथ की पतली पट्टियाँ", "1956 का अमेरिकी क़ानून: अंदर से खुले",
+              "मैग्नेट: बच्चा भी धक्का देकर खोल दे"],
+    steps_en=["A magnet hides in the rubber door seal", "It's magnetised in thin north-south stripes",
+              "A 1956 US law: the door must open from inside", "A magnet lets even a child push it open"],
+    sources="Westinghouse patent US 3,132,386 (1964); Dexter Magnetic, flexible magnet sheets; University of Iowa physics "
+            "demonstration 5G10.11; 15 U.S.C. 1211 (Refrigerator Safety Act, 1956); US CPSC release, 1984. Read 29 Dec 2026.",
+    tags_hi=["fridge", "magnet", "फ्रिज", "how it works", "science", "hindi", "shorts"],
+    tags_en=["fridge magnet", "how it works", "fridge door", "magnets", "science facts", "shorts"],
+    hashtag="#howitworks #magnets",
+    scenes=[
+        ("st_fm_hook",
+         [(N_, "आपके फ्रिज के दरवाज़े में कोई कुंडी नहीं है। तो उसे बंद कौन रखता है?")],
+         [(N_, "Your fridge door has no latch. So what's holding it shut?")],
+         ["NO LATCH?", "so what holds it"], {"source": FM}),
+        ("st_fm_seal",
+         [(N_, "रबर की सील को पलटिए, अंदर एक मैग्नेट छुपा है। रबर में मिला मैग्नेट का पाउडर, जो मुड़ भी जाता है।")],
+         [(N_, "Peel back the rubber seal, and there's a magnet inside. Magnet powder mixed into rubber, so it bends.")],
+         ["A MAGNET", "inside the rubber"], {"source": FM}),
+        ("st_fm_stripes",
+         [(N_, "और ये एक मैग्नेट नहीं है। इसमें पतली पट्टियाँ हैं: नॉर्थ, साउथ, नॉर्थ, साउथ, कुछ मिलीमीटर की दूरी पर।")],
+         [(N_, "And it isn't one magnet. It's magnetised in thin stripes: north, south, north, south, a few millimetres apart.")],
+         ["N S N S", "thin stripes"], {"source": FM}),
+        ("st_fm_why",
+         [(N_, "कुंडी क्यों नहीं? पुराने फ्रिज बाहर से बंद होते थे, और अंदर छुपे बच्चे फँस जाते थे। 1956 में अमेरिका के क़ानून ने कहा: "
+                "दरवाज़ा अंदर से खुलना चाहिए।")],
+         [(N_, "Why no latch? Old fridges locked from outside, and children hiding inside got trapped. A 1956 US law said the "
+               "door must open from inside.")],
+         ["1956 LAW", "open from inside"], {"source": FM}),
+        ("st_fm_end",
+         [(N_, "मतलब फ्रिज का दरवाज़ा लॉक नहीं है, उसे धारीदार मैग्नेट पकड़ता है, जिसे बच्चा भी धक्का देकर खोल दे। बस, कसकर गले लगाया हुआ है।")],
+         [(N_, "So your fridge door isn't locked. It's held by a striped magnet a child can push open. Basically, a very tight hug.")],
+         ["A TIGHT HUG", "a child can push it open"], {"source": FM}),
+    ])
+
+HI = {"NO LATCH?": "कुंडी नहीं?", "so what holds it": "तो पकड़ता कौन है", "A MAGNET": "एक मैग्नेट",
+      "inside the rubber": "रबर के अंदर", "N S N S": "N S N S", "thin stripes": "पतली पट्टियाँ", "1956 LAW": "1956 का क़ानून",
+      "open from inside": "अंदर से खुले", "A TIGHT HUG": "कसकर गले लगाया", "a child can push it open": "बच्चा भी खोल दे",
+      "NO SMELL?": "गंध नहीं?", "the gas itself": "गैस में ख़ुद", "BUTANE + PROPANE": "ब्यूटेन + प्रोपेन",
       "faint smell, no colour": "हल्की गंध, रंग नहीं", "SMELL ADDED": "बदबू मिलाई", "ethyl mercaptan": "एथिल मरकैप्टन",
       "1/5": "1/5", "of the level that burns": "आग वाले स्तर का", "HEAVIER THAN AIR": "हवा से भारी",
       "it sinks to the floor": "फ़र्श पर बैठती है", "SMELL GAS?": "बदबू आई?", "regulator off, call 1906": "रेगुलेटर बंद, 1906",
@@ -502,10 +560,10 @@ def main():
               for k, h, e, lab, ex in t["scenes"]]
     steps = t["steps_hi" if hi else "steps_en"]
     script = {
-        "made": {"burn": "2026-12-28", "smell": "2026-12-29"}.get(TOPIC, "2026-12-27"),
+        "made": {"burn": "2026-12-28", "smell": "2026-12-29", "fridge_mag": "2026-12-29"}.get(TOPIC, "2026-12-27"),
         "title_options": [title],
         "flow": True,
-        **({"rate_add": 6} if hi else {"rate_add": 0 if t.get("people") else 3}),   # the Oliver narrator is paced in CAST
+        **({"rate_add": 6} if hi else {"rate_add": t.get("rate_en", 0) if t.get("people") else 3}),   # the Oliver narrator is paced in CAST
         "length_test": {"cap_s": 100, "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's "
                         "family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"},
         "share": {"myth": t["myth"], "truth": t["truth"], "line": line},
