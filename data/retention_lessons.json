@@ -1,23 +1,18 @@
 {
   "lessons": [
-    "Prioritize high-stakes or surprising claims over descriptive introductions. Videos with 'This' or 'Why' questions that imply an immediate answer (e.g., Greenland shark, Kuiper Belt, Old window glass) perform significantly better at the 10% mark.",
-    "Eliminate 'Pause and guess' prompts. Videos containing these (e.g., Maple Syrup, Hot Foil) consistently experience sharp retention drops during the pause segment or immediately following it.",
-    "Avoid repetitive phrasing in the hook. When the hook line is essentially the same as the first few seconds of content, the drop-off is higher, as seen in 'Why Fruits Float' and 'Why Garlic Doesn't Make You Cry'.",
-    "Keep technical explanations dynamic. When a technical point requires more than one sentence to explain a process (e.g., Pressure Cooker, Red Blood Cells), keep the pacing tight. Loops or redundant explanations of the same concept (as in the 'Straw' video) lead to immediate audience exit.",
-    "Leverage the 'Visual/Action' hook. The 'Greenland Shark' video, which features a clear, high-concept narrative hook, maintains double the retention of static, descriptive hooks at the 50% mark."
+    "Keep hooks concise and punchy; evidence shows that overly long hook descriptions (such as those over 15 words) correlate with lower start retention compared to direct, snappy assertions.",
+    "Eliminate redundant or repetitive lines, as script redundancy directly correlates with major viewer drop-offs around the 30% mark.",
+    "Avoid meta-pauses, slow prompts, or interactive countdowns ('Pause and guess... three, two, one') near the start or middle, as they trigger immediate audience abandonment.",
+    "Focus on counterintuitive scientific myths right at the start; videos correcting common misconceptions (like tuna meat or shark longevity) achieve significantly higher end retention (above 0.8 vs_similar_end)."
   ],
   "worst_moment_types": [
-    "Interactive 'guess' or 'pause' prompts that interrupt flow",
-    "Redundant sentences that repeat the same information back-to-back",
-    "Extended technical setups that lack immediate visual payoff",
-    "Pacing delays where the narrative stalls to explain a measurement (e.g., 'about 120 degrees')",
-    "Slow-paced transitions between the hook and the core explanation"
+    "Redundant explanatory sentences that repeat information already stated",
+    "Slow-paced instructional pauses or interactive countdowns",
+    "Dry, academic definitions right after the hook"
   ],
   "best_hook_types": [
-    "Direct, high-impact counter-intuitive statements (e.g., 'Fresh pineapple is eating you back')",
-    "Inquiries about common physical phenomena that challenge perceived knowledge (e.g., 'Why raindrops smell')",
-    "Urgent or scale-based claims (e.g., 'Older than the United States', 'You use 40kg of ATP')",
-    "Direct addresses that frame the viewer as the subject (e.g., 'Your fingers prune...')"
+    "Direct counterintuitive claims about everyday phenomena",
+    "Surprising statistical comparisons involving extreme time or scale"
   ],
   "studied": "2026-12-29",
   "videos": 55

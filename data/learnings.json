@@ -1,24 +1,24 @@
 {
   "summary": [
-    "Prioritize counter-intuitive, myth-busting statements in the first 3 seconds to trigger immediate cognitive dissonance.",
-    "Structure titles to directly pose a question or declare a false belief that the viewer feels certain about.",
-    "Keep hook sentences under 15 words to ensure high readability and rapid pacing within the Shorts feed.",
-    "Maintain high 'stayed_pct' by removing fluff or conversational introductions; start immediately with the core scientific anomaly.",
-    "Focus on physical, relatable scales (cars, dogs, body heat, daily habits) to make abstract science feel tangible and urgent."
+    "Discard the 'topic' premise if it isn't an immediate contradiction to common sense; the winning videos lead with a direct negation of a widely held belief.",
+    "Eliminate preamble or 'hello' hooks; the first sentence must function as a punchy, standalone fact that sounds impossible.",
+    "Keep hooks under 15 words to ensure they land before the scroll; longer, explanatory hooks show higher drop-off rates.",
+    "Use titles as a 'curiosity gap' tool, framing them as specific corrections to myths (e.g., 'Why X is NOT Y') rather than broad 'How to' questions.",
+    "Maintain high-density pacing: if the viewer hasn't learned something new by the 5-second mark, the stayed_pct craters."
   ],
   "winning_hooks": [
     "You don't suck a drink up a straw. The air pushes it.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
+    "That fresh farm salmon you bought is actually completely gray under its skin.",
     "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth."
+    "Your blood is never blue.",
+    "Your eyes are leaking right now, and your brain is hiding it."
   ],
   "avoid": [
-    "Avoid long, setup-heavy sentences that describe the context before the reveal.",
-    "Avoid using passive voice or academic language which slows down the perceived speed of the video.",
-    "Avoid vague or broad titles that do not contain a specific object or phenomenon.",
-    "Avoid intros that mention 'scientists say' or 'studies show'—state the fact as an absolute truth.",
-    "Avoid content that lacks a clear, physical comparison or unit of measurement (kg, distance, speed)."
+    "Starting with 'Could you...', 'How do you...', or 'Do you know...'; these invitation-style openings result in lower watch times.",
+    "Using technical jargon in the first 3 seconds; 'ATP' or 'molecular mechanics' performs significantly worse than 'energy' or 'tiny turbines'.",
+    "Long-form titles with multiple topics; focused, single-subject titles outperform listicles or compilation-style subjects.",
+    "Explaining the 'why' before stating the 'what'; don't lead with the mechanism, lead with the counter-intuitive result.",
+    "Providing too much context in the hook; skip the setup and jump straight into the anomaly."
   ],
-  "next_experiment": "Create two versions of a video on 'Why ice cubes crack': Version A (Standard: 'Why ice cracks in your drink') vs Version B (Myth-Bust: 'Your ice cube isn't cracking because of the cold. It's the temperature shock.') and compare stayed_pct."
+  "next_experiment": "Compare two versions of a video about 'Why feet smell': Version A (Hook: 'Why do feet smell?') vs Version B (Hook: 'Your feet aren't actually smelling like cheese; they are being digested by bacteria.') to test the impact of counter-intuitive framing vs standard questioning."
 }
