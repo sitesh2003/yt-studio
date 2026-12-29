@@ -1071,6 +1071,32 @@
       "note": "Cause = cell/pack defects (DRDO CFEES per reports); AIS-156 amendments S.O. 4567(E) 28 Sep 2022. NOT 'overnight charging'.",
       "sources": [],
       "checked_by": "web search 24 Dec; open each primary page before locking the script"
+    },
+    {
+      "id": "burn_water",
+      "title": "Toothpaste on a burn? Cool running water for 20 minutes",
+      "status": "uploaded",
+      "score": 0,
+      "from": "claude 28 Dec",
+      "format": "useful_story",
+      "myth": "Toothpaste, ice or butter on a burn cools it and helps it heal.",
+      "truth": "Cool running water for about 20 minutes; never ice, oil, butter, toothpaste or pastes (WHO); NHS: 20 minutes, within 3 hours, hospital for large, deep, face, electrical or chemical burns.",
+      "sources": [
+        {
+          "name": "WHO fact sheet, Burns",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/burns",
+          "checked": true
+        },
+        {
+          "name": "NHS, Burns and scalds",
+          "url": "https://www.nhs.uk/conditions/burns-and-scalds/",
+          "checked": true
+        }
+      ],
+      "videos": {
+        "main": "OJ3mZIMShu4",
+        "hi": "eXTZ-ooCBGg"
+      }
     }
   ]
 }

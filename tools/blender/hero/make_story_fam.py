@@ -1,6 +1,6 @@
 """Three family kitchen films (27 Dec 2026): Maa and her son, one useful rule each, a laughing end, Hindi and English.
 
-    python tools/blender/hero/make_story_fam.py lpg|upi|fridge|cooker|helmet en|hi   # -> research/hero/<name>[_hi]/{script,spec}.json
+    python tools/blender/hero/make_story_fam.py lpg|upi|fridge|cooker|helmet|burn en|hi   # -> research/hero/<name>[_hi]/{script,spec}.json
 
 Owner, 26 Dec 2026: "Finish at least 3 to 4 video generations for each channels", and 1-2 min Shorts with a laughing
 cliffhanger. Same cast and kitchen as oil_kadhai, so the sets are already proven. Facts checked 26 Dec 2026:
@@ -31,6 +31,12 @@ Helmet (helmet_isi), facts checked 27 Dec 2026
 - Riding without the prescribed helmet: Rs 1,000 fine and licence disqualified for three months (Motor Vehicles Act s.194D, Amendment Act 2019, Gazette).
 - A genuine ISI mark carries a licence number CM/L followed by digits; the BIS Care app's Verify Licence Details shows whose licence it is (BIS, BIS Care app guide; BIS Genuine vs Spurious Marks sheet).
 - A copied number can still show valid, so the maker named in the app must match the helmet in your hand (our reading of the BIS guide; said as advice, not a BIS quote).
+Burn (burn_water), facts checked 28 Dec 2026
+- Cool a thermal burn promptly with cool running water; approximately 20 minutes is commonly advised for smaller burns (WHO fact sheet Burns, Oct 2026).
+- Hold the burn under cool running water for 20 minutes, as soon as possible, within 3 hours (NHS, Burns and scalds, reviewed Mar 2026).
+- Do not apply ice, oils, butter, toothpaste, traditional pastes or other household substances to a burn (WHO fact sheet Burns).
+- Remove rings, watches and other tight items early; cover the burn with a clean, non-adherent dressing or cloth (WHO fact sheet Burns; NHS).
+- Go to hospital if a burn is very large or deep, on the face, or caused by electricity or a chemical (NHS, Burns and scalds).
 Not said: any injury count, any seizure count, any brand or app name, any claim that an expired test date means the cylinder will burst.
 """
 import json
@@ -345,6 +351,64 @@ F["helmet"] = dict(
          ["CHECK CM/L", "not the sticker"], {"source": HEL}),
     ])
 
+BURN = "WHO fact sheet Burns (2026); NHS Burns and scalds"
+F["burn"] = dict(
+    name="burn_water",
+    line_hi="जलने पर पहला इलाज: बीस मिनट तक बहता ठंडा पानी, टूथपेस्ट नहीं।",
+    line_en="First aid for a burn is cool running water for twenty minutes, not toothpaste.",
+    title_hi="Jale Par Toothpaste? Ruko! Ye 20 Minute Wala Ilaaj Karo 😨",
+    title_en="Toothpaste On A Burn? Stop! Do This For 20 Minutes Instead 😨",
+    myth="Toothpaste, ice or butter on a burn cools it and helps it heal.",
+    truth="WHO says cool a burn promptly under cool running water, about 20 minutes for smaller burns, and never put ice, oil, "
+          "butter, toothpaste or home pastes on it; the NHS says 20 minutes, within 3 hours, and hospital for large, deep, "
+          "face, electrical or chemical burns.",
+    stake="Your own kitchen tonight: the hot tawa, and the toothpaste tube the family reaches for first",
+    case="a home kitchen, Maa burns her hand on a hot tawa and grabs toothpaste",
+    steps_hi=["बहता ठंडा पानी, 20 मिनट", "बर्फ़, तेल, मक्खन, टूथपेस्ट: नहीं", "अँगूठी-चूड़ी जल्दी उतारो", "साफ़ कपड़े से हल्का ढको",
+              "बड़ा, गहरा, चेहरा, करंट, केमिकल: अस्पताल"],
+    steps_en=["Cool running water, 20 minutes", "No ice, oil, butter or toothpaste", "Rings and bangles off early",
+              "Cover loosely with a clean cloth", "Big, deep, face, electric or chemical: hospital"],
+    sources="WHO fact sheet, Burns (who.int, updated Oct 2026); NHS, Burns and scalds (nhs.uk, reviewed Mar 2026). Read 28 Dec 2026.",
+    tags_hi=["burn first aid", "जलना", "toothpaste", "first aid", "kitchen safety", "hindi", "shorts"],
+    tags_en=["burn first aid", "toothpaste on burn", "first aid", "kitchen safety", "burns", "shorts"],
+    hashtag="#firstaid #burns",
+    scenes=[
+        ("st_burn_hook",
+         [("sudha", "आह! तवा! रुक, रुक, टूथपेस्ट लगा लेती हूँ, ठंडा लगता है।"),
+          ("beta", "नहीं माँ! टूथपेस्ट कोई इलाज नहीं है। हाथ अभी नल के नीचे करो।")],
+         [("sudha", "Aah! The tawa! Wait, wait, toothpaste. It feels so cool."),
+          ("beta", "Maa, no! Toothpaste is not first aid. Hand under the tap, right now.")],
+         ["TOOTHPASTE?", "on a burn"], {"source": BURN}),
+        ("st_burn_tap",
+         [("beta", "LINE WHO और NHS, दोनों यही कहते हैं।"),
+          ("sudha", "बीस मिनट? मेरी रोटियाँ जल जाएँगी!"),
+          ("beta", "जलने दो माँ, आपका हाथ ज़्यादा ज़रूरी है।")],
+         [("beta", "LINE That's what WHO and the NHS both say."),
+          ("sudha", "Twenty minutes? My rotis will burn!"),
+          ("beta", "Let them burn, Maa. Your hand matters more.")],
+         ["20 MIN", "cool running water"], {"source": BURN}),
+        ("st_burn_no",
+         [("beta", "और जले पर बर्फ़ नहीं, तेल नहीं, मक्खन नहीं, टूथपेस्ट नहीं, कोई घरेलू लेप नहीं। बस ठंडा पानी।")],
+         [("beta", "And on a burn: no ice, no oil, no butter, no toothpaste, no home paste. Just cool water.")],
+         ["NEVER", "ice, oil, butter, paste"], {"source": BURN}),
+        ("st_burn_ring",
+         [("beta", "अँगूठी और चूड़ियाँ जल्दी उतार दो, फिर साफ़ कपड़े से हल्का ढक दो। जला बड़ा हो, गहरा हो, चेहरे पर हो, "
+                   "या करंट या केमिकल से हो, तो सीधे अस्पताल।")],
+         [("beta", "Take off rings and bangles early, then cover it loosely with a clean cloth. If it's big, deep, on the face, "
+                   "or from electricity or chemicals, go straight to hospital.")],
+         ["RINGS OFF", "clean cloth over it"], {"source": BURN}),
+        ("st_burn_joke",
+         [("sudha", "मतलब बीस मिनट मैं बस यहीं खड़ी रहूँ?"),
+          ("beta", "हाँ माँ! आज रोटियाँ मैं बनाऊँगा।"),
+          ("sudha", "तू? फिर फ़ायर ब्रिगेड का नंबर भी तैयार रख!"),
+          ("beta", "हा हा! ये वीडियो उस घर में भेजो, जहाँ जले पर सबसे पहले टूथपेस्ट लगता है। बीस मिनट ठंडा पानी, बस।")],
+         [("sudha", "So I just stand here for twenty minutes?"),
+          ("beta", "Yes, Maa! Today I'll make the rotis."),
+          ("sudha", "You? Then keep the fire brigade's number ready too!"),
+          ("beta", "Ha ha! Send this to the home where toothpaste is the first aid kit. Twenty minutes of cool water, that's it.")],
+         ["COOL WATER", "not toothpaste"], {"source": BURN}),
+    ])
+
 HI = {"B-27": "B-27", "expiry?": "एक्सपायरी?", "B = APR-JUN": "B = अप्रैल-जून", "27 = 2027": "27 = 2027",
       "10 YEARS": "10 साल", "then every 5": "फिर हर 5 साल", "DATE PASSED?": "तारीख़ निकल गई?",
       "tell the distributor": "डिस्ट्रीब्यूटर को बताओ", "SMELL GAS?": "गैस की बदबू?", "regulator off": "रेगुलेटर बंद",
@@ -354,7 +418,7 @@ HI = {"B-27": "B-27", "expiry?": "एक्सपायरी?", "B = APR-JUN": 
       "FOOLED?": "धोखा हुआ?", "call 1930": "1930 पर फ़ोन", "1930 if fooled": "धोखा हो तो 1930",
       "OUT ALL NIGHT?": "रात भर बाहर?", "to save the fridge": "फ्रिज बचाने को", "4-60°C": "4-60°C",
       "the danger zone": "ख़तरे की रेंज", "2 HOURS": "2 घंटे", "1 hour if hot": "गर्मी में 1 घंटा",
-      "FULL TO THE TOP?": "मुँह तक भरा?", "stop": "रुको", "3 GUARDS": "3 पहरेदार", "whistle, plug, gasket": "सीटी, प्लग, गैसकेट", "2/3 MAX": "2/3 से ज़्यादा नहीं", "rice: half": "चावल: आधा", "NEVER FORCE IT": "ज़बरदस्ती नहीं", "stiff = pressure": "सख़्त = दबाव", "check the vent": "नली देखो", "ISI = SAFE?": "ISI = सुरक्षित?", "not always": "हमेशा नहीं", "SINCE JUNE 2021": "जून 2021 से", "BIS standard, by law": "BIS मानक, क़ानूनन", "FIND CM/L": "CM/L ढूँढो", "the licence number": "लाइसेंस नंबर", "CHECK IT": "जाँचो", "BIS Care app": "BIS Care ऐप", "CHECK CM/L": "CM/L जाँचो", "not the sticker": "स्टिकर नहीं", "SPLIT IT": "बाँट दो", "shallow boxes cool fast": "चपटे डिब्बे जल्दी ठंडे", "hot food is fine": "गरम खाना ठीक"}
+      "FULL TO THE TOP?": "मुँह तक भरा?", "stop": "रुको", "3 GUARDS": "3 पहरेदार", "whistle, plug, gasket": "सीटी, प्लग, गैसकेट", "2/3 MAX": "2/3 से ज़्यादा नहीं", "rice: half": "चावल: आधा", "NEVER FORCE IT": "ज़बरदस्ती नहीं", "stiff = pressure": "सख़्त = दबाव", "check the vent": "नली देखो", "ISI = SAFE?": "ISI = सुरक्षित?", "not always": "हमेशा नहीं", "SINCE JUNE 2021": "जून 2021 से", "BIS standard, by law": "BIS मानक, क़ानूनन", "FIND CM/L": "CM/L ढूँढो", "the licence number": "लाइसेंस नंबर", "CHECK IT": "जाँचो", "BIS Care app": "BIS Care ऐप", "CHECK CM/L": "CM/L जाँचो", "not the sticker": "स्टिकर नहीं", "SPLIT IT": "बाँट दो", "shallow boxes cool fast": "चपटे डिब्बे जल्दी ठंडे", "hot food is fine": "गरम खाना ठीक", "TOOTHPASTE?": "टूथपेस्ट?", "on a burn": "जले पर", "20 MIN": "20 मिनट", "cool running water": "बहता ठंडा पानी", "NEVER": "कभी नहीं", "ice, oil, butter, paste": "बर्फ़, तेल, मक्खन, पेस्ट", "RINGS OFF": "अँगूठी उतारो", "clean cloth over it": "साफ़ कपड़ा ऊपर", "COOL WATER": "ठंडा पानी", "not toothpaste": "टूथपेस्ट नहीं"}
 
 
 def main():
@@ -368,7 +432,7 @@ def main():
               for k, h, e, lab, ex in t["scenes"]]
     steps = t["steps_hi" if hi else "steps_en"]
     script = {
-        "made": "2026-12-27",
+        "made": "2026-12-28" if TOPIC == "burn" else "2026-12-27",
         "title_options": [title],
         "flow": True,
         **({"rate_add": 6} if hi else {"rate_add": 3}),

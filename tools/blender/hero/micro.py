@@ -904,4 +904,11 @@ if SPEC.get("keep_vertical_fov") and SPEC.get("aspect") == "landscape":
         cd.sensor_height = cd.sensor_width
 if os.environ.get("HERO_SAVE_BLEND"):
     bpy.ops.wm.save_as_mainfile(filepath=os.environ["HERO_SAVE_BLEND"])
+
+# 29 Dec 2026: the people look. "people": "mannequin" in a spec (owner's pick for every new film) or LOOK_TEST=<mode>
+if os.environ.get("LOOK_TEST") or SPEC.get("people"):
+    import look_test
+    look_test.apply(os.environ.get("LOOK_TEST") or SPEC["people"], globals())
+
+
 render()

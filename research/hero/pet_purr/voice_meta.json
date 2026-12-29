@@ -1,10 +1,6 @@
 {
- "engine": "edge-tts",
- "cast": {
-  "nar": [
-   "en-US-AndrewMultilingualNeural",
-   "+0Hz",
-   12
-  ]
- }
+  "engine": "chatterbox",
+  "heard": 0.995,
+  "issues": [],
+  "speed": 0.7031
 }

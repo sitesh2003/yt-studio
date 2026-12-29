@@ -1,0 +1,67 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_burn_hook",
+      "overlay": "label",
+      "label": [
+        "TOOTHPASTE?",
+        "on a burn"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 9.273,
+      "source": "WHO fact sheet Burns (2026); NHS Burns and scalds"
+    },
+    {
+      "kind": "st_burn_tap",
+      "overlay": "label",
+      "label": [
+        "20 MIN",
+        "cool running water"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 14.011,
+      "source": "WHO fact sheet Burns (2026); NHS Burns and scalds"
+    },
+    {
+      "kind": "st_burn_no",
+      "overlay": "label",
+      "label": [
+        "NEVER",
+        "ice, oil, butter, paste"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.822,
+      "source": "WHO fact sheet Burns (2026); NHS Burns and scalds"
+    },
+    {
+      "kind": "st_burn_ring",
+      "overlay": "label",
+      "label": [
+        "RINGS OFF",
+        "clean cloth over it"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 10.619,
+      "source": "WHO fact sheet Burns (2026); NHS Burns and scalds"
+    },
+    {
+      "kind": "st_burn_joke",
+      "overlay": "label",
+      "label": [
+        "COOL WATER",
+        "not toothpaste"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 16.26,
+      "source": "WHO fact sheet Burns (2026); NHS Burns and scalds"
+    }
+  ]
+}

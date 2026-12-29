@@ -2687,3 +2687,164 @@ def st_hel_joke(cam, tgt):
     fr, se = cue("fridge", "फ्रिज"), cue("Send", "भेजो")
     chat(cam, tgt, a, b, moods={"sudha": [(1, "worry"), (fr - 20, "sly"), (fr, "proud")],
                                 "beta": [(1, "calm"), (se - 24, "happy")]})
+
+
+# ------------------------------------------------------------------ burn first aid (28 Dec 2026, make_story_fam.py burn)
+TAWA = Vector((KAD.x, KAD.y, ISL_TOP + 0.075))
+PASTE = Vector((-0.50, ISL_Y + 0.05, ISL_TOP))
+SINK = Vector((0.80, 0.30, TOP))
+
+
+def burn_set(people=True):
+    """The kitchen with the gas lit under a tawa, a roti on it and a stack on the plate; returns (maa, son)."""
+    a, b, m = oil_set(people)
+    for o in list(bpy.data.objects):                                 # no kadhai, no oil, no pakodas in this film
+        if o.name.startswith(("Kad", "Oil", "PlPk")):
+            bpy.data.objects.remove(o, do_unlink=True)
+    iron = mat("TawaIron", (0.03, 0.028, 0.026), 0.45, 0.8)
+    tube("Tawa", [TAWA, TAWA + Vector((0, 0, 0.008))], 0.15, iron, None, res=48)
+    box("TawaH", (0.16, 0.022, 0.012), (TAWA.x - 0.22, TAWA.y, TAWA.z + 0.006), mat("TawaWood", (0.25, 0.12, 0.05), 0.6), None, 0.004)
+    roti = mat("Roti", (0.62, 0.42, 0.20), 0.7)
+    spot = mat("RotiSpot", (0.30, 0.15, 0.05), 0.8)
+    tube("RotiT", [TAWA + Vector((0, 0, 0.008)), TAWA + Vector((0, 0, 0.011))], 0.10, roti, None, res=40)
+    rnd = random.Random(6)
+    for k in range(7):                                               # brown spots on the roti
+        t, rr = rnd.uniform(0, 2 * math.pi), rnd.uniform(0.01, 0.08)
+        tube("RotiS%d" % k, [TAWA + Vector((rr * math.cos(t), rr * math.sin(t), 0.011)), TAWA + Vector((rr * math.cos(t), rr * math.sin(t), 0.0115))],
+             rnd.uniform(0.008, 0.016), spot, None, res=12)
+    for k in range(4):                                               # the stack on the plate
+        tube("Stack%d" % k, [(0.36, ISL_Y - 0.02, ISL_TOP + 0.013 + 0.004 * k), (0.36, ISL_Y - 0.02, ISL_TOP + 0.016 + 0.004 * k)], 0.10, roti, None, res=40)
+    return a, b
+
+
+def paste_tube(loc=PASTE, name="Paste"):
+    """A plain white toothpaste tube with a red cap and no brand, lying on the counter."""
+    r = empty(name, None, loc + Vector((0, 0, 0.018)))
+    tube(name + "B", [(0, 0, 0), (0.12, 0, 0)], 0.018, mat("PasteW", (0.92, 0.93, 0.95), 0.35, coat=0.6), r, res=24)
+    box(name + "End", (0.012, 0.042, 0.006), (0.125, 0, 0), mat("PasteW", (0, 0, 0)), r, 0.002)
+    tube(name + "Cap", [(-0.022, 0, 0), (0, 0, 0)], 0.011, mat("CapR", (0.80, 0.12, 0.08), 0.4), r, res=16)
+    picture(name + "L", "bn_tube", 0.09, 0.026, (0.06, -0.0186, 0), parent=r, emit=0.05)
+    return r
+
+
+def sink_set():
+    """The sink in the back counter with a tap that runs: returns the point where the stream meets a hand."""
+    box("Sink", (0.46, 0.36, 0.02), (SINK.x, SINK.y, TOP - 0.002), mat("SinkSteel", (0.72, 0.73, 0.75), 0.2, 1.0), None, 0.02)
+    tube("Drain", [SINK + Vector((0, 0, 0.008)), SINK + Vector((0, 0, 0.011))], 0.045, mat("DrainD", (0.02, 0.02, 0.02), 0.4, 0.6), None, res=24)
+    for sx in (-0.23, 0.23):
+        box("SinkRim%d" % (sx > 0), (0.02, 0.38, 0.03), (SINK.x + sx, SINK.y, TOP + 0.012), mat("SinkSteel", (0, 0, 0)), None, 0.005)
+    steel = mat("Steel", (0.7, 0.7, 0.72), 0.25, 1.0)
+    tube("Tap", [(SINK.x, SINK.y + 0.24, TOP), (SINK.x, SINK.y + 0.24, TOP + 0.30), (SINK.x, SINK.y - 0.06, TOP + 0.30),
+                 (SINK.x, SINK.y - 0.06, TOP + 0.26)], 0.012, steel, None, res=12)
+    water = bpy.data.materials.new("Water")
+    water.use_nodes = True
+    bs = water.node_tree.nodes["Principled BSDF"]
+    bs.inputs["Base Color"].default_value = (0.80, 0.90, 1.0, 1)
+    bs.inputs["Roughness"].default_value = 0.02
+    bs.inputs["Transmission Weight"].default_value = 1.0
+    bs.inputs["IOR"].default_value = 1.33
+    out = Vector((SINK.x, SINK.y - 0.06, TOP + 0.26))
+    st = tube("Stream", [out, Vector((SINK.x, SINK.y - 0.06, TOP + 0.145))], 0.007, water, None, res=12)
+    tube("Runoff", [Vector((SINK.x + 0.01, SINK.y - 0.10, TOP + 0.10)), Vector((SINK.x + 0.01, SINK.y - 0.10, TOP + 0.01))], 0.004, water, None, res=10)
+    rnd = random.Random(2)
+    drops = mat("Drop", (0.85, 0.93, 1.0), 0.05, coat=1.0)
+    for k in range(24):                                              # splashes off the hand
+        d = ball("Spl%d" % k, rnd.uniform(0.003, 0.006), (out.x, out.y, out.z - 0.14), drops, None, seg=8)
+        f0 = rnd.randint(1, max(2, N - 10))
+        v = Vector((rnd.uniform(-0.06, 0.06), rnd.uniform(-0.06, 0.06), rnd.uniform(0.0, 0.04)))
+        p0 = Vector((out.x, out.y, out.z - 0.14))
+        move(d, [(1, p0), (f0, p0), (f0 + 6, p0 + v), (f0 + 10, p0 + v + Vector((0, 0, -0.08)))])
+        pop_in(d, f0, 2)
+        gone_at(d, f0 + 10)
+    return st, Vector((out.x, out.y, out.z - 0.13))
+
+
+def st_burn_hook(cam, tgt):
+    a, b = burn_set()
+    tp = paste_tube()
+    paste, no = cue("toothpaste", "टूथपेस्ट"), cue("no", "नहीं")
+    touch = TAWA + Vector((-0.11, 0.13, 0.02))
+    yank = Vector((-0.14, -0.52, 1.10))
+    burnt = at(a, touch, (0.25, -0.85, -0.30), (0.2, 0.2, -1), "open")
+    up = at(a, yank, (0.2, -0.4, 0.9), (0.3, -0.9, 0), "open")
+    shake = at(a, yank + Vector((0.03, 0, -0.03)), (0.2, -0.4, 0.9), (0.3, -0.9, 0), "open")
+    grab = at(a, PASTE + Vector((0.05, 0, 0.06)), (0.9, -0.3, 0), (0, -1, 0.2), "take")
+    hold = at(a, PASTE + Vector((0.05, 0, 0.06)), (0.9, -0.3, 0), (0, -1, 0.2), "hold")
+    lift = at(a, Vector((-0.20, -0.62, 1.02)), (0.9, -0.3, 0.1), (0, -1, 0.2), "hold")
+    hands(a, "R", [(1, burnt), (5, up), (9, shake), (13, up), (17, shake), (21, up), (max(24, paste - 10), up),
+                   (max(28, paste - 2), grab), (max(30, paste + 2), hold), (max(40, paste + 12), lift)])
+    hands(a, "L", [(1, REST_L)])
+    held(tp, [(1, "put", face(PASTE + Vector((0.05, 0, 0.018)), (1, 0, 0), (0, -1, 0))), (max(30, paste + 2), a, "R", None)])
+    x = board("NoPaste", "nox", 0.08, 0.08, (-0.26, -0.70, 1.16), emit=0.6)
+    pop_in(x, no + 2, 8)
+    mood(a, [(1, "shock"), (paste - 4, "sly"), (no + 6, "worry")])
+    mood(b, [(1, "shock"), (no, "firm")])
+    gaze(a, [(1, 0.0, -0.6), (8, 0.0, 0.2), (paste - 6, -0.5, -0.6), (no + 4, 0.6, 0.0)])
+    gaze(b, [(1, -0.6, -0.4), (no, -0.6, -0.05)])
+    nod(a, [(1, 18, 0, 6), (6, -8, 6, 0), (12, -6, -6, 0), (paste - 6, 16, 8, 14), (no + 6, 4, 0, -20), (N, 4, 0, -18)])
+    nod(b, [(1, 8, 0, 20), (no, 4, 6, 22), (no + 10, 2, -4, 20), (N, 3, 0, 18)])
+    hands(b, "L", [(1, REST_L)])
+    stop = ((-0.18, -0.42, 1.02), (0.0, 0.2, 1.0), (-0.3, -1, 0), "open")
+    hands(b, "R", [(1, REST_R), (no - 4, stop), (N - 8, stop), (N, REST_R)])
+    fa, fb = face_at(a, 8), face_at(b, no + 4)
+    cuts(cam, tgt, [(1, view(TAWA + Vector((-0.08, 0.14, 0.14)), 0.52, -10, 0.55), view(TAWA + Vector((-0.08, 0.16, 0.18)), 0.58, -6, 0.55), 2.8),
+                    (16, view(fa, 0.62, -14, low=0.18), view(fa, 0.56, -10, low=0.18), 4),
+                    (max(20, paste - 8), view(PASTE + Vector((0.10, 0, 0.12)), 0.40, -6, 0.6), view(PASTE + Vector((0.08, 0, 0.20)), 0.44, -2, 0.6), 2.8),
+                    (no - 3, view(fb, 0.62, 18, low=0.16), view(face_at(b, N), 0.56, 14, low=0.16), 4)])
+
+
+def st_burn_tap(cam, tgt):
+    kitchen_set(fridge=False)
+    light("KeyS", (0.2, -0.9, 2.0), (SINK.x, SINK.y, TOP + 0.1), 80, 1.4, (1.0, 0.92, 0.80))
+    light("RimS", (1.6, 0.9, 1.9), (SINK.x, SINK.y, TOP + 0.1), 40, 1.0, (0.78, 0.86, 1.0))
+    st, wet = sink_set()
+    a = toon("sudha", T.SUDHA, (SINK.x - 0.06, SINK.y - 0.46, 0), math.pi)
+    breathe(a, N, period=69)
+    blink(a, N, seed=5)
+    tw, rt = cue("twenty", "बीस"), cue("rotis", "रोटियाँ")
+    under = at(a, wet + Vector((0, 0.05, -0.012)), (0.0, 1.0, -0.15), (0, 0, -1), "open")
+    hands(a, "R", [(1, under)])
+    hands(a, "L", [(1, at(a, wet + Vector((0.04, -0.06, -0.05)), (0.3, 0.9, 0), (0, 0, 1), "relax"))])
+    # no sign here: it sat at the frame edge, and the shot's label already says 20 MIN
+    mood(a, [(1, "worry"), (rt - 6, "shock"), (rt + 30, "sad")])
+    gaze(a, [(1, 0.0, -0.7), (rt - 4, -0.6, 0.0), (rt + 30, 0.0, -0.6)])
+    nod(a, [(1, 22, 0, 0), (rt - 4, 6, 4, -40), (rt + 16, 4, -4, -38), (rt + 30, 20, 0, 0), (N, 22, 0, 0)])
+    fa = face_at(a, rt + 4)
+    cuts(cam, tgt, [(1, view(wet + Vector((0, 0, 0.02)), 0.30, 96, 0.4), view(wet + Vector((0, 0, 0.02)), 0.26, 100, 0.4), 2.8),
+                    (max(8, tw - 6), view(Vector((SINK.x - 0.10, SINK.y, TOP + 0.24)), 0.62, 110, 0.15), view(Vector((SINK.x - 0.10, SINK.y, TOP + 0.24)), 0.56, 112, 0.15), 4),
+                    (rt - 4, view(fa, 0.50, 120, low=0.16), view(fa, 0.46, 122, low=0.16), 4),
+                    (rt + 34, view(wet + Vector((0, 0, 0.02)), 0.30, 100, 0.4), view(wet + Vector((0, 0, 0.02)), 0.26, 102, 0.4), 2.8)])
+
+
+def st_burn_no(cam, tgt):
+    void((0.42, 0.10, 0.06), 0.45)
+    ic, oi, bu, pa, wa = cue("ice", "बर्फ़"), cue("oil", "तेल"), cue("butter", "मक्खन"), cue("toothpaste", "टूथपेस्ट"), cue("cool", "ठंडा")
+    specs = (("bn_ice", ic), ("bn_oil", oi), ("bn_butter", bu), ("bn_paste", pa))
+    places = []
+    for k, (tex, f) in enumerate(specs):
+        x = -0.48 + 0.32 * k
+        o = board("No%d" % k, tex, 0.28, 0.28, (x, 0, 0.66), emit=0.5)
+        pop_in(o, max(2, f - 2), 8)
+        places.append((Vector((x, 0, 0.66)), f))
+    ok = board("Ok", "bn_tap", 0.44, 0.33, (0, -0.20, 0.30), emit=0.5)
+    pop_in(ok, max(2, wa - 4), 8)
+    segs = [(1, view((-0.48, 0, 0.66), 0.60, -6, 0.05), view((-0.48, 0, 0.66), 0.54, -2, 0.05), 5.6)]
+    for k, (p, f) in enumerate(places[1:], 1):
+        segs.append((max(segs[-1][0] + 6, f - 4), view(p, 0.60, -4, 0.05), view(p, 0.54, 2, 0.05), 5.6))
+    segs.append((max(segs[-1][0] + 6, wa - 6), view((0, -0.10, 0.52), 1.30, 0, 0.05), view((0, -0.10, 0.50), 1.20, 0, 0.05), 5.6))
+    cuts(cam, tgt, segs)
+
+
+def st_burn_ring(cam, tgt):
+    a, b = burn_set()
+    rg, cl, ho = cue("rings", "अँगूठी"), cue("clean", "साफ़"), cue("hospital", "अस्पताल")
+    places = row_boards([("bn_ring", rg), ("bn_cloth", cl), ("bn_hosp", ho)], gap=0.28, s=0.22)
+    chat(cam, tgt, a, b, inserts=follow(places, 0.46), moods={"beta": [(1, "firm")], "sudha": [(1, "worry"), (ho + 10, "calm")]}, long_s=99)
+
+
+def st_burn_joke(cam, tgt):
+    a, b = burn_set()
+    ro, fi, se = cue("rotis", "रोटियाँ"), cue("fire", "फ़ायर"), cue("Send", "भेजो")
+    chat(cam, tgt, a, b, inserts=[ins(TAWA + Vector((0, 0, 0.02)), 0.36, max(2, ro - 4), 24, -6, 0.8)],
+         moods={"sudha": [(1, "worry"), (ro + 6, "shock"), (fi - 10, "sly"), (fi + 4, "proud")],
+                "beta": [(1, "calm"), (ro - 6, "proud"), (fi + 10, "happy")]})

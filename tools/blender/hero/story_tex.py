@@ -138,6 +138,18 @@ T = {
                 '<div style="font-size:120px">🔎</div><div style="font-size:66px;background:#fff;color:#071d3d;border-radius:16px;padding:16px 24px">CM/L-XXXXXXX</div>'
                 '<div style="font-size:120px">🏷 ?</div></div>'),
     "hel_match": (700, 520, sign("🏷 = 🪖", "#1f9d57", size=150)),
+    # burn first aid (28 Dec 2026): symbols and numbers only; the tube carries no brand
+    "bn_tap": (700, 520, sign("🚰 20′", "#2f7fb8", size=170, sub="⏱")),
+    "bn_ice": (600, 600, sign("🧊", "#c2261f", size=300, sub="✕")),
+    "bn_oil": (600, 600, sign("🫗", "#c2261f", size=300, sub="✕")),
+    "bn_butter": (600, 600, sign("🧈", "#c2261f", size=300, sub="✕")),
+    "bn_paste": (600, 600, sign("🪥", "#c2261f", size=300, sub="✕")),
+    "bn_ring": (600, 600, sign("💍", "#1b4f9c", size=300, sub="✋ ➜")),
+    "bn_cloth": (600, 600, sign("🩹", "#1f9d57", size=300, sub="✓")),
+    "bn_hosp": (600, 600, sign("🏥", "#c2261f", size=280, sub="⚡ 🧪")),
+    "bn_tube": (900, 260, '<div style="height:100%;background:linear-gradient(90deg,#ffffff 0 62%,#d6e8f7 62% 70%,#ffffff 70%);'
+               'display:flex;align-items:center;padding-left:60px;gap:26px"><div style="width:120px;height:120px;border-radius:50%;background:#2f7fb8"></div>'
+               '<div style="width:300px;height:36px;border-radius:18px;background:#c2261f"></div></div>'),
     "tiles": (800, 800, '<div style="height:100%;background:#e9eef0;background-image:linear-gradient(#b9c3c7 6px,transparent 6px),'
               'linear-gradient(90deg,#b9c3c7 6px,transparent 6px);background-size:200px 200px"></div>'),
     # angithi Short (24 Dec 2026): no words on these, so one render serves the Hindi and the English video
