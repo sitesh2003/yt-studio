@@ -1,17 +1,24 @@
 {
-  "summary": "Focus purely on counterintuitive, everyday science topics like animal mechanics, biology, and physics phenomena. Craft titles that directly challenge common assumptions, using conversational, direct statements rather than clickbait questions. Open the first sentence with an immediate myth-buster or tactile physical scale to lock in the viewer before the swipe threshold. Keep total duration under 35 seconds to prevent drop-off in average view percentage. Eliminate vague setups, multi-topic compilation videos, and longwinded introductory clauses.",
+  "summary": [
+    "Open the hook with an exact number and physical unit (kilos, km/h, 4x, seconds) tied to the viewer's body or car; videos doing this held stayed_pct above 54%, while vague hooks fell below 31%.",
+    "Phrase the title and first line as a direct correction using 'isn't,' 'doesn't,' or 'never actually' rather than an open 'Why/How' question; correction frames dominated the top third by stayed_pct.",
+    "Start the first sentence with 'Your' or 'You're' (your eyes, your blood, you're a baby T. rex) to create personal stakes; third-person setups like 'Scientists found' clustered in the bottom third.",
+    "Do not use countdowns or label videos 'standard' or 'long'; every clip with an explicit length_arm other than None stayed under 520 views and roughly 44% retention.",
+    "Deliver the surprising fact in the first sentence; opening with a scene, date, or story ('December 2025, India...') collapsed stayed_pct to the 18-26% range."
+  ],
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "You don't suck a drink up a straw. The air pushes it.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
+    "Every red cell in this drop will travel about 480 kilometres.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
   ],
   "avoid": [
-    "Multi-topic roundups or compilation videos with long durations",
-    "Vague introductory questions or generic setup phrases like 'Have you ever wondered...'",
-    "Publishing without a clear, definitive counter-claim in the first 3 seconds",
-    "Overly broad cosmic topics that lack a direct, tangible physical anchor"
+    "Most James Webb images hold secrets.",
+    "December 2025, India. Five people slept in a closed room with a coal fire to keep warm. In the morning, none of them woke up.",
+    "Inside your pressure cooker, water boils at about 120 degrees.",
+    "Your frozen pond is secretly keeping fish alive.",
+    "A hotter pan makes water drops last longer. They float on their own steam."
   ],
-  "next_experiment": "Test two distinct hooks for a new video on why ice floats: Version A uses a direct myth-buster statement ('Ice doesn't float because it's light') versus Version B using a spatial scale hook ('A frozen pond is secretly keeping fish alive')."
+  "next_experiment": "A/B test the same topic with Hook A = exact number + 'your' (e.g., 'Your car needs 4x the distance to stop at double speed') versus Hook B = vague curiosity ('Why faster cars take longer to stop'); measure stayed_pct at 3 seconds and total views."
 }

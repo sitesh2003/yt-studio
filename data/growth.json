@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "channel": "main",
   "targets": {
     "stayed_pct": 65.0,
@@ -7,11 +7,11 @@
     "shares_per_1k": 2.0
   },
   "rules": [
-    "HOOK FIRST: median stayed 48% vs the 65% the feed needs. Copy the shape of: \"How many family cars would it take to balance one Apatosaurus?\" (60.5%); \"Even sitting perfectly still, your cells burn through about forty kilograms of A\" (58.8%); \"Every red cell in this drop will travel about 480 kilometres.\" (57.6%). Never open like: \"Most of your cells are red blood cells. Not muscle, not brain.\" (31.9%); \"A hotter pan makes water drops last longer. They float on their own steam.\" (30.2%); \"Inside your pressure cooker, water boils at about 120 degrees.\" (16.7%).",
+    "HOOK FIRST: median stayed 48% vs the 65% the feed needs. Copy the shape of: \"Even sitting perfectly still, your cells burn through about forty kilograms of A\" (58.7%); \"Even resting, you use about forty kilograms of a molecule called ATP every day.\" (57.6%); \"Every red cell in this drop will travel about 480 kilometres.\" (57.4%). Never open like: \"Most of your cells are red blood cells. Not muscle, not brain.\" (31.9%); \"A hotter pan makes water drops last longer. They float on their own steam.\" (30.2%); \"Inside your pressure cooker, water boils at about 120 degrees.\" (18.0%).",
     "KEEP THEM: median 52% of each video watched (target 70%); the biggest drop is at ~14% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
-    "SHAREABLE: 9 shares from 26,986 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "SHAREABLE: 10 shares from 25,853 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
-    "MORE LIKE: A Magnet Takes 23 Seconds To Fall Through Copper 🧲; Your Dog Doesn't Scoop Water 🐶; This Bug Isn't Floating. It's Standing On Water's Skin 💧. LESS LIKE: 6 Everyday Things Everyone Gets Wrong (Science In 3D); What Actually Happens When Your Leg Falls Asleep; Why Cars Are Built To Crumple 🚗.",
+    "MORE LIKE: A Magnet Takes 23 Seconds To Fall Through Copper 🧲; One Red Blood Cell Travels 480 km In Its Life 🩸; Your Dog Doesn't Scoop Water 🐶. LESS LIKE: 6 Everyday Things Everyone Gets Wrong (Science In 3D); What Actually Happens When Your Leg Falls Asleep; Why Cars Are Built To Crumple 🚗.",
     "EXPERIMENT (consequence-first opening): FAIL: the change alone did not lift the numbers; try the next lever"
   ],
   "experiment": {
@@ -41,11 +41,11 @@
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 26045
+      "views": 24919
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 638
+      "views": 633
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -53,11 +53,11 @@
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
-      "views": 26
+      "views": 25
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 16
+      "views": 18
     },
     {
       "insightTrafficSourceType": "EXT_URL",
@@ -65,7 +65,7 @@
     },
     {
       "insightTrafficSourceType": "RELATED_VIDEO",
-      "views": 3
+      "views": 7
     },
     {
       "insightTrafficSourceType": "PLAYLIST",
@@ -85,7 +85,7 @@
       "video": "t5RLjoRwOIE",
       "title": "A Magnet Takes 23 Seconds To Fall Through Copper 🧲",
       "hook": "Dropped down a copper pipe, a magnet takes almost twenty-three seconds.",
-      "age_days": 7.7,
+      "age_days": 8.2,
       "published": "2026-12-20",
       "views": 1447,
       "shares": 0,
@@ -105,10 +105,34 @@
       ]
     },
     {
+      "video": "B1sQZM7NrGE",
+      "title": "One Red Blood Cell Travels 480 km In Its Life 🩸",
+      "hook": "Every red cell in this drop will travel about 480 kilometres.",
+      "age_days": 3.2,
+      "published": "2026-12-25",
+      "views": 1445,
+      "shares": 1,
+      "subs": 0,
+      "averageViewPercentage": 45.1,
+      "stayed_pct": 57.4,
+      "shares_per_1k": 0.69,
+      "kept_at_end": 0.32689999999999997,
+      "biggest_drop": {
+        "at": 0.2,
+        "lost": 0.327,
+        "line": "At rest, your heart pumps your whole blood round about once a minute."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
       "video": "S28JenRBDow",
       "title": "Your Dog Doesn't Scoop Water 🐶",
       "hook": "Your dog doesn't scoop water. It yanks a column up and bites it.",
-      "age_days": 8.7,
+      "age_days": 9.2,
       "published": "2026-12-19",
       "views": 1396,
       "shares": 0,
@@ -132,38 +156,20 @@
       "video": "FGvcEnn7pm8",
       "title": "This Bug Isn't Floating. It's Standing On Water's Skin 💧",
       "hook": "It isn't floating. It's standing on water's stretched skin.",
-      "age_days": 5.7,
+      "age_days": 6.2,
       "published": "2026-12-22",
-      "views": 1385,
+      "views": 1388,
       "shares": 0,
       "subs": 0,
       "averageViewPercentage": 61.0,
       "stayed_pct": 51.5,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.22219999999999998,
+      "kept_at_end": 0.2182,
       "biggest_drop": {
         "at": 0.27,
-        "lost": 0.157,
+        "lost": 0.154,
         "line": "The surface pulls back up, like a trampoline."
       },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
-      "video": "B1sQZM7NrGE",
-      "title": "One Red Blood Cell Travels 480 km In Its Life 🩸",
-      "hook": "Every red cell in this drop will travel about 480 kilometres.",
-      "age_days": 2.7,
-      "published": "2026-12-25",
-      "views": 1350,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 44.1,
-      "stayed_pct": 57.6,
-      "shares_per_1k": 0.0,
       "misses": [
         "stayed_pct",
         "averageViewPercentage",
@@ -174,7 +180,7 @@
       "video": "STfS1XC1ma0",
       "title": "A Steel Spoon Isn't Colder Than A Wooden One 🥄",
       "hook": "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-      "age_days": 21.1,
+      "age_days": 21.5,
       "published": "2026-12-07",
       "views": 1337,
       "shares": 0,
@@ -198,9 +204,9 @@
       "video": "GzzVoQuk52w",
       "title": "Elephants Run Without Ever Leaving The Ground 🐘",
       "hook": "An elephant hits twenty-five kilometres an hour without ever leaving the ground.",
-      "age_days": 9.7,
+      "age_days": 10.2,
       "published": "2026-12-18",
-      "views": 1324,
+      "views": 1325,
       "shares": 0,
       "subs": 0,
       "averageViewPercentage": 63.3,
@@ -222,7 +228,7 @@
       "video": "UBtTlrPP4Ik",
       "title": "Old Window Glass Isn't Slowly Flowing 🪟",
       "hook": "Old window glass isn't slowly flowing. It was made uneven.",
-      "age_days": 20.1,
+      "age_days": 20.5,
       "published": "2026-12-08",
       "views": 1303,
       "shares": 0,
@@ -245,7 +251,7 @@
       "video": "plIJaVImlFE",
       "title": "You Don't Suck Drinks Up A Straw 🥤",
       "hook": "You don't suck a drink up a straw. The air pushes it.",
-      "age_days": 23.1,
+      "age_days": 23.5,
       "published": "2026-12-05",
       "views": 1303,
       "shares": 0,
@@ -265,34 +271,10 @@
       ]
     },
     {
-      "video": "tq-EV3XRopM",
-      "title": "How Many Cars Does One Apatosaurus Weigh? 🦕",
-      "hook": "How many family cars would it take to balance one Apatosaurus?",
-      "age_days": 27.7,
-      "published": "2026-11-30",
-      "views": 1303,
-      "shares": 0,
-      "subs": 4,
-      "averageViewPercentage": 52.3,
-      "stayed_pct": 60.5,
-      "shares_per_1k": 0.0,
-      "kept_at_end": 0.1875,
-      "biggest_drop": {
-        "at": 0.13,
-        "lost": 0.333,
-        "line": "Scientists have argued about its weight for over sixty years, and they still don't agree."
-      },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "P8LJAJk5v2w",
       "title": "Popcorn Jumps On A Leg (Slow Motion Science) 🍿",
       "hook": "Popcorn doesn't just explode. It jumps, on a leg.",
-      "age_days": 21.7,
+      "age_days": 22.2,
       "published": "2026-12-06",
       "views": 1274,
       "shares": 0,
@@ -316,9 +298,9 @@
       "video": "bJ8B8S02rWA",
       "title": "Wrinkly Fingers Aren't Waterlogged. Your Nerves Did It 🖐️",
       "hook": "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
-      "age_days": 6.7,
+      "age_days": 7.2,
       "published": "2026-12-21",
-      "views": 1226,
+      "views": 1227,
       "shares": 0,
       "subs": 3,
       "averageViewPercentage": 56.8,
@@ -340,7 +322,7 @@
       "video": "JdyaALqatdA",
       "title": "Why Mosquitoes Bite You More Than Your Friends 🦟",
       "hook": "Some people really are mosquito magnets. And it has nothing to do with sweet blood.",
-      "age_days": 24.7,
+      "age_days": 25.2,
       "published": "2026-12-03",
       "views": 1198,
       "shares": 0,
@@ -364,13 +346,13 @@
       "video": "4Xpoak0IBCY",
       "title": "Where Your Body's Energy Actually Goes 🔋",
       "hook": "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
-      "age_days": 16.7,
+      "age_days": 17.2,
       "published": "2026-12-11",
-      "views": 1189,
+      "views": 1190,
       "shares": 2,
       "subs": 0,
       "averageViewPercentage": 37.4,
-      "stayed_pct": 58.8,
+      "stayed_pct": 58.7,
       "shares_per_1k": 1.68,
       "kept_at_end": 0.1159,
       "biggest_drop": {
@@ -388,13 +370,13 @@
       "video": "8kiyxNQcguk",
       "title": "Rain Has No Smell. Dry Soil Does 🌧️",
       "hook": "One raindrop on dry soil throws out hundreds of tiny droplets.",
-      "age_days": 4.7,
+      "age_days": 5.2,
       "published": "2026-12-23",
-      "views": 1164,
+      "views": 1160,
       "shares": 0,
       "subs": 0,
       "averageViewPercentage": 53,
-      "stayed_pct": 38.8,
+      "stayed_pct": 39.0,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.1938,
       "biggest_drop": {
@@ -412,18 +394,18 @@
       "video": "P8SgSkbQ1qI",
       "title": "Why Pain Arrives Twice When You Stub Your Toe 🦶",
       "hook": "One injury, two pain signals.",
-      "age_days": 12.7,
+      "age_days": 13.2,
       "published": "2026-12-15",
-      "views": 1146,
+      "views": 1151,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 71.6,
-      "stayed_pct": 41.9,
+      "averageViewPercentage": 71.5,
+      "stayed_pct": 41.8,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.1429,
+      "kept_at_end": 0.1423,
       "biggest_drop": {
         "at": 0.16,
-        "lost": 0.162,
+        "lost": 0.161,
         "line": "Stub your toe: a sharp jab first, then a slow, deep ache a moment later."
       },
       "misses": [
@@ -435,18 +417,18 @@
       "video": "8hemTxsO0ug",
       "title": "You Use 40 kg Of This Molecule Every Day ⚡",
       "hook": "Even resting, you use about forty kilograms of a molecule called ATP every day.",
-      "age_days": 19.7,
+      "age_days": 20.2,
       "published": "2026-12-08",
-      "views": 1117,
+      "views": 1119,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 50.6,
+      "averageViewPercentage": 50.7,
       "stayed_pct": 57.6,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.6087,
+      "kept_at_end": 0.625,
       "biggest_drop": {
         "at": 0.13,
-        "lost": 0.261,
+        "lost": 0.25,
         "line": "But your whole body holds only about a hundred grams of it at any moment."
       },
       "misses": [
@@ -459,7 +441,7 @@
       "video": "sc5FjZYuu5s",
       "title": "Your Veins Aren't Full Of Blue Blood 🩸",
       "hook": "Your blood is never blue.",
-      "age_days": 13.7,
+      "age_days": 14.2,
       "published": "2026-12-14",
       "views": 1109,
       "shares": 1,
@@ -483,7 +465,7 @@
       "video": "9KtJpLjn02A",
       "title": "A Woodpecker's Skull Is NOT a Shock Absorber 🪶",
       "hook": "A woodpecker's skull isn't a crash helmet. It's a stiff hammer.",
-      "age_days": 23.7,
+      "age_days": 24.2,
       "published": "2026-12-04",
       "views": 981,
       "shares": 0,
@@ -507,7 +489,7 @@
       "video": "WrvR9alRTcU",
       "title": "Chilli Never Actually Heats Your Mouth 🌶️",
       "hook": "Chilli never actually heats your mouth. Your tongue just thinks it's on fire.",
-      "age_days": 25.7,
+      "age_days": 26.2,
       "published": "2026-12-02",
       "views": 959,
       "shares": 1,
@@ -531,7 +513,7 @@
       "video": "NT5rjhKuTGI",
       "title": "How Geckos Walk Up Glass (No Suction, No Glue) 🦎",
       "hook": "A gecko can run straight up glass. No suction cups. No glue.",
-      "age_days": 22.7,
+      "age_days": 23.2,
       "published": "2026-12-05",
       "views": 875,
       "shares": 1,
@@ -555,7 +537,7 @@
       "video": "2X-8YxkOFx4",
       "title": "Most Of Your Cells Are Red Blood Cells 🩸",
       "hook": "Most of your cells are red blood cells. Not muscle, not brain.",
-      "age_days": 14.7,
+      "age_days": 15.2,
       "published": "2026-12-13",
       "views": 767,
       "shares": 1,
@@ -579,7 +561,7 @@
       "video": "qclvW6roFGw",
       "title": "How A Spinning Motor In You Makes Energy ⚙️",
       "hook": "Every turn of this tiny turbine makes three molecules of ATP. Here's how.",
-      "age_days": 17.7,
+      "age_days": 18.2,
       "published": "2026-12-10",
       "views": 692,
       "shares": 0,
@@ -603,7 +585,7 @@
       "video": "0vj3HkmzJdU",
       "title": "Why Water Dances On A Very Hot Pan 💧",
       "hook": "A hotter pan makes water drops last longer. They float on their own steam.",
-      "age_days": 20.7,
+      "age_days": 21.2,
       "published": "2026-12-07",
       "views": 328,
       "shares": 0,
@@ -627,7 +609,7 @@
       "video": "NtCQ3PpWvv8",
       "title": "There Are Real Turbines Spinning Inside You 🌀",
       "hook": "Inside your cells, a turbine is spinning about a hundred times a second.",
-      "age_days": 18.7,
+      "age_days": 19.2,
       "published": "2026-12-09",
       "views": 325,
       "shares": 2,
@@ -647,41 +629,23 @@
       ]
     },
     {
-      "video": "mh20wPX9tck",
-      "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
-      "hook": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-      "age_days": 28.7,
-      "published": "2026-11-29",
-      "views": 155,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 56.7,
-      "stayed_pct": 56.8,
-      "shares_per_1k": 0.0,
-      "kept_at_end": 0.22089999999999999,
-      "biggest_drop": {
-        "at": 0.13,
-        "lost": 0.186,
-        "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
-      },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "-bfrbWnICfA",
       "title": "Your Pressure Cooker Boils Water At 120 °C, Not 100 🍲",
       "hook": "Inside your pressure cooker, water boils at about 120 degrees.",
-      "age_days": 3.7,
+      "age_days": 4.2,
       "published": "2026-12-24",
-      "views": 108,
+      "views": 167,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 61.5,
-      "stayed_pct": 16.7,
+      "averageViewPercentage": 58.4,
+      "stayed_pct": 18.0,
       "shares_per_1k": 0.0,
+      "kept_at_end": 0.3333,
+      "biggest_drop": {
+        "at": 0.19,
+        "lost": 0.222,
+        "line": "In an open pot, steam escapes, and the water gets stuck at 100."
+      },
       "misses": [
         "stayed_pct",
         "averageViewPercentage",
@@ -692,7 +656,7 @@
       "video": "Kitp_ipx5qo",
       "title": "One Tiny Nucleus Holds 2 Metres Of DNA 🧬",
       "hook": "One tiny nucleus holds two metres of DNA.",
-      "age_days": 11.7,
+      "age_days": 12.2,
       "published": "2026-12-16",
       "views": 83,
       "shares": 0,
@@ -707,16 +671,82 @@
       ]
     },
     {
+      "video": "tq-EV3XRopM",
+      "title": "How Many Cars Does One Apatosaurus Weigh? 🦕",
+      "hook": "How many family cars would it take to balance one Apatosaurus?",
+      "age_days": 28.2,
+      "published": "2026-11-30",
+      "views": 81,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 43.5,
+      "stayed_pct": 61.7,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.18,
+      "biggest_drop": {
+        "at": 0.13,
+        "lost": 0.32,
+        "line": "Scientists have argued about its weight for over sixty years, and they still don't agree."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "G9VDmMsr2F4",
+      "title": "Do You Sleep Near a Coal Fire? 😨",
+      "hook": "December 2025, India. Five people slept in a closed room with a coal fire to keep warm. In the morning, none of them woke up.",
+      "age_days": 2.2,
+      "published": "2026-12-27",
+      "views": 65,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 67.3,
+      "stayed_pct": 26.2,
+      "shares_per_1k": 0.0,
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "mh20wPX9tck",
+      "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
+      "hook": "Could an Apatosaurus crack its tail faster than the speed of sound?",
+      "age_days": 29.2,
+      "published": "2026-11-29",
+      "views": 60,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 51.4,
+      "stayed_pct": 58.3,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.2299,
+      "biggest_drop": {
+        "at": 0.13,
+        "lost": 0.184,
+        "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
       "video": "rY4YZhgYYGE",
       "title": "How Strong Were T. rex's Tiny Arms? 🦖",
       "hook": "Those tiny T. rex arms may have curled about two hundred kilos each.",
-      "age_days": 29.7,
+      "age_days": 30.2,
       "published": "2026-11-28",
-      "views": 38,
+      "views": 20,
       "shares": 0,
       "subs": 1,
-      "averageViewPercentage": 37.1,
-      "stayed_pct": 55.3,
+      "averageViewPercentage": 32.6,
+      "stayed_pct": 55.0,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.2895,
       "biggest_drop": {
@@ -731,41 +761,17 @@
       ]
     },
     {
-      "video": "WYNZ5UNtfjY",
-      "title": "Could A T. rex See You Standing Still? 🦖",
-      "hook": "Standing still probably wouldn't hide you from a T. rex.",
-      "age_days": 31.7,
-      "published": "2026-11-26",
-      "views": 23,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 52.9,
-      "stayed_pct": 39.1,
-      "shares_per_1k": 0.0,
-      "kept_at_end": 0.5745,
-      "biggest_drop": {
-        "at": 0.03,
-        "lost": 0.154,
-        "line": "Standing still probably wouldn't hide you from a T."
-      },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "tzljUTBCOUw",
       "title": "Why Rain Doubles Your Braking Distance 🌧️",
       "hook": "On a wet road, your car can need at least twice as far to stop.",
-      "age_days": 30.7,
+      "age_days": 31.2,
       "published": "2026-11-28",
-      "views": 23,
+      "views": 14,
       "shares": 1,
       "subs": 0,
-      "averageViewPercentage": 960.8,
-      "stayed_pct": 43.5,
-      "shares_per_1k": 43.48,
+      "averageViewPercentage": 1065.2,
+      "stayed_pct": 64.3,
+      "shares_per_1k": 71.43,
       "kept_at_end": 0.5047,
       "biggest_drop": {
         "at": 0.12,
@@ -780,7 +786,7 @@
       "video": "tChEo59594M",
       "title": "This Shrimp Hits Twice With One Punch 🦐",
       "hook": "One punch from this shrimp hits its prey twice.",
-      "age_days": 10.7,
+      "age_days": 11.2,
       "published": "2026-12-17",
       "views": 13,
       "shares": 0,
@@ -798,13 +804,13 @@
       "video": "Z5c8Kt8Br9Q",
       "title": "Why Double Speed Means 4x Braking Distance 🚗",
       "hook": "Drive twice as fast, and your car needs four times as far to stop.",
-      "age_days": 32.7,
+      "age_days": 33.2,
       "published": "2026-11-25",
-      "views": 12,
+      "views": 11,
       "shares": 0,
       "subs": 0,
       "averageViewPercentage": 60.2,
-      "stayed_pct": 25.0,
+      "stayed_pct": 27.3,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.2324,
       "biggest_drop": {
@@ -819,24 +825,19 @@
       ]
     },
     {
-      "video": "fRhw3NBA-FY",
-      "title": "Could A T. rex Outrun Your Car? 🦖",
-      "hook": "The real T. rex probably couldn't run. Not even a jog.",
-      "age_days": 36.7,
-      "published": "2026-11-21",
+      "video": "2Iwt49SK4sQ",
+      "title": "The Secret Life Of Your Cells (Inside Your Body In 3D)",
+      "hook": "Right now, millions of tiny red discs are tumbling through you, and you are making new ones faster than you can count.",
+      "age_days": 15.5,
+      "published": "2026-12-13",
       "views": 10,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 33.9,
-      "stayed_pct": 70.0,
+      "averageViewPercentage": 3.2,
+      "stayed_pct": 40.0,
       "shares_per_1k": 0.0,
-      "kept_at_end": 0.5009,
-      "biggest_drop": {
-        "at": 0.11,
-        "lost": 0.196,
-        "line": "It weighed about eight tonnes."
-      },
       "misses": [
+        "stayed_pct",
         "averageViewPercentage",
         "shares_per_1k"
       ]
@@ -845,7 +846,7 @@
       "video": "DbUczLIw61c",
       "title": "Was The Real T. rex As Terrifying As The Movies?",
       "hook": "If you raced a Tyrannosaurus rex, you wouldn't need a sports car to escape. A good bicycle might do it.",
-      "age_days": 26.7,
+      "age_days": 27.2,
       "published": "2026-12-01",
       "views": 9,
       "shares": 0,
@@ -860,20 +861,48 @@
       ]
     },
     {
-      "video": "2Iwt49SK4sQ",
-      "title": "The Secret Life Of Your Cells (Inside Your Body In 3D)",
-      "hook": "Right now, millions of tiny red discs are tumbling through you, and you are making new ones faster than you can count.",
-      "age_days": 15.1,
-      "published": "2026-12-13",
-      "views": 6,
+      "video": "fRhw3NBA-FY",
+      "title": "Could A T. rex Outrun Your Car? 🦖",
+      "hook": "The real T. rex probably couldn't run. Not even a jog.",
+      "age_days": 37.2,
+      "published": "2026-11-21",
+      "views": 9,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 2.1,
-      "stayed_pct": 16.7,
+      "averageViewPercentage": 34.4,
+      "stayed_pct": 66.7,
       "shares_per_1k": 0.0,
+      "kept_at_end": 0.5009,
+      "biggest_drop": {
+        "at": 0.11,
+        "lost": 0.196,
+        "line": "It weighed about eight tonnes."
+      },
+      "misses": [
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
+      "video": "WYNZ5UNtfjY",
+      "title": "Could A T. rex See You Standing Still? 🦖",
+      "hook": "Standing still probably wouldn't hide you from a T. rex.",
+      "age_days": 32.2,
+      "published": "2026-11-26",
+      "views": 5,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 74.8,
+      "stayed_pct": 40.0,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.5745,
+      "biggest_drop": {
+        "at": 0.03,
+        "lost": 0.154,
+        "line": "Standing still probably wouldn't hide you from a T."
+      },
       "misses": [
         "stayed_pct",
-        "averageViewPercentage",
         "shares_per_1k"
       ]
     },
@@ -881,7 +910,7 @@
       "video": "7CxPpDW31G0",
       "title": "Why Ponds Don't Freeze Solid 🤔",
       "hook": "Your frozen pond is secretly keeping fish alive.",
-      "age_days": 41.0,
+      "age_days": 41.5,
       "published": "2026-11-17",
       "views": 2,
       "shares": 0,
@@ -905,7 +934,7 @@
       "video": "z0CKlJTp69A",
       "title": "You're A Baby T. rex. How Do You Survive? 🦖",
       "hook": "You're a baby tyrannosaur, no bigger than a small dog.",
-      "age_days": 33.7,
+      "age_days": 34.2,
       "published": "2026-11-24",
       "views": 2,
       "shares": 0,
@@ -925,33 +954,10 @@
       ]
     },
     {
-      "video": "DZJ8Lw4NZhc",
-      "title": "How Hard Could A T. rex Bite? 🦖",
-      "hook": "One T. rex bite pressed down like three small cars stacked on its teeth.",
-      "age_days": 35.7,
-      "published": "2026-11-22",
-      "views": 1,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 37.2,
-      "stayed_pct": 100.0,
-      "shares_per_1k": 0.0,
-      "kept_at_end": 0.1454,
-      "biggest_drop": {
-        "at": 0.18,
-        "lost": 0.238,
-        "line": "Scientists rebuilt its jaw muscles from its closest living relatives, crocodiles and birds."
-      },
-      "misses": [
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "aNYVSX5a_Zk",
       "title": "6 Everyday Things Everyone Gets Wrong (Science In 3D)",
       "hook": "Chilli doesn't heat your mouth. Mosquitoes don't care about sweet blood. And a woodpecker's skull is not a shock absorber.",
-      "age_days": 18.1,
+      "age_days": 18.5,
       "published": "2026-12-10",
       "views": 1,
       "shares": 0,
@@ -968,7 +974,7 @@
       "video": "omCteTHNw_Q",
       "title": "What Actually Happens When Your Leg Falls Asleep",
       "hook": "Your leg doesn't actually fall asleep because of blood loss. It's not blood.",
-      "age_days": 37.7,
+      "age_days": 38.2,
       "published": "2026-11-20",
       "views": 1,
       "shares": 0,
@@ -992,7 +998,7 @@
       "video": "vfAuBGc5cVA",
       "title": "Why Cars Are Built To Crumple 🚗",
       "hook": "A car that folds up in a crash keeps you safer than one that doesn't.",
-      "age_days": 34.7,
+      "age_days": 35.2,
       "published": "2026-11-23",
       "views": 1,
       "shares": 0,
@@ -1273,6 +1279,15 @@
       "watched_med": 52.3,
       "shares_per_1k_med": 0.0,
       "shares": 9
+    },
+    {
+      "date": "2026-12-29",
+      "videos": 41,
+      "views_28d": 25855,
+      "stayed_med": 48.1,
+      "watched_med": 52.0,
+      "shares_per_1k_med": 0.0,
+      "shares": 10
     }
   ]
 }

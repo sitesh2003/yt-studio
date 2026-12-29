@@ -20,7 +20,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "a8Kooq5Sswk": {
     "title": "Why Onions Make You Cry",
@@ -43,7 +43,7 @@
       }
     ],
     "countdown": null,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "yF1Dj5F1icM": {
     "title": "Why Cold Water Fails Against Spicy Food 🌶️🥛",
@@ -319,7 +319,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "nnxCKv3odg4": {
     "title": "Why Car Windshields Have Black Dots 🤔",
@@ -365,7 +365,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "qAcYz-fodfU": {
     "title": "How 400 Degree Foil Stays Safe 🤔",
@@ -434,7 +434,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "omCteTHNw_Q": {
     "title": "What Actually Happens When Your Leg Falls Asleep",
@@ -457,7 +457,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "ZBu29NHzbYo": {
     "title": "Why Scientists Missed an Outer Kuiper Belt 🤯",
@@ -503,7 +503,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "DZJ8Lw4NZhc": {
     "title": "How Hard Could A T. rex Bite? 🦖",
@@ -526,7 +526,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "vfAuBGc5cVA": {
     "title": "Why Cars Are Built To Crumple 🚗",
@@ -549,7 +549,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "z0CKlJTp69A": {
     "title": "You're A Baby T. rex. How Do You Survive? 🦖",
@@ -572,7 +572,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "Z5c8Kt8Br9Q": {
     "title": "Why Double Speed Means 4x Braking Distance 🚗",
@@ -595,7 +595,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "WYNZ5UNtfjY": {
     "title": "Could A T. rex See You Standing Still? 🦖",
@@ -618,7 +618,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "tzljUTBCOUw": {
     "title": "Why Rain Doubles Your Braking Distance 🌧️",
@@ -641,7 +641,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "rY4YZhgYYGE": {
     "title": "How Strong Were T. rex's Tiny Arms? 🦖",
@@ -664,53 +664,53 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "mh20wPX9tck": {
     "title": "Could An Apatosaurus Tail Break The Sound Barrier? 🦕",
     "hook_line": "Could an Apatosaurus crack its tail faster than the speed of sound?",
-    "kept_at_10pct": 1.0465,
-    "kept_at_50pct": 0.5115999999999999,
-    "kept_at_end": 0.22089999999999999,
+    "kept_at_10pct": 1.046,
+    "kept_at_50pct": 0.5172,
+    "kept_at_end": 0.2299,
     "vs_similar_start": 0.33,
-    "vs_similar_end": 0.4,
+    "vs_similar_end": 0.41,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.186,
+        "lost": 0.184,
         "line": "In 1997, a computer model said yes: the tip could snap like a whip, at more than one and a half times the speed of sound."
       },
       {
         "at": 0.94,
-        "lost": 0.105,
+        "lost": 0.103,
         "line": "Would you stand behind it?"
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "tq-EV3XRopM": {
     "title": "How Many Cars Does One Apatosaurus Weigh? 🦕",
     "hook_line": "How many family cars would it take to balance one Apatosaurus?",
-    "kept_at_10pct": 1.1042,
-    "kept_at_50pct": 0.375,
-    "kept_at_end": 0.1875,
-    "vs_similar_start": 0.36,
+    "kept_at_10pct": 1.1,
+    "kept_at_50pct": 0.36,
+    "kept_at_end": 0.18,
+    "vs_similar_start": 0.35,
     "vs_similar_end": 0.31,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.333,
+        "lost": 0.32,
         "line": "Scientists have argued about its weight for over sixty years, and they still don't agree."
       },
       {
         "at": 0.32,
-        "lost": 0.104,
+        "lost": 0.1,
         "line": "Measuring its leg bones gives about seventy-five thousand pounds."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "WrvR9alRTcU": {
     "title": "Chilli Never Actually Heats Your Mouth 🌶️",
@@ -733,7 +733,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "JdyaALqatdA": {
     "title": "Why Mosquitoes Bite You More Than Your Friends 🦟",
@@ -756,7 +756,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "9KtJpLjn02A": {
     "title": "A Woodpecker's Skull Is NOT a Shock Absorber 🪶",
@@ -779,7 +779,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "plIJaVImlFE": {
     "title": "You Don't Suck Drinks Up A Straw 🥤",
@@ -802,7 +802,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "NT5rjhKuTGI": {
     "title": "How Geckos Walk Up Glass (No Suction, No Glue) 🦎",
@@ -825,7 +825,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "P8LJAJk5v2w": {
     "title": "Popcorn Jumps On A Leg (Slow Motion Science) 🍿",
@@ -848,7 +848,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "STfS1XC1ma0": {
     "title": "A Steel Spoon Isn't Colder Than A Wooden One 🥄",
@@ -871,7 +871,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "0vj3HkmzJdU": {
     "title": "Why Water Dances On A Very Hot Pan 💧",
@@ -894,7 +894,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "UBtTlrPP4Ik": {
     "title": "Old Window Glass Isn't Slowly Flowing 🪟",
@@ -917,30 +917,30 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "8hemTxsO0ug": {
     "title": "You Use 40 kg Of This Molecule Every Day ⚡",
     "hook_line": "Even resting, you use about forty kilograms of a molecule called ATP every day.",
-    "kept_at_10pct": 1.4347999999999999,
-    "kept_at_50pct": 0.7826000000000001,
-    "kept_at_end": 0.6087,
+    "kept_at_10pct": 1.4166999999999998,
+    "kept_at_50pct": 0.7917000000000001,
+    "kept_at_end": 0.625,
     "vs_similar_start": 0.54,
-    "vs_similar_end": 0.92,
+    "vs_similar_end": 0.93,
     "biggest_drops": [
       {
         "at": 0.13,
-        "lost": 0.261,
+        "lost": 0.25,
         "line": "But your whole body holds only about a hundred grams of it at any moment."
       },
       {
         "at": 0.35,
-        "lost": 0.174,
+        "lost": 0.167,
         "line": "Every muscle pull and every nerve signal is paid in ATP."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "NtCQ3PpWvv8": {
     "title": "There Are Real Turbines Spinning Inside You 🌀",
@@ -963,7 +963,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "qclvW6roFGw": {
     "title": "How A Spinning Motor In You Makes Energy ⚙️",
@@ -986,7 +986,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "4Xpoak0IBCY": {
     "title": "Where Your Body's Energy Actually Goes 🔋",
@@ -1009,7 +1009,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "2X-8YxkOFx4": {
     "title": "Most Of Your Cells Are Red Blood Cells 🩸",
@@ -1032,7 +1032,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "sc5FjZYuu5s": {
     "title": "Your Veins Aren't Full Of Blue Blood 🩸",
@@ -1055,30 +1055,30 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "P8SgSkbQ1qI": {
     "title": "Why Pain Arrives Twice When You Stub Your Toe 🦶",
     "hook_line": "One injury, two pain signals.",
-    "kept_at_10pct": 1.0564,
-    "kept_at_50pct": 0.3421,
-    "kept_at_end": 0.1429,
+    "kept_at_10pct": 1.0562,
+    "kept_at_50pct": 0.3408,
+    "kept_at_end": 0.1423,
     "vs_similar_start": 0.31,
     "vs_similar_end": 0.42,
     "biggest_drops": [
       {
         "at": 0.16,
-        "lost": 0.162,
+        "lost": 0.161,
         "line": "Stub your toe: a sharp jab first, then a slow, deep ache a moment later."
       },
       {
         "at": 0.31,
-        "lost": 0.132,
+        "lost": 0.135,
         "line": "The signal jumps from gap to gap."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "GzzVoQuk52w": {
     "title": "Elephants Run Without Ever Leaving The Ground 🐘",
@@ -1101,7 +1101,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "S28JenRBDow": {
     "title": "Your Dog Doesn't Scoop Water 🐶",
@@ -1124,7 +1124,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "t5RLjoRwOIE": {
     "title": "A Magnet Takes 23 Seconds To Fall Through Copper 🧲",
@@ -1147,7 +1147,7 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "bJ8B8S02rWA": {
     "title": "Wrinkly Fingers Aren't Waterlogged. Your Nerves Did It 🖐️",
@@ -1170,30 +1170,30 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "FGvcEnn7pm8": {
     "title": "This Bug Isn't Floating. It's Standing On Water's Skin 💧",
     "hook_line": "It isn't floating.",
-    "kept_at_10pct": 1.1296,
-    "kept_at_50pct": 0.43520000000000003,
-    "kept_at_end": 0.22219999999999998,
+    "kept_at_10pct": 1.1273,
+    "kept_at_50pct": 0.4364,
+    "kept_at_end": 0.2182,
     "vs_similar_start": 0.43,
-    "vs_similar_end": 0.58,
+    "vs_similar_end": 0.57,
     "biggest_drops": [
       {
         "at": 0.27,
-        "lost": 0.157,
+        "lost": 0.154,
         "line": "The surface pulls back up, like a trampoline."
       },
       {
         "at": 0.93,
-        "lost": 0.102,
+        "lost": 0.1,
         "line": "One leg, fifteen times its weight, on water's skin."
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
   },
   "8kiyxNQcguk": {
     "title": "Rain Has No Smell. Dry Soil Does 🌧️",
@@ -1216,6 +1216,52 @@
       }
     ],
     "countdown": false,
-    "checked": "2026-12-28"
+    "checked": "2026-12-29"
+  },
+  "-bfrbWnICfA": {
+    "title": "Your Pressure Cooker Boils Water At 120 °C, Not 100 🍲",
+    "hook_line": "Inside your pressure cooker, water boils at about 120 degrees.",
+    "kept_at_10pct": 1.1667,
+    "kept_at_50pct": 0.6111,
+    "kept_at_end": 0.3333,
+    "vs_similar_start": 0.45,
+    "vs_similar_end": 0.41,
+    "biggest_drops": [
+      {
+        "at": 0.19,
+        "lost": 0.222,
+        "line": "In an open pot, steam escapes, and the water gets stuck at 100."
+      },
+      {
+        "at": 0.51,
+        "lost": 0.111,
+        "line": "Lock the lid, and the trapped steam adds about one more atmosphere of pressure."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-29"
+  },
+  "B1sQZM7NrGE": {
+    "title": "One Red Blood Cell Travels 480 km In Its Life 🩸",
+    "hook_line": "Every red cell in this drop will travel about 480 kilometres.",
+    "kept_at_10pct": 1.25,
+    "kept_at_50pct": 0.46149999999999997,
+    "kept_at_end": 0.32689999999999997,
+    "vs_similar_start": 0.51,
+    "vs_similar_end": 0.75,
+    "biggest_drops": [
+      {
+        "at": 0.2,
+        "lost": 0.327,
+        "line": "At rest, your heart pumps your whole blood round about once a minute."
+      },
+      {
+        "at": 0.43,
+        "lost": 0.096,
+        "line": "Each cell is about eight micrometres wide, yet folds through capillaries only three wide."
+      }
+    ],
+    "countdown": false,
+    "checked": "2026-12-29"
   }
 }

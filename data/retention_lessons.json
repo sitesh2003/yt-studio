@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Hooks framed as surprising physiological corrections or misconceptions outperform generic descriptions by keeping 10% retention well above 1.10.",
-    "Instructional pauses or explicit prompts to guess severely degrade retention in the middle stages, as seen in drops on 'Pause and guess' lines.",
-    "Repetitive phrasing or restating simple premises within the first 30% causes immediate drop-offs exceeding 30% audience loss.",
-    "Videos with high end retention maintain exceptionally strong relative performance (above 0.80) against similar YouTube content from start to finish."
+    "Keep hooks concise and punchy; hooks with over-explained or multi-sentence setups (e.g., Maple Syrup, Potatoes, or Guardrails) lead to massive early drop-offs (over 30% lost at the start).",
+    "Avoid redundant lines; videos that repeat the same concept back-to-back (such as 'You Don't Suck Drinks Up A Straw') suffer from severe viewer attrition immediately following the repetition.",
+    "Eliminate awkward pauses and prompts like 'Pause and guess' early in the video, as they consistently trigger drops before the 50% mark.",
+    "Hook viewers by immediately presenting a counterintuitive scientific fact or a direct question rather than a long descriptive preamble, correlating with higher relative start retention (>0.5 vs similar).",
+    "Maintain high energy and brisk pacing through the mid-section; videos that retain strong end viewership (>0.4) strictly avoid slow explanatory transitions between the 20% and 50% marks."
   ],
   "worst_moment_types": [
-    "Explicit countdown prompts",
-    "Slow explanations of basic concepts",
-    "Repeated facts or phrasing within early timestamps"
+    "Repetitive phrasing or repeating the exact same point twice within the first 30%",
+    "Interactive pauses ('Pause and guess') placed too early in the narrative",
+    "Slow, over-elaborate setups and multi-clause premise introductions",
+    "Dry mechanical descriptions without a narrative anchor in the mid-section"
   ],
   "best_hook_types": [
-    "Surprising counter-intuitive claims about everyday phenomena",
-    "Direct challenges to common beliefs about the human body or nature"
+    "Direct, counterintuitive paradoxes (e.g., 'Chilli never actually heats your mouth' or 'A steel spoon isn't colder than a wooden one')",
+    "Short, high-impact statements that challenge everyday assumptions within the first 3 words",
+    "Visceral or bodily mysteries that directly involve the viewer's immediate physical reality (e.g., pain, blood, temperature, or reflex)"
   ],
-  "studied": "2026-12-28",
-  "videos": 53
+  "studied": "2026-12-29",
+  "videos": 55
 }
