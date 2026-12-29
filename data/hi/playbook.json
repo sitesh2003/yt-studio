@@ -1,41 +1,43 @@
 {
   "rules": [
-    "Limit scripts strictly to 110-130 words to ensure a fast-paced 40-45 second runtime.",
-    "Use a two-narrator structure: Host delivers the high-tension hook and the 'pause' challenge, Explainer delivers the physical mechanism.",
-    "Replace vague adjectives with US-centric physical comparisons (e.g., 'size of a football field', 'weight of 10 school buses').",
-    "Anchor every explanation in observable, mechanical, or thermodynamic principles rather than abstract biological functions.",
-    "Write in professional, conversational American English; remove all bilingual, Hinglish, or non-English terminology.",
-    "End every video by circling back to the 'Ever thought why...' question to encourage a seamless loop."
+    "Keep word count strictly between 100 and 115 spoken words to hit the runtime without rushing the enquiry arc.",
+    "Deliver the core hook in 10 words or fewer, immediately stating a counter-intuitive physical paradox.",
+    "Name a concrete physical principle or mechanical force (e.g., Bernoulli's principle, surface tension, thermal expansion) within the first 15 seconds.",
+    "State all measurements in US customary units or direct physical equivalents (e.g., pounds per square inch, miles per hour, weight of a Boeing 737).",
+    "Frame the mid-video pause question with two mutually exclusive physical options so viewers must commit to a prediction.",
+    "Write purely in concise, conversational American English with zero non-English or bilingual phrasing."
   ],
   "formats_now": [
-    "Mechanical Engineering Deep-Dive: Explaining how everyday objects (trains, engines) handle extreme forces.",
-    "Physical Paradox Breakdown: Investigating why common sensations (like hitting a toe) feel like two separate events.",
-    "Hidden Utility Reveal: Showing why common objects have non-obvious engineering features (e.g., runway grooves)."
+    "Hidden Fail-Safe Engineering: Breaking down the invisible mechanical feature preventing disasters in modern transport.",
+    "Microscopic Machine Systems: Explaining biological structures or everyday materials that function as literal physical motors, valves, or turbines.",
+    "Everyday Physics Paradoxes: Demonstrating why common observations directly contradict basic intuitive assumptions through thermodynamics or fluid dynamics.",
+    "Extreme Physical Thresholds: Analyzing what mechanically happens at the exact point of structural or environmental failure."
   ],
   "hook_shapes": [
-    "The 'Counter-Intuitive Truth': 'You think X happens because of Y, but that is physically impossible. Here is why.'",
-    "The 'Hidden Scale' Hook: 'This object/force is doing X every single second, and you have no idea how it works.'",
-    "The 'Immediate Threat/Solution' Hook: 'If you ever do X, your body/machine will react like Y. Here is the engineering secret behind it.'"
+    "You're told that [common assumption], but [surprising physical reality] is what's actually happening.",
+    "At [extreme speed or pressure], [object] should tear itself apart—except for this tiny design trick.",
+    "If you ever tried to [counter-intuitive action] inside [vehicle or structure], physics does the exact opposite of what you'd expect.",
+    "This [everyday object] handles [massive force or temperature], and the reason is purely mechanical."
   ],
   "title_shapes": [
-    "Why [Object] is secretly [Adjective] 😱",
-    "The secret engineering behind [Object] 🏗️",
-    "What actually happens to your body when [Event] 🧬"
+    "The Secret Engineering Behind [Modern Machine or Structure]",
+    "Why [Object] Never Fails at [Extreme Speed or Condition]",
+    "What Actually Happens If You [Counter-Intuitive Action]?"
   ],
   "topic_areas": [
-    "Infrastructure engineering (tunnels, runways, bridges)",
-    "Everyday thermodynamic phenomena (heat transfer, fluid dynamics)",
-    "Human sensory mechanics (why the brain misinterprets pain/time)",
-    "Hidden atomic/molecular scales in common household items",
-    "Aviation and transport physics"
+    "Aviation & Aerodynamics (cabin pressure dump valves, wingtip vortices, jet engine bypass)",
+    "Extreme Civil Infrastructure (bridge expansion teeth, skyscraper tuned mass dampers, railway track bucking)",
+    "Everyday Material Limits (tempered glass drop explosion, Prince Rupert's drops, metal fatigue)",
+    "Household Fluid Dynamics & Thermodynamics (water hammer effect in pipes, microwave hot-spot nodes, induction heating)",
+    "Biophysical Machines (ATP synthase rotary motion, xylem capillary pressure in tall trees, bone micro-fracture repair)"
   ],
   "stop_doing": [
-    "Dropping or ignoring the 'pause and predict' segment for complex topics.",
-    "Using topics that rely purely on biological trivia without a mechanical/physical 'how it works' component.",
-    "Using ambiguous hooks that don't immediately present a specific, filmable mystery."
+    "Using Hindi or mixed Hinglish titles, text overlays, or voiceover phrasing; all content must be American English for US audiences.",
+    "Writing scripts longer than 120 words that push video runtimes beyond 50 seconds and cause viewer drop-off before the answer.",
+    "Basing hooks on vague diet, wellness, or generalized trivia facts instead of hard, observable physical and mechanical principles."
   ],
-  "target_seconds": 45,
-  "experiment": "Introduce a 3-second 'Visual Proof' segment immediately after the hook where the co-narrator shows a diagram of the mechanism to anchor the abstract question, then compare retention against scripts that jump straight into narration.",
+  "target_seconds": 44,
+  "experiment": "Deliver the mid-video prediction as a binary choice ('Does the air compress, or does it bounce back?') in half the scripts, and track whether this increases stayed-to-end retention over open-ended questions by at least 4 percentage points.",
   "facts": {
     "median_seconds_top20": 74.0,
     "median_seconds_rest": 57.0,
@@ -43,8 +45,20 @@
     "why_how_what_titles_top20": 5,
     "median_title_chars_top20": 67.0
   },
-  "studied": "2026-12-23T07:55:28",
+  "studied": "2026-12-29T08:56:25",
   "history": [
+    {
+      "studied": "2026-12-23T07:55:28",
+      "rules": [
+        "Limit scripts strictly to 110-130 words to ensure a fast-paced 40-45 second runtime.",
+        "Use a two-narrator structure: Host delivers the high-tension hook and the 'pause' challenge, Explainer delivers the physical mechanism.",
+        "Replace vague adjectives with US-centric physical comparisons (e.g., 'size of a football field', 'weight of 10 school buses').",
+        "Anchor every explanation in observable, mechanical, or thermodynamic principles rather than abstract biological functions.",
+        "Write in professional, conversational American English; remove all bilingual, Hinglish, or non-English terminology.",
+        "End every video by circling back to the 'Ever thought why...' question to encourage a seamless loop."
+      ],
+      "target_seconds": 45
+    },
     {
       "studied": "2026-12-17T07:51:18",
       "rules": [

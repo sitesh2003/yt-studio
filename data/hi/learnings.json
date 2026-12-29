@@ -1,15 +1,21 @@
 {
-  "summary": "High-view and high-stayed videos exclusively focus on counter-intuitive everyday facts or popular dinosaur misconceptions rather than abstract biology. Titles must explicitly pose a provocative question or state a shocking physical contrast using familiar objects like cars or animals. The first sentence should immediately challenge a common belief or drop a bizarre counter-intuitive metric without introductory fluff. Keep the opening direct, bold, and strictly under 15 words to prevent early swipes. Use concrete physical comparisons (such as weighing cars or measuring falling time) to build immediate visual curiosity in the viewer's mind.",
+  "summary": [
+    "High-view and high-stayed videos exclusively feature tangible, everyday physical phenomena (e.g., magnets in copper tubes, car crashes, dinosaurs, water behavior) rather than abstract biological concepts.",
+    "Top-performing hooks use direct, counter-intuitive assertions or bold corrections right in the first sentence (e.g., stating that a car crushing actually saves you, or that straws don't pull water).",
+    "Titles for high-stayed content pose direct questions or use relatable comparisons involving familiar objects like cars, jaws, or weights to spark immediate curiosity.",
+    "Videos with low view counts and poor retention often rely on multi-topic compilations or complex, academic subjects like cellular energy and micro-anatomy without a strong singular framing.",
+    "Shorter, punchier statements in the opening seconds successfully prevent the swipe-away reflex, whereas long explanatory sentences cause immediate drops in stayed_pct."
+  ],
   "winning_hooks": [
-    "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।",
     "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।"
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Long conceptual introductions about internal human biology or cellular processes that fail to hook within the first 3 seconds",
-    "Generic scientific framing like 'इस वक़्त आपके अंदर...' or 'वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं'",
-    "Vague or purely descriptive titles that lack a direct question, bold contradiction, or relatable scale comparison"
+    "Starting with broad, academic definitions or dense biological jargon like cellular structures and ATP production.",
+    "Creating multi-topic compilation videos, which drastically tank retention and overall views.",
+    "Using passive or purely descriptive first sentences that fail to challenge common assumptions."
   ],
-  "next_experiment": "A/B test two distinct hooks for a physics Short: Hook A uses a direct question ('क्या भारी वस्तुएं तेज़ी से गिरती हैं?') versus Hook B using an immediate counter-intuitive statement ('लोहे का गोला और पंख एक साथ ज़मीन पर गिरते हैं।')"
+  "next_experiment": "Test an A/B split on a physics topic by comparing a hook that asks a trivia question versus a hook that starts with a direct, counter-intuitive factual correction within the first 2 seconds."
 }
