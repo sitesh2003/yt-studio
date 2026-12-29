@@ -1,6 +1,6 @@
 """Three family kitchen films (27 Dec 2026): Maa and her son, one useful rule each, a laughing end, Hindi and English.
 
-    python tools/blender/hero/make_story_fam.py lpg|upi|fridge|cooker|helmet|burn en|hi   # -> research/hero/<name>[_hi]/{script,spec}.json
+    python tools/blender/hero/make_story_fam.py lpg|upi|fridge|cooker|helmet|burn|smell en|hi   # -> research/hero/<name>[_hi]/{script,spec}.json
 
 Owner, 26 Dec 2026: "Finish at least 3 to 4 video generations for each channels", and 1-2 min Shorts with a laughing
 cliffhanger. Same cast and kitchen as oil_kadhai, so the sets are already proven. Facts checked 26 Dec 2026:
@@ -409,7 +409,77 @@ F["burn"] = dict(
          ["COOL WATER", "not toothpaste"], {"source": BURN}),
     ])
 
-HI = {"B-27": "B-27", "expiry?": "एक्सपायरी?", "B = APR-JUN": "B = अप्रैल-जून", "27 = 2027": "27 = 2027",
+# 29 Dec 2026, owner: every new film in the That British Guy / Influx Picture style. Faceless mannequins in a dressed
+# kitchen, ONE narrator talking to "you", a secret revealed. Facts checked 29 Dec 2026:
+# - "LPG has only a very faint smell ... necessary to add some odourant"; "Ethyl Mercaptan is normally used as stenching
+#   agent"; amount "sufficient to allow detection in atmosphere 1/5 of lower limit of flammability ... as per IS : 4576";
+#   LPG vapour is "1.5 to 2.0 times heavier than air" and settles at ground level; colourless (Numaligarh Refinery Ltd,
+#   LPG Specifications, nrl.co.in).
+# - "LPG is odourless but Ethyl Mercaptan is added as odorant as per IS 4576 standard"; vapour density 1.8 (air = 1)
+#   (GAIL, LPG Transmission, gailonline.com).
+# - Leak: regulator off, no switches, phones or flame, open doors and windows, call 1906 (IOCL Citizen Charter, checked 26 Dec).
+SMELL = "NRL LPG Specifications; GAIL LPG; IOCL charter"
+N_ = "nar"
+F["smell"] = dict(
+    name="smell_added", people="mannequin",
+    line_hi="गैस की बदबू ख़तरा नहीं, चेतावनी है: LPG में वो जानबूझकर मिलाई जाती है।",
+    line_en="The smell of a gas leak isn't the gas. It's a warning added on purpose.",
+    title_hi="Gas Mein Asal Mein Koi Smell Nahi Hoti. Phir Ye Badbu Kahan Se Aati Hai? 😨",
+    title_en="Cooking Gas Has Almost No Smell. So What Are You Smelling? 😨",
+    myth="The strong smell of a gas leak is the smell of the cooking gas itself.",
+    truth="LPG has only a very faint smell and no colour; ethyl mercaptan is added as a stenching agent so a leak can be "
+          "smelled at one fifth of the lower flammable limit (IS 4576, per Numaligarh Refinery and GAIL). The vapour is "
+          "1.5-2 times heavier than air, so it settles low.",
+    stake="Your kitchen tonight: the cylinder by the stove, and the smell you were told to trust",
+    case="any home kitchen with an LPG cylinder",
+    steps_hi=["गैस में ख़ुद लगभग कोई गंध नहीं", "बदबू जानबूझकर मिलाई जाती है (एथिल मरकैप्टन)", "आग के स्तर के 1/5 पर ही बदबू आए",
+              "गैस हवा से भारी, फ़र्श पर फैलती है", "बदबू आए: रेगुलेटर बंद, स्विच-फ़ोन-आग नहीं, खिड़कियाँ खोलें, 1906"],
+    steps_en=["LPG itself has almost no smell", "A smell is added on purpose (ethyl mercaptan)", "You smell it at 1/5 of the level that burns",
+              "It's heavier than air and spreads on the floor", "Smell gas: regulator off, no switches, phones or flame, open up, call 1906"],
+    sources="Numaligarh Refinery Ltd, LPG Specifications (nrl.co.in); GAIL, LPG Transmission (gailonline.com); IOCL Citizen Charter "
+            "on LPG (iocl.com). Read 29 Dec 2026.",
+    tags_hi=["LPG", "gas leak", "गैस की बदबू", "kitchen safety", "science", "hindi", "shorts"],
+    tags_en=["LPG", "gas leak smell", "ethyl mercaptan", "kitchen safety", "science facts", "shorts"],
+    hashtag="#lpg #gasleak",
+    scenes=[
+        ("st_sm_hook",
+         [(N_, "गैस लीक की वो तेज़ बदबू? वो गैस की है ही नहीं। रसोई गैस में ख़ुद लगभग कोई गंध होती ही नहीं।")],
+         [(N_, "That smell of a gas leak? It isn't the gas. Cooking gas has almost no smell at all.")],
+         ["NO SMELL?", "the gas itself"], {"source": SMELL}),
+        ("st_sm_inside",
+         [(N_, "इस लाल सिलेंडर में ब्यूटेन और प्रोपेन है, दबाकर तरल बनाया हुआ। अपने आप में इसकी गंध बहुत हल्की है, और रंग कोई नहीं।")],
+         [(N_, "Inside this red cylinder is butane and propane, squeezed into a liquid. On its own, it has only a very faint smell, and no colour.")],
+         ["BUTANE + PROPANE", "faint smell, no colour"], {"source": SMELL}),
+        ("st_sm_add",
+         [(N_, "इसलिए इसमें जानबूझकर बदबू मिलाई जाती है: एथिल मरकैप्टन नाम का केमिकल, भारतीय मानक IS 4576 के हिसाब से।")],
+         [(N_, "So a smell is added on purpose: a chemical called ethyl mercaptan, under the Indian Standard IS 4576.")],
+         ["SMELL ADDED", "ethyl mercaptan"], {"source": SMELL}),
+        ("st_sm_fifth",
+         [(N_, "और कितनी मिलानी है, इसका भी नियम है। इतनी, कि गैस आग पकड़ने वाले स्तर के सिर्फ़ पाँचवें हिस्से तक पहुँचे, "
+                "और बदबू आ जाए। आपकी नाक को पहले ही ख़बर मिल जाती है।")],
+         [(N_, "And there's a rule for how much. Enough that you smell a leak when the gas is only one fifth of the way to the "
+               "level where it can catch fire. Your nose gets a head start.")],
+         ["1/5", "of the level that burns"], {"source": SMELL}),
+        ("st_sm_heavy",
+         [(N_, "ये गैस हवा से डेढ़ से दो गुना भारी भी है। इसलिए लीक ऊपर नहीं उड़ती, नीचे बैठकर फ़र्श पर फैलती है।")],
+         [(N_, "The gas is also one and a half to two times heavier than air. So a leak doesn't float up. It sinks, and spreads across the floor.")],
+         ["HEAVIER THAN AIR", "it sinks to the floor"], {"source": SMELL}),
+        ("st_sm_do",
+         [(N_, "तो बदबू आए तो: रेगुलेटर बंद। स्विच, फ़ोन या आग, कुछ नहीं। दरवाज़े-खिड़कियाँ खोलिए, और लीक हेल्पलाइन 1906 पर फ़ोन कीजिए।")],
+         [(N_, "So if you smell it: regulator off. Don't touch switches, phones or flames. Open the doors and windows, and call the leak line, 1906.")],
+         ["SMELL GAS?", "regulator off, call 1906"], {"source": SMELL}),
+        ("st_sm_end",
+         [(N_, "मतलब, गैस की बदबू ख़तरा नहीं, चेतावनी है: LPG में वो जानबूझकर मिलाई जाती है। ये वीडियो उसे भेजिए, जो सोचता है गैस की तो गंध ही ऐसी होती है।")],
+         [(N_, "So the smell of a gas leak isn't the gas. It's a warning added on purpose. Send this to the person who thinks gas just smells like that.")],
+         ["THE SMELL", "is your warning"], {"source": SMELL}),
+    ])
+
+HI = {"NO SMELL?": "गंध नहीं?", "the gas itself": "गैस में ख़ुद", "BUTANE + PROPANE": "ब्यूटेन + प्रोपेन",
+      "faint smell, no colour": "हल्की गंध, रंग नहीं", "SMELL ADDED": "बदबू मिलाई", "ethyl mercaptan": "एथिल मरकैप्टन",
+      "1/5": "1/5", "of the level that burns": "आग वाले स्तर का", "HEAVIER THAN AIR": "हवा से भारी",
+      "it sinks to the floor": "फ़र्श पर बैठती है", "SMELL GAS?": "बदबू आई?", "regulator off, call 1906": "रेगुलेटर बंद, 1906",
+      "THE SMELL": "ये बदबू", "is your warning": "आपकी चेतावनी है",
+      "B-27": "B-27", "expiry?": "एक्सपायरी?", "B = APR-JUN": "B = अप्रैल-जून", "27 = 2027": "27 = 2027",
       "10 YEARS": "10 साल", "then every 5": "फिर हर 5 साल", "DATE PASSED?": "तारीख़ निकल गई?",
       "tell the distributor": "डिस्ट्रीब्यूटर को बताओ", "SMELL GAS?": "गैस की बदबू?", "regulator off": "रेगुलेटर बंद",
       "READ THE RING": "रिंग पढ़ो", "1906 for leaks": "लीक पर 1906",
@@ -432,10 +502,10 @@ def main():
               for k, h, e, lab, ex in t["scenes"]]
     steps = t["steps_hi" if hi else "steps_en"]
     script = {
-        "made": "2026-12-28" if TOPIC == "burn" else "2026-12-27",
+        "made": {"burn": "2026-12-28", "smell": "2026-12-29"}.get(TOPIC, "2026-12-27"),
         "title_options": [title],
         "flow": True,
-        **({"rate_add": 6} if hi else {"rate_add": 3}),
+        **({"rate_add": 6} if hi else {"rate_add": 0 if t.get("people") else 3}),   # the Oliver narrator is paced in CAST
         "length_test": {"cap_s": 100, "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's "
                         "family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"},
         "share": {"myth": t["myth"], "truth": t["truth"], "line": line},
@@ -457,6 +527,8 @@ def main():
             s.update({k: old[i][k] for k in ("seconds", "render_seconds", "event_seconds") if k in old[i]})
         shots.append(s)
     spec = {"assets_dir": "assets/3d", "renderer": "micro", "end_beat_s": 0.8, "shots": shots}
+    if t.get("people"):
+        spec["people"] = t["people"]                                 # 29 Dec 2026: faceless mannequins, dressed set (look_test.py)
     if hi:
         spec["hi_labels"] = HI
     (D / "script.json").write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")

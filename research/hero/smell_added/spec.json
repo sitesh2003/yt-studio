@@ -1,0 +1,92 @@
+{
+  "assets_dir": "assets/3d",
+  "renderer": "micro",
+  "end_beat_s": 0.8,
+  "shots": [
+    {
+      "kind": "st_sm_hook",
+      "overlay": "label",
+      "label": [
+        "NO SMELL?",
+        "the gas itself"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 6.107,
+      "source": "NRL LPG Specifications; GAIL LPG; IOCL charter"
+    },
+    {
+      "kind": "st_sm_inside",
+      "overlay": "label",
+      "label": [
+        "BUTANE + PROPANE",
+        "faint smell, no colour"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 8.699,
+      "source": "NRL LPG Specifications; GAIL LPG; IOCL charter"
+    },
+    {
+      "kind": "st_sm_add",
+      "overlay": "label",
+      "label": [
+        "SMELL ADDED",
+        "ethyl mercaptan"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 7.803,
+      "source": "NRL LPG Specifications; GAIL LPG; IOCL charter"
+    },
+    {
+      "kind": "st_sm_fifth",
+      "overlay": "label",
+      "label": [
+        "1/5",
+        "of the level that burns"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 10.071,
+      "source": "NRL LPG Specifications; GAIL LPG; IOCL charter"
+    },
+    {
+      "kind": "st_sm_heavy",
+      "overlay": "label",
+      "label": [
+        "HEAVIER THAN AIR",
+        "it sinks to the floor"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 8.762,
+      "source": "NRL LPG Specifications; GAIL LPG; IOCL charter"
+    },
+    {
+      "kind": "st_sm_do",
+      "overlay": "label",
+      "label": [
+        "SMELL GAS?",
+        "regulator off, call 1906"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 10.046,
+      "source": "NRL LPG Specifications; GAIL LPG; IOCL charter"
+    },
+    {
+      "kind": "st_sm_end",
+      "overlay": "label",
+      "label": [
+        "THE SMELL",
+        "is your warning"
+      ],
+      "look": "cycles",
+      "samples": 32,
+      "seconds": 9.654,
+      "source": "NRL LPG Specifications; GAIL LPG; IOCL charter"
+    }
+  ],
+  "people": "mannequin"
+}

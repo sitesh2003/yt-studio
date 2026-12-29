@@ -24,8 +24,9 @@ F, M = "hi-IN-SwaraNeural", "hi-IN-MadhurNeural"
 CAST = {"nar": (M, "+0Hz", 8), "sudha": (F, "-6Hz", 0), "officer": (F, "+26Hz", 2), "thug": (M, "-14Hz", 4), "beta": (M, "+16Hz", 4), "padosi": (M, "-26Hz", -2)}
 if os.environ.get("STUDIO_CHANNEL", "hi") != "hi":                 # English cut: one warm male storyteller
     # 29 Dec 2026 (owner picked "British male stock voice" after the That British Guy benchmark): the only British male
-    # Edge voice; +22% total lands at ~170 wpm on a measured sample (was Andrew, +12)
-    CAST["nar"] = ("en-GB-OliverNeural", "+0Hz", 28)
+    # Edge voice (was Andrew, +12). First set +22% from a sample timed with its silences in; the pipeline trims those and
+    # the first film came out at 222 wpm, so -7% total (BASE -6, -1 here) for ~170
+    CAST["nar"] = ("en-GB-OliverNeural", "+0Hz", -1)
     # 26 Dec 2026: the family speaks Indian English in the English cut of a dialogue Short
     CAST.update({"sudha": ("en-IN-NeerjaExpressiveNeural", "-4Hz", 7), "beta": ("en-IN-PrabhatNeural", "+10Hz", 9),
                  "padosi": ("en-IN-PrabhatNeural", "-18Hz", -2), "officer": ("en-IN-NeerjaNeural", "+20Hz", 2),

@@ -2380,6 +2380,152 @@ def st_lpg_joke(cam, tgt):
                                 "beta": [(1, "calm"), (ha - 4, "happy")]})
 
 
+# ------------------------------------------------------------------ LPG smell (29 Dec 2026, make_story_fam.py smell)
+# The first film in the new house style: faceless mannequins (spec "people": "mannequin", look_test.py dresses the set),
+# one narrator, no dialogue, so nobody's lips move and the pictures carry the story.
+VALVE = CYL + Vector((0, 0, 0.64))
+
+
+def stand(a, b, yaw=(0, 0), pitch=(4, 4), at=None):
+    """Maa and her son stand and look (mannequins do not talk): yaw > 0 turns to their left (towards the cylinder);
+    at = [(frame, (yaw_a, yaw_b), (pitch_a, pitch_b))] later turns."""
+    for k, p in enumerate((a, b)):
+        hands(p, "L", [(1, REST_L)])
+        hands(p, "R", [(1, REST_R)])
+        keys = [(1, pitch[k], 0, yaw[k])]
+        for f, yw, pt in at or ():
+            keys += [(max(2, f - 8), *keys[-1][1:]), (f + 6, pt[k], 0, yw[k])]
+        nod(p, keys + [(N + 2, *keys[-1][1:])])
+
+
+def glass_cyl(s=1.6):
+    """The cylinder in see-through red glass, half full of liquid gas."""
+    c = cylinder(Vector((0, 0, 0)), s=s, name="Big")
+    b = bpy.data.materials["CylRed"].node_tree.nodes["Principled BSDF"]
+    b.inputs["Transmission Weight"].default_value = 0.9
+    b.inputs["Roughness"].default_value = 0.06
+    b.inputs["Base Color"].default_value = (0.95, 0.20, 0.14, 1)
+    liq = mat("LpgLiquid", (0.92, 0.88, 0.70), 0.04)
+    lb = liq.node_tree.nodes["Principled BSDF"]
+    lb.inputs["Transmission Weight"].default_value = 0.75
+    lb.inputs["IOR"].default_value = 1.33
+    tube("Liquid", [(0, 0, 0.075), (0, 0, 0.36)], 0.140, liq, c, res=40)
+    return c
+
+
+def word3d(text, loc, size, rgb, emit=1.2, name=None):
+    font = bpy.data.fonts.load(str(pathlib.Path(__file__).resolve().parents[3] / "assets" / "fonts" / "ArchivoBlack-Regular.ttf"),
+                               check_existing=True)
+    o = digit(text, loc[0], loc[1], loc[2], size, mat("W3" + (name or text), rgb, 0.4, emit=emit), font)
+    o.name = name or "W3" + text
+    return o
+
+
+def st_sm_hook(cam, tgt):
+    a, b = family()
+    cylinder()
+    stand(a, b, yaw=(28, 34), pitch=(14, 16))
+    hz = gas_mat("Haze", 2.6, (0.86, 0.92, 0.82))
+    box("Haze", (1.5, 1.2, 0.30), (0.72, -0.55, 0.15), hz, None, 0)
+    gas_fade(hz, [(1, 0.45), (N, 1.0)])
+    lk = gas_mat("Leak", 4.0, (0.88, 0.93, 0.84))
+    ball("Leak", (0.24, 0.24, 0.18), VALVE + Vector((0.04, -0.06, 0.02)), lk, None, seg=24)
+    isnt, ck = cue("isn't", "नहीं"), cue("Cooking", "रसोई")
+    v = VALVE + Vector((0, 0, -0.10))
+    cuts(cam, tgt, [(1, view(v + Vector((-0.12, 0, -0.10)), 0.80, 34, 0.06), view(v + Vector((-0.08, 0, -0.08)), 0.66, 26, 0.06), 4),
+                    (isnt - 2, view(face_at(a, isnt + 10), 0.60, 30, low=0.18), view(face_at(a, isnt + 30), 0.52, 22, low=0.18), 4),
+                    (ck - 2, view((0.40, -0.55, 0.90), 1.70, 10, 0.10), view((0.40, -0.55, 0.86), 1.45, 2, 0.10), 5.6)])
+
+
+def st_sm_inside(cam, tgt):
+    void((0.10, 0.16, 0.30), 0.45)
+    c = glass_cyl()
+    move(c, [(1, (0, 0, -0.35)), (N + 2, (0, 0, 0.35))], "rotation_euler")
+    liq, faint = cue("liquid", "तरल"), cue("faint", "हल्की")
+    cuts(cam, tgt, [(1, view((0, 0, 0.95), 1.80, -6, 0.06), view((0, 0, 0.90), 1.55, 4, 0.06), 5.6),
+                    (liq - 2, view((0, 0, 0.42), 0.80, 12, 0.04), view((0, 0, 0.40), 0.70, 18, 0.04), 4),
+                    (faint - 2, view((0, 0, 0.95), 1.70, -4, 0.06), view((0, 0, 0.95), 1.60, 0, 0.06), 5.6)])
+
+
+def st_sm_add(cam, tgt):
+    void((0.10, 0.16, 0.30), 0.45)
+    glass_cyl()
+    add, eth = cue("added", "मिलाई"), cue("ethyl", "एथिल")
+    top = Vector((0, 0, 1.03))
+    d = ball("Drop", (0.03, 0.03, 0.04), top + Vector((0, 0, 0.7)), mat("Merc", (0.90, 0.68, 0.12), 0.1, emit=0.8), None, seg=24)
+    move(d, [(1, top + Vector((0, 0, 0.7))), (add, top + Vector((0, 0, 0.7))), (add + 12, top)])
+    gone_at(d, add + 13)
+    pm = gas_mat("Stink", 1.3, (0.82, 0.86, 0.32))
+    puff = ball("Puff", (0.22, 0.22, 0.18), top + Vector((0, 0, 0.12)), pm, None, seg=24)
+    move(puff, [(1, (0.01,) * 3), (add + 12, (0.01,) * 3), (add + 36, (1, 1, 1)), (N + 2, (1.9, 1.9, 1.5))], "scale")
+    gas_fade(pm, [(1, 0), (add + 12, 0), (add + 26, 1), (N, 0.8)])
+    f = word3d("C2H5SH", (0.0, -0.30, 1.42), 0.075, (1.0, 0.86, 0.30), name="Formula")
+    pop_in(f, eth, 9)
+    cuts(cam, tgt, [(1, view(top + Vector((0, 0, 0.2)), 0.90, -10, 0.10), view(top + Vector((0, 0, 0.1)), 0.75, -4, 0.10), 4),
+                    (eth - 4, view((0.0, 0, 1.25), 1.10, 6, 0.08), view((0.0, 0, 1.22), 0.95, 10, 0.08), 5.6)])
+
+
+def st_sm_fifth(cam, tgt):
+    void((0.08, 0.12, 0.24), 0.40)
+    h0, h1 = 0.15, 1.35
+    lvl = h0 + 0.2 * (h1 - h0)
+    gl = mat("MeterGlass", (0.95, 0.97, 1.0), 0.03)
+    gl.node_tree.nodes["Principled BSDF"].inputs["Transmission Weight"].default_value = 1.0
+    tube("Meter", [(0, 0, h0 - 0.02), (0, 0, h1 + 0.04)], 0.09, gl, None, res=40)
+    root = empty("FillRoot", None, (0, 0, h0))
+    tube("Fill", [(0, 0, 0), (0, 0, 1)], 0.08, mat("FillGas", (0.45, 0.85, 1.0), 0.3, emit=1.4), root, res=32)
+    fifth, fire, nose = cue("fifth", "पाँचवें"), cue("fire", "आग"), cue("nose", "नाक")
+    move(root, [(1, (1, 1, 0.001)), (6, (1, 1, 0.001)), (fifth + 4, (1, 1, lvl - h0)), (N + 2, (1, 1, lvl - h0))], "scale")
+    red = torus("FireRing", 0.13, 0.012, (0, 0, h1), (0, 0, 0), mat("FireRing", (1.0, 0.18, 0.08), 0.3, emit=4.0), None)
+    pop_in(red, fire, 9)
+    fw = word3d("FIRE", (0.26, 0, h1 - 0.04), 0.08, (1.0, 0.25, 0.12), 2.0)
+    pop_in(fw, fire + 2, 9)
+    grn = torus("SmellRing", 0.13, 0.012, (0, 0, lvl), (0, 0, 0), mat("SmellRing", (0.25, 1.0, 0.45), 0.3, emit=4.0), None)
+    pop_in(grn, fifth + 4, 9)
+    sw = word3d("1/5", (0.24, 0, lvl - 0.04), 0.09, (0.35, 1.0, 0.5), 2.0)
+    pop_in(sw, fifth + 6, 9)
+    mid = Vector((0, 0, (h0 + h1) / 2))
+    cuts(cam, tgt, [(1, view(mid, 1.75, -8, 0.04), view(mid, 1.62, -2, 0.04), 5.6),
+                    (nose - 3, view(Vector((0.13, 0, lvl + 0.06)), 0.80, 2, 0.03), view(Vector((0.13, 0, lvl + 0.06)), 0.72, 5, 0.03), 4)])
+
+
+def st_sm_heavy(cam, tgt):
+    a, b = family()
+    cylinder()
+    sinks = cue("sinks", "बैठकर")
+    stand(a, b, yaw=(20, 26), pitch=(8, 8), at=[(sinks, (24, 30), (30, 32))])
+    gm = gas_mat("FloorGas", 7.0, (0.80, 0.94, 0.88))
+    g = box("FloorGas", (1, 1, 0.24), CYL + Vector((0, 0, 0.12)), gm, None, 0)
+    move(g, [(1, (0.35, 0.35, 0.6)), (sinks, (1.4, 1.2, 0.8)), (N + 2, (3.6, 2.6, 1.0))], "scale")
+    move(g, [(1, CYL + Vector((0, 0, 0.12))), (N + 2, Vector((0.55, -1.35, 0.12)))])
+    gas_fade(gm, [(1, 0.6), (sinks, 1.0), (N, 1.0)])
+    cuts(cam, tgt, [(1, view((0.55, -0.55, 0.85), 1.70, 12, 0.12), view((0.55, -0.55, 0.80), 1.50, 6, 0.12), 5.6),
+                    (sinks - 3, view((0.80, -1.00, 0.35), 1.60, 36, 0.32), view((0.70, -1.05, 0.30), 1.40, 30, 0.32), 5.6)])
+
+
+def st_sm_do(cam, tgt):
+    a, b = family()
+    cylinder()
+    stand(a, b, yaw=(-12, 14), pitch=(4, 4))
+    rg, sw, ph, wn, nu = (cue("regulator", "रेगुलेटर"), cue("switches", "स्विच"), cue("phones", "फ़ोन"), cue("windows", "दरवाज़े"),
+                          cue("1906", "1906"))
+    c = row_boards([("reg_off", rg), ("no_sw", sw), ("no_ph", ph), ("window", wn), ("s1906", nu)])
+    segs = [(1, view((0.05, -0.70, 1.00), 1.40, -4, 0.10), view((0.05, -0.70, 1.00), 1.25, 2, 0.10), 5.6)]
+    for k, (p, f) in enumerate(c):
+        segs.append((f - 3, view(p, 0.42, -3, 0.05), view(p, 0.42 * 0.92, 3, 0.05), 5.6))
+    cuts(cam, tgt, segs)
+
+
+def st_sm_end(cam, tgt):
+    a, b = family()
+    cylinder()
+    stand(a, b, yaw=(-14, 16), pitch=(2, 2), at=[(int(N * 0.55), (26, 32), (12, 14))])
+    snd = cue("Send", "भेजिए")
+    v = VALVE + Vector((0, 0, -0.10))
+    cuts(cam, tgt, [(1, view((0.10, -0.40, 1.15), 1.35, -6, 0.10), view((0.10, -0.40, 1.15), 1.15, 2, 0.10), 5.6),
+                    (snd - 2, view(v, 0.66, 40, 0.04), view(v, 0.46, 34, 0.04), 4)])   # ends where the hook begins: it loops
+
+
 # ------------------------------------------------------------------ UPI PIN (27 Dec 2026, make_story_fam.py upi)
 PH = Vector((-0.16, ISL_Y + 0.12, ISL_TOP + 0.16))
 

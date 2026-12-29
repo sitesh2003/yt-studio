@@ -1,0 +1,135 @@
+{
+  "made": "2026-12-29",
+  "title_options": [
+    "Gas Mein Asal Mein Koi Smell Nahi Hoti. Phir Ye Badbu Kahan Se Aati Hai? 😨"
+  ],
+  "flow": true,
+  "rate_add": 6,
+  "length_test": {
+    "cap_s": 100,
+    "why": "owner 26 Dec 2026: bigger 1-2 min Shorts with a laughing end, like the playlist's family kitchen Shorts (Lumenet 45 s, 3D Wala Guru 79-88 s at 3-17M views)"
+  },
+  "share": {
+    "myth": "The strong smell of a gas leak is the smell of the cooking gas itself.",
+    "truth": "LPG has only a very faint smell and no colour; ethyl mercaptan is added as a stenching agent so a leak can be smelled at one fifth of the lower flammable limit (IS 4576, per Numaligarh Refinery and GAIL). The vapour is 1.5-2 times heavier than air, so it settles low.",
+    "line": "गैस की बदबू ख़तरा नहीं, चेतावनी है: LPG में वो जानबूझकर मिलाई जाती है।"
+  },
+  "reach": {
+    "stake": "Your kitchen tonight: the cylinder by the stove, and the smell you were told to trust",
+    "case": "any home kitchen with an LPG cylinder",
+    "case_at_s": 0.0,
+    "title": "Gas Mein Asal Mein Koi Smell Nahi Hoti. Phir Ye Badbu Kahan Se Aati Hai? 😨",
+    "steps": [
+      "गैस में ख़ुद लगभग कोई गंध नहीं",
+      "बदबू जानबूझकर मिलाई जाती है (एथिल मरकैप्टन)",
+      "आग के स्तर के 1/5 पर ही बदबू आए",
+      "गैस हवा से भारी, फ़र्श पर फैलती है",
+      "बदबू आए: रेगुलेटर बंद, स्विच-फ़ोन-आग नहीं, खिड़कियाँ खोलें, 1906"
+    ],
+    "known_gap": "no news case: the moment is any home, by design for a 'what you can do' topic"
+  },
+  "facts": [
+    "Every LPG cylinder carries its test date, embossed or painted, with tare weight and serial number (IOCL Citizen Charter on LPG, iocl.com, 2026).",
+    "The ring code (for example B-27) gives the quarter and year the cylinder is due for its statutory test: A Jan-Mar, B Apr-Jun, C Jul-Sep, D Oct-Dec (oil company consumer guidance, e.g. TotalEnergies India 2020; said as \"due for testing\", never as an official quote).",
+    "Cylinders are re-tested 10 years after manufacture, then every five years (Ministry of Petroleum and Natural Gas, PIB, citing the Gas Cylinders Rules 2016).",
+    "At delivery, check the cylinder is sound and fit for use; if anything looks defective, contact the distributor (IOCL charter).",
+    "On a leak: switch off the regulator, no electrical switches, mobile phones or flame, open doors and windows, call the 24x7 toll-free leak line 1906 (IOCL charter, section 5).",
+    "\"UPI pin is to be entered only for payments and not for receipts\" (NPCI fraud awareness; BHIM-UPI guidelines: only sending money requires the PIN).",
+    "Person-to-person \"collect\" requests are not permitted on UPI (NPCI UPI consolidated circular, clause 2.16, 2026).",
+    "Report cyber financial fraud on the national helpline 1930 or cybercrime.gov.in (I4C, Ministry of Home Affairs).",
+    "\"Hot food won't harm your refrigerator, so it's okay to place hot food inside\" (US FDA, Tips to Chill Food).",
+    "Refrigerate leftovers within two hours; one hour if the air is above 32 C (90 F) (US FDA, Are You Storing Food Safely?, 2023).",
+    "Bacteria grow fastest between about 4 and 60 C, the danger zone (US FDA; FSSAI uses above 5 to below 60 C).",
+    "Divide large amounts into shallow containers so they cool quickly (US FDA; FSSAI catering guidance 2018).",
+    "Domestic pressure cookers must carry the ISI mark to IS 2347 (Domestic Pressure Cooker Quality Control Order 2020, S.O. 294(E), in force 01 Feb 2021 after S.O. 2019(E); BIS Scheme-I list).",
+    "The weight (whistle) sits on the vent tube and holds the pressure near 1 kgf/cm2; a metallic safety plug melts and the gasket can push out through a lid window if the vent is blocked (Prestige manual; Hawkins basic product information).",
+    "Never fill more than two-thirds; rice and food that swells, no more than half (Hawkins safeguards; Prestige manual).",
+    "Check the vent tube is clear just before closing; never force the lid open: hard handles mean pressure inside (Hawkins safeguards).",
+    "Replace the safety plug and gasket after a year of daily use (Prestige manual).",
+    "Two-wheeler helmets must meet IS 4151:2015 and carry the ISI mark from 01 Jun 2021 (Helmet for Riders of Two Wheeler Motor Vehicles QCO 2020, MoRTH S.O. 4252(E)).",
+    "Riding without the prescribed helmet: Rs 1,000 fine and licence disqualified for three months (Motor Vehicles Act s.194D, Amendment Act 2019, Gazette).",
+    "A genuine ISI mark carries a licence number CM/L followed by digits; the BIS Care app's Verify Licence Details shows whose licence it is (BIS, BIS Care app guide; BIS Genuine vs Spurious Marks sheet).",
+    "A copied number can still show valid, so the maker named in the app must match the helmet in your hand (our reading of the BIS guide; said as advice, not a BIS quote).",
+    "Cool a thermal burn promptly with cool running water; approximately 20 minutes is commonly advised for smaller burns (WHO fact sheet Burns, Oct 2026).",
+    "Hold the burn under cool running water for 20 minutes, as soon as possible, within 3 hours (NHS, Burns and scalds, reviewed Mar 2026).",
+    "Do not apply ice, oils, butter, toothpaste, traditional pastes or other household substances to a burn (WHO fact sheet Burns).",
+    "Remove rings, watches and other tight items early; cover the burn with a clean, non-adherent dressing or cloth (WHO fact sheet Burns; NHS).",
+    "Go to hospital if a burn is very large or deep, on the face, or caused by electricity or a chemical (NHS, Burns and scalds)."
+  ],
+  "sources": "Numaligarh Refinery Ltd, LPG Specifications (nrl.co.in); GAIL, LPG Transmission (gailonline.com); IOCL Citizen Charter on LPG (iocl.com). Read 29 Dec 2026.",
+  "description": "गैस की बदबू ख़तरा नहीं, चेतावनी है: LPG में वो जानबूझकर मिलाई जाती है।\n\n• गैस में ख़ुद लगभग कोई गंध नहीं\n• बदबू जानबूझकर मिलाई जाती है (एथिल मरकैप्टन)\n• आग के स्तर के 1/5 पर ही बदबू आए\n• गैस हवा से भारी, फ़र्श पर फैलती है\n• बदबू आए: रेगुलेटर बंद, स्विच-फ़ोन-आग नहीं, खिड़कियाँ खोलें, 1906\n\nSources: Numaligarh Refinery Ltd, LPG Specifications (nrl.co.in); GAIL, LPG Transmission (gailonline.com); IOCL Citizen Charter on LPG (iocl.com). Read 29 Dec 2026.\n\n#shorts #hindi #lpg #gasleak",
+  "tags": [
+    "LPG",
+    "gas leak",
+    "गैस की बदबू",
+    "kitchen safety",
+    "science",
+    "hindi",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "गैस लीक की वो तेज़ बदबू? वो गैस की है ही नहीं। रसोई गैस में ख़ुद लगभग कोई गंध होती ही नहीं।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "गैस लीक की वो तेज़ बदबू? वो गैस की है ही नहीं। रसोई गैस में ख़ुद लगभग कोई गंध होती ही नहीं।"
+        }
+      ]
+    },
+    {
+      "narration": "इस लाल सिलेंडर में ब्यूटेन और प्रोपेन है, दबाकर तरल बनाया हुआ। अपने आप में इसकी गंध बहुत हल्की है, और रंग कोई नहीं।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "इस लाल सिलेंडर में ब्यूटेन और प्रोपेन है, दबाकर तरल बनाया हुआ। अपने आप में इसकी गंध बहुत हल्की है, और रंग कोई नहीं।"
+        }
+      ]
+    },
+    {
+      "narration": "इसलिए इसमें जानबूझकर बदबू मिलाई जाती है: एथिल मरकैप्टन नाम का केमिकल, भारतीय मानक IS 4576 के हिसाब से।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "इसलिए इसमें जानबूझकर बदबू मिलाई जाती है: एथिल मरकैप्टन नाम का केमिकल, भारतीय मानक IS 4576 के हिसाब से।"
+        }
+      ]
+    },
+    {
+      "narration": "और कितनी मिलानी है, इसका भी नियम है। इतनी, कि गैस आग पकड़ने वाले स्तर के सिर्फ़ पाँचवें हिस्से तक पहुँचे, और बदबू आ जाए। आपकी नाक को पहले ही ख़बर मिल जाती है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "और कितनी मिलानी है, इसका भी नियम है। इतनी, कि गैस आग पकड़ने वाले स्तर के सिर्फ़ पाँचवें हिस्से तक पहुँचे, और बदबू आ जाए। आपकी नाक को पहले ही ख़बर मिल जाती है।"
+        }
+      ]
+    },
+    {
+      "narration": "ये गैस हवा से डेढ़ से दो गुना भारी भी है। इसलिए लीक ऊपर नहीं उड़ती, नीचे बैठकर फ़र्श पर फैलती है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "ये गैस हवा से डेढ़ से दो गुना भारी भी है। इसलिए लीक ऊपर नहीं उड़ती, नीचे बैठकर फ़र्श पर फैलती है।"
+        }
+      ]
+    },
+    {
+      "narration": "तो बदबू आए तो: रेगुलेटर बंद। स्विच, फ़ोन या आग, कुछ नहीं। दरवाज़े-खिड़कियाँ खोलिए, और लीक हेल्पलाइन 1906 पर फ़ोन कीजिए।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "तो बदबू आए तो: रेगुलेटर बंद। स्विच, फ़ोन या आग, कुछ नहीं। दरवाज़े-खिड़कियाँ खोलिए, और लीक हेल्पलाइन 1906 पर फ़ोन कीजिए।"
+        }
+      ]
+    },
+    {
+      "narration": "मतलब, गैस की बदबू ख़तरा नहीं, चेतावनी है: LPG में वो जानबूझकर मिलाई जाती है। ये वीडियो उसे भेजिए, जो सोचता है गैस की तो गंध ही ऐसी होती है।",
+      "lines": [
+        {
+          "who": "nar",
+          "text": "मतलब, गैस की बदबू ख़तरा नहीं, चेतावनी है: LPG में वो जानबूझकर मिलाई जाती है। ये वीडियो उसे भेजिए, जो सोचता है गैस की तो गंध ही ऐसी होती है।"
+        }
+      ]
+    }
+  ]
+}
