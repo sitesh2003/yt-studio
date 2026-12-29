@@ -1,21 +1,16 @@
 {
-  "summary": [
-    "High-view and high-stayed videos exclusively feature tangible, everyday physical phenomena (e.g., magnets in copper tubes, car crashes, dinosaurs, water behavior) rather than abstract biological concepts.",
-    "Top-performing hooks use direct, counter-intuitive assertions or bold corrections right in the first sentence (e.g., stating that a car crushing actually saves you, or that straws don't pull water).",
-    "Titles for high-stayed content pose direct questions or use relatable comparisons involving familiar objects like cars, jaws, or weights to spark immediate curiosity.",
-    "Videos with low view counts and poor retention often rely on multi-topic compilations or complex, academic subjects like cellular energy and micro-anatomy without a strong singular framing.",
-    "Shorter, punchier statements in the opening seconds successfully prevent the swipe-away reflex, whereas long explanatory sentences cause immediate drops in stayed_pct."
-  ],
+  "summary": "1. Replace invisible microscopic topics (ATP, DNA, cells) with macro-physical collisions, dinosaurs, and vehicles; biology flopped under 400 views while macro-physics consistently cleared 1,300+ views. 2. Lead hooks with a second-person sensory scenario ('सोचो, तुम्हारे...') or an immediate counter-intuitive paradox ('पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') to cross the 65% stayed threshold. 3. Ban textbook explainer phrases like 'देखिए कैसे' and vague poetic metaphors ('लाखों नन्ही लाल तश्तरियाँ') which dragged retention below 34%. 4. Keep titles written strictly in Devanagari Hindi with max 1 loanword and 1 emoji; Latin-script Hinglish and pure English titles instantly cratered stayed rates down to 6-37%. 5. Cap total video length tightly to 20-25 seconds targeting a 12-16s average view duration; every short pushed beyond 40 seconds collapsed to <35% stayed.",
   "winning_hooks": [
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.6% stayed)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed)",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.5% stayed)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed)"
   ],
   "avoid": [
-    "Starting with broad, academic definitions or dense biological jargon like cellular structures and ATP production.",
-    "Creating multi-topic compilation videos, which drastically tank retention and overall views.",
-    "Using passive or purely descriptive first sentences that fail to challenge common assumptions."
+    "Abstract microscopic biology without visual scale: 'एक नन्हे nucleus में दो मीटर DNA है।' (28.7% stayed)",
+    "Didactic school-teacher framing: 'इस नन्हे turbine का हर चक्कर, ATP के तीन अणु बनाता है। देखिए कैसे।' (33.8% stayed)",
+    "Latin script / English titles: 'Common Household Items That Contain Radioactive Materials' (6.7% stayed)",
+    "Long-form pacing: Videos with total duration >40 seconds (hydroplaning at 30.6% stayed, smoke detector at 37.5% stayed)"
   ],
-  "next_experiment": "Test an A/B split on a physics topic by comparing a hook that asks a trivia question versus a hook that starts with a direct, counter-intuitive factual correction within the first 2 seconds."
+  "next_experiment": "Take one microscopic topic (e.g., White Blood Cells eating bacteria) and test Hook A (Factual statement: 'आपके शरीर के श्वेत रक्त कण रोज़ बैक्टीरिया को निगलते हैं') vs Hook B (Visceral macro-analogy with second-person prompt: 'सोचो, तुम्हारे अंदर एक जीवित शिकारी 24 घंटे कीड़ों को ज़िंदा निगल रहा है') on a <25s video length."
 }

@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Lead with an active physical paradox or mechanical feat (e.g., magnet falling for 23s in copper tube: 64.8% kept at 50%, mantis shrimp double-punch: 0.57 vs end). Avoid abstract facts or mundane everyday observations.",
-    "Never cite study dates, research protocols, or model histories in the first 15% (e.g., mentioning '1997 computer model' in Apatosaurus lost 36% at 12%; nylon sleeve experiment in Mosquito lost 31% at 10%).",
-    "Anchor scale and numbers to vivid physical imagery rather than raw data (e.g., T. rex arms lifting '3 heavy adults' reached 0.68 vs end; comparing T. rex weight to '6 cars on two legs' kept 49.3% at 50%).",
-    "Avoid passive material science and debunking myths that lack visual motion; videos on glass flowing, straw vacuum, and pan Leidenfrost effect suffered the lowest retention (<6% kept at end and vs_similar_end <= 0.21).",
-    "For countdowns, there is not enough data to evaluate impact because all videos in this dataset have countdown set to False."
+    "Start with a high-stakes, tangible visual claim or relatable mystery rather than research methodologies or dates.",
+    "Avoid describing scientific study setups (e.g., experimental details, historical dates, or sample procedures) right after the hook, as this causes immediate viewer drops exceeding 30-40%.",
+    "Use concrete, visual real-world comparisons (e.g., lifting three adults, 23 seconds to fall through a pipe) to ground complex physics and biological concepts.",
+    "Eliminate dense jargon and precise biochemical counting (e.g., histone proteins, base pairs) early in the video, keeping explanations focused on macro physical mechanics.",
+    "Pose action-oriented second-person scenarios ('Imagine you are...') to immediately engage viewer imagination and maximize initial retention."
   ],
   "worst_moment_types": [
-    "Academic research setup and experimental methodology explained early (e.g., wearing nylon sleeves for 6 hours, 1997 computer simulations; causes 30-40% immediate drops).",
-    "Abstract microscopic and biochemical listing without motion (e.g., histone proteins, base pairs, van der Waals force, amorphous solids; drops of 32-37% between 8% and 15%).",
-    "Static myth-busting negative statements opening with what something is NOT (e.g., woodpecker skull is not a shock absorber lost 40.3% at 9%)."
+    "Detailed descriptions of scientific study methodologies, lab experiments, or historical research dates",
+    "Dense technical terminology and granular numerical breakdowns (e.g., molecular base pairs, precise force metrics)",
+    "Slow physics explanations detailing setup mechanics before delivering the satisfying visual payoff"
   ],
   "best_hook_types": [
-    "Concrete, counter-intuitive physical demonstrations (e.g., 'Non-magnetic copper tube takes 23 seconds for a magnet to fall' - top performer with 1.16 at 10% and 0.73 vs end).",
-    "Visceral, high-action biomechanical claims (e.g., 'Shrimp strikes prey twice in a single punch', 'Turbine spinning 100 times per second inside cells').",
-    "Tangible human-scale comparisons to legendary creatures (e.g., 'T. rex tiny arms lifting 200 kg / 3 adults' yielding 0.40 start and 0.68 end vs similar)."
+    "Counter-intuitive physical phenomena stated as a surprising fact (e.g., a magnet taking 23 seconds to fall through a copper tube)",
+    "Relatable body-mind mysteries or surprising internal biology facts (e.g., turbines spinning inside your cells 100 times per second)",
+    "Direct second-person immersive scenarios ('Imagine you are...') coupled with vivid physical comparisons"
   ],
   "studied": "2026-12-29",
   "videos": 22
