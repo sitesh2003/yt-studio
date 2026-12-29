@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Start with a high-stakes, tangible visual claim or relatable mystery rather than research methodologies or dates.",
-    "Avoid describing scientific study setups (e.g., experimental details, historical dates, or sample procedures) right after the hook, as this causes immediate viewer drops exceeding 30-40%.",
-    "Use concrete, visual real-world comparisons (e.g., lifting three adults, 23 seconds to fall through a pipe) to ground complex physics and biological concepts.",
-    "Eliminate dense jargon and precise biochemical counting (e.g., histone proteins, base pairs) early in the video, keeping explanations focused on macro physical mechanics.",
-    "Pose action-oriented second-person scenarios ('Imagine you are...') to immediately engage viewer imagination and maximize initial retention."
+    "Anchor the hook with a direct, high-contrast physical comparison rather than a question or negative statement (the copper tube video led with 23s in copper vs. under 1s in plastic and achieved channel-best retention: 64.9% at 50% mark and 0.49 vs_similar_start).",
+    "Never cite study dates, research setups, or academic models in the first 15 seconds (Apatosaurus tail lost 36.0% at 12% citing '1997 computer model'; Mosquitoes lost 31.0% at 10% citing nylon sleeve research).",
+    "Avoid negative debunking hooks ('X is not Y'); viewers drop immediately before hearing the resolution (Woodpecker skull lost 40.3% at 9% on 'is not a shock absorber'; Gecko lost 32.8% at 8% on 'neither suction nor glue').",
+    "Focus on mechanical power, physical limits, and animal feats over everyday domestic science (Turbine, Mantis shrimp, and T. rex arms scored 0.57-0.74 vs_similar_end; boiling pans, mosquitoes, and wet car tires scored 0.10-0.21).",
+    "Countdown impact cannot be determined (not enough data: all videos have countdown set to False)."
   ],
   "worst_moment_types": [
-    "Detailed descriptions of scientific study methodologies, lab experiments, or historical research dates",
-    "Dense technical terminology and granular numerical breakdowns (e.g., molecular base pairs, precise force metrics)",
-    "Slow physics explanations detailing setup mechanics before delivering the satisfying visual payoff"
+    "Academic methodology and study citations (e.g., mentioning years like 1997, 2022, or detailing laboratory sleeve setups).",
+    "Negative-premise debunking hooks that tell the viewer a common belief is false before demonstrating why.",
+    "Early shifts to molecular or microscopic jargon (e.g., histone proteins, van der Waals forces, fatty acid secretions) before establishing visual stakes."
   ],
   "best_hook_types": [
-    "Counter-intuitive physical phenomena stated as a surprising fact (e.g., a magnet taking 23 seconds to fall through a copper tube)",
-    "Relatable body-mind mysteries or surprising internal biology facts (e.g., turbines spinning inside your cells 100 times per second)",
-    "Direct second-person immersive scenarios ('Imagine you are...') coupled with vivid physical comparisons"
+    "Demonstrated physical paradoxes with specific numbers (e.g., non-magnetic copper tube taking 23 seconds vs. plastic tube taking under 1 second).",
+    "Action-driven combat or mechanical feats (e.g., mantis shrimp delivering two impacts in one strike, T. rex arms curling 200kg).",
+    "Surprising internal machine analogies (e.g., real turbines spinning 100 times per second inside your cells)."
   ],
   "studied": "2026-12-29",
   "videos": 22
