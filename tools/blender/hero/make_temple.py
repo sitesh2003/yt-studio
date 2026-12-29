@@ -92,8 +92,8 @@ def main():
             s.update({k: old[i][k] for k in ("seconds", "render_seconds", "event_seconds") if k in old[i]})
         shots.append(s)
     spec = {"assets_dir": "assets/3d", "renderer": "micro", "end_beat_s": 0.8, "shots": shots, "people": "mannequin",
-            "sky": ["belfast_open_field", 1.0], "hi_labels": HI,
-            "credits": "3D: built in Blender; ground texture and sky light from Poly Haven (CC0). The deities are not depicted."}
+            "sky": "none", "view": "Standard", "hi_labels": HI,
+            "credits": "3D: built in Blender; road texture from Poly Haven (CC0). The deities are not depicted."}
     (D / "script.json").write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")
     spec_p.write_text(json.dumps(spec, indent=2, ensure_ascii=False), encoding="utf-8")
     print(D.name, len(scenes), "scenes,", sum(len(x.split()) for _, x, _ in scenes), "words")

@@ -245,12 +245,15 @@ def apply(mode, g):
                     print("look_test: keys", [kb.name for kb in sk.key_blocks][:12])
                 faceless(o)
         dress(g)
-        sky(*(g.get("SPEC", {}).get("sky") or ("lythwood_room", 0.9)))   # outdoor films name their own sky
+        if g.get("SPEC", {}).get("sky") != "none":                    # a cartoon film keeps its own painted sky
+            sky(*(g.get("SPEC", {}).get("sky") or ("lythwood_room", 0.9)))
         sc.view_settings.view_transform = "AgX" if "AgX" in [i.identifier for i in type(sc.view_settings).bl_rna.properties["view_transform"].enum_items] else "Filmic"
         try:
             sc.view_settings.look = "AgX - Medium High Contrast"
         except TypeError:
             pass
+        if g.get("SPEC", {}).get("view") == "Standard":              # 29 Dec 2026: a cartoon keeps its true colours
+            sc.view_settings.view_transform, sc.view_settings.look, sc.view_settings.exposure = "Standard", "None", 0.0
         if sc.render.engine == "CYCLES":
             # samples stay as the spec says (story films: 32, owner rule 27 Dec); 48 cost 15-22 s a frame with fog and props
             sc.cycles.use_denoising = True

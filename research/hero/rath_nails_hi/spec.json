@@ -43,7 +43,7 @@
       "kind": "st_tp_rt_three",
       "overlay": "label",
       "label": [
-        "16 \u00b7 14 \u00b7 12",
+        "16 · 14 · 12",
         "wheels"
       ],
       "look": "cycles",
@@ -77,23 +77,21 @@
     }
   ],
   "people": "mannequin",
-  "sky": [
-    "belfast_open_field",
-    1.0
-  ],
+  "sky": "none",
+  "view": "Standard",
   "hi_labels": {
-    "NEW EVERY YEAR": "\u0939\u0930 \u0938\u093e\u0932 \u0928\u090f",
-    "only the kalasa stays": "\u0938\u093f\u0930\u094d\u092b\u093c \u0915\u0932\u0936 \u092a\u0941\u0930\u093e\u0928\u093e",
-    "1,072 LOGS": "1,072 \u0932\u091f\u094d\u0920\u0947",
-    "Daspalla, Ranapur": "\u0926\u0938\u092a\u0932\u094d\u0932\u093e, \u0930\u0923\u092a\u0941\u0930",
-    "2,188 PIECES": "2,188 \u091f\u0941\u0915\u0921\u093c\u0947",
-    "125 carpenters, 58 days": "125 \u0915\u093e\u0930\u0940\u0917\u0930, 58 \u0926\u093f\u0928",
-    "16 \u00b7 14 \u00b7 12": "16 \u00b7 14 \u00b7 12",
-    "wheels": "\u092a\u0939\u093f\u090f",
-    "NO NAILS?": "\u0915\u0940\u0932 \u0928\u0939\u0940\u0902?",
-    "iron nails, the record says": "\u0930\u093f\u0915\u0949\u0930\u094d\u0921: \u0932\u094b\u0939\u0947 \u0915\u0940 \u0915\u0940\u0932\u0947\u0902",
-    "BUILT AGAIN": "\u092b\u093f\u0930 \u0938\u0947 \u0928\u090f",
-    "every year, by hand": "\u0939\u0930 \u0938\u093e\u0932, \u0939\u093e\u0925\u094b\u0902 \u0938\u0947"
+    "NEW EVERY YEAR": "हर साल नए",
+    "only the kalasa stays": "सिर्फ़ कलश पुराना",
+    "1,072 LOGS": "1,072 लट्ठे",
+    "Daspalla, Ranapur": "दसपल्ला, रणपुर",
+    "2,188 PIECES": "2,188 टुकड़े",
+    "125 carpenters, 58 days": "125 कारीगर, 58 दिन",
+    "16 · 14 · 12": "16 · 14 · 12",
+    "wheels": "पहिए",
+    "NO NAILS?": "कील नहीं?",
+    "iron nails, the record says": "रिकॉर्ड: लोहे की कीलें",
+    "BUILT AGAIN": "फिर से नए",
+    "every year, by hand": "हर साल, हाथों से"
   },
-  "credits": "3D: built in Blender; ground texture and sky light from Poly Haven (CC0). The deities are not depicted."
+  "credits": "3D: built in Blender; road texture from Poly Haven (CC0). The deities are not depicted."
 }
