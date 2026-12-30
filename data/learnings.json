@@ -1,23 +1,14 @@
 {
-  "summary": [
-    "Discard the 'question' format in titles; instead, use declarative 'myth-busting' statements that challenge common beliefs.",
-    "Prioritize high-stakes, physically relatable comparisons (e.g., car crashes, heat transfer, body mechanics) over abstract scientific facts.",
-    "The first sentence must immediately state the counter-intuitive conclusion or the 'correction' to the viewer's misconception.",
-    "Maintain high-retention hooks by explicitly identifying the false assumption (e.g., 'You think X, but actually Y') within the first 3 seconds.",
-    "Target a duration sweet spot of 15-20 seconds to maximize 'stayed_pct' while preventing audience fatigue."
-  ],
+  "summary": "High-stayed videos (>55% stayed) immediately deliver a concrete contrast, unexpected scale comparison, or debunk a common belief in the very first sentence. Titles in top-performing videos use punchy questions or direct counter-intuitive statements with emojis, whereas bottom-performing videos use long, news-headline style titles. The first sentence of high-stayed Shorts instantly grounds the viewer with familiar objects (e.g., 'family cars', '40 kg', 'wet road') rather than slow backstory setups. High-stayed videos maintain an optimal runtime between 15 and 20 seconds, ensuring tight pacing without unnecessary fluff. Topics around dinosaurs (T. rex, Apatosaurus), everyday human body physics, and car dynamics consistently outperform abstract space or niche chemistry topics.",
   "winning_hooks": [
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
+    "Use direct object-to-object scale comparisons in line one (e.g., 'How many family cars would it take to balance one Apatosaurus?').",
+    "Lead with a crisp misconception debunk: 'X isn't Y. Z did that.' (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.').",
+    "Quantify invisible daily processes with extreme visual numbers (e.g., 'Even sitting perfectly still, your cells burn through about 40 kilograms of ATP a day.')."
   ],
   "avoid": [
-    "Avoid starting with 'Could a...' or 'How many...' questions, as they underperform compared to firm, corrective statements.",
-    "Avoid passive or descriptive openings that explain the setup before the 'twist'.",
-    "Avoid topics without a clear, physical 'real-world' application or immediate danger/utility.",
-    "Avoid long-winded setup sentences that delay the reveal of the counter-intuitive fact."
+    "Avoid narrative backstories, news-reporting dates, or slow location setups in line one (e.g., 'December 2025, India. Five people slept...').",
+    "Avoid overly long, paper-title style phrasing (e.g., 'Why highway guardrail ends feature a heavy steel box designed to flatten...').",
+    "Avoid generic or weak teasers that lack concrete facts in the first 3 seconds (e.g., 'Most James Webb images hold secrets.')."
   ],
-  "next_experiment": "A/B test a 'Myth-Correction' title vs a 'Question' title on the same topic: Use 'Why your car's brakes actually work' vs 'Do you know how car brakes work?' while keeping the hook 'Your brakes don't stop the car, they stop the wheels' for both."
+  "next_experiment": "Test a 1-to-1 A/B pairing on identical 15-second biology topics: baseline hook using a standard fact vs. experimental hook using a counter-intuitive 'X isn't Y, it's Z' comparison structure."
 }

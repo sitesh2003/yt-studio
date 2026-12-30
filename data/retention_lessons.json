@@ -1,22 +1,20 @@
 {
   "lessons": [
-    "Open with a specific, provocative shock-fact or myth-bust rather than a setup scene (e.g., 'older than the United States' reached 1.85 retention at 10%, while narrative setups dropped 20-30% immediately).",
-    "Never insert explicit pauses or countdown prompts like 'Pause and guess' (this caused sharp drops of 8-15% at those timestamps in maple syrup and foil videos).",
-    "Avoid repeating the video title or restating the initial premise right after the hook (e.g., repeating 'Air presses on your drink...' caused a major mid-video retention drop).",
-    "Transition directly into the explanation within 3 seconds; generic transition lines or slow definitions lose 20-35% of remaining viewers between 10% and 20% mark.",
-    "Keep high-retention topics centered on extreme biological scales or space mysteries (topics like Greenland Shark, Kuiper Belt, and ATP turnover sustained over 80% end-retention vs typical)."
+    "Keep hooks concise and high-impact: videos with shorter, direct statements consistently achieve higher 10% retention than meandering introductions.",
+    "Avoid redundant explanations or repetition early in the video, as drops heavily cluster around lines that restate previously introduced premises.",
+    "Eliminate awkward mid-script pauses and countdown timers, which poorly impact retention compared to continuous, fast-paced conceptual progression.",
+    "Anchor high end-retention by pairing a visually striking or counterintuitive premise with rapid pacing that maintains above-average performance against similar YouTube content."
   ],
   "worst_moment_types": [
-    "Interactive call-to-actions and countdowns ('Pause and guess... three, two, one')",
-    "Literal repetition of the hook or title line in the second sentence",
-    "Slow transition phrases leading into technical definitions ('Scientists rebuilt its jaw...', 'They look like similar fruits')",
-    "Premature restatement of common knowledge before introducing the turn"
+    "Redundant reiterations of the premise",
+    "Awkward mid-script pauses",
+    "Slow mechanical explanations",
+    "Interactive countdown segments"
   ],
   "best_hook_types": [
-    "Extreme numerical scale hooks ('use forty kilograms of a molecule every day')",
-    "Direct myth-busting statements ('Old window glass isn't slowly flowing')",
-    "Historical or geographic anchor contrasts ('older than the United States')",
-    "Surprising counter-intuitive assertions ('Pluto seemed like our solar system's edge, yet...')"
+    "Direct counterintuitive statements",
+    "Pithy, high-tension problem setups",
+    "Surprising scale comparisons"
   ],
   "studied": "2026-12-30",
   "videos": 56
