@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Anchor the hook with a direct, high-contrast physical comparison rather than a question or negative statement (the copper tube video led with 23s in copper vs. under 1s in plastic and achieved channel-best retention: 64.9% at 50% mark and 0.49 vs_similar_start).",
-    "Never cite study dates, research setups, or academic models in the first 15 seconds (Apatosaurus tail lost 36.0% at 12% citing '1997 computer model'; Mosquitoes lost 31.0% at 10% citing nylon sleeve research).",
-    "Avoid negative debunking hooks ('X is not Y'); viewers drop immediately before hearing the resolution (Woodpecker skull lost 40.3% at 9% on 'is not a shock absorber'; Gecko lost 32.8% at 8% on 'neither suction nor glue').",
-    "Focus on mechanical power, physical limits, and animal feats over everyday domestic science (Turbine, Mantis shrimp, and T. rex arms scored 0.57-0.74 vs_similar_end; boiling pans, mosquitoes, and wet car tires scored 0.10-0.21).",
-    "Countdown impact cannot be determined (not enough data: all videos have countdown set to False)."
+    "Ground hooks in direct visual comparisons or mechanical actions rather than abstract trivia: the top performers ('ताँबे की नली में चुंबक...', 'T. rex के छोटे हाथ...', 'ये झींगा...') achieved the highest vs_similar_start (0.38-0.49) and kept >1.10 at 10%.",
+    "Cut deep technical/biochemical explanations immediately following the hook: the largest retention cliffs consistently occur between 8% and 18% (e.g., woodpecker lost 40.3% at 9%, red blood cells lost 37.3% at 11%, DNA lost 37.2% at 14%) when diving straight into complex mechanics or dense facts.",
+    "Deliver a strong visual payoff or progression around 20-30% mark to avoid the secondary drop-off: secondary drops hit heavily around 25-35% (e.g., glass flow lost 18.8% at 31%, mosquito lost 17.2% at 38%) when text-heavy details continue without escalating the premise.",
+    "Active, visual physics demos retain far better through 50% and the end than microscopic biology/myth-busting: the magnet tube maintained 0.6485 at 50% and 0.3397 at end, whereas cellular/molecular biology topics dropped to 0.10-0.20 at 50% and <0.08 at end.",
+    "Countdown impact: not enough data (all 22 videos have countdown: False)."
   ],
   "worst_moment_types": [
-    "Academic methodology and study citations (e.g., mentioning years like 1997, 2022, or detailing laboratory sleeve setups).",
-    "Negative-premise debunking hooks that tell the viewer a common belief is false before demonstrating why.",
-    "Early shifts to molecular or microscopic jargon (e.g., histone proteins, van der Waals forces, fatty acid secretions) before establishing visual stakes."
+    "Immediate technical jargon and microscopic mechanics right after the hook (e.g., histone proteins, van der Waals forces, nylon sleeve protocols, proton pumps), causing drops between 30% and 40% before 15% mark.",
+    "Abstract, dense scientific refutations without immediate visual proof (e.g., 'पुराने शीशे धीरे-धीरे बह नहीं रहे' lost 39.9% combined before 31%).",
+    "Flat expository follow-ups between 25% and 40% that delay resolving the opening curiosity (seen across blood cells, mosquitoes, and popcorn)."
   ],
   "best_hook_types": [
-    "Demonstrated physical paradoxes with specific numbers (e.g., non-magnetic copper tube taking 23 seconds vs. plastic tube taking under 1 second).",
-    "Action-driven combat or mechanical feats (e.g., mantis shrimp delivering two impacts in one strike, T. rex arms curling 200kg).",
-    "Surprising internal machine analogies (e.g., real turbines spinning 100 times per second inside your cells)."
+    "Surprising, tangible physical demonstrations with clear contrast (e.g., 'ताँबे की नली में चुंबक 23 सेकंड में गिरता है' with 1.158 at 10%, 0.49 start, 0.73 end).",
+    "Dynamic, action-oriented biomechanics with high physical stakes (e.g., 'ये झींगा एक ही मुक्के में शिकार को दो बार मारता है' with 1.103 at 10%, 0.38 start; 'T. rex के छोटे हाथ...' with 1.113 at 10%, 0.40 start).",
+    "Sensory reframing of everyday animal behavior (e.g., 'आपका कुत्ता पानी चम्मच की तरह नहीं उठाता' holding 1.068 at 10% and 0.397 at 50%)."
   ],
-  "studied": "2026-12-29",
+  "studied": "2026-12-30",
   "videos": 22
 }
