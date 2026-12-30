@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Lead hooks with extreme, precise numbers or shocking claims ('older than the US', 'use 40 kg of ATP daily') to drive rewatches and hold >1.0 retention at 10%.",
-    "Debunk popular myths directly in the hook ('standing still won't hide you from T. rex', 'old window glass isn't flowing') as these consistently achieve >0.80 vs_similar_end performance.",
-    "Avoid interactive prompts like 'pause and guess' or numerical countdowns; explicit callouts to pause cause sharp drop-offs (up to 15.2% viewer loss).",
-    "Never repeat the hook question or title word-for-word in the first 5 seconds, as verbatim repetition triggers heavy initial drops (>30% lost by 10-15%).",
-    "Transition immediately into the mechanism instead of using meta-commentary filler ('they are not just there to look cool' or 'scientists filmed...')."
+    "Open with a specific, provocative shock-fact or myth-bust rather than a setup scene (e.g., 'older than the United States' reached 1.85 retention at 10%, while narrative setups dropped 20-30% immediately).",
+    "Never insert explicit pauses or countdown prompts like 'Pause and guess' (this caused sharp drops of 8-15% at those timestamps in maple syrup and foil videos).",
+    "Avoid repeating the video title or restating the initial premise right after the hook (e.g., repeating 'Air presses on your drink...' caused a major mid-video retention drop).",
+    "Transition directly into the explanation within 3 seconds; generic transition lines or slow definitions lose 20-35% of remaining viewers between 10% and 20% mark.",
+    "Keep high-retention topics centered on extreme biological scales or space mysteries (topics like Greenland Shark, Kuiper Belt, and ATP turnover sustained over 80% end-retention vs typical)."
   ],
   "worst_moment_types": [
-    "Interactive pauses and countdowns ('Pause and guess...', 'three, two, one')",
-    "Verbatim restatements of the title/hook question in the first 15%",
-    "Meta-commentary and setup filler ('They are not just there to look cool')",
-    "Literal descriptions of research methodology ('Scientists filmed three kinds of woodpecker...')"
+    "Interactive call-to-actions and countdowns ('Pause and guess... three, two, one')",
+    "Literal repetition of the hook or title line in the second sentence",
+    "Slow transition phrases leading into technical definitions ('Scientists rebuilt its jaw...', 'They look like similar fruits')",
+    "Premature restatement of common knowledge before introducing the turn"
   ],
   "best_hook_types": [
-    "Mind-bending numerical scale or extreme stat hooks ('40 kg of this molecule every day', 'older than the United States')",
-    "Pop-culture/common myth debunking ('Standing still probably wouldn't hide you from a T. rex')",
-    "Side-by-side visual contrast paradoxes ('tuna and cod are both fish, but their meat looks like two completely different animals')"
+    "Extreme numerical scale hooks ('use forty kilograms of a molecule every day')",
+    "Direct myth-busting statements ('Old window glass isn't slowly flowing')",
+    "Historical or geographic anchor contrasts ('older than the United States')",
+    "Surprising counter-intuitive assertions ('Pluto seemed like our solar system's edge, yet...')"
   ],
   "studied": "2026-12-30",
   "videos": 56

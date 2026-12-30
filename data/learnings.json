@@ -1,16 +1,23 @@
 {
-  "summary": "1. Start immediately with concrete human-scale anchors (e.g., 'three small cars', 'sitting perfectly still', '40 kilograms of ATP') within the first 4 words rather than setup context.\n2. Debunk familiar physical experiences or common myths directly in the first 8 words using binary contrast (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.').\n3. Keep script duration strictly between 15 and 21 seconds to maintain average view percentage above 60% while maximizing swipe-away resistance.\n4. Frame titles around direct head-to-head physical comparisons or clear unit multipliers (e.g., 'Double Speed Means 4x Braking Distance', 'How Many Cars Does One Apatosaurus Weigh?').\n5. Eliminate narrative preambles and news-headline framing (e.g., 'Scientists just found...') which drop initial viewer retention below 40%.",
+  "summary": [
+    "Discard the 'question' format in titles; instead, use declarative 'myth-busting' statements that challenge common beliefs.",
+    "Prioritize high-stakes, physically relatable comparisons (e.g., car crashes, heat transfer, body mechanics) over abstract scientific facts.",
+    "The first sentence must immediately state the counter-intuitive conclusion or the 'correction' to the viewer's misconception.",
+    "Maintain high-retention hooks by explicitly identifying the false assumption (e.g., 'You think X, but actually Y') within the first 3 seconds.",
+    "Target a duration sweet spot of 15-20 seconds to maximize 'stayed_pct' while preventing audience fatigue."
+  ],
   "winning_hooks": [
-    "Everyday action + absurd specific weight/distance metric (e.g., 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.')",
-    "Direct myth debunking in under 10 words (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.')",
-    "Counter-intuitive safety/physics paradox (e.g., 'A car that folds up in a crash keeps you safer than one that doesn't.')",
-    "Relatable visual comparison question (e.g., 'How many family cars would it take to balance one Apatosaurus?')"
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
+    "You don't suck a drink up a straw. The air pushes it.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster."
   ],
   "avoid": [
-    "Narrative scenario setups that delay the core point (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
-    "Passive news/scientific headlines without personal stakes (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Verbatim title repetition in sentence one without added punch (e.g., Title: 'One Tiny Nucleus Holds 2 Metres Of DNA' -> Hook: 'One tiny nucleus holds two metres of DNA.')",
-    "Abstract microscopic topics lacking a everyday physical reference object"
+    "Avoid starting with 'Could a...' or 'How many...' questions, as they underperform compared to firm, corrective statements.",
+    "Avoid passive or descriptive openings that explain the setup before the 'twist'.",
+    "Avoid topics without a clear, physical 'real-world' application or immediate danger/utility.",
+    "Avoid long-winded setup sentences that delay the reveal of the counter-intuitive fact."
   ],
-  "next_experiment": "A/B test the first 3 seconds of a 18-second script: Version A opens with an abstract fact ('Inside your pressure cooker, water boils at 120 degrees'), Version B opens with a concrete human anchor and direct myth debunking ('Your pressure cooker isn't cooking with heat, it's cooking with trapped air weight at 120 degrees'). Measure stayed_pct against the 50% channel baseline."
+  "next_experiment": "A/B test a 'Myth-Correction' title vs a 'Question' title on the same topic: Use 'Why your car's brakes actually work' vs 'Do you know how car brakes work?' while keeping the hook 'Your brakes don't stop the car, they stop the wheels' for both."
 }
