@@ -1,16 +1,16 @@
 {
-  "summary": "1. High-performing Shorts (1,200–2,600+ views, >65% stayed) focus exclusively on Dinosaurs, Car safety/mechanics, and visible physical experiments rather than microscopic cellular biology.\n2. Winning titles use concrete, extreme scale comparisons anchored to cars or exact measurements (e.g., 3 cars bite force, 23 seconds magnet fall, double braking distance).\n3. High-stayed hooks immediately prompt visual imagination ('Socho...') or state a clear counter-intuitive physical law in the very first 3 seconds.\n4. Short scripts yielding 12–20s average view duration outperform longer 40–50s explanatory videos which consistently drop to <38% stayed.\n5. Abstract topics like ATP energy synthesis, cellular 3D models, and Hinglish/English title formats populate almost the entire bottom third performance.",
+  "summary": "1. Replace abstract cellular/biochemistry themes (DNA, ATP, nucleus: all under 400 views, sub-40% stayed) with macro, physical-scale topics (Cars, Dinosaurs, everyday collisions). 2. High-stayed hooks (>65%) front-load visceral, tangible scales using the viewer as the anchor ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...' or 'तुम्हारी गाड़ी को...'). 3. High-stayed titles pose a direct comparative question with an everyday benchmark ('Car से तेज़', 'कितनी Cars के बराबर', 'दोगुनी दूरी क्यों'). 4. Keep script length tight so average view duration stays in the 12-16 second pocket; longer explainers (>40s) suffer catastrophic drop-offs under 32% retention. 5. Stick strictly to Devanagari Hindi framing with 1 emoji; Romanized Hinglish and pure English titles instantly tanked to 6-37% stayed.",
   "winning_hooks": [
-    "Vivid imagination prompts using everyday objects: 'सोचो, आपके दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...'",
-    "Direct counter-intuitive statements about physical objects: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।'",
-    "Specific metric-driven physical facts: 'ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।'",
-    "Direct comparative questions with scale anchors: 'एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?'"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.6% stayed)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed)",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.5% stayed)"
   ],
   "avoid": [
-    "Microscopic cellular biology and abstract biochemistry topics (ATP synthesis, DNA length, red blood cell counts).",
-    "English and Hinglish title formats (e.g., 'Why Your Smoke Detector Is Radioactive' tanked at 37.5% stayed).",
-    "Explanatory scripts exceeding 30–50 seconds in length which tank viewer retention.",
-    "Generic textbook topic titles lacking relatable physical items or action emojis."
+    "Abstract microscopic biology hooks with zero physical scale (e.g., 'एक नन्हे nucleus में दो मीटर DNA' - 28.7% stayed).",
+    "English and Hinglish transliterated titles or tags (e.g., 'Why Your Smoke Detector Is Radioactive' - 6.7% to 37.5% stayed).",
+    "Multi-clause, academic textbook opening questions without urgency (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...' - 37.0% stayed).",
+    "Ultra-short flat factual statements that resolve curiosity immediately (e.g., 'एक चोट, दर्द के दो संदेश।' - 28.6% stayed; 'आपका ख़ून कभी नीला नहीं होता।' - 38.6% stayed)."
   ],
-  "next_experiment": "A/B test a 15-second video topic comparing a Dinosaur metric directly to Car physics using the proven 'Socho + Car scale' hook template to attempt breaking the 70% stayed threshold."
+  "next_experiment": "Test visceral Car comparison vs. Flat stat hook on the same physics concept: Version A: 'सोचो, 60 की speed पर crash होना तीसरी मंज़िल से कूदने जैसा है 🚗' vs Version B: 'कार क्रैश में इतनी ऊर्जा क्यों निकलती है?' keeping visual B-roll identical."
 }
