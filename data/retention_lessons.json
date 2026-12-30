@@ -1,19 +1,22 @@
 {
   "lessons": [
-    "Keep hooks concise and punchy; evidence shows that overly long hook descriptions (such as those over 15 words) correlate with lower start retention compared to direct, snappy assertions.",
-    "Eliminate redundant or repetitive lines, as script redundancy directly correlates with major viewer drop-offs around the 30% mark.",
-    "Avoid meta-pauses, slow prompts, or interactive countdowns ('Pause and guess... three, two, one') near the start or middle, as they trigger immediate audience abandonment.",
-    "Focus on counterintuitive scientific myths right at the start; videos correcting common misconceptions (like tuna meat or shark longevity) achieve significantly higher end retention (above 0.8 vs_similar_end)."
+    "Lead hooks with extreme, precise numbers or shocking claims ('older than the US', 'use 40 kg of ATP daily') to drive rewatches and hold >1.0 retention at 10%.",
+    "Debunk popular myths directly in the hook ('standing still won't hide you from T. rex', 'old window glass isn't flowing') as these consistently achieve >0.80 vs_similar_end performance.",
+    "Avoid interactive prompts like 'pause and guess' or numerical countdowns; explicit callouts to pause cause sharp drop-offs (up to 15.2% viewer loss).",
+    "Never repeat the hook question or title word-for-word in the first 5 seconds, as verbatim repetition triggers heavy initial drops (>30% lost by 10-15%).",
+    "Transition immediately into the mechanism instead of using meta-commentary filler ('they are not just there to look cool' or 'scientists filmed...')."
   ],
   "worst_moment_types": [
-    "Redundant explanatory sentences that repeat information already stated",
-    "Slow-paced instructional pauses or interactive countdowns",
-    "Dry, academic definitions right after the hook"
+    "Interactive pauses and countdowns ('Pause and guess...', 'three, two, one')",
+    "Verbatim restatements of the title/hook question in the first 15%",
+    "Meta-commentary and setup filler ('They are not just there to look cool')",
+    "Literal descriptions of research methodology ('Scientists filmed three kinds of woodpecker...')"
   ],
   "best_hook_types": [
-    "Direct counterintuitive claims about everyday phenomena",
-    "Surprising statistical comparisons involving extreme time or scale"
+    "Mind-bending numerical scale or extreme stat hooks ('40 kg of this molecule every day', 'older than the United States')",
+    "Pop-culture/common myth debunking ('Standing still probably wouldn't hide you from a T. rex')",
+    "Side-by-side visual contrast paradoxes ('tuna and cod are both fish, but their meat looks like two completely different animals')"
   ],
-  "studied": "2026-12-29",
-  "videos": 55
+  "studied": "2026-12-30",
+  "videos": 56
 }

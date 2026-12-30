@@ -1,24 +1,16 @@
 {
-  "summary": [
-    "Discard the 'topic' premise if it isn't an immediate contradiction to common sense; the winning videos lead with a direct negation of a widely held belief.",
-    "Eliminate preamble or 'hello' hooks; the first sentence must function as a punchy, standalone fact that sounds impossible.",
-    "Keep hooks under 15 words to ensure they land before the scroll; longer, explanatory hooks show higher drop-off rates.",
-    "Use titles as a 'curiosity gap' tool, framing them as specific corrections to myths (e.g., 'Why X is NOT Y') rather than broad 'How to' questions.",
-    "Maintain high-density pacing: if the viewer hasn't learned something new by the 5-second mark, the stayed_pct craters."
-  ],
+  "summary": "1. Start immediately with concrete human-scale anchors (e.g., 'three small cars', 'sitting perfectly still', '40 kilograms of ATP') within the first 4 words rather than setup context.\n2. Debunk familiar physical experiences or common myths directly in the first 8 words using binary contrast (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.').\n3. Keep script duration strictly between 15 and 21 seconds to maintain average view percentage above 60% while maximizing swipe-away resistance.\n4. Frame titles around direct head-to-head physical comparisons or clear unit multipliers (e.g., 'Double Speed Means 4x Braking Distance', 'How Many Cars Does One Apatosaurus Weigh?').\n5. Eliminate narrative preambles and news-headline framing (e.g., 'Scientists just found...') which drop initial viewer retention below 40%.",
   "winning_hooks": [
-    "You don't suck a drink up a straw. The air pushes it.",
-    "That fresh farm salmon you bought is actually completely gray under its skin.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
-    "Your blood is never blue.",
-    "Your eyes are leaking right now, and your brain is hiding it."
+    "Everyday action + absurd specific weight/distance metric (e.g., 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.')",
+    "Direct myth debunking in under 10 words (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.')",
+    "Counter-intuitive safety/physics paradox (e.g., 'A car that folds up in a crash keeps you safer than one that doesn't.')",
+    "Relatable visual comparison question (e.g., 'How many family cars would it take to balance one Apatosaurus?')"
   ],
   "avoid": [
-    "Starting with 'Could you...', 'How do you...', or 'Do you know...'; these invitation-style openings result in lower watch times.",
-    "Using technical jargon in the first 3 seconds; 'ATP' or 'molecular mechanics' performs significantly worse than 'energy' or 'tiny turbines'.",
-    "Long-form titles with multiple topics; focused, single-subject titles outperform listicles or compilation-style subjects.",
-    "Explaining the 'why' before stating the 'what'; don't lead with the mechanism, lead with the counter-intuitive result.",
-    "Providing too much context in the hook; skip the setup and jump straight into the anomaly."
+    "Narrative scenario setups that delay the core point (e.g., 'Your car swerves off the highway right toward a steel guardrail.')",
+    "Passive news/scientific headlines without personal stakes (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Verbatim title repetition in sentence one without added punch (e.g., Title: 'One Tiny Nucleus Holds 2 Metres Of DNA' -> Hook: 'One tiny nucleus holds two metres of DNA.')",
+    "Abstract microscopic topics lacking a everyday physical reference object"
   ],
-  "next_experiment": "Compare two versions of a video about 'Why feet smell': Version A (Hook: 'Why do feet smell?') vs Version B (Hook: 'Your feet aren't actually smelling like cheese; they are being digested by bacteria.') to test the impact of counter-intuitive framing vs standard questioning."
+  "next_experiment": "A/B test the first 3 seconds of a 18-second script: Version A opens with an abstract fact ('Inside your pressure cooker, water boils at 120 degrees'), Version B opens with a concrete human anchor and direct myth debunking ('Your pressure cooker isn't cooking with heat, it's cooking with trapped air weight at 120 degrees'). Measure stayed_pct against the 50% channel baseline."
 }
