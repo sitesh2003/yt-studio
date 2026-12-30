@@ -1,20 +1,21 @@
 {
   "lessons": [
-    "Ground hooks in direct visual comparisons or mechanical actions rather than abstract trivia: the top performers ('ताँबे की नली में चुंबक...', 'T. rex के छोटे हाथ...', 'ये झींगा...') achieved the highest vs_similar_start (0.38-0.49) and kept >1.10 at 10%.",
-    "Cut deep technical/biochemical explanations immediately following the hook: the largest retention cliffs consistently occur between 8% and 18% (e.g., woodpecker lost 40.3% at 9%, red blood cells lost 37.3% at 11%, DNA lost 37.2% at 14%) when diving straight into complex mechanics or dense facts.",
-    "Deliver a strong visual payoff or progression around 20-30% mark to avoid the secondary drop-off: secondary drops hit heavily around 25-35% (e.g., glass flow lost 18.8% at 31%, mosquito lost 17.2% at 38%) when text-heavy details continue without escalating the premise.",
-    "Active, visual physics demos retain far better through 50% and the end than microscopic biology/myth-busting: the magnet tube maintained 0.6485 at 50% and 0.3397 at end, whereas cellular/molecular biology topics dropped to 0.10-0.20 at 50% and <0.08 at end.",
-    "Countdown impact: not enough data (all 22 videos have countdown: False)."
+    "Start immediately with a specific, visual, and surprising stat or fact (e.g., exact times, weights, or physical limits) to drive early rewatches and high 10% retention.",
+    "Avoid launching into historical timelines, research years, or dates (e.g., 'In 1997...', 'In 2002...'); chronological background leads to immediate drops over 30%.",
+    "Defer or simplify heavy scientific jargon (e.g., 'van der Waals force', 'amorphous solid', 'Leidenfrost effect'); technical definitions early on cause severe viewer loss.",
+    "Use everyday, tangible comparisons (e.g., 'lifting 3 adults', 'car driving on a highway', '10 tons of air') to keep retention well above average toward the end.",
+    "Deliver the primary visual reveal or core mechanism in the first sentence rather than building up with a preamble or abstract question."
   ],
   "worst_moment_types": [
-    "Immediate technical jargon and microscopic mechanics right after the hook (e.g., histone proteins, van der Waals forces, nylon sleeve protocols, proton pumps), causing drops between 30% and 40% before 15% mark.",
-    "Abstract, dense scientific refutations without immediate visual proof (e.g., 'पुराने शीशे धीरे-धीरे बह नहीं रहे' lost 39.9% combined before 31%).",
-    "Flat expository follow-ups between 25% and 40% that delay resolving the opening curiosity (seen across blood cells, mosquitoes, and popcorn)."
+    "Introducing dates, research years, or historical study context ('In 1997...', 'In 2002...')",
+    "Dropping formal scientific terminology or jargon without immediate visual context ('van der Waals force', 'amorphous', 'histone proteins')",
+    "Slow preamble or extended setup paragraphs before explaining the main phenomenon",
+    "Listing technical methodology or experimental steps rather than the result"
   ],
   "best_hook_types": [
-    "Surprising, tangible physical demonstrations with clear contrast (e.g., 'ताँबे की नली में चुंबक 23 सेकंड में गिरता है' with 1.158 at 10%, 0.49 start, 0.73 end).",
-    "Dynamic, action-oriented biomechanics with high physical stakes (e.g., 'ये झींगा एक ही मुक्के में शिकार को दो बार मारता है' with 1.103 at 10%, 0.38 start; 'T. rex के छोटे हाथ...' with 1.113 at 10%, 0.40 start).",
-    "Sensory reframing of everyday animal behavior (e.g., 'आपका कुत्ता पानी चम्मच की तरह नहीं उठाता' holding 1.068 at 10% and 0.397 at 50%)."
+    "Counter-intuitive facts with exact numerical benchmarks (e.g., '23 seconds to fall', 'rotates 100 times per second')",
+    "Reframing everyday observable behaviors by debunking common assumptions (e.g., 'Your dog doesn't drink water like a spoon')",
+    "High-impact physical action or mechanism reveals (e.g., 'punches twice in a single strike', 'lifting 200 kg with small arms')"
   ],
   "studied": "2026-12-30",
   "videos": 22
