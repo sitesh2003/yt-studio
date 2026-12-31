@@ -1,23 +1,22 @@
 {
   "lessons": [
-    "Never repeat the video title or restate the question word-for-word in the opening line, as this consistently triggers massive early drop-offs (up to 34%).",
-    "Avoid meta-commentary, slow background setup, or delaying the core answer; viewers leave immediately when introduced to filler statements or historical context instead of the main focus.",
-    "Do not use explicit interactive pauses, guess prompts, or countdowns ('Pause and guess... three, two, one'), as data shows they create steep drop-offs midway through the video.",
-    "Lead hooks with immediate high-stakes facts, extreme numerical scale, or direct myth-busting to achieve rewatches and strong initial retention (>1.4x at 10%).",
-    "Sustain strong end retention by delivering clear visual contrast or rapid physiological mechanisms rather than multi-sentence abstract explanations."
+    "High-performing videos (vs_similar_start >= 0.54 and kept_at_10pct >= 1.20) lead with extreme counter-intuitive claims or striking scale paradoxes (e.g., Greenland shark older than the US, 40 kg of ATP used daily from 100g, or standing still against a T. rex).",
+    "Avoid immediate generic setup lines or abstract context right after the hook; videos experiencing 25-35% retention drops between 8-15% duration consistently shifted into technical definitions, biology jargon, or slow setup (e.g., ATP synthase membrane details, 98% water in maple sap, and garlic chemical storage).",
+    "Interactive countdowns/pause-and-guess mechanics show mixed to negative mid-funnel effects: videos containing pause/countdown prompts (e.g., Maple Syrup, Car Windshields, 400 Degree Foil) had significant drop spikes (8% to 15% lost directly on the prompt) and below-average median retention compared to direct narrative scripts.",
+    "Brevity and punchy visual contrast sustain end retention (vs_similar_end > 0.80); videos comparing clear dichotomies (Tuna vs Cod, Wet vs Dry braking, T. rex visual tracking) hold >45% viewers to the end, while descriptive physical mechanism breakdowns without strong stakes taper below 15% end retention.",
+    "Repetition and slow second sentences trigger the sharpest immediate drop-offs; across all 57 videos, the #1 drop point occurs almost universally between 10% and 20% mark, losing 15-38% of total viewership when transitioning from hook to explanation."
   ],
   "worst_moment_types": [
-    "Word-for-word repetition of the video title in the first line",
-    "Interactive pauses, countdowns, and 'pause and guess' callouts",
-    "Generic filler phrases that state the obvious (e.g., 'They look like similar fruits')",
-    "Slow historical or background setups before revealing the actual mechanism",
-    "Repeating spoken lines or re-stating the premise twice in succession"
+    "Abrupt transitions into dense biochemical or technical terminology (e.g., 'TRPV1 receptor', 'intracellular gas spaces', 'bromelain', 'ATP synthase inner membrane')",
+    "Interactive pauses and guess prompts (e.g., 'Pause and guess...', 'three, two, one')",
+    "Redundant second lines that restate the visual or premise without escalating conflict (e.g., 'They look like similar fruits', 'It weighed about eight tonnes')",
+    "Early historical, geographic, or contextual setup rather than direct payoff (e.g., 'In 1997, a computer model said yes...', 'In one study, volunteers wore nylon sleeves...')"
   ],
   "best_hook_types": [
-    "Extreme numerical comparisons or unexpected stats (e.g., '40 kilograms of a molecule', 'older than the United States')",
-    "Direct myth-busting statements that challenge common knowledge (e.g., 'Old window glass isn't slowly flowing')",
-    "High-stakes warning/safety setups with immediate real-world relevance (e.g., 'One can make you ill', 'Rain doubles braking distance')",
-    "Visually striking comparative premises (e.g., tuna vs cod meat looking like two different animals)"
+    "Extreme scale or historical comparison hooks ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
+    "Direct subversion of universal intuitions or movie tropes ('Standing still probably wouldn't hide you from a T. rex', \"Old window glass isn't slowly flowing\")",
+    "Immediate side-by-side contrast with visible visual difference ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals', 'Both packs are past their date')",
+    "Counter-intuitive physics/biology statements challenging common physical sensations ('A hotter pan makes water drops last longer', \"You don't suck a drink up a straw\")"
   ],
   "studied": "2026-12-31",
   "videos": 57

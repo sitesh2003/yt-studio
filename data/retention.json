@@ -1267,20 +1267,20 @@
   "G9VDmMsr2F4": {
     "title": "Do You Sleep Near a Coal Fire? 😨",
     "hook_line": "December 2025, India.",
-    "kept_at_10pct": 1.1829,
-    "kept_at_50pct": 0.5732,
-    "kept_at_end": 0.2561,
+    "kept_at_10pct": 1.1852,
+    "kept_at_50pct": 0.5679,
+    "kept_at_end": 0.2593,
     "vs_similar_start": 0.47,
     "vs_similar_end": 0.64,
     "biggest_drops": [
       {
         "at": 0.27,
-        "lost": 0.171,
+        "lost": 0.173,
         "line": "Burning coal makes a gas called carbon monoxide."
       },
       {
         "at": 0.14,
-        "lost": 0.171,
+        "lost": 0.173,
         "line": "In the morning, none of them woke up."
       }
     ],

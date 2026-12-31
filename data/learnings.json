@@ -1,16 +1,18 @@
 {
-  "summary": "High-performing Shorts combine high-concept pop-science topics (dinosaurs, driving physics, concrete body stats) with immediate, provocative state-change statements in the first sentence. Top stayed_pct videos (>55%) hook viewers within 1-2 seconds by making direct relatable comparisons (e.g., comparing T. rex weight to family cars or bite force to stacked cars) rather than setting up background context. Titles that perform best use clear questions or bold declarative facts paired with a single relevant emoji at the end. Videos with short execution durations (15-26s average view duration) consistently retain audiences and reach over 1,200 views. Lower-performing videos fail at the hook stage by using multi-clause backstory preambles or abstract astronomy/chemical topics that lack immediate visual imagery.",
+  "summary": "1. Open in under 10 words with a direct physical paradox or absurd scale comparison (e.g., car crashes, T. rex vs. cars, 40 kg molecule) rather than atmospheric scene-setting.\n2. Ban documentary-style throat clearing; never start with a date, location, or broad declarative fact like 'Most James Webb images hold secrets' or 'Fossilized bones can last millions of years'.\n3. Pair abstract science concepts with physical mechanical anchors that viewers can visualize instantly (cars, braking distance, swallowing, fingers wrinkling).\n4. Keep video length tightly capped at 15 to 22 seconds; every video over 30 seconds flopped below 600 views regardless of retention percentage.\n5. Write titles that promise a counter-intuitive mechanism ('X Doesn't Do Y, Z Did It') with a single visual emoji, avoiding academic framing like 'Why Scientists Missed...'.",
   "winning_hooks": [
-    "Immediate counter-intuitive facts without introductory context (e.g., 'The real T. rex probably couldn't run. Not even a jog.')",
-    "Concrete, high-contrast visual comparisons using relatable units (e.g., 'One T. rex bite pressed down like three small cars stacked on its teeth.')",
-    "Direct roleplay/second-person hooks with clear scale (e.g., 'You're a baby tyrannosaur, no bigger than a small dog.')",
-    "Quantified physical facts paired with daily actions (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')"
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Context-setting narrative preambles or historical backstories before the core fact (e.g., 'December 2025, India. Five people slept in a closed room...')",
-    "Vague high-level intro statements (e.g., 'Fossilized bones can last millions of years, but sometimes they hide more...')",
-    "Niche space/astronomy topics without everyday anchoring (e.g., 'Pluto seemed like our solar system's edge, yet astronomers...')",
-    "Longer script durations (>35 seconds total video length) that drag out the answer"
+    "Slow narrative establishing shots ('December 2025, India. Five people slept in a closed room...')",
+    "Academic curiosity setups ('Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Textbook temperature/spec statements without stakes ('Inside your pressure cooker, water boils at about 120 degrees.')",
+    "Overly sterile myth-busting with zero visual consequence ('Your blood is never blue.')",
+    "Videos with target runtimes exceeding 25 seconds."
   ],
-  "next_experiment": "A/B test a dinosaur/physics comparison topic using a 15-second script with two title formats: Question + Emoji ('Could A T. rex Flip A School Bus? 🦖') vs Declarative Fact + Emoji ('A T. rex Could Flip A School Bus 🦖'), keeping the first sentence identical ('A T. rex could toss a full school bus with just its neck muscles.')."
+  "next_experiment": "Test Hook Frame A vs Frame B on the same 18-second script: Frame A (Action-Metric comparison: 'Jump from 30 mph to 60 mph, and your brakes take four times longer to stop you') vs Frame B (Direct Negation: 'Braking twice as fast doesn't take twice the road—it takes four times'). Measure stayed_pct at 2,000 impressions."
 }
