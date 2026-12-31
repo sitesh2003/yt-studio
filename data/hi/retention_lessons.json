@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Lead with direct physical contrasts or paradoxical mechanical actions rather than study setups; videos showing immediate physical demonstrations (like the magnet in copper vs. plastic) retained 64.9% at 50%, whereas opening with experimental setups (woodpecker high-speed camera or mosquito nylon tests) shed 31% to 40% of viewers by 10%.",
-    "Never cite dates, research models, or scientific methodology in the first 15%; videos referencing dates or computer models early (e.g., Apatosaurus 1997 study dropping 36% at 12%) suffered the sharpest initial drop-offs.",
-    "Frame scale and force using everyday physical comparisons ('सोचो', cars, human weight) instead of microscopic dimensions; dinosaur and mechanical force videos retained 30-50% at 50%, while microscopic topics (DNA histones, RBC counts) cratered to 10-14% by mid-video.",
-    "Regarding countdown structures: there is not enough data to evaluate countdown effects, as countdown was false across all sample videos.",
-    "Visual, repeatable physical demonstrations generate massive rewatch and end retention; the magnet video achieved 1.16 at 10% and 0.73 vs. competitors at the end by tracking a continuous, verifiable physical effect."
+    "Anchor the hook with a clear, counter-intuitive physical observation or action rather than an abstract myth-bust (e.g. Copper tube magnet kept 64.8% at 50% vs Woodpecker skull at 18.4%).",
+    "Avoid frontloading abstract biomechanics, chemistry, or molecular descriptions in the first 10-15 seconds; videos explaining invisible mechanisms early experienced immediate drop-offs of 30-40% (e.g. Woodpecker at 9% lost 0.403; Mosquito skin acids at 10% lost 0.310; DNA histones at 14% lost 0.372).",
+    "Concrete, dynamic scale comparisons sustain mid-to-end retention far better than abstract facts; videos with physical machinery or vivid physical action maintained high relative retention vs similar videos (e.g. Copper tube magnet: 0.73 vs similar end; ATP synthase turbine: 0.74 vs similar end; T. rex small arms: 0.68 vs similar end).",
+    "Short, punchy visual hooks outperform dense text dumps; hooks that open with direct prompts ('सोचो...') or simple direct statements averaged higher start retention vs similar videos (0.30-0.49) compared to complex multi-sentence setups (0.15-0.18).",
+    "Impact of countdowns is unverified: all 22 videos have 'countdown: False', meaning there is not enough data to evaluate countdown effects."
   ],
   "worst_moment_types": [
-    "Immediate pivot to research history or experimental methodology (e.g., mentioning scientists, dates like 1997, or lab procedures before 15%)",
-    "Abstract microscopic structure explanations (e.g., histone spools, van der Waals forces, cellular counts) right after the hook",
-    "The 8% to 15% transition mark where the script shifts from the initial claim into dense technical exposition"
+    "Early transition into dry scientific methodology or lab setup within 10-15% mark (e.g. mosquito nylon sleeve tests, woodpecker high-speed camera measurements losing 30-40% instantly)",
+    "Dense micro-scale biology and structural terminology without immediate visual payoff (e.g. DNA histone wrapping losing 0.372 at 14%, red blood cell counts losing 0.373 at 11%)",
+    "Lengthy setup explanations before revealing the central visual phenomenon (e.g. popcorn water vapor pressure buildup losing 0.353 at 10%)"
   ],
   "best_hook_types": [
-    "Direct physical side-by-side contrast (e.g., magnet dropping in copper tube in 23s vs plastic in 1s)",
-    "Relatable scale and strength visualization starting with 'सोचो' (e.g., lifting three adults, cars on teeth)",
-    "Counter-intuitive action debunking (e.g., mantis shrimp delivering two impacts in one punch; dogs biting water rather than lapping)"
+    "Stark, counter-intuitive physical demonstrations with immediate contrast (e.g. magnet falling through copper pipe taking 23s vs plastic in 1s; kept_at_50pct: 0.6485, vs_similar_start: 0.49)",
+    "Unexpected strength or action feats framed around familiar subjects (e.g. T. rex tiny arms lifting 200kg / 3 people; mantis shrimp hitting twice with 1500N force; dog biting rather than lapping water)",
+    "Imaginative, direct 'सोचो' (Imagine) scenarios putting the viewer directly into the scale or situation (consistently generated >1.04 to 1.11 retention at 10% via loops/rewatches)"
   ],
   "studied": "2026-12-31",
   "videos": 22
