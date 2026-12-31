@@ -1,20 +1,20 @@
 {
   "lessons": [
-    "Cut research methodology and study background immediately after the hook: drops of 31% to 40% occur between 8% and 15% when scripts transition into experiment setups, dates, or lab equipment (e.g., woodpecker camera studies lost 40.3% at 0.09, mosquito nylon sleeves lost 31% at 0.10, and Apatosaurus 1997 computer models lost 36% at 0.12).",
-    "Lead with direct visual demonstrations and high-contrast comparisons: the top-performing video (magnet in copper tube, 64.9% kept at 50%, 0.73 vs similar at end) immediately sets up a physical side-by-side comparison (copper vs. plastic tube) rather than abstract theory.",
-    "Use 'सोचो' (imagine/visualize) hooks tied to tangible scale comparisons: videos opening with imaginative framing around body size or physical power kept 104% to 111% at 10% mark (e.g., T. rex arms lifting 200 kg / 3 humans reached 1.11 at 10% and 0.68 vs similar at end).",
-    "Avoid technical jargon and micro-scale enumeration early in the video: dense biochemical terms or particle counts triggered steep retention crashes (DNA histone protein details dropped 37.2% at 0.14; 30-lakh-crore red blood cell counting dropped 37.3% at 0.11).",
-    "For countdowns: not enough data to evaluate effect, as all 22 videos have countdown set to False."
+    "Lead with direct physical contrasts or paradoxical mechanical actions rather than study setups; videos showing immediate physical demonstrations (like the magnet in copper vs. plastic) retained 64.9% at 50%, whereas opening with experimental setups (woodpecker high-speed camera or mosquito nylon tests) shed 31% to 40% of viewers by 10%.",
+    "Never cite dates, research models, or scientific methodology in the first 15%; videos referencing dates or computer models early (e.g., Apatosaurus 1997 study dropping 36% at 12%) suffered the sharpest initial drop-offs.",
+    "Frame scale and force using everyday physical comparisons ('सोचो', cars, human weight) instead of microscopic dimensions; dinosaur and mechanical force videos retained 30-50% at 50%, while microscopic topics (DNA histones, RBC counts) cratered to 10-14% by mid-video.",
+    "Regarding countdown structures: there is not enough data to evaluate countdown effects, as countdown was false across all sample videos.",
+    "Visual, repeatable physical demonstrations generate massive rewatch and end retention; the magnet video achieved 1.16 at 10% and 0.73 vs. competitors at the end by tracking a continuous, verifiable physical effect."
   ],
   "worst_moment_types": [
-    "Methodology and study history citations ('Scientists recorded/filmed with high-speed camera...', 'In 1997 a computer model...') occurring right around the 10-15% mark.",
-    "Dense technical terminology and biological micro-structures (e.g., histone proteins, van der Waals forces, ATP synthase membrane pumps) before payoff.",
-    "Abstract numerical counting exercises that lack immediate visual stakes (e.g., counting 30 trillion cells)."
+    "Immediate pivot to research history or experimental methodology (e.g., mentioning scientists, dates like 1997, or lab procedures before 15%)",
+    "Abstract microscopic structure explanations (e.g., histone spools, van der Waals forces, cellular counts) right after the hook",
+    "The 8% to 15% transition mark where the script shifts from the initial claim into dense technical exposition"
   ],
   "best_hook_types": [
-    "Tangible physical contrasts with clear timing/numbers (e.g., magnet falling in 23 seconds in copper vs 1 second in plastic).",
-    "Imaginative perspective shifts ('सोचो...') tied to direct physical feats (e.g., T. rex lifting 3 grown men with tiny arms).",
-    "Punchy, action-oriented paradoxes (e.g., shrimp landing two hits in a single punch)."
+    "Direct physical side-by-side contrast (e.g., magnet dropping in copper tube in 23s vs plastic in 1s)",
+    "Relatable scale and strength visualization starting with 'सोचो' (e.g., lifting three adults, cars on teeth)",
+    "Counter-intuitive action debunking (e.g., mantis shrimp delivering two impacts in one punch; dogs biting water rather than lapping)"
   ],
   "studied": "2026-12-31",
   "videos": 22
