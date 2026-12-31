@@ -1,18 +1,18 @@
 {
-  "summary": "1. Open in under 10 words with a direct physical paradox or absurd scale comparison (e.g., car crashes, T. rex vs. cars, 40 kg molecule) rather than atmospheric scene-setting.\n2. Ban documentary-style throat clearing; never start with a date, location, or broad declarative fact like 'Most James Webb images hold secrets' or 'Fossilized bones can last millions of years'.\n3. Pair abstract science concepts with physical mechanical anchors that viewers can visualize instantly (cars, braking distance, swallowing, fingers wrinkling).\n4. Keep video length tightly capped at 15 to 22 seconds; every video over 30 seconds flopped below 600 views regardless of retention percentage.\n5. Write titles that promise a counter-intuitive mechanism ('X Doesn't Do Y, Z Did It') with a single visual emoji, avoiding academic framing like 'Why Scientists Missed...'.",
+  "summary": "1. Rank by stayed_pct (excluding noise with <10 views): top third averages ~58.2% (15-18s duration) using high-stakes immediate physical scales (cars, crashes, 40 kg, 480 km), while bottom third sits under 42% plagued by abstract biology ('nucleus', 'pressure cooker', 'frozen pond') or narrative setup. 2. Rank by views: top videos pair dinosaur comparative questions ('Could a T. rex outrun a car?') with punchy, counter-intuitive first lines that immediately debunk expectations ('probably couldn't run. Not even a jog.'). 3. High-stayed first sentences average under 14 words, start with an active subject/action, and present an assertive paradox ('A car that folds up keeps you safer', 'One injury, two pain signals') instead of slow scene-setting context ('Fossilized bones can last...', 'Pluto seemed like...'). 4. High-stayed titles use relatable everyday reference points (cars, wet roads, bath fingers, food) combined with provocative statements of misconception ('Wrinkly Fingers Aren't...', 'Why Cars Are Built To Crumple') rather than passive documentary headlines. 5. Keep total video duration strictly between 14 and 19 seconds; videos pushing beyond 25-35 seconds consistently see stayed_pct plummet below 35% and collapse under 500 views.",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
     "Drive twice as fast, and your car needs four times as far to stop.",
+    "The real T. rex probably couldn't run. Not even a jog.",
     "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Slow narrative establishing shots ('December 2025, India. Five people slept in a closed room...')",
-    "Academic curiosity setups ('Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Textbook temperature/spec statements without stakes ('Inside your pressure cooker, water boils at about 120 degrees.')",
-    "Overly sterile myth-busting with zero visual consequence ('Your blood is never blue.')",
-    "Videos with target runtimes exceeding 25 seconds."
+    "Vague stage-setting preambles (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
+    "Slow narrative backstories or real-world news framing (e.g., 'December 2025, India. Five people slept...')",
+    "Abstract microscopic biology without an intuitive, physical everyday anchor (e.g., 'One tiny nucleus holds 2 metres of DNA')",
+    "Weak passive title questions without direct contrast (e.g., 'Why Ponds Don't Freeze Solid')",
+    "Pacing longer than 22 seconds before establishing algorithmic traction"
   ],
-  "next_experiment": "Test Hook Frame A vs Frame B on the same 18-second script: Frame A (Action-Metric comparison: 'Jump from 30 mph to 60 mph, and your brakes take four times longer to stop you') vs Frame B (Direct Negation: 'Braking twice as fast doesn't take twice the road—it takes four times'). Measure stayed_pct at 2,000 impressions."
+  "next_experiment": "A/B test Hook Structure on the same topic (Dinosaurs/Physics, 16s duration): Version A uses an immediate assertive debunking hook ('T. rex had terrible eyesight—standing still would get you eaten immediately') vs. Version B uses a quantitative physical scale hook ('A T. rex saw movement eight times sharper than a hawk'). Measure difference in stayed_pct above the 55% threshold."
 }
