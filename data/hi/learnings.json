@@ -1,16 +1,16 @@
 {
-  "summary": "1. Replace abstract cellular/biochemistry themes (DNA, ATP, nucleus: all under 400 views, sub-40% stayed) with macro, physical-scale topics (Cars, Dinosaurs, everyday collisions). 2. High-stayed hooks (>65%) front-load visceral, tangible scales using the viewer as the anchor ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...' or 'तुम्हारी गाड़ी को...'). 3. High-stayed titles pose a direct comparative question with an everyday benchmark ('Car से तेज़', 'कितनी Cars के बराबर', 'दोगुनी दूरी क्यों'). 4. Keep script length tight so average view duration stays in the 12-16 second pocket; longer explainers (>40s) suffer catastrophic drop-offs under 32% retention. 5. Stick strictly to Devanagari Hindi framing with 1 emoji; Romanized Hinglish and pure English titles instantly tanked to 6-37% stayed.",
+  "summary": "1. Scriptwriters must immediately challenge a common misconception or pose a direct counter-intuitive question in the first 3 seconds.\n2. Titles should explicitly feature tangible comparisons, dramatic numbers, or questions (e.g., using cars, weights, or speeds).\n3. Keep the initial sentence short, highly visual, and entirely free of slow throat-clearing introductions or context-setting.\n4. Focus core topics on everyday physics, biology, or mechanics rather than abstract conceptual summaries.\n5. Optimize hook language to directly address the viewer ('आप', 'तुम्हारी', 'सोचो') to prevent immediate swiping.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.6% stayed)",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed)",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.5% stayed)"
+    "मिर्च आपके मुँह को कभी सच में गर्म नहीं करती। बस आपकी ज़ुबान को लगता है कि उसमें आग लगी है।",
+    "एक चोट, दर्द के दो संदेश।",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Abstract microscopic biology hooks with zero physical scale (e.g., 'एक नन्हे nucleus में दो मीटर DNA' - 28.7% stayed).",
-    "English and Hinglish transliterated titles or tags (e.g., 'Why Your Smoke Detector Is Radioactive' - 6.7% to 37.5% stayed).",
-    "Multi-clause, academic textbook opening questions without urgency (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...' - 37.0% stayed).",
-    "Ultra-short flat factual statements that resolve curiosity immediately (e.g., 'एक चोट, दर्द के दो संदेश।' - 28.6% stayed; 'आपका ख़ून कभी नीला नहीं होता।' - 38.6% stayed)."
+    "Starting videos with generic context, definitions, or introductory phrases that delay the main reveal.",
+    "Using overly academic or dry scientific titles without a relatable object of comparison like cars, weights, or body parts.",
+    "Writing long, meandering first sentences that fail to create an instant cognitive itch or curiosity gap."
   ],
-  "next_experiment": "Test visceral Car comparison vs. Flat stat hook on the same physics concept: Version A: 'सोचो, 60 की speed पर crash होना तीसरी मंज़िल से कूदने जैसा है 🚗' vs Version B: 'कार क्रैश में इतनी ऊर्जा क्यों निकलती है?' keeping visual B-roll identical."
+  "next_experiment": "Test two variations of a hook for a new physics short: Variant A starts with a direct myth-busting statement, while Variant B starts with a dramatic numerical question about the same topic, measuring which achieves a higher stayed_pct."
 }

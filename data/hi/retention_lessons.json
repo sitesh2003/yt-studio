@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Open with dynamic physical action or paradoxical feats rather than debunking myths: videos showcasing mechanical power or physical anomalies (Copper tube magnet vs_similar_start 0.49, Mantis shrimp 0.38, ATP turbine 0.37) heavily outperformed negative debunking openers (Woodpecker 0.17, Mosquito 0.16, Gecko 0.31 with 32.8% drop).",
-    "Never detail research methodology or dates in the first 15 seconds: citing study designs or timeline details triggers the channel's steepest drops, including Woodpecker losing 40.3% at 9% (high-speed camera protocol), Apatosaurus losing 36.0% at 12% (1997 computer model), and Mosquito losing 31.0% at 10% (nylon sleeve experiment).",
-    "Anchor concepts to tangible macroscopic comparisons rather than microscopic/abstract math: videos relying on microscopic anatomy and counts collapsed by 50% runtime (Red blood cells fell to 10.7% retention, DNA to 13.9%), whereas visible macro mechanics held audience past the midpoint (Magnet in copper tube held 64.9%, T. rex vs car held 49.3%, Dog drinking held 39.8%).",
-    "Deliver loops/rewatches (>1.08 at 10%) through counterintuitive physical specs stated in the first sentence: the top rewatched videos opened with extreme, concise physical parameters (23 seconds in copper tube at 1.158, 200 kg arm lift at 1.113, two hits per punch at 1.104).",
-    "Not enough data to evaluate countdown effects, as every video in the dataset has countdown set to False."
+    "Cut research methodology and study background immediately after the hook: drops of 31% to 40% occur between 8% and 15% when scripts transition into experiment setups, dates, or lab equipment (e.g., woodpecker camera studies lost 40.3% at 0.09, mosquito nylon sleeves lost 31% at 0.10, and Apatosaurus 1997 computer models lost 36% at 0.12).",
+    "Lead with direct visual demonstrations and high-contrast comparisons: the top-performing video (magnet in copper tube, 64.9% kept at 50%, 0.73 vs similar at end) immediately sets up a physical side-by-side comparison (copper vs. plastic tube) rather than abstract theory.",
+    "Use 'सोचो' (imagine/visualize) hooks tied to tangible scale comparisons: videos opening with imaginative framing around body size or physical power kept 104% to 111% at 10% mark (e.g., T. rex arms lifting 200 kg / 3 humans reached 1.11 at 10% and 0.68 vs similar at end).",
+    "Avoid technical jargon and micro-scale enumeration early in the video: dense biochemical terms or particle counts triggered steep retention crashes (DNA histone protein details dropped 37.2% at 0.14; 30-lakh-crore red blood cell counting dropped 37.3% at 0.11).",
+    "For countdowns: not enough data to evaluate effect, as all 22 videos have countdown set to False."
   ],
   "worst_moment_types": [
-    "Citing study dates and laboratory procedures (e.g., mentioning years like 1997 or describing how scientists filmed/measured subjects in a lab)",
-    "Pivoting into microscopic, molecular, or anatomical catalogs early (e.g., listing histone proteins, van der Waals forces, cell numbers)",
-    "Textbook physics and thermodynamic explanations immediately after the hook (e.g., explaining steam expansion, pressure buildup, or Newton's second law)"
+    "Methodology and study history citations ('Scientists recorded/filmed with high-speed camera...', 'In 1997 a computer model...') occurring right around the 10-15% mark.",
+    "Dense technical terminology and biological micro-structures (e.g., histone proteins, van der Waals forces, ATP synthase membrane pumps) before payoff.",
+    "Abstract numerical counting exercises that lack immediate visual stakes (e.g., counting 30 trillion cells)."
   ],
   "best_hook_types": [
-    "Visceral, paradoxical physical feats with precise numbers (e.g., magnet taking 23 seconds to fall through copper, shrimp landing two impacts in half a millisecond)",
-    "Relatable physical power comparisons (e.g., tiny T. rex arms lifting 200 kg / three grown adults)",
-    "Hidden biomechanical machinery operating inside familiar subjects (e.g., real turbines spinning 100 times per second inside cells)"
+    "Tangible physical contrasts with clear timing/numbers (e.g., magnet falling in 23 seconds in copper vs 1 second in plastic).",
+    "Imaginative perspective shifts ('सोचो...') tied to direct physical feats (e.g., T. rex lifting 3 grown men with tiny arms).",
+    "Punchy, action-oriented paradoxes (e.g., shrimp landing two hits in a single punch)."
   ],
-  "studied": "2026-12-30",
+  "studied": "2026-12-31",
   "videos": 22
 }
