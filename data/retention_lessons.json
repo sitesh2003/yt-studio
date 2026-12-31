@@ -1,21 +1,24 @@
 {
   "lessons": [
-    "Keep hooks concise and high-impact: videos with shorter, direct statements consistently achieve higher 10% retention than meandering introductions.",
-    "Avoid redundant explanations or repetition early in the video, as drops heavily cluster around lines that restate previously introduced premises.",
-    "Eliminate awkward mid-script pauses and countdown timers, which poorly impact retention compared to continuous, fast-paced conceptual progression.",
-    "Anchor high end-retention by pairing a visually striking or counterintuitive premise with rapid pacing that maintains above-average performance against similar YouTube content."
+    "Never repeat the video title or restate the question word-for-word in the opening line, as this consistently triggers massive early drop-offs (up to 34%).",
+    "Avoid meta-commentary, slow background setup, or delaying the core answer; viewers leave immediately when introduced to filler statements or historical context instead of the main focus.",
+    "Do not use explicit interactive pauses, guess prompts, or countdowns ('Pause and guess... three, two, one'), as data shows they create steep drop-offs midway through the video.",
+    "Lead hooks with immediate high-stakes facts, extreme numerical scale, or direct myth-busting to achieve rewatches and strong initial retention (>1.4x at 10%).",
+    "Sustain strong end retention by delivering clear visual contrast or rapid physiological mechanisms rather than multi-sentence abstract explanations."
   ],
   "worst_moment_types": [
-    "Redundant reiterations of the premise",
-    "Awkward mid-script pauses",
-    "Slow mechanical explanations",
-    "Interactive countdown segments"
+    "Word-for-word repetition of the video title in the first line",
+    "Interactive pauses, countdowns, and 'pause and guess' callouts",
+    "Generic filler phrases that state the obvious (e.g., 'They look like similar fruits')",
+    "Slow historical or background setups before revealing the actual mechanism",
+    "Repeating spoken lines or re-stating the premise twice in succession"
   ],
   "best_hook_types": [
-    "Direct counterintuitive statements",
-    "Pithy, high-tension problem setups",
-    "Surprising scale comparisons"
+    "Extreme numerical comparisons or unexpected stats (e.g., '40 kilograms of a molecule', 'older than the United States')",
+    "Direct myth-busting statements that challenge common knowledge (e.g., 'Old window glass isn't slowly flowing')",
+    "High-stakes warning/safety setups with immediate real-world relevance (e.g., 'One can make you ill', 'Rain doubles braking distance')",
+    "Visually striking comparative premises (e.g., tuna vs cod meat looking like two different animals)"
   ],
-  "studied": "2026-12-30",
-  "videos": 56
+  "studied": "2026-12-31",
+  "videos": 57
 }

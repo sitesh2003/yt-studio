@@ -1,14 +1,16 @@
 {
-  "summary": "High-stayed videos (>55% stayed) immediately deliver a concrete contrast, unexpected scale comparison, or debunk a common belief in the very first sentence. Titles in top-performing videos use punchy questions or direct counter-intuitive statements with emojis, whereas bottom-performing videos use long, news-headline style titles. The first sentence of high-stayed Shorts instantly grounds the viewer with familiar objects (e.g., 'family cars', '40 kg', 'wet road') rather than slow backstory setups. High-stayed videos maintain an optimal runtime between 15 and 20 seconds, ensuring tight pacing without unnecessary fluff. Topics around dinosaurs (T. rex, Apatosaurus), everyday human body physics, and car dynamics consistently outperform abstract space or niche chemistry topics.",
+  "summary": "High-performing Shorts combine high-concept pop-science topics (dinosaurs, driving physics, concrete body stats) with immediate, provocative state-change statements in the first sentence. Top stayed_pct videos (>55%) hook viewers within 1-2 seconds by making direct relatable comparisons (e.g., comparing T. rex weight to family cars or bite force to stacked cars) rather than setting up background context. Titles that perform best use clear questions or bold declarative facts paired with a single relevant emoji at the end. Videos with short execution durations (15-26s average view duration) consistently retain audiences and reach over 1,200 views. Lower-performing videos fail at the hook stage by using multi-clause backstory preambles or abstract astronomy/chemical topics that lack immediate visual imagery.",
   "winning_hooks": [
-    "Use direct object-to-object scale comparisons in line one (e.g., 'How many family cars would it take to balance one Apatosaurus?').",
-    "Lead with a crisp misconception debunk: 'X isn't Y. Z did that.' (e.g., 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.').",
-    "Quantify invisible daily processes with extreme visual numbers (e.g., 'Even sitting perfectly still, your cells burn through about 40 kilograms of ATP a day.')."
+    "Immediate counter-intuitive facts without introductory context (e.g., 'The real T. rex probably couldn't run. Not even a jog.')",
+    "Concrete, high-contrast visual comparisons using relatable units (e.g., 'One T. rex bite pressed down like three small cars stacked on its teeth.')",
+    "Direct roleplay/second-person hooks with clear scale (e.g., 'You're a baby tyrannosaur, no bigger than a small dog.')",
+    "Quantified physical facts paired with daily actions (e.g., 'Drive twice as fast, and your car needs four times as far to stop.')"
   ],
   "avoid": [
-    "Avoid narrative backstories, news-reporting dates, or slow location setups in line one (e.g., 'December 2025, India. Five people slept...').",
-    "Avoid overly long, paper-title style phrasing (e.g., 'Why highway guardrail ends feature a heavy steel box designed to flatten...').",
-    "Avoid generic or weak teasers that lack concrete facts in the first 3 seconds (e.g., 'Most James Webb images hold secrets.')."
+    "Context-setting narrative preambles or historical backstories before the core fact (e.g., 'December 2025, India. Five people slept in a closed room...')",
+    "Vague high-level intro statements (e.g., 'Fossilized bones can last millions of years, but sometimes they hide more...')",
+    "Niche space/astronomy topics without everyday anchoring (e.g., 'Pluto seemed like our solar system's edge, yet astronomers...')",
+    "Longer script durations (>35 seconds total video length) that drag out the answer"
   ],
-  "next_experiment": "Test a 1-to-1 A/B pairing on identical 15-second biology topics: baseline hook using a standard fact vs. experimental hook using a counter-intuitive 'X isn't Y, it's Z' comparison structure."
+  "next_experiment": "A/B test a dinosaur/physics comparison topic using a 15-second script with two title formats: Question + Emoji ('Could A T. rex Flip A School Bus? 🦖') vs Declarative Fact + Emoji ('A T. rex Could Flip A School Bus 🦖'), keeping the first sentence identical ('A T. rex could toss a full school bus with just its neck muscles.')."
 }

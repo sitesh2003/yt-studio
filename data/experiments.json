@@ -10,8 +10,8 @@
       },
       "turn": {
         "videos": 42,
-        "avg_view_pct": 58.7,
-        "avg_views": 1042
+        "avg_view_pct": 58.6,
+        "avg_views": 1047
       }
     }
   },
@@ -27,7 +27,7 @@
       },
       "standard": {
         "videos": 3,
-        "avg_views": 367,
+        "avg_views": 368,
         "avg_view_pct": 70.0,
         "avg_seconds": 35.8
       },
