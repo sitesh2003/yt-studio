@@ -1,16 +1,16 @@
 {
-  "summary": "1. High-performing Shorts (stayed_pct > 65%, views > 1,300) feature relatable physical objects (Cars, Dinosaurs, Rain) paired with concrete visual scales, whereas internal cellular biology (ATP, DNA, Nucleus) consistently fails (< 35% stayed, < 300 views).\n2. Titles written in natural Devanagari Hindi with 1 emoji and clear numeric/visual anchors out-perform English or Romanized Hinglish titles, which trigger instant swiping.\n3. Top hooks immediately establish a visual scenario within the first 4 words using vivid imagery ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...'), avoiding academic preamble or setup.\n4. Script length matters: focused 12–16 second durations maximize complete view cycles, while videos > 40 seconds suffer massive retention drops regardless of topic.\n5. Reframing counter-intuitive physical truths (e.g., car crumpling, magnet falling slow, rain stopping distance) drives high engagement, whereas abstract static facts fail to hook.",
+  "summary": "1. Replace abstract cellular/biochemistry concepts (ATP, nucleus, enzymes) entirely with visceral macro-physics, vehicle dynamics, and giant predator mechanics (cars, crashes, T. rex, sonic booms). 2. Keep total video duration strictly between 20 to 28 seconds; videos exceeding 40 seconds saw swiped-away rates spike above 70% and stalled under 100 views. 3. Open immediately with a physical sensory comparison using 'सोचो' (Imagine) paired with tangible everyday units (e.g., '3 cars stacked on your teeth') rather than textbook definitions. 4. Format titles as provocative Hindi questions containing high-contrast Latin words ('Car', 'Crash', 'Bite') paired with an intuitive emoji (🚗, 🦖, 🌧️) to stop the feed scroll. 5. Never use full Roman-script Hinglish or pure English titles/hooks, which uniformly ranked in the dead bottom third for retention and distribution.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। (T. rex Bite)",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Car Crash)",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (Apatosaurus Tail)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Rain Braking)"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.6% stayed)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed)",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.5% stayed)"
   ],
   "avoid": [
-    "Titles in English or Romanized Hinglish (e.g., 'Why Your Smoke Detector Is Radioactive', 'Wet Runway Plane Hydroplaning').",
-    "Abstract microscopic biology topics involving jargon like 'ATP', 'Nucleus', 'DNA', or 'Turbine in cells'.",
-    "Long open-ended academic hooks exceeding 15 words before reaching the core surprise.",
-    "Video durations longer than 40 seconds."
+    "Abstract microscopic biology topics (ATP molecules, DNA folding, cellular motors, blood cell counts) which consistently generated <35% stayed rates.",
+    "English and Romanized-Hinglish titles (e.g., 'Why Your Smoke Detector Is Radioactive', 'Common Household Items...') which collapsed retention to 6.7%-37%.",
+    "Pacing over 40 seconds; long formats dragged view percentages down and failed algorithmic feed testing.",
+    "Passive, academic opening statements like 'एक नन्हे nucleus में दो मीटर DNA है' or 'इस वक़्त आपके अंदर...' without an immediate conflict or paradox."
   ],
-  "next_experiment": "Test a 15-second video in Devanagari script using the 'सोचो...' (Imagine...) hook format combined with an everyday physical visual: Compare human jump height on different planets using everyday cars as the height unit."
+  "next_experiment": "Run an A/B hook test on the same car physics topic: Test Hook A ('सोचो' + visceral physical scale: 'सोचो, अगर 100 की speed पर crash हो जाए, तो seatbelt तुम्हारी पसलियों पर 1 हाथी जितना वज़न डालती है') versus Hook B (Paradox question: 'Car crash में जान बचाने के लिए seatbelt का थोड़ा ढीला होना क्यों ज़रूरी है?'), keeping both videos identical at 22 seconds duration with Devnagari + Latin-keyword titles."
 }

@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Lead hooks with a stark visual comparison or dramatic contrast (e.g., Magnet in copper vs. plastic tube achieved 1.15 retention at 10% and 0.73 vs. similar at end).",
-    "Never open the body of the script with academic dates or experimental procedures (e.g., Apatosaurus tail lost 36% at 12s opening with 'In 1997...'; Mosquito video lost 31% at 10s explaining a 6-hour sleeve test).",
-    "Translate dense scientific numbers into human-relatable visuals rather than technical units (e.g., T. rex arm lifting '3 adult humans' retained 0.68 vs. similar at end, whereas DNA introducing 'histone proteins and base pairs' dropped 37.2% at 14s).",
-    "Maintain momentum immediately after the hook by showing the physical mechanism instead of pausing for theoretical setup (e.g., Woodpecker dropped 40.3% at 9s when pausing on abstract shock-absorber definitions).",
-    "Keep kinetic topics high-energy throughout; videos featuring motion/force mechanisms (magnet drop, internal turbine, mantis shrimp punch) dominate overall end retention."
+    "Start with a striking physical contrast or counter-intuitive experiment using concrete numbers (e.g., magnet taking 23 seconds in copper tube, T. rex arm lifting 200kg) to achieve initial rewatches (>1.0 at 10%).",
+    "Avoid launching into detailed research methodology or historical timelines early (e.g., referencing '1997 computer model' caused a 36% drop at 12s in the Apatosaurus video).",
+    "Keep hooks active and direct rather than laying out lengthy multi-sentence setup stories (e.g., mosquito experiment backstory caused a 31% drop at 10s).",
+    "Explain scientific mechanisms through vivid mechanical metaphors (e.g., internal turbines spinning 100x/sec, spring-loaded hammer) to sustain end retention above typical YouTube benchmarks.",
+    "Data regarding countdowns is insufficient as no videos in this dataset contained countdowns."
   ],
   "worst_moment_types": [
-    "Academic background setups citing specific research years (e.g., '1997 में एक computer model...')",
-    "Detailed descriptions of laboratory methodologies (e.g., describing subjects wearing nylon sleeves for 6 hours)",
-    "Dense technical jargon and unit dumps (e.g., histone proteins, base pairs, van der Waals forces)",
-    "Abstract definitions or negative explanations placed right after the hook before visual action occurs"
+    "Long experimental setup descriptions and study methodology details (e.g., wearing nylon sleeves for 6 hours).",
+    "Historical background timelines or dates before explaining the main phenomenon (e.g., citing study years like 1997 vs 2022).",
+    "Abstract numerical breakdowns and cell counting logic early in the video."
   ],
   "best_hook_types": [
-    "Direct A/B physical contrasts with immediate dramatic outcomes (e.g., 23 seconds in copper tube vs. under 1 second in plastic)",
-    "Extreme internal or animal mechanics translated into everyday objects (e.g., turbine spinning 100x/sec inside cells, arm lifting 3 adult humans)",
-    "Counter-intuitive kinetic facts paired with clear physical action (e.g., mantis shrimp delivering two punches in one strike)"
+    "Counter-intuitive physical demonstrations with specific duration or force measurements (e.g., magnet taking 23s to fall in copper tube).",
+    "Vivid, punchy mechanical facts about living things (e.g., microscopic turbines spinning 100 times per second, shrimp dual-strike punch).",
+    "Direct relatable physical questions combined with high action (e.g., how much small T. rex arms could lift)."
   ],
   "studied": "2027-01-01",
   "videos": 22
