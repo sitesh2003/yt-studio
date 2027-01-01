@@ -1,16 +1,15 @@
 {
-  "summary": "1. Hook within 1.5 seconds using a vivid, tactile paradox or extreme physical comparison (cars, bite force, crushing) rather than abstract textbook facts. 2. Frame titles as high-stakes 'Why' or 'Can it' questions featuring familiar subjects like Cars, Dinosaurs, or Rain, paired with an emoji. 3. Target tight 20–30 second total runtimes with fast 12–16 second average watch times; avoid 40+ second standard explainers which crater stayed percentage to <35%. 4. Use pure Devanagari script for titles and hooks, as Hinglish/English phrasing drops stayed_pct below 40% and kills view velocity. 5. Open directly with the shocking premise without throat-clearing questions, rhetorical filler, or academic preambles.",
+  "summary": "High-performing videos (65%+ stayed_pct, 1,300+ views) anchor abstract scientific facts to familiar everyday objects like cars, dogs, or drinking straws instead of pure biology terms. Top titles use direct question formats ending with thematic emojis (e.g., 'क्या T. rex... 🦖', 'Car का पिचकना... 🚗') rather than flat English declarative titles. High-stay hooks open with immediate visualization framing (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...') or a provocative counter-belief ('जो car crash में पिचक जाती है...'), grabbing attention within 1.5 seconds. Videos longer than 40 seconds consistently underperform in views (<100 views) regardless of subject; optimal retention occurs at concise 12-16 second scripts. Abstract internal cellular biology topics (ATP, DNA, nucleus, turbine) form the bottom third in reach (<300 views, ~30-40% stayed) due to lack of immediate visual relevance.",
   "winning_hooks": [
-    "Counter-intuitive paradox opener: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (66.5% stayed, 1,572 views)",
-    "Visceral, sensory scale comparison: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।' (67.6% stayed, 1,345 views)",
-    "Everyday danger/physics challenge: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।' (67.2% stayed, 1,328 views)",
-    "Direct extreme speed/power challenge: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (68.5% stayed, 1,362 views)"
+    "Mental Scale Anchor: 'सोचो, [familiar object] पर [extreme metric]...' (e.g., सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं)",
+    "Counter-Intuitive Reality: '[Commonly believed bad thing] actually [positive outcome]' (e.g., जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है)",
+    "Direct Challenge Question: 'क्या [Famous creature/object] [action] कर सकता था?' (e.g., क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी?)"
   ],
   "avoid": [
-    "Abstract cellular biology and molecular topics (ATP, Nucleus, DNA, Turbines), which consistently stall under 350 views and <35% stayed.",
-    "English and Romanized Hinglish titles/hooks (e.g., 'Common Household Items...', 'Why Your Smoke Detector Is Radioactive'), which suffer sub-38% stayed rates.",
-    "Long scripted formats (>40s total runtime) where average completion falls below 35%.",
-    "Generic myth-busting listicle formats ('6 रोज़मर्रा की बातें...') that lack a singular visual anchor."
+    "Abstract cellular biology terms without tangible real-life objects (e.g., ATP, Nucleus, DNA, Red Blood Cells)",
+    "English text/titles mixed with Hinglish audio (e.g., 'Why Your Smoke Detector Is Radioactive', 'Wet Runway पर Plane...')",
+    "Scripts extending past 30 seconds total duration (40s-60s videos stall below 100 views)",
+    "Flat descriptive hooks that state a fact without creating tension or visual scale (e.g., 'एक नन्हे nucleus में दो मीटर DNA है')"
   ],
-  "next_experiment": "A/B test a physics paradox script comparing a 'Relatable Vehicle/Scale Hook' ('सोचो, अगर चलती ट्रेन में आप कूदें...') against an 'Abstract Physics Law Hook' ('जड़त्व या Inertia की वजह से ट्रेन में...'), keeping both under 25 seconds with Hindi-only Devanagari titles."
+  "next_experiment": "Test a direct A/B split on cellular science topics: Script A uses pure internal biology framing ('आपकी कोशिकाएं ATP बनाती हैं'), Script B reframes the exact same fact using extreme everyday comparison + 'सोचो' hook ('सोचो, आपका शरीर रोज़ 40kg बिजली का सामान बनाता है ⚡') keeping video length under 15 seconds."
 }

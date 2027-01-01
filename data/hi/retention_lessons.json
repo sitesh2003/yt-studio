@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Anchor the hook with a clear, counter-intuitive physical observation or action rather than an abstract myth-bust (e.g. Copper tube magnet kept 64.8% at 50% vs Woodpecker skull at 18.4%).",
-    "Avoid frontloading abstract biomechanics, chemistry, or molecular descriptions in the first 10-15 seconds; videos explaining invisible mechanisms early experienced immediate drop-offs of 30-40% (e.g. Woodpecker at 9% lost 0.403; Mosquito skin acids at 10% lost 0.310; DNA histones at 14% lost 0.372).",
-    "Concrete, dynamic scale comparisons sustain mid-to-end retention far better than abstract facts; videos with physical machinery or vivid physical action maintained high relative retention vs similar videos (e.g. Copper tube magnet: 0.73 vs similar end; ATP synthase turbine: 0.74 vs similar end; T. rex small arms: 0.68 vs similar end).",
-    "Short, punchy visual hooks outperform dense text dumps; hooks that open with direct prompts ('सोचो...') or simple direct statements averaged higher start retention vs similar videos (0.30-0.49) compared to complex multi-sentence setups (0.15-0.18).",
-    "Impact of countdowns is unverified: all 22 videos have 'countdown: False', meaning there is not enough data to evaluate countdown effects."
+    "Prioritize immediate, counter-intuitive facts: Videos with the highest retention (e.g., Copper Tube Magnet, ATP Synthase) start by stating a surprising physical phenomenon rather than setting up a slow narrative scenario.",
+    "Avoid descriptive setup: Hooks that start with 'Socho' (Think about) or abstract scenarios underperform compared to direct, factual statements about the subject.",
+    "Minimize redundant recaps: The biggest drops often occur at the 10-30% mark where the script pauses to re-explain the premise or summarize the setup before the main reveal.",
+    "Avoid excessive technical jargon in the first 20%: High-retention videos like the Gecko or T. Rex limbs quickly transition from the hook to the 'how it works' mechanism, whereas videos that get bogged down in definitions show sharper drops.",
+    "Pacing is critical: The data shows that content providing a concrete 'reveal' or visual demonstration within the first 10 seconds retains significantly better than videos that maintain a conversational tone for too long."
   ],
   "worst_moment_types": [
-    "Early transition into dry scientific methodology or lab setup within 10-15% mark (e.g. mosquito nylon sleeve tests, woodpecker high-speed camera measurements losing 30-40% instantly)",
-    "Dense micro-scale biology and structural terminology without immediate visual payoff (e.g. DNA histone wrapping losing 0.372 at 14%, red blood cell counts losing 0.373 at 11%)",
-    "Lengthy setup explanations before revealing the central visual phenomenon (e.g. popcorn water vapor pressure buildup losing 0.353 at 10%)"
+    "Self-referential summaries (repeating the 'what' instead of moving to the 'why')",
+    "Extended setup phrases like 'Socho' or 'Scientists ne...', which act as narrative anchors that slow down the momentum",
+    "Transition points between the hook and the first supporting detail where the video loses its immediate narrative urgency",
+    "Explanatory pauses where the script repeats a concept already introduced in the hook"
   ],
   "best_hook_types": [
-    "Stark, counter-intuitive physical demonstrations with immediate contrast (e.g. magnet falling through copper pipe taking 23s vs plastic in 1s; kept_at_50pct: 0.6485, vs_similar_start: 0.49)",
-    "Unexpected strength or action feats framed around familiar subjects (e.g. T. rex tiny arms lifting 200kg / 3 people; mantis shrimp hitting twice with 1500N force; dog biting rather than lapping water)",
-    "Imaginative, direct 'सोचो' (Imagine) scenarios putting the viewer directly into the scale or situation (consistently generated >1.04 to 1.11 retention at 10% via loops/rewatches)"
+    "The 'Counter-Intuitive Reality' hook: Directly stating a fact that contradicts common sense (e.g., 'Copper tube magnets take 23 seconds to fall', 'Woodpeckers don't have shock absorbers')",
+    "The 'Direct Paradox' hook: Posing a question that immediately defies expectation with a 'no, not really' approach (e.g., 'You don't pull water with a straw')",
+    "The 'Specific Metric' hook: Anchoring a scientific claim to a surprising, specific number or scale early on"
   ],
-  "studied": "2026-12-31",
+  "studied": "2027-01-01",
   "videos": 22
 }
