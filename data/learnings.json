@@ -1,18 +1,18 @@
 {
-  "summary": "1. Start hooks immediately with a stark physical counter-fact or extreme comparison rather than setup context or stories. 2. Anchor titles around high-interest topics like Dinosaurs (T. rex/Apatosaurus) and everyday physics (braking distances, body mechanics) using clear question or claim formats with a single emoji. 3. Keep target video length tight (15–20 seconds) to ensure average view duration stays above 70% alongside strong stayed rates. 4. Eliminate scripted dialogue, regional fluff, or historical story intros which drop early stayed rates below 35%. 5. Use concrete visual scale metrics (e.g., 'three small cars', '480 kilometres') within the first 4 words of the hook.",
+  "summary": "1. Replace broad narrative preambles with immediate numeric or physical contradictions in sentence one (e.g., 'One T. rex bite pressed down like three small cars').\n2. Match the title identically or near-identically to the hook premise instead of framing titles as generic clickbait mysteries.\n3. Frame hooks around tangible everyday mechanics or iconic benchmarks (cars, speed, T. rex bite force) rather than abstract micro-biology or warnings.\n4. Keep Short durations strictly between 15 and 22 seconds, as 30+ second videos collapse below 40% retention and stall distribution.\n5. Cut conversational fluff, multi-sentence setups, and scene-setting ('Right now...', 'December 2025...')—deliver the punchline fact in under 12 words.",
   "winning_hooks": [
     "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "Every red cell in this drop will travel about 480 kilometres.",
+    "The real T. rex probably couldn't run. Not even a jog.",
     "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
     "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Dialogue/skit openings like 'Maa! Isn't that the same oil...'",
-    "News story storytelling like 'December 2025, India. Five people slept...'",
-    "Long academic background setups like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
-    "Vague high-level openings without specific numbers like 'Most James Webb images hold secrets.'",
-    "Overly long videos (>30s) that dilute viewer retention percentage despite high hook stayed rates."
+    "Context-setting narrative intros (e.g., 'December 2025, India. Five people slept in a closed room...')",
+    "Vague filler openings that delay the fact (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
+    "Slow-burn conversational dialogue setups (e.g., 'Maa! Isn't that the same oil that's been sitting in the kadhai...')",
+    "Abstract microscopic biology without an immediate physical scale benchmark (e.g., 'One tiny nucleus holds two metres of DNA')",
+    "Fear/PSA warning framing that sounds like news or safety lectures instead of intriguing physics"
   ],
-  "next_experiment": "Test Hook Frame A (Direct Contrast: 'You don't suck drinks up a straw. Air pushes it.') vs Hook Frame B (Quantified Visual Scale: 'Air presses down on your drink with the weight of a bowling ball.') on a 15-second video topic to compare stayed_pct."
+  "next_experiment": "A/B test Hook Structure on the same topic: direct visual scale contradiction ('A blue whale tongue weighs as much as an entire adult elephant') versus an abstract open question ('How heavy is a blue whale tongue?'), keeping title format, visual asset, and 17-second target duration constant."
 }

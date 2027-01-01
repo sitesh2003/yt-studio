@@ -1,20 +1,23 @@
 {
   "lessons": [
-    "Open with a direct physical mechanism or sharp contrast rather than vague framing, as seen in top retention videos like Greenland shark and tuna meat which maintained >0.5 start metrics.",
-    "Eliminate mid-video pauses and meta-instructions (e.g., 'Pause and guess...'), which consistently trigger abrupt drop-offs around the 0.3 to 0.5 timestamps across multiple scripts.",
-    "Avoid redundant restatements or repeating identical concepts in consecutive lines (such as double-explaining air pressure or soil bubbles), which lead to immediate viewer bleed.",
-    "Keep technical nomenclature or abstract chemical definitions (like TRPV1 or cellular enzyme names) immediately grounded in tactile consequences to prevent high abandonment after the 10% mark."
+    "Open with mind-bending comparative scale or blunt myth rejection: Hooks highlighting extreme comparisons ('This shark is older than the United States' - 1.85 at 10%) or overturning assumptions ('Old window glass isn't slowly flowing' - 1.68 at 10%) outperform generic scene-setting ('Both people in front are buckled up' - 0.17 vs similar start).",
+    "Do not pivot to technical jargon right after the hook: Introducing academic terms in line two triggered severe retention cliffs (e.g., losing 37.0% on 'It's called ATP synthase, and it sits in the folded inner membrane...').",
+    "Avoid methodology and research history detours: Viewers leave when scripts explain how scientists studied the problem rather than the answer itself ('Scientists have argued... for sixty years' lost 32.0%; 'Scientists filmed three kinds of woodpecker...' lost 31.5%).",
+    "Cut interactive pauses and countdowns: Viewer momentum drops whenever the pacing halts for viewer participation ('Pause and guess... three, two, one' was among the largest drop points, losing up to 15.2%).",
+    "Never follow a hook with filler or restated premises: Low-information bridging lines after the hook cause immediate drop-offs (e.g., 'They are not just there to look cool' lost 31.5%; 'They look like similar fruits' lost 30.0%)."
   ],
   "worst_moment_types": [
-    "Direct prompts asking viewers to pause, guess, or wait for a countdown",
-    "Redundant sentences that restate the previous line's premise without adding new information",
-    "Slow structural transitions or historical background before revealing the core physical mechanism",
-    "Abstract chemical or anatomical naming without an immediate everyday analogy"
+    "Academic terminology and molecular/anatomical jargon early in the explanation (e.g., 'ATP synthase', 'intracellular gas spaces', 'TRPV1')",
+    "Study methodology and scientific background filler (e.g., 'Scientists filmed...', 'Scientists have argued for sixty years')",
+    "Interactive pacing freezes ('Pause and guess...', countdown prompts)",
+    "Rhetorical stalling or stating the obvious right after the hook (e.g., 'They look like similar fruits', 'They are not just there to look cool')",
+    "Repeated narration lines causing content stalls"
   ],
   "best_hook_types": [
-    "Direct, high-stakes physical mysteries with immediate sensory consequences (e.g., extreme cold, extreme age, or biological defense mechanisms)",
-    "Counter-intuitive claims that challenge common daily assumptions (e.g., woodpecker skulls, straw physics, or water boiling points)",
-    "Visually striking contrasts presented in the opening line (e.g., red tuna muscle vs. white cod fillets)"
+    "Extreme, tangible scale comparisons ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
+    "Direct, counter-intuitive myth negations ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Surprising pop-culture or predatory fact-checks ('Standing still probably wouldn't hide you from a T. rex')",
+    "Sharp visual paradoxes involving familiar items ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
   ],
   "studied": "2027-01-01",
   "videos": 58
