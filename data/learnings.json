@@ -1,18 +1,18 @@
 {
-  "summary": "High-stayed videos (>55% stayed_pct) use immediate concrete comparisons, everyday objects/scale (cars, red blood cells, rain), or direct roleplay questions rather than passive setups. Titles with emojis, bold claims ('Isn't', 'Why Double Speed'), or direct 'Could A [Dinosaur]...' framing consistently top both reach and retention. Low-stayed videos (<42% stayed_pct) fail by starting with background narrative setup ('Pluto seemed like...', 'Fossilized bones can last...') or overly broad academic statements. High-performing hooks deliver a striking specific stat or physical subversion in under 12 words right in sentence one. Scriptwriters must eliminate multi-sentence hook setups and start directly on the action or counter-intuitive mechanism.",
+  "summary": "1. Start hooks immediately with a stark physical counter-fact or extreme comparison rather than setup context or stories. 2. Anchor titles around high-interest topics like Dinosaurs (T. rex/Apatosaurus) and everyday physics (braking distances, body mechanics) using clear question or claim formats with a single emoji. 3. Keep target video length tight (15–20 seconds) to ensure average view duration stays above 70% alongside strong stayed rates. 4. Eliminate scripted dialogue, regional fluff, or historical story intros which drop early stayed rates below 35%. 5. Use concrete visual scale metrics (e.g., 'three small cars', '480 kilometres') within the first 4 words of the hook.",
   "winning_hooks": [
-    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
     "Every red cell in this drop will travel about 480 kilometres.",
-    "How many family cars would it take to balance one Apatosaurus?",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
+    "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
-    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
-    "Right now, millions of tiny red discs are tumbling through you...",
-    "Maa! Isn't that the same oil that's been sitting in the kadhai for three days?",
-    "Placing long backstory/narrative framing before stating the core mystery or fact."
+    "Dialogue/skit openings like 'Maa! Isn't that the same oil...'",
+    "News story storytelling like 'December 2025, India. Five people slept...'",
+    "Long academic background setups like 'Pluto seemed like our solar system's edge, yet astronomers are investigating...'",
+    "Vague high-level openings without specific numbers like 'Most James Webb images hold secrets.'",
+    "Overly long videos (>30s) that dilute viewer retention percentage despite high hook stayed rates."
   ],
-  "next_experiment": "A/B test the exact same video topic using a direct visual scale comparison hook ('How many school buses equal one Megalodon bite?') versus a passive narrative question hook ('Have you ever wondered how strong a Megalodon bite was?'), measuring stayed_pct difference."
+  "next_experiment": "Test Hook Frame A (Direct Contrast: 'You don't suck drinks up a straw. Air pushes it.') vs Hook Frame B (Quantified Visual Scale: 'Air presses down on your drink with the weight of a bowling ball.') on a 15-second video topic to compare stayed_pct."
 }

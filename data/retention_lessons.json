@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Lead with extreme, concrete numerical paradoxes or absurd scale comparisons (e.g., '40 kg of ATP' or 'Older than the United States' hit 1.41-1.85 retention at 10%).",
-    "Eliminate interactive pauses and countdowns ('Pause and guess...', 'three, two, one'), as forced delays trigger immediate drop-offs of up to 15%.",
-    "Never repeat lines or script concepts verbatim; redundant restatements cause severe viewer drop-off (up to 31.2% lost on repeated explanations).",
-    "Avoid jumping into slow background setup or scientific methodology right after the hook; viewers abandon scripts that pivot into filler (e.g., 33.3% loss explaining spring sap pumping).",
-    "Frame everyday science around counter-intuitive reframings of common actions ('You don't suck a drink up a straw', 'Standing still won't hide you from T. rex')."
+    "Open with a direct physical mechanism or sharp contrast rather than vague framing, as seen in top retention videos like Greenland shark and tuna meat which maintained >0.5 start metrics.",
+    "Eliminate mid-video pauses and meta-instructions (e.g., 'Pause and guess...'), which consistently trigger abrupt drop-offs around the 0.3 to 0.5 timestamps across multiple scripts.",
+    "Avoid redundant restatements or repeating identical concepts in consecutive lines (such as double-explaining air pressure or soil bubbles), which lead to immediate viewer bleed.",
+    "Keep technical nomenclature or abstract chemical definitions (like TRPV1 or cellular enzyme names) immediately grounded in tactile consequences to prevent high abandonment after the 10% mark."
   ],
   "worst_moment_types": [
-    "Interactive pauses and countdown gimmicks ('Pause and guess...', 'three, two, one')",
-    "Verbatim repetition of sentences or redundant explanations",
-    "Dry background setup and methodology detail (e.g., explaining research setups, tree sap pumping, or anatomical details)",
-    "Immediate transitions into technical jargon without establishing immediate narrative context"
+    "Direct prompts asking viewers to pause, guess, or wait for a countdown",
+    "Redundant sentences that restate the previous line's premise without adding new information",
+    "Slow structural transitions or historical background before revealing the core physical mechanism",
+    "Abstract chemical or anatomical naming without an immediate everyday analogy"
   ],
   "best_hook_types": [
-    "Staggering numerical paradoxes and scale statements ('You use 40 kg of this molecule every day', 'This shark is older than the United States')",
-    "Direct myth-busting of familiar sensory beliefs ('You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
-    "Stark visual or conceptual contrasts between closely related objects ('Bluefin tuna vs cod meat', 'Best before vs Use by dates')"
+    "Direct, high-stakes physical mysteries with immediate sensory consequences (e.g., extreme cold, extreme age, or biological defense mechanisms)",
+    "Counter-intuitive claims that challenge common daily assumptions (e.g., woodpecker skulls, straw physics, or water boiling points)",
+    "Visually striking contrasts presented in the opening line (e.g., red tuna muscle vs. white cod fillets)"
   ],
   "studied": "2027-01-01",
   "videos": 58
