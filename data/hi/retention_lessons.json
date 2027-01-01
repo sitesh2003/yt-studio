@@ -1,21 +1,21 @@
 {
   "lessons": [
-    "Prioritize immediate, counter-intuitive facts: Videos with the highest retention (e.g., Copper Tube Magnet, ATP Synthase) start by stating a surprising physical phenomenon rather than setting up a slow narrative scenario.",
-    "Avoid descriptive setup: Hooks that start with 'Socho' (Think about) or abstract scenarios underperform compared to direct, factual statements about the subject.",
-    "Minimize redundant recaps: The biggest drops often occur at the 10-30% mark where the script pauses to re-explain the premise or summarize the setup before the main reveal.",
-    "Avoid excessive technical jargon in the first 20%: High-retention videos like the Gecko or T. Rex limbs quickly transition from the hook to the 'how it works' mechanism, whereas videos that get bogged down in definitions show sharper drops.",
-    "Pacing is critical: The data shows that content providing a concrete 'reveal' or visual demonstration within the first 10 seconds retains significantly better than videos that maintain a conversational tone for too long."
+    "Lead hooks with a stark visual comparison or dramatic contrast (e.g., Magnet in copper vs. plastic tube achieved 1.15 retention at 10% and 0.73 vs. similar at end).",
+    "Never open the body of the script with academic dates or experimental procedures (e.g., Apatosaurus tail lost 36% at 12s opening with 'In 1997...'; Mosquito video lost 31% at 10s explaining a 6-hour sleeve test).",
+    "Translate dense scientific numbers into human-relatable visuals rather than technical units (e.g., T. rex arm lifting '3 adult humans' retained 0.68 vs. similar at end, whereas DNA introducing 'histone proteins and base pairs' dropped 37.2% at 14s).",
+    "Maintain momentum immediately after the hook by showing the physical mechanism instead of pausing for theoretical setup (e.g., Woodpecker dropped 40.3% at 9s when pausing on abstract shock-absorber definitions).",
+    "Keep kinetic topics high-energy throughout; videos featuring motion/force mechanisms (magnet drop, internal turbine, mantis shrimp punch) dominate overall end retention."
   ],
   "worst_moment_types": [
-    "Self-referential summaries (repeating the 'what' instead of moving to the 'why')",
-    "Extended setup phrases like 'Socho' or 'Scientists ne...', which act as narrative anchors that slow down the momentum",
-    "Transition points between the hook and the first supporting detail where the video loses its immediate narrative urgency",
-    "Explanatory pauses where the script repeats a concept already introduced in the hook"
+    "Academic background setups citing specific research years (e.g., '1997 में एक computer model...')",
+    "Detailed descriptions of laboratory methodologies (e.g., describing subjects wearing nylon sleeves for 6 hours)",
+    "Dense technical jargon and unit dumps (e.g., histone proteins, base pairs, van der Waals forces)",
+    "Abstract definitions or negative explanations placed right after the hook before visual action occurs"
   ],
   "best_hook_types": [
-    "The 'Counter-Intuitive Reality' hook: Directly stating a fact that contradicts common sense (e.g., 'Copper tube magnets take 23 seconds to fall', 'Woodpeckers don't have shock absorbers')",
-    "The 'Direct Paradox' hook: Posing a question that immediately defies expectation with a 'no, not really' approach (e.g., 'You don't pull water with a straw')",
-    "The 'Specific Metric' hook: Anchoring a scientific claim to a surprising, specific number or scale early on"
+    "Direct A/B physical contrasts with immediate dramatic outcomes (e.g., 23 seconds in copper tube vs. under 1 second in plastic)",
+    "Extreme internal or animal mechanics translated into everyday objects (e.g., turbine spinning 100x/sec inside cells, arm lifting 3 adult humans)",
+    "Counter-intuitive kinetic facts paired with clear physical action (e.g., mantis shrimp delivering two punches in one strike)"
   ],
   "studied": "2027-01-01",
   "videos": 22

@@ -1,15 +1,16 @@
 {
-  "summary": "High-performing videos (65%+ stayed_pct, 1,300+ views) anchor abstract scientific facts to familiar everyday objects like cars, dogs, or drinking straws instead of pure biology terms. Top titles use direct question formats ending with thematic emojis (e.g., 'क्या T. rex... 🦖', 'Car का पिचकना... 🚗') rather than flat English declarative titles. High-stay hooks open with immediate visualization framing (e.g., 'सोचो, तुम्हारे दांतों पर 3 छोटी cars...') or a provocative counter-belief ('जो car crash में पिचक जाती है...'), grabbing attention within 1.5 seconds. Videos longer than 40 seconds consistently underperform in views (<100 views) regardless of subject; optimal retention occurs at concise 12-16 second scripts. Abstract internal cellular biology topics (ATP, DNA, nucleus, turbine) form the bottom third in reach (<300 views, ~30-40% stayed) due to lack of immediate visual relevance.",
+  "summary": "1. High-performing Shorts (stayed_pct > 65%, views > 1,300) feature relatable physical objects (Cars, Dinosaurs, Rain) paired with concrete visual scales, whereas internal cellular biology (ATP, DNA, Nucleus) consistently fails (< 35% stayed, < 300 views).\n2. Titles written in natural Devanagari Hindi with 1 emoji and clear numeric/visual anchors out-perform English or Romanized Hinglish titles, which trigger instant swiping.\n3. Top hooks immediately establish a visual scenario within the first 4 words using vivid imagery ('सोचो, तुम्हारे दांतों पर 3 छोटी cars...'), avoiding academic preamble or setup.\n4. Script length matters: focused 12–16 second durations maximize complete view cycles, while videos > 40 seconds suffer massive retention drops regardless of topic.\n5. Reframing counter-intuitive physical truths (e.g., car crumpling, magnet falling slow, rain stopping distance) drives high engagement, whereas abstract static facts fail to hook.",
   "winning_hooks": [
-    "Mental Scale Anchor: 'सोचो, [familiar object] पर [extreme metric]...' (e.g., सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं)",
-    "Counter-Intuitive Reality: '[Commonly believed bad thing] actually [positive outcome]' (e.g., जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है)",
-    "Direct Challenge Question: 'क्या [Famous creature/object] [action] कर सकता था?' (e.g., क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी?)"
+    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। (T. rex Bite)",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (Car Crash)",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (Apatosaurus Tail)",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (Rain Braking)"
   ],
   "avoid": [
-    "Abstract cellular biology terms without tangible real-life objects (e.g., ATP, Nucleus, DNA, Red Blood Cells)",
-    "English text/titles mixed with Hinglish audio (e.g., 'Why Your Smoke Detector Is Radioactive', 'Wet Runway पर Plane...')",
-    "Scripts extending past 30 seconds total duration (40s-60s videos stall below 100 views)",
-    "Flat descriptive hooks that state a fact without creating tension or visual scale (e.g., 'एक नन्हे nucleus में दो मीटर DNA है')"
+    "Titles in English or Romanized Hinglish (e.g., 'Why Your Smoke Detector Is Radioactive', 'Wet Runway Plane Hydroplaning').",
+    "Abstract microscopic biology topics involving jargon like 'ATP', 'Nucleus', 'DNA', or 'Turbine in cells'.",
+    "Long open-ended academic hooks exceeding 15 words before reaching the core surprise.",
+    "Video durations longer than 40 seconds."
   ],
-  "next_experiment": "Test a direct A/B split on cellular science topics: Script A uses pure internal biology framing ('आपकी कोशिकाएं ATP बनाती हैं'), Script B reframes the exact same fact using extreme everyday comparison + 'सोचो' hook ('सोचो, आपका शरीर रोज़ 40kg बिजली का सामान बनाता है ⚡') keeping video length under 15 seconds."
+  "next_experiment": "Test a 15-second video in Devanagari script using the 'सोचो...' (Imagine...) hook format combined with an everyday physical visual: Compare human jump height on different planets using everyday cars as the height unit."
 }
