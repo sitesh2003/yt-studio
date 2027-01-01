@@ -1,23 +1,22 @@
 {
   "lessons": [
-    "Open with a bold comparison or paradoxical scale rather than an explanatory question: videos contrasting extreme scales (e.g. Greenland Shark surviving centuries vs_start 0.56, ATP's 40 kg daily turnover vs_start 0.54, T. rex eye vision vs_start 0.57) consistently outperform question-based hooks like potato sprouts (vs_start 0.28) and Apatosaurus cars (vs_start 0.35).",
-    "Never pivot to study methodology or naming jargon in lines 2–3: the single largest drop in almost every video happens between 10% and 20%, heavily triggered by research setup lines (e.g. 'In one study, volunteers wore nylon sleeves...' lost 27.9%; 'Scientists filmed three kinds of woodpecker...' lost 31.5%; 'It's called ATP synthase...' lost 37.0%).",
-    "Avoid interactive delays like 'Pause and guess': explicit pauses cause steep mid-video drop-offs (e.g. 15.2% loss at 37% in 400 Degree Foil and 8.3% loss at 52% in Maple Syrup).",
-    "Keep hooks under 10–12 words; front-loading caveats collapses initial retention: wordy hooks explaining the premise upfront suffered low initial hold (e.g. Crumple Zones at vs_start 0.18, Leg Falling Asleep at vs_start 0.24), while blunt, unhedged claims held audiences (e.g. 'Old window glass isn't slowly flowing' at vs_start 0.55).",
-    "Do not end videos with rhetorical questions or trailing teasers: late lines asking rhetorical questions cause sharp terminal drop-offs right before the loop (e.g. 'Would you stand behind it?' at 94% lost 10.3%; spicy fruit juice question at 94% lost 11.7%)."
+    "Lead with extreme, concrete numerical paradoxes or absurd scale comparisons (e.g., '40 kg of ATP' or 'Older than the United States' hit 1.41-1.85 retention at 10%).",
+    "Eliminate interactive pauses and countdowns ('Pause and guess...', 'three, two, one'), as forced delays trigger immediate drop-offs of up to 15%.",
+    "Never repeat lines or script concepts verbatim; redundant restatements cause severe viewer drop-off (up to 31.2% lost on repeated explanations).",
+    "Avoid jumping into slow background setup or scientific methodology right after the hook; viewers abandon scripts that pivot into filler (e.g., 33.3% loss explaining spring sap pumping).",
+    "Frame everyday science around counter-intuitive reframings of common actions ('You don't suck a drink up a straw', 'Standing still won't hide you from T. rex')."
   ],
   "worst_moment_types": [
-    "Academic methodology transitions immediately following the hook (e.g., describing lab experiments, camera setups, or volunteer test protocols).",
-    "Dense biochemical and anatomical jargon introduced early (e.g., 'TRPV1', 'ATP synthase', 'intracellular gas spaces').",
-    "Pacing stall tactics such as 'Pause and guess' prompts and countdowns.",
-    "Rhetorical closing questions and open-ended trailing sign-offs before loop completion."
+    "Interactive pauses and countdown gimmicks ('Pause and guess...', 'three, two, one')",
+    "Verbatim repetition of sentences or redundant explanations",
+    "Dry background setup and methodology detail (e.g., explaining research setups, tree sap pumping, or anatomical details)",
+    "Immediate transitions into technical jargon without establishing immediate narrative context"
   ],
   "best_hook_types": [
-    "Extreme, quantifiable physical paradoxes (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day', 'This shark is older than the United States').",
-    "Direct, assertive myth-busting stated in one punchy sentence (e.g., 'Old window glass isn't slowly flowing', 'You don't suck a drink up a straw').",
-    "Direct threat / survival scenario tests (e.g., 'Standing still probably wouldn't hide you from a T. rex').",
-    "Striking visual contradictions between two familiar objects (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')."
+    "Staggering numerical paradoxes and scale statements ('You use 40 kg of this molecule every day', 'This shark is older than the United States')",
+    "Direct myth-busting of familiar sensory beliefs ('You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
+    "Stark visual or conceptual contrasts between closely related objects ('Bluefin tuna vs cod meat', 'Best before vs Use by dates')"
   ],
-  "studied": "2026-12-31",
-  "videos": 57
+  "studied": "2027-01-01",
+  "videos": 58
 }

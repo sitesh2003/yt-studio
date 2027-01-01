@@ -1,18 +1,18 @@
 {
-  "summary": "1. Rank by stayed_pct (excluding noise with <10 views): top third averages ~58.2% (15-18s duration) using high-stakes immediate physical scales (cars, crashes, 40 kg, 480 km), while bottom third sits under 42% plagued by abstract biology ('nucleus', 'pressure cooker', 'frozen pond') or narrative setup. 2. Rank by views: top videos pair dinosaur comparative questions ('Could a T. rex outrun a car?') with punchy, counter-intuitive first lines that immediately debunk expectations ('probably couldn't run. Not even a jog.'). 3. High-stayed first sentences average under 14 words, start with an active subject/action, and present an assertive paradox ('A car that folds up keeps you safer', 'One injury, two pain signals') instead of slow scene-setting context ('Fossilized bones can last...', 'Pluto seemed like...'). 4. High-stayed titles use relatable everyday reference points (cars, wet roads, bath fingers, food) combined with provocative statements of misconception ('Wrinkly Fingers Aren't...', 'Why Cars Are Built To Crumple') rather than passive documentary headlines. 5. Keep total video duration strictly between 14 and 19 seconds; videos pushing beyond 25-35 seconds consistently see stayed_pct plummet below 35% and collapse under 500 views.",
+  "summary": "High-stayed videos (>55% stayed_pct) use immediate concrete comparisons, everyday objects/scale (cars, red blood cells, rain), or direct roleplay questions rather than passive setups. Titles with emojis, bold claims ('Isn't', 'Why Double Speed'), or direct 'Could A [Dinosaur]...' framing consistently top both reach and retention. Low-stayed videos (<42% stayed_pct) fail by starting with background narrative setup ('Pluto seemed like...', 'Fossilized bones can last...') or overly broad academic statements. High-performing hooks deliver a striking specific stat or physical subversion in under 12 words right in sentence one. Scriptwriters must eliminate multi-sentence hook setups and start directly on the action or counter-intuitive mechanism.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
+    "Every red cell in this drop will travel about 480 kilometres.",
+    "How many family cars would it take to balance one Apatosaurus?",
+    "A car that folds up in a crash keeps you safer than one that doesn't."
   ],
   "avoid": [
-    "Vague stage-setting preambles (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
-    "Slow narrative backstories or real-world news framing (e.g., 'December 2025, India. Five people slept...')",
-    "Abstract microscopic biology without an intuitive, physical everyday anchor (e.g., 'One tiny nucleus holds 2 metres of DNA')",
-    "Weak passive title questions without direct contrast (e.g., 'Why Ponds Don't Freeze Solid')",
-    "Pacing longer than 22 seconds before establishing algorithmic traction"
+    "Pluto seemed like our solar system's edge, yet astronomers are investigating evidence...",
+    "Fossilized bones can last millions of years, but sometimes they hide more than just minerals.",
+    "Right now, millions of tiny red discs are tumbling through you...",
+    "Maa! Isn't that the same oil that's been sitting in the kadhai for three days?",
+    "Placing long backstory/narrative framing before stating the core mystery or fact."
   ],
-  "next_experiment": "A/B test Hook Structure on the same topic (Dinosaurs/Physics, 16s duration): Version A uses an immediate assertive debunking hook ('T. rex had terrible eyesight—standing still would get you eaten immediately') vs. Version B uses a quantitative physical scale hook ('A T. rex saw movement eight times sharper than a hawk'). Measure difference in stayed_pct above the 55% threshold."
+  "next_experiment": "A/B test the exact same video topic using a direct visual scale comparison hook ('How many school buses equal one Megalodon bite?') versus a passive narrative question hook ('Have you ever wondered how strong a Megalodon bite was?'), measuring stayed_pct difference."
 }
