@@ -1,22 +1,22 @@
 {
   "lessons": [
-    "Never pause the pacing or prompt viewer action mid-video ('Pause and guess...', 'Wait, doesn't all glass...', 'Send this to the home...'), as interactive pauses and mid-stream filler directly trigger top-two drop-offs of 8% to 18.5%.",
-    "Hook immediately with extreme, mind-bending contrast or high-scale quantitative facts ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day') to secure >1.40 initial retention and >0.50 final retention.",
-    "Do not dive into technical or biological naming right after the hook; viewers consistently drop between 10% and 20% into the video when introduced to dense setup lines or abstract mechanisms ('TRPV1', 'ATP synthase', 'bromelain', 'underlying volume inside a rigid shell').",
-    "Avoid question hooks or vague setup phrases ('Why do potatoes sprout shoots...', 'That sweet maple syrup on your pancakes?'), which fail to hold viewers compared to peers (vs_similar_start dropping to 0.28-0.31 and kept_at_10pct < 1.0).",
-    "Countdown mechanics do not reliably prevent drop-offs; tested videos with countdowns still trigger secondary drops of 11% to 15.2% during the countdown interval itself."
+    "Open immediately with a striking, counter-intuitive fact or mind-bending scale comparison rather than questions or vague setup (top performers like Greenland Shark, Old Window Glass, and ATP all opened with bold, counter-intuitive assertions and kept >1.4 at 10%).",
+    "Eliminate early methodology and 'scientists studied/built/tested' phrasing around 10-20%; across multiple videos (Woodpecker, Mosquitoes, T. rex Bite, Apatosaurus Weight), introducing research setup immediately triggered the largest drops of 20-33%.",
+    "Never introduce interactive pauses or 'pause and guess' countdowns in the first half; videos testing countdowns or pause cues (e.g., Maple Syrup lost 8.3% at 52%, Hot Foil lost 15.2% at 37%) saw immediate disengagement.",
+    "Do not repeat phrasing or state obvious bridge lines right after the hook; near-verbatim repeated ideas (Rain smell, Straw suction) and empty filler ('They look like similar fruits' losing 30%) caused instant steep abandonment.",
+    "Deliver the visual payoff alongside the explanation instead of lingering on abstract chemical or physical mechanics early; mid-tier drops consistently peaked when moving into dense structural explanations (e.g., ATP Synthase drops 37% at 14%)."
   ],
   "worst_moment_types": [
-    "Interactive pauses and guess prompts (e.g., 'Pause and guess...', 'three, two, one', causing 8.3% to 15.2% drops)",
-    "Dense biological or chemical exposition immediately following the hook (e.g., 'ATP synthase', 'TRPV1', 'intracellular gas spaces', 'bromelain', driving 20% to 37% drops)",
-    "Meta call-to-actions and trailing rhetorical sign-offs near the end (e.g., 'Send this to the home...', 'Would you stand behind it?', causing drops over 10% to 18.5%)",
-    "Redundant phrasing and verbatim idea repetitions (e.g., identical repeated lines in straw and rain videos causing drops at 20% to 34% mark)"
+    "Methodology and study setup intros ('Scientists filmed...', 'In one study, volunteers wore...', 'Scientists rebuilt it in a computer...') causing 20-33% drops.",
+    "Interactive pauses and countdown prompts ('Pause and guess... three, two, one', 'Pause and guess...') causing 8-15% drops.",
+    "Low-information bridge lines or obvious filler immediately after the hook ('They look like similar fruits', 'It weighed about eight tonnes', 'First, your muscles') causing drops up to 30%.",
+    "Repeated concepts or identical lines delivered back-to-back (seen in 'Rain Has No Smell' losing 31.2% and 6.7% on repeated line; 'Straw' losing 26.4% and 7.7%).",
+    "Overly aggressive call-to-action or generic outro questions at >90% mark ('Send this to the home...', 'Would you stand behind it?') triggering double-digit terminal drops."
   ],
   "best_hook_types": [
-    "Counterintuitive scale and quantity hooks (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day' yielding 1.42 at 10% and 0.63 at end)",
-    "Extreme historical or biological longevity claims (e.g., 'This shark is older than the United States' delivering 1.85 at 10% and 1.09 at end)",
-    "Strong myth debunking stated as definitive facts (e.g., 'Old window glass isn't slowly flowing' reaching 1.68 at 10% and 0.81 at end)",
-    "Direct visceral danger or comparison hooks (e.g., 'On a wet road, your car can need at least twice as far to stop', 'Both packs are past their date', yielding >1.29 at 10% and >0.40 at end)"
+    "Extreme comparative scale or temporal framing (e.g., 'This shark is older than the United States' holding 1.85 at 10% and 1.09 at end; '...use about forty kilograms of a molecule called ATP' holding 1.42 at 10%).",
+    "Direct myth-busting or perception contradiction (e.g., 'Old window glass isn't slowly flowing' holding 1.68 at 10% and 0.81 at end; 'Standing still probably wouldn't hide you from a T. rex' holding 1.26 at 10% and 0.57 at end).",
+    "Counter-intuitive physics or physical phenomenon claims (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals' holding 1.22 at 10% and 0.46 at end; 'You don't suck a drink up a straw' holding 1.31 at 10%)."
   ],
   "studied": "2027-01-02",
   "videos": 59

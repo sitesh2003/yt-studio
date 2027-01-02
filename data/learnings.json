@@ -1,23 +1,18 @@
 {
-  "summary": [
-    "High-stayed hooks open in the first 3 words with a direct, relatable comparison or extreme physical scale (e.g., comparing dinosaur weight to family cars or cell energy to 40 kg).",
-    "Top-performing titles frame science questions around everyday objects (cars, rain, T. rex) with matching emojis rather than dense academic descriptions.",
-    "Shorts focused on dinosaur capabilities and car physics consistently achieve both top-tier view counts (>1,400) and stayed percentages (>53%).",
-    "Low-stayed videos fail by using slow narrative setups, multi-sentence intro dialogue ('Maa!...'), or vague background context before stating the core fact.",
-    "Optimal video length is concise (15–25 seconds); longer or overly complex cellular mechanics videos cause drop-offs in viewer retention."
-  ],
+  "summary": "1. Replace conversational dialogue ('Maa!...') and narrative backstory ('December 2025, India...') with an immediate, high-friction counter-claim or metric comparison in sentence one. 2. Anchor abstract numbers to everyday heavy objects (e.g., 'three small cars stacked', 'balance one Apatosaurus') rather than raw textbook measurements (e.g., 'boils at 120 °C', 'holds 2 metres of DNA'). 3. Keep video target duration under 20 seconds; every high-performing video that broke 1,400 views maintained an average view duration between 14 and 21 seconds. 4. Write titles framing a direct head-to-head confrontation or multiplier mechanism ('Double Speed Means 4x Braking', 'Outrun Your Car') rather than open-ended 'Why' or vague curiosity topics ('Hold Secrets', 'Did Scientists Find Real Dinosaur Blood?'). 5. Match the hook wording directly to the title's promise within the first 1.5 seconds instead of providing context or disclaimers before the payoff.",
   "winning_hooks": [
-    "How many family cars would it take to balance one Apatosaurus?",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "A car that folds up in a crash keeps you safer than one that doesn't.",
-    "Every red cell in this drop will travel about 480 kilometres.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
+    "Concrete physical comparison hook: 'One T. rex bite pressed down like three small cars stacked on its teeth.' (Stayed: 50.6%, Views: 1,959)",
+    "Immediate counter-intuitive physical law: 'Drive twice as fast, and your car needs four times as far to stop.' (Stayed: 54.7%, Views: 1,516)",
+    "Unexpected bodily baseline metric: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.' (Stayed: 58.7%, Views: 1,190)",
+    "Misconception debunk with immediate biological cause: 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.' (Stayed: 57.3%, Views: 1,228)",
+    "Direct challenge question with tangible scaling: 'How many family cars would it take to balance one Apatosaurus?' (Stayed: 60.5%, Views: 1,307)"
   ],
   "avoid": [
-    "Wordy title setups that sound like textbook explanations (e.g., 'Why highway guardrail ends feature a heavy steel box...').",
-    "Multi-sentence conversational dialogue intro hooks before getting to the scientific point.",
-    "Vague news/narrative intros ('Fossilized bones can last millions of years, but sometimes they hide...').",
-    "Abstract internal biology topics lacking immediate visual scale or human relevance."
+    "Scripted dialogue or family banter hooks ('Maa! Isn't that the same oil...', 'Maa! Our gas cylinder has an expiry date...') which tanked stayed_pct to 30-33% and stalled views under 300.",
+    "Slow narrative scene-setting or dates ('December 2025, India. Five people slept...', 'Your car swerves off the highway right toward...').",
+    "Generic textbook declarations that state cold facts without friction or tension ('Inside your pressure cooker, water boils at about 120 degrees' had the lowest retention at 18.0%).",
+    "Overly broad, low-stakes curiosity phrases ('Most James Webb images hold secrets', 'Your frozen pond is secretly keeping fish alive').",
+    "Durations pushing above 30 seconds without proportional rewatch loops (e.g. 34-36s videos consistently underperformed on both views and swipe retention)."
   ],
-  "next_experiment": "A/B test the same topic (e.g., gecko foot physics) using a direct scale hook ('A gecko's feet stick using millions of microscopic hairs that bend gravity') versus a question title format with immediate action ('Can a Gecko Walk on Teflon? 🦎')."
+  "next_experiment": "A/B test a physics hook on a 16-second Short: Variant A (Multiplier/Tangible anchor: 'Fall from two stories and you hit the ground four times as hard.') vs Variant B (Direct Question debunk: 'Does falling twice as high double your impact?') using identical visuals to isolate whether numerical multiplier claims increase initial stayed_pct past 60%."
 }
