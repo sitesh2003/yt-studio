@@ -554,15 +554,15 @@
   "z0CKlJTp69A": {
     "title": "You're A Baby T. rex. How Do You Survive? 🦖",
     "hook_line": "You're a baby tyrannosaur, no bigger than a small dog.",
-    "kept_at_10pct": 1.1111,
-    "kept_at_50pct": 0.4899,
-    "kept_at_end": 0.3283,
+    "kept_at_10pct": 1.1055,
+    "kept_at_50pct": 0.4874,
+    "kept_at_end": 0.32659999999999995,
     "vs_similar_start": 0.42,
     "vs_similar_end": 0.59,
     "biggest_drops": [
       {
         "at": 0.16,
-        "lost": 0.162,
+        "lost": 0.161,
         "line": "You run."
       },
       {
@@ -1014,15 +1014,15 @@
   "2X-8YxkOFx4": {
     "title": "Most Of Your Cells Are Red Blood Cells 🩸",
     "hook_line": "Most of your cells are red blood cells.",
-    "kept_at_10pct": 1.0795000000000001,
-    "kept_at_50pct": 0.35229999999999995,
-    "kept_at_end": 0.1932,
-    "vs_similar_start": 0.36,
+    "kept_at_10pct": 1.0787,
+    "kept_at_50pct": 0.3483,
+    "kept_at_end": 0.191,
+    "vs_similar_start": 0.35,
     "vs_similar_end": 0.46,
     "biggest_drops": [
       {
-        "at": 0.14,
-        "lost": 0.284,
+        "at": 0.15,
+        "lost": 0.281,
         "line": "Count your thirty trillion human cells."
       },
       {
@@ -1267,20 +1267,20 @@
   "G9VDmMsr2F4": {
     "title": "Do You Sleep Near a Coal Fire? 😨",
     "hook_line": "December 2025, India.",
-    "kept_at_10pct": 1.1852,
-    "kept_at_50pct": 0.5679,
-    "kept_at_end": 0.2593,
+    "kept_at_10pct": 1.1829,
+    "kept_at_50pct": 0.5732,
+    "kept_at_end": 0.2561,
     "vs_similar_start": 0.47,
-    "vs_similar_end": 0.64,
+    "vs_similar_end": 0.63,
     "biggest_drops": [
       {
         "at": 0.27,
-        "lost": 0.173,
+        "lost": 0.171,
         "line": "Burning coal makes a gas called carbon monoxide."
       },
       {
         "at": 0.14,
-        "lost": 0.173,
+        "lost": 0.171,
         "line": "In the morning, none of them woke up."
       }
     ],
@@ -1336,21 +1336,21 @@
   "Cd1UDWgp0Iw": {
     "title": "Still Frying In The Same Oil? Your Kadhai Has A 25% Limit 😨",
     "hook_line": "Maa!",
-    "kept_at_10pct": 0.963,
-    "kept_at_50pct": 0.40740000000000004,
-    "kept_at_end": 0.11109999999999999,
-    "vs_similar_start": 0.36,
-    "vs_similar_end": 0.6,
+    "kept_at_10pct": 0.9355,
+    "kept_at_50pct": 0.3387,
+    "kept_at_end": 0.129,
+    "vs_similar_start": 0.31,
+    "vs_similar_end": 0.59,
     "biggest_drops": [
       {
-        "at": 0.94,
-        "lost": 0.185,
-        "line": "Send this to the home where the kadhai oil never runs out."
+        "at": 0.12,
+        "lost": 0.145,
+        "line": "Every time you heat it, the oil molecules break apart."
       },
       {
-        "at": 0.24,
-        "lost": 0.185,
-        "line": "And every time you fry in it again, toxic aldehydes in the food go up too."
+        "at": 0.29,
+        "lost": 0.113,
+        "line": "That's why FSSAI has a rule."
       }
     ],
     "countdown": false,

@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Lead immediately with an extreme figure, myth-debunking claim, or surprising contrast in the first frame to achieve >1.20 retention at 10%.",
-    "Eliminate 'pause and guess' moments or countdowns, as prompt interruptions cause immediate retention drops of 8% to 15%.",
-    "Avoid vague one-word callouts, filler setup lines, or stating the obvious in the opening hook; weak openings fail to hit 1.0 initial retention.",
-    "Do not drop heavy technical jargon or complex chemical/biological names right after the hook before establishing context.",
-    "Cut explicit calls-to-action or wrap-up questions at the end of the video, as viewers drop off instantly once the core point is delivered."
+    "Lead with immediate myth-debunking or mind-bending scale comparisons in the first second; videos debunking popular beliefs ('Old window glass isn't flowing', 'Standing still won't hide you from T. rex') achieved top retention (80%+ kept at end).",
+    "Eliminate filler setup lines immediately after the hook; meta-statements like 'They are not just there to look cool' or 'They look like similar fruits' caused instant drops of over 30%.",
+    "Never insert explicit 'pause and guess' prompts or countdown delays, as viewers drop immediately during artificially induced waiting periods (e.g., a 15.2% drop on the countdown line in the 400 Degree Foil video).",
+    "Avoid repeating the video title or asking rhetorical questions in the first 15 seconds; state new explanatory facts immediately rather than rephrasing the prompt (e.g., Garlic lost 34% by repeating its hook concept).",
+    "Anchor scientific explanations around surprising, concrete numbers early in the script (e.g., '40 kg of ATP every day' maintained a 0.93 vs-similar score)."
   ],
   "worst_moment_types": [
-    "Countdowns and interactive guess prompts ('Pause and guess... three, two, one')",
-    "Early technical jargon dumps (e.g., introducing terms like 'bromelain' or complex measurements prematurely)",
-    "Redundant or repeated lines that restate what was already established",
-    "Vague opening hooks or single-word conversational starters ('Maa!')",
-    "Late-video calls-to-action and outro transitions ('Send this to...', 'Would you stand behind it?')"
+    "Meta-filler lines right after the hook that stall the narrative (e.g., 'They are not just there to look cool', 'They look like similar fruits').",
+    "Explicit audience pauses and countdowns (e.g., 'Pause and guess... three, two, one').",
+    "Redundant restatements of the video title or hook line in the secondary setup.",
+    "Rhetorical questioning of the viewer instead of delivering promised information (e.g., 'At negative fifteen degrees, why doesn't it freeze solid?')."
   ],
   "best_hook_types": [
-    "Direct myth-debunking and counter-intuitive statements ('You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
-    "Shocking scale or high-number comparisons ('This shark is older than the United States', 'You use 40 kg of this molecule every day')",
-    "High-stakes warning or hazard contrasts ('Best Before vs Use By: One Can Make You Ill')"
+    "Direct myth-debunking hooks that challenge common knowledge ('Old window glass isn't slowly flowing', 'Standing still probably wouldn't hide you...').",
+    "Extreme historical or physical scale comparisons ('This shark is older than the United States', 'You use 40 kg of this molecule every day').",
+    "High-stakes counter-intuitive rule states ('Drive twice as fast, and your car needs four times as far to stop')."
   ],
   "studied": "2027-01-02",
   "videos": 59

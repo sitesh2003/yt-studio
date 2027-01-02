@@ -1,17 +1,18 @@
 {
-  "summary": "1. Scriptwriters must lead with direct, contrarian claims that challenge everyday intuition in the very first sentence.\n2. Titles should utilize curiosity gaps or bracketed emojis to clearly frame a physical or biological misconception.\n3. Keep the initial hook short, punchy, and under 15 words to maximize retention during the critical swipe window.\n4. Avoid long, drawn-out setup context; drop the viewer directly into the counter-intuitive scientific reality.\n5. Focus topics on concrete, relatable physical phenomena like biology, mechanics, and everyday physics rather than abstract concepts.",
+  "summary": "1. Ground opening hooks in an immediate, counter-intuitive contrast or impossible visual scale rather than explaining background context.\n2. Ban immediate answer reveals in sentence one; piquing curiosity requires holding the explanation until after second three.\n3. Anchor titles and hooks to everyday human baselines (e.g., family cars, bicycles, stopping distances, body weight) rather than isolated scientific units.\n4. Cap total runtime at 15 to 22 seconds; scripts over 30 seconds consistently suffer steep drop-offs in average view percentage and swiped rate.\n5. Keep titles punchy and formatted as direct binary questions or counter-intuitive mechanics under 45 characters with a single emoji.",
   "winning_hooks": [
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "You don't suck a drink up a straw. The air pushes it.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
+    "How many family cars would it take to balance one Apatosaurus?"
   ],
   "avoid": [
-    "Long historical introductions or academic definitions that delay the core reveal.",
-    "Passive titles that merely state a topic without offering a specific contradiction or mystery.",
-    "Hooks exceeding 20 words in the opening seconds of the video.",
-    "Complex topic pivots mid-sentence during the hook window."
+    "Giving away the full punchline/solution in the very first sentence (e.g., 'A hotter pan makes water drops last longer. They float on their own steam.')",
+    "Slow narrative runway or scene-setting dialogue (e.g., 'December 2025, India. Five people slept...', 'Maa! Isn't that the same oil...')",
+    "Over-explained, academic titles longer than 10 words (e.g., 'Why highway guardrail ends feature a heavy steel box designed to flatten...')",
+    "Carbon-copy hooks that repeat the exact text of the title verbatim without adding an escalation or contrast",
+    "Boring factual declarations lacking stakes or paradox (e.g., 'Your blood is never blue.', 'Inside your pressure cooker, water boils at about 120 degrees.')"
   ],
-  "next_experiment": "Test an A/B variation comparing a title that directly asks a question ('Could a T. rex Outrun a Car?') versus one that states the contrarian answer upfront ('A T. rex Couldn't Outrun Your Car') while keeping the hook identical to measure the exact impact of title framing on initial stayed_pct."
+  "next_experiment": "A/B test an immediate paradox hook vs a question hook on the exact same topic and visual: Arm A ('Drive twice as fast, and your car needs four times as far to stop.') vs Arm B ('Why does doubling your speed quadruple your braking distance?') across an identical 18-second edit to isolate which syntactic structure yields a higher stayed_pct."
 }
