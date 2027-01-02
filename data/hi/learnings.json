@@ -1,16 +1,17 @@
 {
-  "summary": "1. Dinosaurs (T. rex, Apatosaurus) combined with relatable modern items (cars, dog-sized comparisons) and everyday physical mechanics (car crashes, rain braking, magnets) consistently hit the top third in both views (>1,300) and stayed_pct (>65%).\n2. Abstract micro-biology topics (ATP cellular turbines, DNA inside nucleus, red blood cells) form the bottom third in reach, heavily stalling under 300 views and holding under 38% stayed rate.\n3. High-stayed hooks (>65%) use active, visceral imagery, interactive phrasing ('Socho...'), or startling counter-intuitive facts (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') rather than passive textbook statements.\n4. Titles formatted as direct questions comparing legendary creatures/physics to relatable everyday objects with clean Devnagari script and 1 emoji drive the highest swipe-through retention.\n5. Hinglish/English technical titles (e.g., 'Hydroplaning', 'Radioactive', English sentences) drastically underperform compared to pure Hindi conversational phrasing.",
+  "summary": "1. Replace abstract microscopic biology (ATP, nucleus, cells) with macro-scale physics, vehicle mechanics, and dinosaur comparisons that people can instantly visualize. 2. Titles framed as direct, high-stakes questions with Hindi script and a single relevant emoji ('क्या...', 'क्यों ज़रूरी है?') outperform passive declarations. 3. Hook opening lines must place the viewer directly into the physical scene using second-person framing ('तुम्हारी गाड़ी', 'तुम्हारे दांतों पर 3 cars') or counter-intuitive paradoxes ('जो car पिचक जाती है, वो तुम्हें ज़्यादा बचाती है'). 4. Keep script length strictly under 25-30 seconds total run time, aiming for 12-16 second average watch times; 40-55 second formats catastrophically collapsed stayed rates below 38%. 5. Never use English-only titles or Hinglish technical jargon, which caused immediate swiping (<25-37% stayed) compared to pure conversational Devanagari script.",
   "winning_hooks": [
-    "Interactive Imagination Hooks: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...' (Stayed 67.6%, 1,345 views)",
-    "Counter-intuitive Safety/Physics Paradox: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (Stayed 66.5%, 1,572 views)",
-    "Direct Action Curiosity Question: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (Stayed 68.5%, 1,362 views)",
-    "Specific Quantitative Visual Hook: 'ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।' (Top video, 2,629 views)"
+    "Paradox Hook: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (Immediate counter-intuitive safety fact)",
+    "Extreme Physical Scale Hook: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।' (Visual, relatable everyday object used as a unit of measurement)",
+    "Direct Question Hook: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (Direct mirror of high-curiosity title without fluff)",
+    "Action/Stakes Hook: 'बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।' (Immediate real-world consequence to the viewer)"
   ],
   "avoid": [
-    "Abstract cellular biology terms without tangible macro scale (ATP molecules, cell turbines, DNA length in nucleus, red blood cells).",
-    "Declarative textbook statements as hooks (e.g., 'आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं।').",
-    "Hinglish English-script titles and long technical jargon like 'hydroplaning' or 'radioactive materials'.",
-    "Compilation/multi-fact Shorts titled like '6 रोज़मर्रा की बातें...' which collapse retention to under 13% average view percentage."
+    "Abstract microscopic / biochemistry topics (ATP synthesis, DNA in nucleus, red blood cells) which consistently stayed under 35% retention and failed reach.",
+    "English titles and mixed Latin script hooks (e.g., 'Common Household Items That Contain Radioactive Materials' generated a catastrophic 6.7% stayed rate).",
+    "Poetic or passive 1-sentence openers lacking visual drama (e.g., 'एक चोट, दर्द के दो संदेश' or 'एक नन्हे nucleus में दो मीटर DNA है').",
+    "Academic documentary preamble (e.g., 'डायनासोर के जीवाश्मों में वैज्ञानिकों को ऐसी सूक्ष्म आकृतियां क्यों मिली हैं...').",
+    "Videos structured longer than 40 seconds (all 40s+ videos stalled under 75 views)."
   ],
-  "next_experiment": "A/B test a Dinosaurs vs. Everyday Physics concept using identical visual editing: Script A starts with interactive imagination ('Socho... [relatable object comparison]') vs. Script B starting with a direct counter-intuitive statement ('Jo [object] [action] karta hai...'). Keep both under 20 seconds duration in pure Hindi."
+  "next_experiment": "A/B test the first 2 seconds on a high-performing theme (Car/Physics): Version A (Second-Person Scale Hook): 'सोचो, 100 km/h की रफ़्तार से ब्रेक लगाने पर तुम्हारी कार के ब्रेक तवे जितने लाल क्यों हो जाते हैं?' vs Version B (Direct Negation Hook): 'कार के ब्रेक गाड़ी को रोकते नहीं हैं, वे बस गति को आग में बदलते हैं।' Measure the delta in stayed_pct above the 65% breakout threshold."
 }

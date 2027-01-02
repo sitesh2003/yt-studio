@@ -1,20 +1,19 @@
 {
   "lessons": [
-    "Ground hooks in counterintuitive contrasts and tangible visuals rather than broad myth-busting or theoretical claims; the top performer (ताँबे की नली) reached 1.158 retention at 10% and 0.648 at 50% using a precise, surprising contrast (23 seconds vs under 1 second).",
-    "Avoid heavy multi-sentence text in the opening 15%; the largest viewer drop-offs consistently hit between 8% and 15% mark (often losing 30-40% of viewers at once, e.g., 40.3% drop in Woodpecker, 37.3% in Red Blood Cells, 37.2% in DNA) when the script dives into detailed scientific mechanisms too early.",
-    "Dinosaurs and physical action mechanisms reliably sustain end retention and beat benchmarks (T. rex arms held 0.214 at end with 0.68 vs similar; Mantis shrimp reached 0.57 vs similar), while abstract domestic/material science drops below 0.04 (Mosquito 0.035, Hot Pan 0.036, Crash Car 0.040).",
-    "State the payoff before the methodology; drops spike at 20-35% when scripts explain experimental setups ('Scientists ने computer model...', 'people wore nylon sleeves') before delivering the visual consequence.",
-    "There is not enough data to evaluate countdown effects, as 'countdown' was False across all 22 videos in this dataset."
+    "Start with vivid visual roleplay or immediate physical paradoxes (e.g., 'सोचो...', copper pipe magnet, cell turbines) to push 10-second retention over 105%.",
+    "Avoid launching into dense technical jargon or historical setup early in the video; historical modeling and protein details caused massive early drops (over 30-40%).",
+    "Maintain clear visual momentum; videos that retain best past 50% continuously present physical comparisons (e.g., weight in cars, magnetic braking force) rather than abstract concepts.",
+    "Do not repeat the opening premise or hook line halfway through the video, as unprogressed narrative triggers significant drop-offs between 25% and 50% mark."
   ],
   "worst_moment_types": [
-    "Immediate deep-dives into dense biological structures or scientific measurements at 8-15% (e.g., DNA histone reels, ATP mitochondrial folds, cell counts losing 33-40%).",
-    "Transitioning to scientific history or computer simulation explanations before showing the phenomenon (e.g., Apatosaurus 1997 vs 2022 computer models losing 36% at 12%).",
-    "Abstract or passive phenomena without kinetic action (e.g., amorphous glass, water evaporating off hot pans dropping below 5% final retention)."
+    "Dense technical jargon dumps early in the script (e.g., histone protein counts, van der Waals forces)",
+    "Historical background/timeline setups before establishing core visual payoff (e.g., computer models from 1997 vs 2022)",
+    "Slow introductory context and setup (e.g., wearing nylon sleeves for 6 hours for mosquito tests)"
   ],
   "best_hook_types": [
-    "Tangible physical anomalies with a stark comparison (e.g., magnet falling in 23s through copper vs under 1s in plastic; vs_similar_start: 0.49, end: 0.73).",
-    "Surprising anatomical combat or super-strength stats framed visually (e.g., T. rex arms lifting 200 kg / 3 humans; Mantis shrimp dual-strike at 1500 N; vs_similar_end: 0.57-0.68).",
-    "Subverting intuitive everyday mechanics with rapid motion descriptions (e.g., dogs biting rising columns of water, ATP rotating like an actual 100 Hz turbine)."
+    "Second-person perspective / imaginative roleplay hooks starting with 'सोचो...' ('Imagine...')",
+    "Surprising, visually quantifiable physical facts (e.g., magnet taking 23 seconds in a copper tube, 1,500 N double punch)",
+    "Counter-intuitive biological machinery hooks (e.g., a turbine spinning 100 times per second inside cells)"
   ],
   "studied": "2027-01-02",
   "videos": 22
