@@ -1,16 +1,15 @@
 {
-  "summary": "1. Replace abstract cellular/biochemistry concepts (ATP, nucleus, enzymes) entirely with visceral macro-physics, vehicle dynamics, and giant predator mechanics (cars, crashes, T. rex, sonic booms). 2. Keep total video duration strictly between 20 to 28 seconds; videos exceeding 40 seconds saw swiped-away rates spike above 70% and stalled under 100 views. 3. Open immediately with a physical sensory comparison using 'सोचो' (Imagine) paired with tangible everyday units (e.g., '3 cars stacked on your teeth') rather than textbook definitions. 4. Format titles as provocative Hindi questions containing high-contrast Latin words ('Car', 'Crash', 'Bite') paired with an intuitive emoji (🚗, 🦖, 🌧️) to stop the feed scroll. 5. Never use full Roman-script Hinglish or pure English titles/hooks, which uniformly ranked in the dead bottom third for retention and distribution.",
+  "summary": "1. High-performing videos heavily rely on universal curiosity triggers like physics anomalies (magnets in copper) and intuitive physics misconceptions rather than complex microscopic biology.\n2. High-stayed video titles and first sentences immediately challenge common everyday assumptions using direct statements or rhetorical questions (e.g., starting with 'क्या' or a bold assertion about cars/physics).\n3. Successful hooks avoid fluff and establish a counter-intuitive fact within the first 3 seconds, creating an instant knowledge gap that prevents swiping.\n4. Low-performing or lower-viewed content tends to lean into dense biological micro-topics (like ATP, DNA inside a nucleus) which fail to grab casual Shorts scrollers instantly.\n5. Content length and pacing need to match the immediate visual payload; high-stayed formats use tight, direct declarations instead of long introductory storytelling.",
   "winning_hooks": [
-    "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था। (67.6% stayed)",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है। (66.5% stayed)",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए। (67.2% stayed)",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था? (68.5% stayed)"
+    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।",
+    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
+    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
+    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
   ],
   "avoid": [
-    "Abstract microscopic biology topics (ATP molecules, DNA folding, cellular motors, blood cell counts) which consistently generated <35% stayed rates.",
-    "English and Romanized-Hinglish titles (e.g., 'Why Your Smoke Detector Is Radioactive', 'Common Household Items...') which collapsed retention to 6.7%-37%.",
-    "Pacing over 40 seconds; long formats dragged view percentages down and failed algorithmic feed testing.",
-    "Passive, academic opening statements like 'एक नन्हे nucleus में दो मीटर DNA है' or 'इस वक़्त आपके अंदर...' without an immediate conflict or paradox."
+    "Starting hooks with dry statistical facts or heavy scientific terminology like 'nucleus' or 'ATP'.",
+    "Using passive or overly long introductory sentences that delay the core premise beyond the 3-second mark.",
+    "Relying on abstract biological concepts without an immediate macro-scale physical comparison or everyday object connection."
   ],
-  "next_experiment": "Run an A/B hook test on the same car physics topic: Test Hook A ('सोचो' + visceral physical scale: 'सोचो, अगर 100 की speed पर crash हो जाए, तो seatbelt तुम्हारी पसलियों पर 1 हाथी जितना वज़न डालती है') versus Hook B (Paradox question: 'Car crash में जान बचाने के लिए seatbelt का थोड़ा ढीला होना क्यों ज़रूरी है?'), keeping both videos identical at 22 seconds duration with Devnagari + Latin-keyword titles."
+  "next_experiment": "A/B test two videos on everyday physics misconceptions: Video A uses a direct question in the title and hook (e.g., 'क्या बर्फ पानी पर सच में तैरती है?'), while Video B uses a direct contradiction statement ('बर्फ पानी पर तैरती नहीं, वह डूबती आधी है'). Track which format yields a higher stayed_pct past the crucial 3-second threshold."
 }

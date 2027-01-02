@@ -1,21 +1,20 @@
 {
   "lessons": [
-    "Start with a striking physical contrast or counter-intuitive experiment using concrete numbers (e.g., magnet taking 23 seconds in copper tube, T. rex arm lifting 200kg) to achieve initial rewatches (>1.0 at 10%).",
-    "Avoid launching into detailed research methodology or historical timelines early (e.g., referencing '1997 computer model' caused a 36% drop at 12s in the Apatosaurus video).",
-    "Keep hooks active and direct rather than laying out lengthy multi-sentence setup stories (e.g., mosquito experiment backstory caused a 31% drop at 10s).",
-    "Explain scientific mechanisms through vivid mechanical metaphors (e.g., internal turbines spinning 100x/sec, spring-loaded hammer) to sustain end retention above typical YouTube benchmarks.",
-    "Data regarding countdowns is insufficient as no videos in this dataset contained countdowns."
+    "Start with provocative facts or direct statements rather than slow setups, as hooks yielding a start score above 0.35 (e.g. Copper tube magnet video at 0.49) retain over 1.15x viewers at 10%, whereas generic questions or slow intros tank early retention down to ~0.86-0.89.",
+    "Avoid redundant explanations or mid-video recaps; drop-offs heavily cluster around lines that repeat a premise just stated (such as the mosquito and woodpecker scripts), causing 30%+ audience bleed between 10% and 40% timestamps.",
+    "Keep technical definitions concise; dense physics or biological breakdowns without immediate payoff trigger rapid exits at the 50% mark, dropping retention below 0.20 in complicated topics like DNA or glass properties.",
+    "Leverage physical curiosity and visible paradoxes early in the middle section; top-performing videos (like the copper tube magnet and turbine videos) maintain high engagement (~0.65 to 0.74 vs similar) by sustaining a fast-paced buildup without stalling."
   ],
   "worst_moment_types": [
-    "Long experimental setup descriptions and study methodology details (e.g., wearing nylon sleeves for 6 hours).",
-    "Historical background timelines or dates before explaining the main phenomenon (e.g., citing study years like 1997 vs 2022).",
-    "Abstract numerical breakdowns and cell counting logic early in the video."
+    "Repeating or re-explaining the core premise right after the hook",
+    "Dense, jargon-heavy biological or physical descriptions without visual progression",
+    "Slow narrative pacing or transitional filler phrases in the middle section"
   ],
   "best_hook_types": [
-    "Counter-intuitive physical demonstrations with specific duration or force measurements (e.g., magnet taking 23s to fall in copper tube).",
-    "Vivid, punchy mechanical facts about living things (e.g., microscopic turbines spinning 100 times per second, shrimp dual-strike punch).",
-    "Direct relatable physical questions combined with high action (e.g., how much small T. rex arms could lift)."
+    "Immediate shocking counterintuitive facts (e.g., magnets floating slowly down copper tubes or internal turbines spinning)",
+    "Short, punchy declarative statements that challenge common assumptions",
+    "Direct physical paradoxes that instantly demand an explanation"
   ],
-  "studied": "2027-01-01",
+  "studied": "2027-01-02",
   "videos": 22
 }

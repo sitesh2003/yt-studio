@@ -1,5 +1,5 @@
 {
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "channel": "hi",
   "targets": {
     "stayed_pct": 65.0,
@@ -7,11 +7,11 @@
     "shares_per_1k": 2.0
   },
   "rules": [
-    "HOOK FIRST: median stayed 48% vs the 65% the feed needs. Copy the shape of: \"Popcorn बस फटता नहीं है। वह एक टाँग पर उछलता है।\" (59.9%); \"आपका कुत्ता पानी चम्मच की तरह नहीं उठाता। वो पानी ऊपर खींचकर काटता है।\" (57.1%); \"ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।\" (56.6%). Never open like: \"ज़्यादा गर्म तवे पर पानी की बूँदें ज़्यादा देर टिकती हैं। वे अपनी ही भाप पर तैरत\" (43.9%); \"आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं। मांसपेशी नहीं, दिमाग़ नहीं।\" (34.3%); \"एक नन्हे nucleus में दो मीटर DNA है।\" (28.7%).",
-    "KEEP THEM: median 37% of each video watched (target 70%); the biggest drop is at ~14% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
-    "SHAREABLE: 3 shares from 9,698 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
+    "HOOK FIRST: median stayed 48% vs the 65% the feed needs. Copy the shape of: \"Popcorn बस फटता नहीं है। वह एक टाँग पर उछलता है।\" (57.8%); \"आपका कुत्ता पानी चम्मच की तरह नहीं उठाता। वो पानी ऊपर खींचकर काटता है।\" (57.1%); \"ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।\" (56.6%). Never open like: \"ज़्यादा गर्म तवे पर पानी की बूँदें ज़्यादा देर टिकती हैं। वे अपनी ही भाप पर तैरत\" (43.9%); \"आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं। मांसपेशी नहीं, दिमाग़ नहीं।\" (34.3%); \"एक नन्हे nucleus में दो मीटर DNA है।\" (28.7%).",
+    "KEEP THEM: median 36% of each video watched (target 70%); the biggest drop is at ~14% of the runtime: put the payoff picture there, and cut every line that only sets up. Shorter wins when the drop is early: aim 20-30 s.",
+    "SHAREABLE: 3 shares from 9,341 views (median 0.0 per 1,000; target 2.0). Pick topics a viewer SENDS to settle an argument or to look clever, and end on one quotable line with the number in it.",
     "OUTSIDE YOUTUBE: 0.0% of views from shared links, so nobody is passing videos on yet.",
-    "MORE LIKE: ताँबे की नली में चुंबक 23 सेकंड में गिरता है 🧲; स्ट्रॉ से आप पानी खींचते नहीं हैं 🥤; आपका कुत्ता पानी चम्मच की तरह नहीं पीता 🐶. LESS LIKE: एक अपैटोसॉरस का वज़न कितनी Cars के बराबर था? 🦕; मच्छर आपको दूसरों से ज़्यादा क्यों काटते हैं? 🦟; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖.",
+    "MORE LIKE: ताँबे की नली में चुंबक 23 सेकंड में गिरता है 🧲; स्ट्रॉ से आप पानी खींचते नहीं हैं 🥤; आपका कुत्ता पानी चम्मच की तरह नहीं पीता 🐶. LESS LIKE: हाथी दौड़ता है, पर कभी हवा में नहीं उठता 🐘; एक अपैटोसॉरस का वज़न कितनी Cars के बराबर था? 🦕; क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖.",
     "EXPERIMENT (Hindi Shorts 23-28 s instead of 38-40 s): FAIL: the change alone did not lift the numbers; try the next lever"
   ],
   "experiment": {
@@ -43,11 +43,11 @@
   "sources": [
     {
       "insightTrafficSourceType": "SHORTS",
-      "views": 18702
+      "views": 18363
     },
     {
       "insightTrafficSourceType": "YT_SEARCH",
-      "views": 626
+      "views": 609
     },
     {
       "insightTrafficSourceType": "YT_CHANNEL",
@@ -55,7 +55,7 @@
     },
     {
       "insightTrafficSourceType": "SUBSCRIBER",
-      "views": 25
+      "views": 24
     },
     {
       "insightTrafficSourceType": "YT_OTHER_PAGE",
@@ -79,7 +79,7 @@
       "video": "owNFUNMvjYk",
       "title": "ताँबे की नली में चुंबक 23 सेकंड में गिरता है 🧲",
       "hook": "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।",
-      "age_days": 14.6,
+      "age_days": 15.0,
       "published": "2026-12-18",
       "views": 2629,
       "shares": 0,
@@ -103,7 +103,7 @@
       "video": "fBWIb-XuU_8",
       "title": "स्ट्रॉ से आप पानी खींचते नहीं हैं 🥤",
       "hook": "स्ट्रॉ से आप पानी नहीं खींचते। हवा उसे धकेलती है।",
-      "age_days": 27.3,
+      "age_days": 27.8,
       "published": "2026-12-05",
       "views": 1287,
       "shares": 1,
@@ -127,7 +127,7 @@
       "video": "LHt5ZJmIK2Q",
       "title": "आपका कुत्ता पानी चम्मच की तरह नहीं पीता 🐶",
       "hook": "आपका कुत्ता पानी चम्मच की तरह नहीं उठाता। वो पानी ऊपर खींचकर काटता है।",
-      "age_days": 15.6,
+      "age_days": 16.0,
       "published": "2026-12-17",
       "views": 1274,
       "shares": 0,
@@ -151,7 +151,7 @@
       "video": "txDq72u0dgI",
       "title": "पुराने शीशे धीरे-धीरे बह नहीं रहे 🪟",
       "hook": "पुराना शीशा धीरे-धीरे बह नहीं रहा। वो बना ही टेढ़ा था।",
-      "age_days": 26.3,
+      "age_days": 26.8,
       "published": "2026-12-06",
       "views": 1265,
       "shares": 0,
@@ -175,7 +175,7 @@
       "video": "OuoFZx5mpbY",
       "title": "ये झींगा एक मुक्के में दो बार मारता है 🦐",
       "hook": "ये झींगा एक ही मुक्के में शिकार को दो बार मारता है।",
-      "age_days": 17.6,
+      "age_days": 18.0,
       "published": "2026-12-15",
       "views": 1247,
       "shares": 0,
@@ -196,33 +196,10 @@
       ]
     },
     {
-      "video": "ll0Vt3Ytm2s",
-      "title": "छिपकली शीशे पर कैसे चलती है? (न suction, न गोंद) 🦎",
-      "hook": "Gecko छिपकली सीधे शीशे पर दौड़ सकती है। न suction cup, न गोंद।",
-      "age_days": 28.6,
-      "published": "2026-12-04",
-      "views": 618,
-      "shares": 2,
-      "subs": 0,
-      "averageViewPercentage": 32.8,
-      "stayed_pct": 48.4,
-      "shares_per_1k": 3.24,
-      "kept_at_end": 0.087,
-      "biggest_drop": {
-        "at": 0.08,
-        "lost": 0.328,
-        "line": "Gecko छिपकली सीधे शीशे पर दौड़ सकती है। न suction cup, न गोंद। उसकी उंगलियों को zoom करें, तो उन पर लाखों छोटे बाल दिखते हैं। हर बाल सैकड़ों और भी छोटे सिरों में बँट जाता है। एक छिपकली पर लगभग एक अरब। हर सिरा शीशे के इतने पास पहुँचता है, कि अणुओं के बीच का हल्का खिंचाव, जिसे van der Waals force कहते हैं, काम करने लगता है। एक सिरे का खिंचाव लगभग कुछ नहीं। पर एक अरब सिरे मिलकर पूरी छिपकली को थाम लेते हैं। दो हज़ार दो के प्रयोगों में, एक अकेला बाल पानी पसंद करने वाली और पानी हटाने वाली, दोनों सतहों पर बराबर चिपका। यानी यह गीला गोंद नहीं है। छोड़ने के लिए, छिपकली अपनी उंगलियाँ सिरे से, tape की तरह, उखाड़ लेती है। छिपकली न suction लगाती है, न गोंद। एक अरब छोटे सिरे इतने पास जाते हैं कि अणु उन्हें शीशे से खींच लेते हैं। तो अगर आपके पैर छिपकली जैसे होते, तो आप क्या बनाते?"
-      },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage"
-      ]
-    },
-    {
       "video": "-Za-XGY_dlA",
       "title": "एक नन्हे nucleus में 2 मीटर DNA 🧬",
       "hook": "एक नन्हे nucleus में दो मीटर DNA है।",
-      "age_days": 18.6,
+      "age_days": 19.0,
       "published": "2026-12-14",
       "views": 307,
       "shares": 0,
@@ -243,10 +220,33 @@
       ]
     },
     {
+      "video": "ll0Vt3Ytm2s",
+      "title": "छिपकली शीशे पर कैसे चलती है? (न suction, न गोंद) 🦎",
+      "hook": "Gecko छिपकली सीधे शीशे पर दौड़ सकती है। न suction cup, न गोंद।",
+      "age_days": 29.0,
+      "published": "2026-12-04",
+      "views": 307,
+      "shares": 2,
+      "subs": 0,
+      "averageViewPercentage": 26.6,
+      "stayed_pct": 44.3,
+      "shares_per_1k": 6.51,
+      "kept_at_end": 0.087,
+      "biggest_drop": {
+        "at": 0.08,
+        "lost": 0.328,
+        "line": "Gecko छिपकली सीधे शीशे पर दौड़ सकती है। न suction cup, न गोंद। उसकी उंगलियों को zoom करें, तो उन पर लाखों छोटे बाल दिखते हैं। हर बाल सैकड़ों और भी छोटे सिरों में बँट जाता है। एक छिपकली पर लगभग एक अरब। हर सिरा शीशे के इतने पास पहुँचता है, कि अणुओं के बीच का हल्का खिंचाव, जिसे van der Waals force कहते हैं, काम करने लगता है। एक सिरे का खिंचाव लगभग कुछ नहीं। पर एक अरब सिरे मिलकर पूरी छिपकली को थाम लेते हैं। दो हज़ार दो के प्रयोगों में, एक अकेला बाल पानी पसंद करने वाली और पानी हटाने वाली, दोनों सतहों पर बराबर चिपका। यानी यह गीला गोंद नहीं है। छोड़ने के लिए, छिपकली अपनी उंगलियाँ सिरे से, tape की तरह, उखाड़ लेती है। छिपकली न suction लगाती है, न गोंद। एक अरब छोटे सिरे इतने पास जाते हैं कि अणु उन्हें शीशे से खींच लेते हैं। तो अगर आपके पैर छिपकली जैसे होते, तो आप क्या बनाते?"
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage"
+      ]
+    },
+    {
       "video": "piss8d6vJFQ",
       "title": "आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं 🩸",
       "hook": "आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं। मांसपेशी नहीं, दिमाग़ नहीं।",
-      "age_days": 21.6,
+      "age_days": 22.0,
       "published": "2026-12-11",
       "views": 242,
       "shares": 0,
@@ -270,7 +270,7 @@
       "video": "NyN5VYu0AMU",
       "title": "आपके अंदर असली turbine घूम रहे हैं 🌀",
       "hook": "आपकी कोशिकाओं के अंदर एक turbine हर सेकंड लगभग सौ बार घूम रहा है।",
-      "age_days": 24.6,
+      "age_days": 25.0,
       "published": "2026-12-08",
       "views": 227,
       "shares": 0,
@@ -294,7 +294,7 @@
       "video": "AicrRep2WS4",
       "title": "बहुत गर्म तवे पर पानी क्यों नाचता है? 💧",
       "hook": "ज़्यादा गर्म तवे पर पानी की बूँदें ज़्यादा देर टिकती हैं। वे अपनी ही भाप पर तैरती हैं।",
-      "age_days": 26.6,
+      "age_days": 27.0,
       "published": "2026-12-06",
       "views": 196,
       "shares": 0,
@@ -318,13 +318,13 @@
       "video": "3Tb9rII9hlg",
       "title": "Popcorn एक टाँग पर उछलता है 🍿",
       "hook": "Popcorn बस फटता नहीं है। वह एक टाँग पर उछलता है।",
-      "age_days": 27.6,
+      "age_days": 28.0,
       "published": "2026-12-05",
-      "views": 187,
+      "views": 147,
       "shares": 0,
       "subs": 0,
-      "averageViewPercentage": 29.7,
-      "stayed_pct": 59.9,
+      "averageViewPercentage": 30.8,
+      "stayed_pct": 57.8,
       "shares_per_1k": 0.0,
       "kept_at_end": 0.0588,
       "biggest_drop": {
@@ -342,7 +342,7 @@
       "video": "5JogwZcHWb4",
       "title": "आपके अंदर की घूमती मोटर ऊर्जा कैसे बनाती है ⚙️",
       "hook": "इस नन्हे turbine का हर चक्कर, ATP के तीन अणु बनाता है। देखिए कैसे।",
-      "age_days": 23.6,
+      "age_days": 24.0,
       "published": "2026-12-09",
       "views": 65,
       "shares": 0,
@@ -360,7 +360,7 @@
       "video": "4qA9J7hgT7k",
       "title": "आपकी नसों में नीला ख़ून नहीं है 🩸",
       "hook": "आपका ख़ून कभी नीला नहीं होता।",
-      "age_days": 20.6,
+      "age_days": 21.0,
       "published": "2026-12-12",
       "views": 44,
       "shares": 0,
@@ -378,7 +378,7 @@
       "video": "G1fbv0OmlLE",
       "title": "आपकी कोशिकाओं की गुप्त ज़िंदगी: शरीर के अंदर 3D में",
       "hook": "इस वक़्त आपके अंदर लाखों नन्ही लाल तश्तरियाँ लुढ़कती हुई दौड़ रही हैं, और आप उन्हें गिनती से भी तेज़ बना रहे हैं।",
-      "age_days": 19.3,
+      "age_days": 19.8,
       "published": "2026-12-13",
       "views": 26,
       "shares": 0,
@@ -396,7 +396,7 @@
       "video": "GR0cdvpmAHk",
       "title": "आप रोज़ 40 kg ATP खर्च करते हैं ⚡",
       "hook": "आराम करते हुए भी, आप रोज़ लगभग चालीस किलो ATP नाम का अणु खर्च करते हैं।",
-      "age_days": 25.6,
+      "age_days": 26.0,
       "published": "2026-12-07",
       "views": 14,
       "shares": 0,
@@ -414,7 +414,7 @@
       "video": "d8zNTupzSmw",
       "title": "पैर टकराने पर दर्द दो बार क्यों आता है? 🦶",
       "hook": "एक चोट, दर्द के दो संदेश।",
-      "age_days": 19.6,
+      "age_days": 20.0,
       "published": "2026-12-13",
       "views": 14,
       "shares": 0,
@@ -432,7 +432,7 @@
       "video": "haqEwgaRNvU",
       "title": "स्टील का चम्मच लकड़ी से ठंडा नहीं होता 🥄",
       "hook": "स्टील का चम्मच लकड़ी वाले से ठंडा नहीं होता। वो बस आपकी गर्मी जल्दी चुराता है।",
-      "age_days": 25.3,
+      "age_days": 25.8,
       "published": "2026-12-07",
       "views": 12,
       "shares": 0,
@@ -447,34 +447,10 @@
       ]
     },
     {
-      "video": "SCHsg9YgRDc",
-      "title": "T. rex के छोटे हाथ कितने ताकतवर थे? 🦖",
-      "hook": "सोचो, T. rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था।",
-      "age_days": 35.6,
-      "published": "2026-11-27",
-      "views": 9,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 48.6,
-      "stayed_pct": 55.6,
-      "shares_per_1k": 0.0,
-      "kept_at_end": 0.21350000000000002,
-      "biggest_drop": {
-        "at": 0.14,
-        "lost": 0.187,
-        "line": "rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था। मतलब एक छोटे हाथ से तीन बड़े लोगों को उठाना। Scientists ने ये उसकी हड्डियों से समझा, जहां biceps जुड़ी थी, उन निशानों से। तो फिर ये इतने छोटे क्यों थे?"
-      },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "e07heJ_ZKvQ",
       "title": "क्या Apatosaurus की पूंछ आवाज़ से तेज़ चलती थी? 🦕",
       "hook": "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-      "age_days": 34.6,
+      "age_days": 35.0,
       "published": "2026-11-28",
       "views": 8,
       "shares": 0,
@@ -497,7 +473,7 @@
       "video": "f2dtDCO7R54",
       "title": "6 रोज़मर्रा की बातें, जो लगभग सब गलत समझते हैं",
       "hook": "मिर्च आपके मुँह को गरम नहीं करती। मच्छरों को मीठे ख़ून से कोई मतलब नहीं। और कठफोड़वे की खोपड़ी कोई shock absorber नहीं है।",
-      "age_days": 22.3,
+      "age_days": 22.8,
       "published": "2026-12-10",
       "views": 8,
       "shares": 0,
@@ -511,10 +487,34 @@
       ]
     },
     {
+      "video": "SCHsg9YgRDc",
+      "title": "T. rex के छोटे हाथ कितने ताकतवर थे? 🦖",
+      "hook": "सोचो, T. rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था।",
+      "age_days": 36.0,
+      "published": "2026-11-27",
+      "views": 5,
+      "shares": 0,
+      "subs": 0,
+      "averageViewPercentage": 31.2,
+      "stayed_pct": 60.0,
+      "shares_per_1k": 0.0,
+      "kept_at_end": 0.21350000000000002,
+      "biggest_drop": {
+        "at": 0.14,
+        "lost": 0.187,
+        "line": "rex के ये छोटे हाथ, शायद हर एक करीब दो सौ किलो उठा सकता था। मतलब एक छोटे हाथ से तीन बड़े लोगों को उठाना। Scientists ने ये उसकी हड्डियों से समझा, जहां biceps जुड़ी थी, उन निशानों से। तो फिर ये इतने छोटे क्यों थे?"
+      },
+      "misses": [
+        "stayed_pct",
+        "averageViewPercentage",
+        "shares_per_1k"
+      ]
+    },
+    {
       "video": "WxMPmmfvdrk",
       "title": "T. rex का Bite कितना ताकतवर था? 🦖",
       "hook": "सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं। इतने ज़ोर से T. rex काटता था।",
-      "age_days": 40.6,
+      "age_days": 41.0,
       "published": "2026-11-22",
       "views": 5,
       "shares": 0,
@@ -538,7 +538,7 @@
       "video": "_MDBELTSnxI",
       "title": "आपके शरीर की ऊर्जा आखिर जाती कहाँ है? 🔋",
       "hook": "बिल्कुल चुपचाप बैठे हुए भी, आपकी कोशिकाएँ रोज़ लगभग चालीस किलो ATP खर्च कर देती हैं।",
-      "age_days": 22.6,
+      "age_days": 23.0,
       "published": "2026-12-10",
       "views": 5,
       "shares": 0,
@@ -556,7 +556,7 @@
       "video": "RHqSAh3-6t4",
       "title": "हाथी दौड़ता है, पर कभी हवा में नहीं उठता 🐘",
       "hook": "हाथी पच्चीस किलोमीटर प्रति घंटा दौड़ता है, और ज़मीन कभी नहीं छोड़ता।",
-      "age_days": 16.6,
+      "age_days": 17.0,
       "published": "2026-12-16",
       "views": 3,
       "shares": 0,
@@ -573,7 +573,7 @@
       "video": "91w1D5T6cDI",
       "title": "एक अपैटोसॉरस का वज़न कितनी Cars के बराबर था? 🦕",
       "hook": "एक अपैटोसॉरस को तराज़ू पर बराबर करने के लिए, कितनी कारें चाहिए?",
-      "age_days": 33.6,
+      "age_days": 34.0,
       "published": "2026-11-29",
       "views": 2,
       "shares": 0,
@@ -594,34 +594,10 @@
       ]
     },
     {
-      "video": "fRAb53Ui1ZE",
-      "title": "मच्छर आपको दूसरों से ज़्यादा क्यों काटते हैं? 🦟",
-      "hook": "कुछ लोग सच में मच्छरों को ज़्यादा खींचते हैं। और इसका मीठे ख़ून से कोई लेना-देना नहीं है।",
-      "age_days": 30.6,
-      "published": "2026-12-02",
-      "views": 2,
-      "shares": 0,
-      "subs": 0,
-      "averageViewPercentage": 0,
-      "stayed_pct": 0.0,
-      "shares_per_1k": 0.0,
-      "kept_at_end": 0.0345,
-      "biggest_drop": {
-        "at": 0.1,
-        "lost": 0.31,
-        "line": "कुछ लोग सच में मच्छरों को ज़्यादा खींचते हैं। और इसका मीठे ख़ून से कोई लेना-देना नहीं है। एक research में, लोगों ने छह घंटे तक अपनी बाँहों पर nylon की आस्तीन पहनी। फिर मच्छरों को दो लोगों की आस्तीनों में से एक चुनने दिया गया। एक व्यक्ति, सबसे कम पसंद वालों से सौ गुना से भी ज़्यादा पसंद किया गया। और सालों तक, वही लोग जीतते रहे। फ़र्क़ उनकी त्वचा पर था: त्वचा के तेल से बने acids ज़्यादा थे। सूँघने के ख़ास sensor हटाए गए मच्छर भी, इन लोगों को पहचान लेते थे। और blood group?"
-      },
-      "misses": [
-        "stayed_pct",
-        "averageViewPercentage",
-        "shares_per_1k"
-      ]
-    },
-    {
       "video": "wBAmoqMBEeg",
       "title": "क्या T. rex तुम्हारी Car से तेज़ दौड़ सकता था? 🦖",
       "hook": "Movies में T. rex गाड़ी का पीछा करता है। पर असली T. rex शायद दौड़ ही नहीं सकता था।",
-      "age_days": 41.3,
+      "age_days": 41.8,
       "published": "2026-11-21",
       "views": 2,
       "shares": 0,
@@ -945,6 +921,15 @@
       "views_28d": 19421,
       "stayed_med": 48.2,
       "watched_med": 36.8,
+      "shares_per_1k_med": 0.0,
+      "shares": 3
+    },
+    {
+      "date": "2027-01-02",
+      "videos": 25,
+      "views_28d": 19064,
+      "stayed_med": 48.0,
+      "watched_med": 35.9,
       "shares_per_1k_med": 0.0,
       "shares": 3
     }
