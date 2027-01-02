@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Lead with an audacious, concrete contrast or myth debunking (e.g., 'This shark is older than the United States' hit 1.85 at 10%); avoid re-asking the title question or using vague one-word openers like 'Maa!', which yielded <1.0 retention.",
-    "Do not transition from the hook into study methodology or academic history ('In one study, volunteers wore...', 'Scientists filmed three kinds of woodpecker...'); these trigger immediate 27-33% viewer drops at 10-15% into the video.",
-    "Remove 'pause and guess' countdowns and interactive prompts; viewers treat them as dead air, causing mid-video drops of 8% to 15% (e.g., foil lost 15.2% at the 3-2-1 countdown).",
-    "Delay technical naming and microscopic jargon (e.g., introducing 'TRPV1' dropped 29.7%, 'ATP synthase' dropped 37.0%) until the macroscopic phenomenon is clearly visualized.",
-    "Avoid trailing rhetorical questions or explicit share requests at the end ('Send this to...', 'Would you stand behind it?'); these leak 10-18% of remaining viewers right before potential loop/rewatch."
+    "Start with explicit myth-busting or extreme shock statistics (e.g., 'older than the US' reached 1.85 10% retention) rather than weak questions or casual setups like 'That sweet maple syrup...' which dipped below 1.0.",
+    "Eliminate interactive pauses and countdowns ('Pause and guess...', 'three, two, one'); data shows viewers consistently drop off during these fill-in beats.",
+    "Bypass background narrative setups (e.g., explaining tree sap seasons or experiment methodology) and deliver the core physiological/physical mechanism immediately.",
+    "Remove explicit share CTAs and closing rhetorical questions at the end (e.g., 'Send this to...', 'Would you stand behind it?'); retention drops steeply at >90% when viewers recognize the wrap-up.",
+    "Avoid repeating ideas or re-stating identical setup lines in consecutive sentences."
   ],
   "worst_moment_types": [
-    "Study setup and research backstory ('Scientists filmed...', 'Scientists have argued for 60 years...', 'In one study...')",
-    "Interactive pauses and countdowns ('Pause and guess... three, two, one')",
-    "Early technical jargon and molecular receptor names ('TRPV1', 'ATP synthase') introduced right after the hook",
-    "Filler bridge lines that restate the obvious ('They look like similar fruits', 'It weighed about eight tonnes')",
-    "Late-video call-to-actions and rhetorical wrap-up questions at 90%+ mark"
+    "Interactive prompts and countdowns ('Pause and guess...', 'three, two, one')",
+    "Slow background context or setup details before delivering the core explanation",
+    "End-of-video share calls-to-action and rhetorical closing signposts near the end",
+    "Repetitive lines rephrasing previously stated concepts"
   ],
   "best_hook_types": [
-    "Surprising scale comparisons anchoring science to everyday frames of reference ('older than the United States', 'use 40 kilograms of a molecule called ATP every day')",
-    "Direct, confident myth contradictions ('Old window glass isn't slowly flowing', \"You don't suck a drink up a straw\", \"Standing still wouldn't hide you\")",
-    "Side-by-side contrast of familiar items with opposing behaviors ('Tuna meat is red while cod is pure white', 'Both packs are past their date... one can make you ill')"
+    "Directly debunking common everyday assumptions ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
+    "Extreme paradoxical numbers and shock facts ('older than the United States', '40 kg of ATP every day')",
+    "Immediate high-stakes safety or danger statements ('Rain doubles your braking distance', 'Both packs are past their date')"
   ],
   "studied": "2027-01-02",
   "videos": 59
