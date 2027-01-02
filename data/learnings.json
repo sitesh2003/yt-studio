@@ -1,18 +1,17 @@
 {
-  "summary": "1. Replace conversational dialogue ('Maa!...') and narrative backstory ('December 2025, India...') with an immediate, high-friction counter-claim or metric comparison in sentence one. 2. Anchor abstract numbers to everyday heavy objects (e.g., 'three small cars stacked', 'balance one Apatosaurus') rather than raw textbook measurements (e.g., 'boils at 120 °C', 'holds 2 metres of DNA'). 3. Keep video target duration under 20 seconds; every high-performing video that broke 1,400 views maintained an average view duration between 14 and 21 seconds. 4. Write titles framing a direct head-to-head confrontation or multiplier mechanism ('Double Speed Means 4x Braking', 'Outrun Your Car') rather than open-ended 'Why' or vague curiosity topics ('Hold Secrets', 'Did Scientists Find Real Dinosaur Blood?'). 5. Match the hook wording directly to the title's promise within the first 1.5 seconds instead of providing context or disclaimers before the payoff.",
+  "summary": "1. High-stayed hooks (>56% stayed_pct) start with an immediate, surprising physical scale comparison (e.g., 'three small cars stacked', '480 kilometres') or direct second-person immersion ('You're a baby tyrannosaur') in the very first 6 words. 2. Winning titles pose punchy direct questions or state shocking counter-intuitive facts with single emojis; avoid long textbook descriptions and 'Scientists just found' news headlines which fail to convert. 3. High-view topics center on Dinosaurs paired with everyday objects (T. rex vs. cars) and extreme daily physics/biology (braking distance, blood cell journey), whereas abstract astronomy and complex dialogue-skits stall below 500 views. 4. Retaining viewers through the initial test phase requires tight video lengths of 15 to 21 seconds with a single narrative arc, as videos stretching past 30 seconds suffer massive drop-offs unless paired with extreme rewatchability. 5. Avoid starting scripts with dialogue roleplays ('Maa! Isn't that...'), weak setup qualifiers ('Fossilized bones can last...'), or multi-clause passive context before hitting the core twist.",
   "winning_hooks": [
-    "Concrete physical comparison hook: 'One T. rex bite pressed down like three small cars stacked on its teeth.' (Stayed: 50.6%, Views: 1,959)",
-    "Immediate counter-intuitive physical law: 'Drive twice as fast, and your car needs four times as far to stop.' (Stayed: 54.7%, Views: 1,516)",
-    "Unexpected bodily baseline metric: 'Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day.' (Stayed: 58.7%, Views: 1,190)",
-    "Misconception debunk with immediate biological cause: 'Wrinkly bath fingers aren't waterlogged. Your nerves did that.' (Stayed: 57.3%, Views: 1,228)",
-    "Direct challenge question with tangible scaling: 'How many family cars would it take to balance one Apatosaurus?' (Stayed: 60.5%, Views: 1,307)"
+    "The real T. rex probably couldn't run. Not even a jog.",
+    "One T. rex bite pressed down like three small cars stacked on its teeth.",
+    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "Every red cell in this drop will travel about 480 kilometres."
   ],
   "avoid": [
-    "Scripted dialogue or family banter hooks ('Maa! Isn't that the same oil...', 'Maa! Our gas cylinder has an expiry date...') which tanked stayed_pct to 30-33% and stalled views under 300.",
-    "Slow narrative scene-setting or dates ('December 2025, India. Five people slept...', 'Your car swerves off the highway right toward...').",
-    "Generic textbook declarations that state cold facts without friction or tension ('Inside your pressure cooker, water boils at about 120 degrees' had the lowest retention at 18.0%).",
-    "Overly broad, low-stakes curiosity phrases ('Most James Webb images hold secrets', 'Your frozen pond is secretly keeping fish alive').",
-    "Durations pushing above 30 seconds without proportional rewatch loops (e.g. 34-36s videos consistently underperformed on both views and swipe retention)."
+    "Dialogue roleplay openings (e.g., 'Maa! Our gas cylinder has an expiry date...')",
+    "Slow backstory setups before the fact (e.g., 'Pluto seemed like our solar system's edge, yet astronomers...')",
+    "Vague filler statements (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
+    "Titles styled like news articles or long explanations without a sharp question or clear myth bust"
   ],
-  "next_experiment": "A/B test a physics hook on a 16-second Short: Variant A (Multiplier/Tangible anchor: 'Fall from two stories and you hit the ground four times as hard.') vs Variant B (Direct Question debunk: 'Does falling twice as high double your impact?') using identical visuals to isolate whether numerical multiplier claims increase initial stayed_pct past 60%."
+  "next_experiment": "A/B test hook formats on the topic 'How Fast Can A Megalodon Swim?': Test Script A using a direct second-person physical scale hook ('A Megalodon could swallow your family car in one gulp') versus Script B using a traditional question hook ('How big was a Megalodon compared to a shark?'), keeping visual pacing and video duration identical at 18 seconds."
 }

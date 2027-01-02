@@ -1,22 +1,21 @@
 {
   "lessons": [
-    "Open immediately with a striking, counter-intuitive fact or mind-bending scale comparison rather than questions or vague setup (top performers like Greenland Shark, Old Window Glass, and ATP all opened with bold, counter-intuitive assertions and kept >1.4 at 10%).",
-    "Eliminate early methodology and 'scientists studied/built/tested' phrasing around 10-20%; across multiple videos (Woodpecker, Mosquitoes, T. rex Bite, Apatosaurus Weight), introducing research setup immediately triggered the largest drops of 20-33%.",
-    "Never introduce interactive pauses or 'pause and guess' countdowns in the first half; videos testing countdowns or pause cues (e.g., Maple Syrup lost 8.3% at 52%, Hot Foil lost 15.2% at 37%) saw immediate disengagement.",
-    "Do not repeat phrasing or state obvious bridge lines right after the hook; near-verbatim repeated ideas (Rain smell, Straw suction) and empty filler ('They look like similar fruits' losing 30%) caused instant steep abandonment.",
-    "Deliver the visual payoff alongside the explanation instead of lingering on abstract chemical or physical mechanics early; mid-tier drops consistently peaked when moving into dense structural explanations (e.g., ATP Synthase drops 37% at 14%)."
+    "Hook immediately with a specific counter-intuitive metric, historical comparison, or direct myth-bust rather than setup questions.",
+    "Do not repeat the title word-for-word in the opening line; restating the premise causes immediate viewer drop-off within the first 10-15%.",
+    "Never insert interactive friction like 'Pause and guess' or countdowns, as viewers swipe away during dead air and forced delays.",
+    "Eliminate mid-script line repetitions and slow descriptive padding; explain the scientific mechanism as soon as the hook lands.",
+    "Avoid late-video preachy calls-to-action (e.g., 'Send this to...') or off-topic rhetorical questions at >90% mark, which trigger early exits."
   ],
   "worst_moment_types": [
-    "Methodology and study setup intros ('Scientists filmed...', 'In one study, volunteers wore...', 'Scientists rebuilt it in a computer...') causing 20-33% drops.",
-    "Interactive pauses and countdown prompts ('Pause and guess... three, two, one', 'Pause and guess...') causing 8-15% drops.",
-    "Low-information bridge lines or obvious filler immediately after the hook ('They look like similar fruits', 'It weighed about eight tonnes', 'First, your muscles') causing drops up to 30%.",
-    "Repeated concepts or identical lines delivered back-to-back (seen in 'Rain Has No Smell' losing 31.2% and 6.7% on repeated line; 'Straw' losing 26.4% and 7.7%).",
-    "Overly aggressive call-to-action or generic outro questions at >90% mark ('Send this to the home...', 'Would you stand behind it?') triggering double-digit terminal drops."
+    "Interactive prompts and countdown pauses ('Pause and guess...', 'three, two, one')",
+    "Verbatim repetition of the title or initial hook premise in the opening seconds",
+    "Repeated lines or redundant explanatory sentences back-to-back",
+    "End-of-video calls to action and share requests at >90% progress"
   ],
   "best_hook_types": [
-    "Extreme comparative scale or temporal framing (e.g., 'This shark is older than the United States' holding 1.85 at 10% and 1.09 at end; '...use about forty kilograms of a molecule called ATP' holding 1.42 at 10%).",
-    "Direct myth-busting or perception contradiction (e.g., 'Old window glass isn't slowly flowing' holding 1.68 at 10% and 0.81 at end; 'Standing still probably wouldn't hide you from a T. rex' holding 1.26 at 10% and 0.57 at end).",
-    "Counter-intuitive physics or physical phenomenon claims (e.g., 'A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals' holding 1.22 at 10% and 0.46 at end; 'You don't suck a drink up a straw' holding 1.31 at 10%)."
+    "Extreme quantitative or historical comparisons ('older than the United States', '40 kg of ATP every day')",
+    "Direct debunking of popular myths or movie tropes ('Standing still wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')",
+    "Immediate counter-intuitive physical facts stated without backstory ('Inside your cells, a turbine is spinning...')"
   ],
   "studied": "2027-01-02",
   "videos": 59
