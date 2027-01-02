@@ -1,18 +1,18 @@
 {
-  "summary": "1. Replace broad narrative preambles with immediate numeric or physical contradictions in sentence one (e.g., 'One T. rex bite pressed down like three small cars').\n2. Match the title identically or near-identically to the hook premise instead of framing titles as generic clickbait mysteries.\n3. Frame hooks around tangible everyday mechanics or iconic benchmarks (cars, speed, T. rex bite force) rather than abstract micro-biology or warnings.\n4. Keep Short durations strictly between 15 and 22 seconds, as 30+ second videos collapse below 40% retention and stall distribution.\n5. Cut conversational fluff, multi-sentence setups, and scene-setting ('Right now...', 'December 2025...')—deliver the punchline fact in under 12 words.",
+  "summary": "1. High-stayed hooks (>56%) open instantly with a concrete, physical counter-intuition or scale comparison (e.g., 'three small cars stacked', 'burn through 40 kg') rather than scenic setup. 2. Dinosaur vs human/vehicle comparisons consistently generate both top-tier stayed rates (>52%) and 1,500-2,700 views, outperforming microscopic cell biology. 3. Avoid melodramatic fear-bait framing with '😨' emojis ('Can Kill You', 'Coal Fire'), which collapsed retention into the 18-33% range. 4. Cut first-sentence hook length to under 12 words; low-stayed videos wasted words on throat-clearing preambles like 'Pluto seemed like our solar system's edge...' or repeated the title word-for-word. 5. Optimal duration sits strictly under 20 seconds, where average view percentage stays above 60% without dragging down swipe-away metrics.",
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
-    "The real T. rex probably couldn't run. Not even a jog.",
-    "Wrinkly bath fingers aren't waterlogged. Your nerves did that.",
-    "How many family cars would it take to balance one Apatosaurus?"
+    "How many family cars would it take to balance one Apatosaurus? (60.5% stayed)",
+    "A car that folds up in a crash keeps you safer than one that doesn't. (59.5% stayed)",
+    "Even sitting perfectly still, your cells burn through about forty kilograms of ATP a day. (58.7% stayed)",
+    "Drive twice as fast, and your car needs four times as far to stop. (54.7% stayed)",
+    "The real T. rex probably couldn't run. Not even a jog. (52.5% stayed, #1 in views)"
   ],
   "avoid": [
-    "Context-setting narrative intros (e.g., 'December 2025, India. Five people slept in a closed room...')",
-    "Vague filler openings that delay the fact (e.g., 'Pluto seemed like our solar system's edge, yet astronomers are investigating...')",
-    "Slow-burn conversational dialogue setups (e.g., 'Maa! Isn't that the same oil that's been sitting in the kadhai...')",
-    "Abstract microscopic biology without an immediate physical scale benchmark (e.g., 'One tiny nucleus holds two metres of DNA')",
-    "Fear/PSA warning framing that sounds like news or safety lectures instead of intriguing physics"
+    "Fear-mongering titles featuring '😨' and grim warnings ('Your Back-Seat Passenger Can Kill You', 'Sleep Near a Coal Fire') which average sub-35% stayed.",
+    "Passive, multi-clause narrative hook openings over 15 words ('Fossilized bones can last millions of years, but sometimes...', 'Pluto seemed like...').",
+    "Verbatim hook duplicates where the first spoken line merely re-reads the title with zero added contrast ('One tiny nucleus holds two metres of DNA').",
+    "Dialogue roleplay openings ('Maa! Isn't that the same oil...').",
+    "Abstract astronomical discoveries without a tangible Earth/human reference point."
   ],
-  "next_experiment": "A/B test Hook Structure on the same topic: direct visual scale contradiction ('A blue whale tongue weighs as much as an entire adult elephant') versus an abstract open question ('How heavy is a blue whale tongue?'), keeping title format, visual asset, and 17-second target duration constant."
+  "next_experiment": "A/B test a physics/biology myth-buster video (under 18s) comparing a direct physical contrast hook ('X weighs as much as Y family cars') against an identity-provocation hook ('You are wrong about how X works') using identical visual pacing and 🦖/🚗 scale metaphors."
 }

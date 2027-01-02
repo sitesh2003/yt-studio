@@ -1,24 +1,23 @@
 {
   "lessons": [
-    "Open with mind-bending comparative scale or blunt myth rejection: Hooks highlighting extreme comparisons ('This shark is older than the United States' - 1.85 at 10%) or overturning assumptions ('Old window glass isn't slowly flowing' - 1.68 at 10%) outperform generic scene-setting ('Both people in front are buckled up' - 0.17 vs similar start).",
-    "Do not pivot to technical jargon right after the hook: Introducing academic terms in line two triggered severe retention cliffs (e.g., losing 37.0% on 'It's called ATP synthase, and it sits in the folded inner membrane...').",
-    "Avoid methodology and research history detours: Viewers leave when scripts explain how scientists studied the problem rather than the answer itself ('Scientists have argued... for sixty years' lost 32.0%; 'Scientists filmed three kinds of woodpecker...' lost 31.5%).",
-    "Cut interactive pauses and countdowns: Viewer momentum drops whenever the pacing halts for viewer participation ('Pause and guess... three, two, one' was among the largest drop points, losing up to 15.2%).",
-    "Never follow a hook with filler or restated premises: Low-information bridging lines after the hook cause immediate drop-offs (e.g., 'They are not just there to look cool' lost 31.5%; 'They look like similar fruits' lost 30.0%)."
+    "Lead with an audacious, concrete contrast or myth debunking (e.g., 'This shark is older than the United States' hit 1.85 at 10%); avoid re-asking the title question or using vague one-word openers like 'Maa!', which yielded <1.0 retention.",
+    "Do not transition from the hook into study methodology or academic history ('In one study, volunteers wore...', 'Scientists filmed three kinds of woodpecker...'); these trigger immediate 27-33% viewer drops at 10-15% into the video.",
+    "Remove 'pause and guess' countdowns and interactive prompts; viewers treat them as dead air, causing mid-video drops of 8% to 15% (e.g., foil lost 15.2% at the 3-2-1 countdown).",
+    "Delay technical naming and microscopic jargon (e.g., introducing 'TRPV1' dropped 29.7%, 'ATP synthase' dropped 37.0%) until the macroscopic phenomenon is clearly visualized.",
+    "Avoid trailing rhetorical questions or explicit share requests at the end ('Send this to...', 'Would you stand behind it?'); these leak 10-18% of remaining viewers right before potential loop/rewatch."
   ],
   "worst_moment_types": [
-    "Academic terminology and molecular/anatomical jargon early in the explanation (e.g., 'ATP synthase', 'intracellular gas spaces', 'TRPV1')",
-    "Study methodology and scientific background filler (e.g., 'Scientists filmed...', 'Scientists have argued for sixty years')",
-    "Interactive pacing freezes ('Pause and guess...', countdown prompts)",
-    "Rhetorical stalling or stating the obvious right after the hook (e.g., 'They look like similar fruits', 'They are not just there to look cool')",
-    "Repeated narration lines causing content stalls"
+    "Study setup and research backstory ('Scientists filmed...', 'Scientists have argued for 60 years...', 'In one study...')",
+    "Interactive pauses and countdowns ('Pause and guess... three, two, one')",
+    "Early technical jargon and molecular receptor names ('TRPV1', 'ATP synthase') introduced right after the hook",
+    "Filler bridge lines that restate the obvious ('They look like similar fruits', 'It weighed about eight tonnes')",
+    "Late-video call-to-actions and rhetorical wrap-up questions at 90%+ mark"
   ],
   "best_hook_types": [
-    "Extreme, tangible scale comparisons ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day')",
-    "Direct, counter-intuitive myth negations ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "Surprising pop-culture or predatory fact-checks ('Standing still probably wouldn't hide you from a T. rex')",
-    "Sharp visual paradoxes involving familiar items ('A bluefin tuna and a cod are both fish, but their meat looks like two completely different animals')"
+    "Surprising scale comparisons anchoring science to everyday frames of reference ('older than the United States', 'use 40 kilograms of a molecule called ATP every day')",
+    "Direct, confident myth contradictions ('Old window glass isn't slowly flowing', \"You don't suck a drink up a straw\", \"Standing still wouldn't hide you\")",
+    "Side-by-side contrast of familiar items with opposing behaviors ('Tuna meat is red while cod is pure white', 'Both packs are past their date... one can make you ill')"
   ],
-  "studied": "2027-01-01",
-  "videos": 58
+  "studied": "2027-01-02",
+  "videos": 59
 }
