@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Hook immediately with a specific counter-intuitive metric, historical comparison, or direct myth-bust rather than setup questions.",
-    "Do not repeat the title word-for-word in the opening line; restating the premise causes immediate viewer drop-off within the first 10-15%.",
-    "Never insert interactive friction like 'Pause and guess' or countdowns, as viewers swipe away during dead air and forced delays.",
-    "Eliminate mid-script line repetitions and slow descriptive padding; explain the scientific mechanism as soon as the hook lands.",
-    "Avoid late-video preachy calls-to-action (e.g., 'Send this to...') or off-topic rhetorical questions at >90% mark, which trigger early exits."
+    "Lead immediately with an extreme figure, myth-debunking claim, or surprising contrast in the first frame to achieve >1.20 retention at 10%.",
+    "Eliminate 'pause and guess' moments or countdowns, as prompt interruptions cause immediate retention drops of 8% to 15%.",
+    "Avoid vague one-word callouts, filler setup lines, or stating the obvious in the opening hook; weak openings fail to hit 1.0 initial retention.",
+    "Do not drop heavy technical jargon or complex chemical/biological names right after the hook before establishing context.",
+    "Cut explicit calls-to-action or wrap-up questions at the end of the video, as viewers drop off instantly once the core point is delivered."
   ],
   "worst_moment_types": [
-    "Interactive prompts and countdown pauses ('Pause and guess...', 'three, two, one')",
-    "Verbatim repetition of the title or initial hook premise in the opening seconds",
-    "Repeated lines or redundant explanatory sentences back-to-back",
-    "End-of-video calls to action and share requests at >90% progress"
+    "Countdowns and interactive guess prompts ('Pause and guess... three, two, one')",
+    "Early technical jargon dumps (e.g., introducing terms like 'bromelain' or complex measurements prematurely)",
+    "Redundant or repeated lines that restate what was already established",
+    "Vague opening hooks or single-word conversational starters ('Maa!')",
+    "Late-video calls-to-action and outro transitions ('Send this to...', 'Would you stand behind it?')"
   ],
   "best_hook_types": [
-    "Extreme quantitative or historical comparisons ('older than the United States', '40 kg of ATP every day')",
-    "Direct debunking of popular myths or movie tropes ('Standing still wouldn't hide you from a T. rex', 'Old window glass isn't slowly flowing')",
-    "Immediate counter-intuitive physical facts stated without backstory ('Inside your cells, a turbine is spinning...')"
+    "Direct myth-debunking and counter-intuitive statements ('You don't suck a drink up a straw', 'Old window glass isn't slowly flowing')",
+    "Shocking scale or high-number comparisons ('This shark is older than the United States', 'You use 40 kg of this molecule every day')",
+    "High-stakes warning or hazard contrasts ('Best Before vs Use By: One Can Make You Ill')"
   ],
   "studied": "2027-01-02",
   "videos": 59

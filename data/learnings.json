@@ -1,17 +1,17 @@
 {
-  "summary": "1. High-stayed hooks (>56% stayed_pct) start with an immediate, surprising physical scale comparison (e.g., 'three small cars stacked', '480 kilometres') or direct second-person immersion ('You're a baby tyrannosaur') in the very first 6 words. 2. Winning titles pose punchy direct questions or state shocking counter-intuitive facts with single emojis; avoid long textbook descriptions and 'Scientists just found' news headlines which fail to convert. 3. High-view topics center on Dinosaurs paired with everyday objects (T. rex vs. cars) and extreme daily physics/biology (braking distance, blood cell journey), whereas abstract astronomy and complex dialogue-skits stall below 500 views. 4. Retaining viewers through the initial test phase requires tight video lengths of 15 to 21 seconds with a single narrative arc, as videos stretching past 30 seconds suffer massive drop-offs unless paired with extreme rewatchability. 5. Avoid starting scripts with dialogue roleplays ('Maa! Isn't that...'), weak setup qualifiers ('Fossilized bones can last...'), or multi-clause passive context before hitting the core twist.",
+  "summary": "1. Scriptwriters must lead with direct, contrarian claims that challenge everyday intuition in the very first sentence.\n2. Titles should utilize curiosity gaps or bracketed emojis to clearly frame a physical or biological misconception.\n3. Keep the initial hook short, punchy, and under 15 words to maximize retention during the critical swipe window.\n4. Avoid long, drawn-out setup context; drop the viewer directly into the counter-intuitive scientific reality.\n5. Focus topics on concrete, relatable physical phenomena like biology, mechanics, and everyday physics rather than abstract concepts.",
   "winning_hooks": [
     "The real T. rex probably couldn't run. Not even a jog.",
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "You're a baby tyrannosaur, no bigger than a small dog.",
+    "A steel spoon isn't colder than a wooden one. It steals your heat faster.",
     "Drive twice as fast, and your car needs four times as far to stop.",
-    "Every red cell in this drop will travel about 480 kilometres."
+    "You don't suck a drink up a straw. The air pushes it.",
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Dialogue roleplay openings (e.g., 'Maa! Our gas cylinder has an expiry date...')",
-    "Slow backstory setups before the fact (e.g., 'Pluto seemed like our solar system's edge, yet astronomers...')",
-    "Vague filler statements (e.g., 'Fossilized bones can last millions of years, but sometimes...')",
-    "Titles styled like news articles or long explanations without a sharp question or clear myth bust"
+    "Long historical introductions or academic definitions that delay the core reveal.",
+    "Passive titles that merely state a topic without offering a specific contradiction or mystery.",
+    "Hooks exceeding 20 words in the opening seconds of the video.",
+    "Complex topic pivots mid-sentence during the hook window."
   ],
-  "next_experiment": "A/B test hook formats on the topic 'How Fast Can A Megalodon Swim?': Test Script A using a direct second-person physical scale hook ('A Megalodon could swallow your family car in one gulp') versus Script B using a traditional question hook ('How big was a Megalodon compared to a shark?'), keeping visual pacing and video duration identical at 18 seconds."
+  "next_experiment": "Test an A/B variation comparing a title that directly asks a question ('Could a T. rex Outrun a Car?') versus one that states the contrarian answer upfront ('A T. rex Couldn't Outrun Your Car') while keeping the hook identical to measure the exact impact of title framing on initial stayed_pct."
 }
