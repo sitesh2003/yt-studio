@@ -1,15 +1,16 @@
 {
-  "summary": "1. High-performing videos heavily rely on universal curiosity triggers like physics anomalies (magnets in copper) and intuitive physics misconceptions rather than complex microscopic biology.\n2. High-stayed video titles and first sentences immediately challenge common everyday assumptions using direct statements or rhetorical questions (e.g., starting with 'क्या' or a bold assertion about cars/physics).\n3. Successful hooks avoid fluff and establish a counter-intuitive fact within the first 3 seconds, creating an instant knowledge gap that prevents swiping.\n4. Low-performing or lower-viewed content tends to lean into dense biological micro-topics (like ATP, DNA inside a nucleus) which fail to grab casual Shorts scrollers instantly.\n5. Content length and pacing need to match the immediate visual payload; high-stayed formats use tight, direct declarations instead of long introductory storytelling.",
+  "summary": "1. Dinosaurs (T. rex, Apatosaurus) combined with relatable modern items (cars, dog-sized comparisons) and everyday physical mechanics (car crashes, rain braking, magnets) consistently hit the top third in both views (>1,300) and stayed_pct (>65%).\n2. Abstract micro-biology topics (ATP cellular turbines, DNA inside nucleus, red blood cells) form the bottom third in reach, heavily stalling under 300 views and holding under 38% stayed rate.\n3. High-stayed hooks (>65%) use active, visceral imagery, interactive phrasing ('Socho...'), or startling counter-intuitive facts (e.g., 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है') rather than passive textbook statements.\n4. Titles formatted as direct questions comparing legendary creatures/physics to relatable everyday objects with clean Devnagari script and 1 emoji drive the highest swipe-through retention.\n5. Hinglish/English technical titles (e.g., 'Hydroplaning', 'Radioactive', English sentences) drastically underperform compared to pure Hindi conversational phrasing.",
   "winning_hooks": [
-    "ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।",
-    "जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।",
-    "क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?",
-    "बारिश में गीली सड़क पर, तुम्हारी गाड़ी को रुकने के लिए कम से कम दोगुनी दूरी चाहिए।"
+    "Interactive Imagination Hooks: 'सोचो, तुम्हारे दांतों पर 3 छोटी cars एक के ऊपर एक रख दी जाएं...' (Stayed 67.6%, 1,345 views)",
+    "Counter-intuitive Safety/Physics Paradox: 'जो car crash में पिचक जाती है, वो तुम्हें ज़्यादा बचाती है।' (Stayed 66.5%, 1,572 views)",
+    "Direct Action Curiosity Question: 'क्या एक अपैटोसॉरस अपनी पूंछ को आवाज़ से भी तेज़ चला सकता था?' (Stayed 68.5%, 1,362 views)",
+    "Specific Quantitative Visual Hook: 'ताँबे की नली में गिरता चुंबक लगभग तेईस सेकंड लेता है।' (Top video, 2,629 views)"
   ],
   "avoid": [
-    "Starting hooks with dry statistical facts or heavy scientific terminology like 'nucleus' or 'ATP'.",
-    "Using passive or overly long introductory sentences that delay the core premise beyond the 3-second mark.",
-    "Relying on abstract biological concepts without an immediate macro-scale physical comparison or everyday object connection."
+    "Abstract cellular biology terms without tangible macro scale (ATP molecules, cell turbines, DNA length in nucleus, red blood cells).",
+    "Declarative textbook statements as hooks (e.g., 'आपकी ज़्यादातर कोशिकाएँ लाल रक्त कोशिकाएँ हैं।').",
+    "Hinglish English-script titles and long technical jargon like 'hydroplaning' or 'radioactive materials'.",
+    "Compilation/multi-fact Shorts titled like '6 रोज़मर्रा की बातें...' which collapse retention to under 13% average view percentage."
   ],
-  "next_experiment": "A/B test two videos on everyday physics misconceptions: Video A uses a direct question in the title and hook (e.g., 'क्या बर्फ पानी पर सच में तैरती है?'), while Video B uses a direct contradiction statement ('बर्फ पानी पर तैरती नहीं, वह डूबती आधी है'). Track which format yields a higher stayed_pct past the crucial 3-second threshold."
+  "next_experiment": "A/B test a Dinosaurs vs. Everyday Physics concept using identical visual editing: Script A starts with interactive imagination ('Socho... [relatable object comparison]') vs. Script B starting with a direct counter-intuitive statement ('Jo [object] [action] karta hai...'). Keep both under 20 seconds duration in pure Hindi."
 }
