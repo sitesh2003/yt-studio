@@ -1,18 +1,23 @@
 {
-  "summary": "1. High-stayed hooks (55-60%+ stayed_pct) open immediately with concrete, relatable scale comparisons (e.g., 'three small cars stacked on its teeth', '480 kilometres') or direct counter-intuitive claims rather than background context.\n2. Dinosaur physics/capabilities (T. rex speed, bite force, Apatosaurus tail) and practical driver physics (braking distance, crumple zones) consistently achieve the highest total views (1,300–2,700+ range).\n3. Low-stayed videos fail in the first 2 seconds by using slow narrative setups ('December 2025, India...'), dialogue/skits ('Maa! Isn't that...'), or verbatim repetition of the video title without adding fresh intrigue.\n4. Titles formatted as direct challenge questions ('Could A T. rex Outrun Your Car?') out-click and out-perform long explanatory descriptions ('Why highway guardrail ends feature a heavy steel box...').\n5. Video durations around 15–21 seconds achieve the highest baseline retention and swipe-stay metrics compared to extended 30-40 second scripts that drag out simple concepts.",
+  "summary": [
+    "High-stayed hooks open in the first 3 words with a direct, relatable comparison or extreme physical scale (e.g., comparing dinosaur weight to family cars or cell energy to 40 kg).",
+    "Top-performing titles frame science questions around everyday objects (cars, rain, T. rex) with matching emojis rather than dense academic descriptions.",
+    "Shorts focused on dinosaur capabilities and car physics consistently achieve both top-tier view counts (>1,400) and stayed percentages (>53%).",
+    "Low-stayed videos fail by using slow narrative setups, multi-sentence intro dialogue ('Maa!...'), or vague background context before stating the core fact.",
+    "Optimal video length is concise (15–25 seconds); longer or overly complex cellular mechanics videos cause drop-offs in viewer retention."
+  ],
   "winning_hooks": [
-    "One T. rex bite pressed down like three small cars stacked on its teeth.",
-    "Drive twice as fast, and your car needs four times as far to stop.",
     "How many family cars would it take to balance one Apatosaurus?",
+    "Drive twice as fast, and your car needs four times as far to stop.",
+    "A car that folds up in a crash keeps you safer than one that doesn't.",
     "Every red cell in this drop will travel about 480 kilometres.",
-    "A car that folds up in a crash keeps you safer than one that doesn't."
+    "Wrinkly bath fingers aren't waterlogged. Your nerves did that."
   ],
   "avoid": [
-    "Narrative storytelling openers that establish time/location before the main premise ('December 2025, India. Five people slept...')",
-    "Mother-child skit dialogue openers that take 5+ seconds to deliver the core scientific paradox",
-    "Titles and hooks that simply restate textbook definitions without a visual contrast or surprising number ('Inside your pressure cooker, water boils at about 120 degrees')",
-    "Vague, generic mystery claims without specific anchor details ('Most James Webb images hold secrets')",
-    "Long, wordy titles exceeding 10 words that read like article headlines rather than quick Short questions"
+    "Wordy title setups that sound like textbook explanations (e.g., 'Why highway guardrail ends feature a heavy steel box...').",
+    "Multi-sentence conversational dialogue intro hooks before getting to the scientific point.",
+    "Vague news/narrative intros ('Fossilized bones can last millions of years, but sometimes they hide...').",
+    "Abstract internal biology topics lacking immediate visual scale or human relevance."
   ],
-  "next_experiment": "A/B test the first sentence frame on the same topic: Test 'Direct Scale Comparison Hook' (e.g., 'Your jaw snaps with the weight of a bowling ball, but a T. rex...') versus 'Question Hook' ('Could your jaw crush a car engine?') on 18-second Shorts to measure swipe-stay % impact."
+  "next_experiment": "A/B test the same topic (e.g., gecko foot physics) using a direct scale hook ('A gecko's feet stick using millions of microscopic hairs that bend gravity') versus a question title format with immediate action ('Can a Gecko Walk on Teflon? 🦎')."
 }

@@ -1,21 +1,22 @@
 {
   "lessons": [
-    "Start with explicit myth-busting or extreme shock statistics (e.g., 'older than the US' reached 1.85 10% retention) rather than weak questions or casual setups like 'That sweet maple syrup...' which dipped below 1.0.",
-    "Eliminate interactive pauses and countdowns ('Pause and guess...', 'three, two, one'); data shows viewers consistently drop off during these fill-in beats.",
-    "Bypass background narrative setups (e.g., explaining tree sap seasons or experiment methodology) and deliver the core physiological/physical mechanism immediately.",
-    "Remove explicit share CTAs and closing rhetorical questions at the end (e.g., 'Send this to...', 'Would you stand behind it?'); retention drops steeply at >90% when viewers recognize the wrap-up.",
-    "Avoid repeating ideas or re-stating identical setup lines in consecutive sentences."
+    "Never pause the pacing or prompt viewer action mid-video ('Pause and guess...', 'Wait, doesn't all glass...', 'Send this to the home...'), as interactive pauses and mid-stream filler directly trigger top-two drop-offs of 8% to 18.5%.",
+    "Hook immediately with extreme, mind-bending contrast or high-scale quantitative facts ('This shark is older than the United States', 'You use about forty kilograms of a molecule called ATP every day') to secure >1.40 initial retention and >0.50 final retention.",
+    "Do not dive into technical or biological naming right after the hook; viewers consistently drop between 10% and 20% into the video when introduced to dense setup lines or abstract mechanisms ('TRPV1', 'ATP synthase', 'bromelain', 'underlying volume inside a rigid shell').",
+    "Avoid question hooks or vague setup phrases ('Why do potatoes sprout shoots...', 'That sweet maple syrup on your pancakes?'), which fail to hold viewers compared to peers (vs_similar_start dropping to 0.28-0.31 and kept_at_10pct < 1.0).",
+    "Countdown mechanics do not reliably prevent drop-offs; tested videos with countdowns still trigger secondary drops of 11% to 15.2% during the countdown interval itself."
   ],
   "worst_moment_types": [
-    "Interactive prompts and countdowns ('Pause and guess...', 'three, two, one')",
-    "Slow background context or setup details before delivering the core explanation",
-    "End-of-video share calls-to-action and rhetorical closing signposts near the end",
-    "Repetitive lines rephrasing previously stated concepts"
+    "Interactive pauses and guess prompts (e.g., 'Pause and guess...', 'three, two, one', causing 8.3% to 15.2% drops)",
+    "Dense biological or chemical exposition immediately following the hook (e.g., 'ATP synthase', 'TRPV1', 'intracellular gas spaces', 'bromelain', driving 20% to 37% drops)",
+    "Meta call-to-actions and trailing rhetorical sign-offs near the end (e.g., 'Send this to the home...', 'Would you stand behind it?', causing drops over 10% to 18.5%)",
+    "Redundant phrasing and verbatim idea repetitions (e.g., identical repeated lines in straw and rain videos causing drops at 20% to 34% mark)"
   ],
   "best_hook_types": [
-    "Directly debunking common everyday assumptions ('Old window glass isn't slowly flowing', 'You don't suck a drink up a straw')",
-    "Extreme paradoxical numbers and shock facts ('older than the United States', '40 kg of ATP every day')",
-    "Immediate high-stakes safety or danger statements ('Rain doubles your braking distance', 'Both packs are past their date')"
+    "Counterintuitive scale and quantity hooks (e.g., 'Even resting, you use about forty kilograms of a molecule called ATP every day' yielding 1.42 at 10% and 0.63 at end)",
+    "Extreme historical or biological longevity claims (e.g., 'This shark is older than the United States' delivering 1.85 at 10% and 1.09 at end)",
+    "Strong myth debunking stated as definitive facts (e.g., 'Old window glass isn't slowly flowing' reaching 1.68 at 10% and 0.81 at end)",
+    "Direct visceral danger or comparison hooks (e.g., 'On a wet road, your car can need at least twice as far to stop', 'Both packs are past their date', yielding >1.29 at 10% and >0.40 at end)"
   ],
   "studied": "2027-01-02",
   "videos": 59
